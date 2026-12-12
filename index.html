@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Acompanhe sua leitura da Bíblia em 1 ano.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Bíblia em 1 Ano</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><div class="brand-mark">✦</div><div><p class="eyebrow">JORNADA DE LEITURA</p><h1>Bíblia em 1 Ano</h1></div></header>
+    <section id="welcome" class="panel hidden">
+      <p class="eyebrow">SEJA BEM-VINDO</p><h2>Vamos começar?</h2>
+      <p>Como podemos chamar você?</p>
+      <form id="name-form"><label class="sr-only" for="first-name">Seu primeiro nome</label><input id="first-name" maxlength="24" autocomplete="given-name" placeholder="Seu primeiro nome" required><button class="primary" type="submit">Começar leitura</button></form>
+    </section>
+    <section id="home" class="hidden">
+      <div class="greeting"><p class="eyebrow">SEU PROGRESSO</p><h2 id="progress-title">Progresso de você</h2></div>
+      <div class="progress-panel panel"><div class="progress-line"><strong id="completed-count">0 de 365 dias</strong><strong id="progress-percent">0%</strong></div><div class="track"><div id="progress-fill"></div></div></div>
+      <div class="today panel"><div class="today-head"><div><p class="eyebrow">PRÓXIMA LEITURA</p><h2 id="day-heading">Dia 1</h2></div><span id="day-date" class="date"></span></div><p id="reading-reference" class="reference"></p><p id="reading-note" class="muted">A leitura bíblica será exibida aqui.</p><button id="open-reading" class="primary">Abrir leitura</button></div>
+      <button id="share-app" class="secondary">Compartilhar aplicativo</button>
+    </section>
+    <section id="reader" class="panel hidden">
+      <button id="back-home" class="back">← Voltar ao progresso</button>
+      <p class="eyebrow" id="reader-date"></p><h2 id="reader-title">Dia 1</h2><p class="reference" id="reader-reference"></p>
+      <div id="bible-text" class="bible-text"><p>Estamos preparando a inclusão do texto bíblico integral da edição escolhida. Esta etapa ainda não está concluída.</p></div>
+      <button id="complete-reading" class="primary">Marcar leitura como concluída</button>
+    </section>
+    <footer>Seu progresso fica salvo neste aparelho.</footer>
+  </main>
+  <div id="celebration" class="celebration hidden" role="status" aria-live="polite"><div class="celebration-card"><div class="confetti">✦ ✧ ✦</div><h2 id="celebration-title">Parabéns!</h2><p id="celebration-message"></p><button id="close-celebration" class="primary">Continuar</button></div></div>
+  <script src="./app.js"></script>
+</body>
+</html>
