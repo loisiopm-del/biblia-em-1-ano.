@@ -6291,502 +6291,502 @@ window.BIBLE_READINGS = {
 ,
   61: `
 <h3>Josué 9</h3>
-<p><b>1.</b> E sucedeu que, ouvindo isto todos os reis, que estavam d’àquem do Jordão, nas montanhas, e nas campinas, em toda a costa do grande mar, em frente do Libano, os heteos, e os amorrheos, os cananeos, os pherezeos, os heveos, e os jebuseos,</p>
+<p><b>1.</b> E sucedeu que, ouvindo isto todos os reis, que estavam aquém do Jordão, nas montanhas, e nas campinas, em toda a costa do grande mar, em frente do Líbano, os heteus, e os amorreus, os cananeus, os ferezeus, os heveus, e os jebuseus,</p>
 <p><b>2.</b> Se ajuntaram eles de comum acordo, para pelejar contra Josué e contra Israel.</p>
-<p><b>3.</b> E os moradores de Gibeon ouvindo o que Josué fizera com Jericó e com Hai,</p>
-<p><b>4.</b> Usaram também d’astucia, e foram e se fingiram embaixadores: e tomaram saccos velhos sobre os seus jumentos, e odres de vinho velhos, e rotos, e remendados;</p>
-<p><b>5.</b> E nos seus pés sapatos velhos e manchados, e vestidos velhos sobre si: e todo o pão que traziam para o caminho era secco e bolorento.</p>
-<p><b>6.</b> E vieram a Josué, ao arraial, a Gilgal, e lhe disseram, a ele e aos homens d’Israel: Vimos d’uma terra distante; fazei pois agora concerto comnosco.</p>
-<p><b>7.</b> E os homens d’Israel responderam aos heveos: Porventura habitaes no meio de nós; como pois faremos concerto comvosco?</p>
-<p><b>8.</b> Então disseram a Josué: Nós somos teus servos. E disse-lhes Josué: Quem sois vós, e d’onde vindes?</p>
-<p><b>9.</b> E lhe responderam: Teus servos vieram d’uma terra mui distante, por causa do nome do Senhor teu Deus: porquanto ouvimos a sua fama, e tudo quanto fez no Egito;</p>
-<p><b>10.</b> E tudo quanto fez aos dois reis dos amorrheos, que estavam d’além do Jordão, a Sehon rei de Hesbon, e a Og, rei de Basan, que estava em Astarot.</p>
+<p><b>3.</b> E os moradores de Gibeão ouvindo o que Josué fizera com Jericó e com Hai,</p>
+<p><b>4.</b> Usaram também de astúcia, e foram e se fingiram embaixadores: e tomaram sacos velhos sobre os seus jumentos, e odres de vinho velhos, e rotos, e remendados;</p>
+<p><b>5.</b> E nos seus pés sapatos velhos e manchados, e vestidos velhos sobre si: e todo o pão que traziam para o caminho era seco e bolorento.</p>
+<p><b>6.</b> E vieram a Josué, ao arraial, a Gilgal, e lhe disseram, a ele e aos homens de Israel: Vimos de uma terra distante; fazei pois agora concerto comnosco.</p>
+<p><b>7.</b> E os homens de Israel responderam aos heveus: Porventura habitaes no meio de nós; como pois faremos concerto comvosco?</p>
+<p><b>8.</b> Então disseram a Josué: Nós somos teus servos. E disse-lhes Josué: Quem sois vós, e de onde vindes?</p>
+<p><b>9.</b> E lhe responderam: Teus servos vieram de uma terra mui distante, por causa do nome do Senhor teu Deus: porquanto ouvimos a sua fama, e tudo quanto fez no Egito;</p>
+<p><b>10.</b> E tudo quanto fez aos dois reis dos amorreus, que estavam além do Jordão, a Sehon rei de Hesbon, e a Og, rei de Basã, que estava em Astaroth.</p>
 <p><b>11.</b> Pelo que nossos anciãos e todos os moradores da nossa terra nos falaram, dizendo: Tomae comvosco em vossas mãos provisão para o caminho, e ide-lhes ao encontro: e dizei-lhes: Nós somos vossos servos; fazei pois agora concerto comnosco.</p>
-<p><b>12.</b> Este nosso pão tomàmos quente das nossas casas para nossa provisão, no dia em que saimos para vir a vós: e eil-o aqui agora já secco e bolorento:</p>
+<p><b>12.</b> Este nosso pão tomàmos quente das nossas casas para nossa provisão, no dia em que saimos para vir a vós: e eil-o aqui agora já seco e bolorento:</p>
 <p><b>13.</b> E estes odres, que enchemos de vinho, eram novos, e eil-os aqui já rotos: e estes nossos vestidos e nossos sapatos já se têm envelhecido, por causa do mui longo caminho.</p>
 <p><b>14.</b> Então aqueles homens tomaram da sua provisão: e não pediram conselho á boca do Senhor.</p>
 <p><b>15.</b> E Josué fez paz com eles, e fez um concerto com eles, que lhes daria a vida: e os príncipes da congregação lhes prestaram juramento.</p>
-<p><b>16.</b> E sucedeu que, ao fim de três dias, depois de fazerem concerto com eles, ouviram que eram seus visinhos, e que moravam no meio d’eles.</p>
-<p><b>17.</b> Porque, partindo os filhos de Israel, chegaram às suas cidades ao terceiro dia: e suas cidades eram Gibeon, e Cefira, e Beerot, e Kiriat-jearim.</p>
+<p><b>16.</b> E sucedeu que, ao fim de três dias, depois de fazerem concerto com eles, ouviram que eram seus vizinhos, e que moravam no meio deles.</p>
+<p><b>17.</b> Porque, partindo os filhos de Israel, chegaram às suas cidades ao terceiro dia: e suas cidades eram Gibeão, e Cefira, e Beeroth, e Kiriath-jearim.</p>
 <p><b>18.</b> E os filhos de Israel os não feriram; porquanto os príncipes da congregação lhes juraram pelo Senhor Deus de Israel: pelo que toda a congregação murmurava contra os príncipes.</p>
 <p><b>19.</b> Então todos os príncipes disseram a toda a congregação: Nós juràmos-lhes pelo Senhor Deus de Israel: pelo que não podemos tocal-os.</p>
 <p><b>20.</b> Isto, porém, lhes faremos: dar-lhes-hemos a vida; para que não haja grande ira sobre nós, por causa do juramento que já lhes temos jurado.</p>
-<p><b>21.</b> Disseram-lhes pois os príncipes: Vivam, e sejam rachadores de lenha e tiradores de agua para toda a congregação, como os príncipes lhes têm dito.</p>
+<p><b>21.</b> Disseram-lhes pois os príncipes: Vivam, e sejam rachadores de lenha e tiradores de àgua para toda a congregação, como os príncipes lhes têm dito.</p>
 <p><b>22.</b> E Josué os chamou, e falou-lhes dizendo: Porque nos enganastes, dizendo: Mui longe de vós habitamos, morando vós no meio de nós?</p>
-<p><b>23.</b> Agora pois sereis malditos: e d’entre vós não deixará de haver servos, nem rachadores de lenha, nem tiradores de agua, para a casa do meu Deus.</p>
+<p><b>23.</b> Agora pois sereis malditos: e d’entre vós não deixará de haver servos, nem rachadores de lenha, nem tiradores de àgua, para a casa do meu Deus.</p>
 <p><b>24.</b> Então responderam a Josué, e disserem: Porquanto com certeza foi annunciado aos teus servos que o Senhor teu Deus ordenou a Moisés, seu servo, que a vós daria toda esta terra, e destruiria todos os moradores da terra diante de vós, tememos muito por nossas vidas por causa de vós; por isso fizemos assim.</p>
-<p><b>25.</b> E eis que agora estamos na tua mão: faze aquillo que te pareça bom e recto que se nos faça.</p>
+<p><b>25.</b> E eis que agora estamos na tua mão: faze aquillo que te pareça bom e reto que se nos faça.</p>
 <p><b>26.</b> Assim pois lhes fez: e livrou-os das mãos dos filhos de Israel, e não os mataram.</p>
-<p><b>27.</b> E, n’aquele dia, Josué os deu como rachadores de lenha e tiradores de agua para a congregação e para o altar do Senhor, até ao dia de hoje, no logar que escolhesse. : Num. 34.6. Exo. 3.17 e 23.23. : Psa. 83.4, 6. : cap. 10.2. II Sam. 21.1. cap. 6.27. : cap. 5.10. : cap. 11.19. Exo. 23.32. Deu. 7.2 e 20.16. Jui. 2.2. : Deu. 20.11. II Reis 10.5. : Deu. 20.15. Exo. 15.14. Jos. 2.10. : Num. 21.24, 33. : Num. 27.21. Isa. 30.1, 2. Jui. 1.1. I Sam. 22.10 e 23.10, 11 e 30.8. II Sam. 2.1 e 5.19. : cap. 11.19. II Sam. 21.2. : cap. 18.25, 26, 28. Esd. 2.25. : Psa. 15.4. Ecc. 5.2. : II Sam. 21.1, 2, 6. Eze. 17.13, 15, 18, 19. Zac. 5.3, 4. Mal. 3.5. : Deu. 29.21. ver. 15. : ver. 6, 9, 16. : Gen. 9.25. ver. 11, 27. : Exo. 23.32. Deu. 7.1, 2. : Exo. 15.14. : Gen. 16.6. : ver. 21, 23. : Deu. 12.5.</p>
+<p><b>27.</b> E, naquele dia, Josué os deu como rachadores de lenha e tiradores de àgua para a congregação e para o altar do Senhor, até ao dia de hoje, no lugar que escolhesse.</p>
 <h3>Josué 10</h3>
-<p><b>1.</b> E sucedeu que, ouvindo Adonizedek, rei de Jerusalem, que Josué tomara a Hai, e a tinha destruido totalmente, e fizera a Hai e ao seu rei como tinha feito a Jericó e ao seu rei, e que os moradores de Gibeon fizeram paz com os israelitas, e estavam no meio d’eles,</p>
-<p><b>2.</b> Temeram muito: porque Gibeon era uma cidade grande como uma das cidades reaes, e ainda maior do que Hai, e todos os seus homens valentes.</p>
-<p><b>3.</b> Pelo que Adonizedek, rei de Jerusalem, enviou a Hoham, rei de Hebron, e a Piram, rei de Jarmut, e a Jafia, rei de Lachis, e a Debir, rei de Eglon, dizendo:</p>
-<p><b>4.</b> Subi a mim, e ajudae-me, e firamos a Gibeon: porquanto fez paz com Josué e com os filhos de Israel.</p>
-<p><b>5.</b> Então se ajuntaram, e subiram cinco reis dos amorrheos, o rei de Jerusalem, o rei de Hebron, o rei de Jarmut, o rei de Lachis, o rei de Eglon, eles e todos os seus exercitos: e sitiaram a Gibeon e pelejaram contra ela.</p>
-<p><b>6.</b> Enviaram pois os homens de Gibeon a Josué ao arraial de Gilgal, dizendo: Não retires as tuas mãos de teus servos; sobe apressadamente a nós, e livra-nos, e ajuda-nos, porquanto todos os reis dos amorrheos, que habitam na montanha, se ajuntaram contra nós.</p>
+<p><b>1.</b> E sucedeu que, ouvindo Adonizedek, rei de Jerusalém, que Josué tomara a Hai, e a tinha destruido totalmente, e fizera a Hai e ao seu rei como tinha feito a Jericó e ao seu rei, e que os moradores de Gibeão fizeram paz com os israelitas, e estavam no meio deles,</p>
+<p><b>2.</b> Temeram muito: porque Gibeão era uma cidade grande como uma das cidades reaes, e ainda maior do que Hai, e todos os seus homens valentes.</p>
+<p><b>3.</b> Pelo que Adonizedek, rei de Jerusalém, enviou a Hoham, rei de Hebron, e a Piram, rei de Jarmuth, e a Jafia, rei de Lachis, e a Debir, rei de Eglon, dizendo:</p>
+<p><b>4.</b> Subi a mim, e ajudae-me, e firamos a Gibeão: porquanto fez paz com Josué e com os filhos de Israel.</p>
+<p><b>5.</b> Então se ajuntaram, e subiram cinco reis dos amorreus, o rei de Jerusalém, o rei de Hebron, o rei de Jarmuth, o rei de Lachis, o rei de Eglon, eles e todos os seus exercitos: e sitiaram a Gibeão e pelejaram contra ela.</p>
+<p><b>6.</b> Enviaram pois os homens de Gibeão a Josué ao arraial de Gilgal, dizendo: Não retires as tuas mãos de teus servos; sobe apressadamente a nós, e livra-nos, e ajuda-nos, porquanto todos os reis dos amorreus, que habitam na montanha, se ajuntaram contra nós.</p>
 <p><b>7.</b> Então subiu Josué de Gilgal, ele e toda a gente de guerra com ele, e todos os valentes e valorosos.</p>
-<p><b>8.</b> E o Senhor disse a Josué: Não os temas, porque os tenho dado na tua mão: nenhum d’eles parará diante de ti.</p>
+<p><b>8.</b> E o Senhor disse a Josué: Não os temas, porque os tenho dado na tua mão: nenhum deles parará diante de ti.</p>
 <p><b>9.</b> E Josué lhes sobreveio de repente, porque toda a noite veio subindo desde Gilgal.</p>
-<p><b>10.</b> E o Senhor os conturbou diante de Israel, e os feriu de grande ferida em Gibeon; e seguiu-os pelo caminho que sobe a Betoron, e os feriu até Azeka e a Makeda.</p>
-<p><b>11.</b> E sucedeu que, fugindo eles diante de Israel, á descida de Betoron, o Senhor lançou sobre eles, do céu, grandes pedras até Azeka, e morreram: e foram muitos mais os que morreram das pedras da saraiva do que os que os filhos d’Israel mataram á espada.</p>
-<p><b>12.</b> Então Josué falou ao Senhor, no dia em que o Senhor deu os amorrheos na mão dos filhos de Israel, e disse aos olhos dos israelitas: Sol, detem-te em Gibeon, e tu, lua, no vale de Ajalon.</p>
-<p><b>13.</b> E o sol se deteve, e a lua parou, até que o povo se vingou de seus inimigos. Isto não está escrito no livro do Recto? O sol pois se deteve no meio do céu, e não se apressou a pôr-se, quasi um dia inteiro.</p>
-<p><b>14.</b> E não houve dia similhante a este, nem antes nem depois d’ele, ouvindo o Senhor assim a voz d’um homem: porque o Senhor pelejava por Israel.</p>
+<p><b>10.</b> E o Senhor os conturbou diante de Israel, e os feriu de grande ferida em Gibeão; e seguiu-os pelo caminho que sobe a Bethoron, e os feriu até Azeka e a Makeda.</p>
+<p><b>11.</b> E sucedeu que, fugindo eles diante de Israel, á descida de Bethoron, o Senhor lançou sobre eles, do céu, grandes pedras até Azeka, e morreram: e foram muitos mais os que morreram das pedras da saraiva do que os que os filhos de Israel mataram á espada.</p>
+<p><b>12.</b> Então Josué falou ao Senhor, no dia em que o Senhor deu os amorreus na mão dos filhos de Israel, e disse aos olhos dos israelitas: Sol, detem-te em Gibeão, e tu, lua, no vale de Ajalon.</p>
+<p><b>13.</b> E o sol se deteve, e a lua parou, até que o povo se vingou de seus inimigos. Isto não está escrito no livro do reto? O sol pois se deteve no meio do céu, e não se apressou a pôr-se, quase um dia inteiro.</p>
+<p><b>14.</b> E não houve dia semelhante a este, nem antes nem depois dele, ouvindo o Senhor assim a voz de um homem: porque o Senhor pelejava por Israel.</p>
 <p><b>15.</b> E tornou-se Josué, e todo o Israel com ele, ao arraial a Gilgal.</p>
-<p><b>16.</b> Aqueles cinco reis, porém, fugiram, e se esconderam n’uma cova em Makeda.</p>
-<p><b>17.</b> E foi annunciado a Josué, dizendo: Acharam-se os cinco reis escondidos n’uma cova em Makeda.</p>
+<p><b>16.</b> aqueles cinco reis, porém, fugiram, e se esconderam numa cova em Makeda.</p>
+<p><b>17.</b> E foi annunciado a Josué, dizendo: Acharam-se os cinco reis escondidos numa cova em Makeda.</p>
 <p><b>18.</b> Disse pois Josué: Arrojae grandes pedras á boca da cova, e ponde sobre ela homens que os guardem:</p>
 <p><b>19.</b> Porém vos não vos detenhaes; segui os vossos inimigos, e feri os que ficaram atraz: não os deixeis entrar nas suas cidades, porque o Senhor vosso Deus já vol-os deu na vossa mão.</p>
-<p><b>20.</b> E sucedeu que, acabando Josué e os filhos de Israel de os ferir a grande ferida, até consumil-os, e que os que ficaram d’eles se retiraram às cidades fortes,</p>
-<p><b>21.</b> Todo o povo se tornou em paz a Josué, ao arraial em Makeda: não havendo ninguem que movesse a sua lingua contra os filhos de Israel.</p>
-<p><b>22.</b> Depois disse Josué: Abri a boca da cova, e trazei-me aqueles cinco reis para fóra da cova.</p>
-<p><b>23.</b> Fizeram pois assim, e trouxeram-lhe aqueles cinco reis para fóra da cova: o rei de Jerusalem, o rei de Hebron, o rei de Jarmut, o rei de Lachis, e o rei de Eglon.</p>
-<p><b>24.</b> E sucedeu que, trazendo aqueles reis a Josué, Josué chamou todos os homens de Israel, e disse aos capitães da gente de guerra, que com ele foram: Chegae, ponde os vossos pés sobre os pescoços d’estes reis. E chegaram, e pozeram os seus pés sobre os seus pescoços.</p>
+<p><b>20.</b> E sucedeu que, acabando Josué e os filhos de Israel de os ferir a grande ferida, até consumil-os, e que os que ficaram deles se retiraram às cidades fortes,</p>
+<p><b>21.</b> Todo o povo se tornou em paz a Josué, ao arraial em Makeda: não havendo ninguém que movesse a sua lingua contra os filhos de Israel.</p>
+<p><b>22.</b> Depois disse Josué: Abri a boca da cova, e trazei-me aqueles cinco reis para fora da cova.</p>
+<p><b>23.</b> Fizeram pois assim, e trouxeram-lhe aqueles cinco reis para fora da cova: o rei de Jerusalém, o rei de Hebron, o rei de Jarmuth, o rei de Lachis, e o rei de Eglon.</p>
+<p><b>24.</b> E sucedeu que, trazendo aqueles reis a Josué, Josué chamou todos os homens de Israel, e disse aos capitães da gente de guerra, que com ele foram: Chegae, ponde os vossos pés sobre os pescoços destes reis. E chegaram, e pozeram os seus pés sobre os seus pescoços.</p>
 <p><b>25.</b> Então Josué lhes disse: Não temaes, nem vos espanteis: esforçae-vos e animae-vos; porque assim o fará o Senhor a todos os vossos inimigos, contra os quaes pelejardes.</p>
 <p><b>26.</b> E, depois d’isto, Josué os feriu e os matou, e os enforcou em cinco madeiros: e ficaram enforcados nos madeiros até á tarde.</p>
 <p><b>27.</b> E sucedeu que, ao tempo do pôr do sol, deu Josué ordem que os tirassem dos madeiros: e lançaram-n’os na cova onde se esconderam: e pozeram grandes pedras á boca da cova, que ainda ali estão até ao mesmo dia de hoje.</p>
-<p><b>28.</b> E n’aquele mesmo dia tomou Josué a Makeda, e feriu-a a fio de espada, e destruiu o seu rei, a eles, e a toda a alma que n’ela havia; nada deixou de resto: e fez ao rei de Makeda como fizera ao rei de Jericó.</p>
+<p><b>28.</b> E naquele mesmo dia tomou Josué a Makeda, e feriu-a a fio de espada, e destruiu o seu rei, a eles, e a toda a alma que n’ela havia; nada deixou de resto: e fez ao rei de Makeda como fizera ao rei de Jericó.</p>
 <p><b>29.</b> Então Josué e todo o Israel com ele passou de Makeda a Libna, e pelejou contra Libna;</p>
-<p><b>30.</b> E também o Senhor a deu na mão d’Israel, a ela e a seu rei, e a feriu a fio de espada, a ela e a toda a alma que n’ela havia; nada deixou de resto: e fez ao seu rei como fizera ao rei de Jericó.</p>
+<p><b>30.</b> E também o Senhor a deu na mão de Israel, a ela e a seu rei, e a feriu a fio de espada, a ela e a toda a alma que n’ela havia; nada deixou de resto: e fez ao seu rei como fizera ao rei de Jericó.</p>
 <p><b>31.</b> Então Josué, e todo o Israel com ele, passou de Libna a Lachis: e a sitiou, e pelejou contra ela;</p>
-<p><b>32.</b> E o Senhor deu a Lachis na mão d’Israel, e tomou-a no dia seguinte, e a feriu a fio de espada, a ela, e a toda a alma que n’ela havia, conforme a tudo o que fizera a Libna.</p>
+<p><b>32.</b> E o Senhor deu a Lachis na mão de Israel, e tomou-a no dia seguinte, e a feriu a fio de espada, a ela, e a toda a alma que n’ela havia, conforme a tudo o que fizera a Libna.</p>
 <p><b>33.</b> Então Horan, rei de Gezer, subiu a ajudar a Lachis: porém Josué o feriu, a ele e ao seu povo, até que nenhum lhe deixou de resto.</p>
 <p><b>34.</b> E Josué, e todo o Israel com ele, passou de Lachis a Eglon: e a sitiaram, e pelejaram contra ela:</p>
 <p><b>35.</b> E no mesmo dia a tomaram, e a feriram a fio de espada; e a toda a alma, que n’ela havia, destruiu totalmente no mesmo dia: conforme a tudo o que fizera a Lachis.</p>
 <p><b>36.</b> Depois Josué, e todo o Israel com ele, subiu d’Eglon a Hebron, e pelejaram contra ela;</p>
-<p><b>37.</b> E a tomaram, e a feriram ao fio de espada, assim ao seu rei como a todas as suas cidades; e a toda a alma, que n’elas havia, a ninguem deixou com vida, conforme a tudo o que fizera a Eglon: e a destruiu totalmente, a ela e a toda a alma que n’ela havia.</p>
+<p><b>37.</b> E a tomaram, e a feriram ao fio de espada, assim ao seu rei como a todas as suas cidades; e a toda a alma, que n’elas havia, a ninguém deixou com vida, conforme a tudo o que fizera a Eglon: e a destruiu totalmente, a ela e a toda a alma que n’ela havia.</p>
 <p><b>38.</b> Então Josué, e todo o Israel com ele, tornou a Debir, e pelejou contra ela;</p>
 <p><b>39.</b> E tomou-a com o seu rei, e a todas as suas cidades, e as feriram a fio de espada, e a toda a alma que n’elas havia destruiram totalmente, nada deixou de resto: como fizera a Hebron, assim fez a Debir e ao seu rei, e como fizera a Libna e ao seu rei.</p>
-<p><b>40.</b> Assim feriu Josué toda aquela terra, as montanhas, o sul, e as campinas, e as descidas das aguas, e a todos os seus reis; nada deixou de resto: mas tudo o que tinha folego destruiu, como ordenara o Senhor Deus d’Israel.</p>
-<p><b>41.</b> E Josué os feriu desde Cades-barnea, e até Gaza: como também toda a terra de Gosen, e até Gibeon.</p>
-<p><b>42.</b> E d’uma vez tomou Josué todos estes reis, e as suas terras: porquanto o Senhor Deus d’Israel pelejava por Israel.</p>
-<p><b>43.</b> Então Josué, e todo o Israel com ele, se tornou ao arraial em Gilgal. : cap. 6.21 e 8.22, 26, 28 e 9.15. : Exo. 15.14, 15, 16. Deu. 11.25. : ver. 1. cap. 9.15. : cap. 9.2. : cap. 5.10 e 9.6. : cap. 8.1. : cap. 11.6. Jui. 4.14. cap. 1.5. : Jui. 4.15. I Sam. 7.10, 12. Psa. 18.15. Isa. 28.21. cap. 16.3, 6 e 15.35. : Psa. 18.14, 16 e 77.17. Isa. 30.30. Apo. 16.21. : Isa. 28.21. Hab. 3.11. Jui. 12.12. : II Sam. 1.18. : Heb. Jasher. : Isa. 38.8. Deu. 1.30. ver. 42. cap. 23.3. : ver. 43. : Exo. 11.7. : Psa. 107.40 e 110.5 e 149.8. Isa. 26.5, 6. Mal. 4.3. : Deu. 31.6, 8. cap. 1.9. Deu. 3.21 e 7.19. : cap. 8.29. : Deu. 21.23. cap. 8.29. : cap. 6.21. : cap. 14.13 e 15.13. Jui. 1.10. : cap. 15.15. Jui. 1.11. : Deu. 20.16, 17. : Gen. 10.19. cap. 11.16. : ver. 14.</p>
+<p><b>40.</b> Assim feriu Josué toda aquela terra, as montanhas, o sul, e as campinas, e as descidas das àguas, e a todos os seus reis; nada deixou de resto: mas tudo o que tinha folego destruiu, como ordenara o Senhor Deus de Israel.</p>
+<p><b>41.</b> E Josué os feriu desde Cades-barnea, e até Gaza: como também toda a terra de Gosen, e até Gibeão.</p>
+<p><b>42.</b> E de uma vez tomou Josué todos estes reis, e as suas terras: porquanto o Senhor Deus de Israel pelejava por Israel.</p>
+<p><b>43.</b> Então Josué, e todo o Israel com ele, se tornou ao arraial em Gilgal.</p>
 <h3>Josué 11</h3>
-<p><b>1.</b> Succedeu depois d’isto que, ouvindo-o Jabin, rei d’Hazor, enviou a Jobab, rei de Madon, e ao rei de Simron, e ao rei d’Acsaf;</p>
-<p><b>2.</b> E os reis, que estavam ao norte, nas montanhas, e na campina para o sul de Cinnerot, e nas planicies, e em Nafot-dor, da banda do mar;</p>
-<p><b>3.</b> Ao cananeo do oriente e do occidente; e ao amorrheo, e ao heteo, e ao pherezeo, e ao jebuseo nas montanhas: e ao heveo ao pé d’Hermon, na terra de Mispah.</p>
-<p><b>4.</b> Sairam pois estes, e todos os seus exercitos com eles, muito povo, como a areia que está na praia do mar em multidão: e muitíssimos cavallos e carros.</p>
-<p><b>5.</b> Todos estes reis se ajuntaram, e vieram e se acamparam junto às aguas de Merom, para pelejarem contra Israel.</p>
-<p><b>6.</b> E disse o Senhor a Josué: Não temas diante d’eles; porque amanhã a esta mesma hora eu os darei todos feridos diante dos filhos d’Israel; os seus cavallos jarretaràs, e os seus carros queimaràs a fogo.</p>
-<p><b>7.</b> E Josué, e toda a gente de guerra com ele, veio apressadamente sobre eles às aguas de Merom: e deram n’eles de repente.</p>
-<p><b>8.</b> E o Senhor os deu na mão d’Israel, e os feriram, e os seguiram até á grande Sidon, e até Misrefot-main, e até ao vale de Mispah ao oriente; feriram-os até não lhes deixarem nenhum.</p>
+<p><b>1.</b> sucedeu depois d’isto que, ouvindo-o Jabin, rei d’Hazor, enviou a Jobab, rei de Madon, e ao rei de Simron, e ao rei d’Acsaph;</p>
+<p><b>2.</b> E os reis, que estavam ao norte, nas montanhas, e na campina para o sul de Cinneroth, e nas planicies, e em Naphoth-dor, da banda do mar;</p>
+<p><b>3.</b> Ao cananeus do oriente e do occidente; e ao amorreus, e ao heteus, e ao ferezeus, e ao jebuseus nas montanhas: e ao heveus ao pé d’Hermon, na terra de Mispah.</p>
+<p><b>4.</b> Sairam pois estes, e todos os seus exercitos com eles, muito povo, como a areia que está na praia do mar em multidão: e muitissimos cavallos e carros.</p>
+<p><b>5.</b> Todos estes reis se ajuntaram, e vieram e se acamparam junto às àguas de Merom, para pelejarem contra Israel.</p>
+<p><b>6.</b> E disse o Senhor a Josué: Não temas diante deles; porque àmanhã a esta mesma hora eu os darei todos feridos diante dos filhos de Israel; os seus cavallos jarretaràs, e os seus carros queimaràs a fogo.</p>
+<p><b>7.</b> E Josué, e toda a gente de guerra com ele, veio apressadamente sobre eles às àguas de Merom: e deram n’eles de repente.</p>
+<p><b>8.</b> E o Senhor os deu na mão de Israel, e os feriram, e os seguiram até á grande Sidon, e até Misrephoth-main, e até ao vale de Mispah ao oriente; feriram-os até não lhes deixarem nenhum.</p>
 <p><b>9.</b> E fez-lhes Josué como o Senhor lhe dissera: os seus cavallos jarretou, e os seus carros queimou a fogo,</p>
-<p><b>10.</b> E n’aquele mesmo tempo tornou Josué, e tomou a Hazor, e feriu á espada ao seu rei: porquanto Hazor d’antes era a cabeça de todos estes reinos.</p>
+<p><b>10.</b> E naquele mesmo tempo tornou Josué, e tomou a Hazor, e feriu á espada ao seu rei: porquanto Hazor antes era a cabeça de todos estes reinos.</p>
 <p><b>11.</b> E a toda a alma, que n’ela havia, feriram ao fio da espada, e totalmente os destruiram; nada restou do que tinha folego, e a Hazor queimou com fogo.</p>
-<p><b>12.</b> E Josué tomou todas as cidades d’estes reis, e todos os seus reis, e os feriu ao fio da espada, destruindo-os totalmente: como ordenara a Moisés servo do Senhor.</p>
-<p><b>13.</b> Tão somente não queimaram os israelitas as cidades que estavam sobre os seus outeiros: salvo somente Hazor, a qual Josué queimou.</p>
-<p><b>14.</b> E todos os despojos d’estas cidades, e o gado, os filhos d’Israel saquearam para si: tão somente a todos os homens feriram ao fio da espada, até que os destruiram: nada do que folego tinha deixaram com vida.</p>
+<p><b>12.</b> E Josué tomou todas as cidades destes reis, e todos os seus reis, e os feriu ao fio da espada, destruindo-os totalmente: como ordenara a Moisés servo do Senhor.</p>
+<p><b>13.</b> Tão sómente não queimaram os israelitas as cidades que estavam sobre os seus outeiros: salvo sómente Hazor, a qual Josué queimou.</p>
+<p><b>14.</b> E todos os despojos destas cidades, e o gado, os filhos de Israel saquearam para si: tão sómente a todos os homens feriram ao fio da espada, até que os destruiram: nada do que folego tinha deixaram com vida.</p>
 <p><b>15.</b> Como ordenara o Senhor a Moisés seu servo, assim Moisés ordenou a Josué: e assim Josué o fez; nem uma só palavra tirou de tudo o que o Senhor ordenara a Moisés.</p>
-<p><b>16.</b> Assim Josué tomou toda aquela terra, as montanhas, e todo o sul, e toda a terra de Gosen, e as planicies, e as campinas, e as montanhas d’Israel; e as suas planicies;</p>
-<p><b>17.</b> Desde o monte calvo, que sobe a Seir, até Baal-gad, no vale do Libano, às raizes do monte de Hermon: também tomou todos os seus reis, e os feriu e os matou.</p>
+<p><b>16.</b> Assim Josué tomou toda aquela terra, as montanhas, e todo o sul, e toda a terra de Gosen, e as planicies, e as campinas, e as montanhas de Israel; e as suas planicies;</p>
+<p><b>17.</b> Desde o monte calvo, que sobe a Seir, até Baal-gad, no vale do Líbano, às raizes do monte de Hermon: também tomou todos os seus reis, e os feriu e os matou.</p>
 <p><b>18.</b> Por muitos dias Josué fez guerra contra todos estes reis.</p>
-<p><b>19.</b> Não houve cidade que fizesse paz com os filhos d’Israel, senão os heveos, moradores de Gibeon: por guerra as tomaram todas.</p>
-<p><b>20.</b> Porquanto do Senhor vinha, que os seus corações endurecessem, para sairem ao encontro a Israel na guerra, para os destruir totalmente, para se não ter piidade d’eles; mas para os destruir a todos, como o Senhor tinha ordenado a Moisés.</p>
-<p><b>21.</b> N’aquele tempo veio Josué, e extirpou os enaquins das montanhas d’Hebron, de Debir, d’Anab, e de todas as montanhas de Judah, e de todas as montanhas d’Israel: Josué os destruiu totalmente com as suas cidades.</p>
-<p><b>22.</b> Nenhum dos enaquins ficou de resto na terra dos filhos d’Israel: somente ficaram de resto em Gaza, em Gat, e em Asdod.</p>
-<p><b>23.</b> Assim Josué tomou toda esta terra, conforme a tudo o que o Senhor tinha dito a Moisés; e Josué a deu em herança aos filhos d’Israel, conforme às suas divisões, conforme às suas tribus: e a terra repousou da guerra. : cap. 10.3 e 19.15. : Num. 34.11. cap. 17.11. Jui. 1.27. I Reis 4.11. : Jui. 3.3. cap. 13.11. Gen. 31.49. : Gen. 22.17 e 32.12. Jui. 7.12. I Sam. 13.5. : cap. 10.8. : II Sam. 3.4. : cap. 13.6. : ver. 6. : Num. 33.52. : Exo. 34.11. Deu. 7.2. cap. 1.7. : cap. 12.8 e 10.41. : cap. 12.7. : Deu. 7.24. cap. 12.7. : cap. 9.3, 7. : Deu. 3.30. Jui. 14.4. I Sam. 2.25. I Reis 12.15. Rom. 9.19. : Deu. 20.16. : Num. 13.22, 23. Deu. 1.28. cap. 15.13. : I Sam. 17.4. cap. 15.46. : Num. 34.2, etc. : Num. 26.53. cap. 14 e 15 e 16 e 17 e 18 e 19 e 14.15 e 21.44 e 22.4 e 23.1.</p>
-  `,
+<p><b>19.</b> Não houve cidade que fizesse paz com os filhos de Israel, senão os heveus, moradores de Gibeão: por guerra as tomaram todas.</p>
+<p><b>20.</b> Porquanto do Senhor vinha, que os seus corações endurecessem, para sairem ao encontro a Israel na guerra, para os destruir totalmente, para se não ter piedade deles; mas para os destruir a todos, como o Senhor tinha ordenado a Moisés.</p>
+<p><b>21.</b> naquele tempo veio Josué, e extirpou os enaquins das montanhas d’Hebron, de Debir, d’Anab, e de todas as montanhas de Judah, e de todas as montanhas de Israel: Josué os destruiu totalmente com as suas cidades.</p>
+<p><b>22.</b> Nenhum dos enaquins ficou de resto na terra dos filhos de Israel: sómente ficaram de resto em Gaza, em Gath, e em Asdod.</p>
+<p><b>23.</b> Assim Josué tomou toda esta terra, conforme a tudo o que o Senhor tinha dito a Moisés; e Josué a deu em herança aos filhos de Israel, conforme às suas divisões, conforme às suas tribus: e a terra repousou da guerra.</p>
+  `
   62: `
 <h3>Josué 12</h3>
-<p><b>1.</b> Estes pois são os reis da terra, aos quaes os filhos de Israel feriram e possuiram a sua terra d’além do Jordão ao nascente do sol: desde o ribeiro d’Arnon, até ao monte d’Hermon, e toda a planicie do oriente.</p>
-<p><b>2.</b> Sehon, rei dos amorrheos, que habitava em Hesbon e que senhoreava desde Aroer, que está á borda do ribeiro d’Arnon, e desde o meio do ribeiro, e desde a metade de Gilead, e até ao ribeiro de Jabbok, o termo dos filhos de Ammon;</p>
-<p><b>3.</b> E desde a campina até ao mar de Cinnerot para o oriente, e até ao mar da campina, o mar salgado para o oriente, pelo caminho de Bet-jesimot: e desde o sul abaixo d’Asdot-pisga.</p>
-<p><b>4.</b> Como também o termo de Og, rei de Basan, que era do resto dos gigantes, e que habitava em Astarot e em Edrei;</p>
-<p><b>5.</b> E senhoreava no monte Hermon, e em Salcha, e em toda a Basan, até ao termo dos gesureos e dos maacateos, e metade de Gilead, termo de Sehon, rei de Hesbon.</p>
+<p><b>1.</b> Estes pois são os reis da terra, aos quaes os filhos de Israel feriram e possuiram a sua terra além do Jordão ao nascente do sol: desde o ribeiro d’Arnon, até ao monte d’Hermon, e toda a planicie do oriente.</p>
+<p><b>2.</b> Sehon, rei dos amorreus, que habitava em Hesbon e que senhoreava desde Aroer, que está á borda do ribeiro d’Arnon, e desde o meio do ribeiro, e desde a metade de Gilead, e até ao ribeiro de Jabbok, o termo dos filhos de Ammon;</p>
+<p><b>3.</b> E desde a campina até ao mar de Cinneroth para o oriente, e até ao mar da campina, o mar salgado para o oriente, pelo caminho de Beth-jesimoth: e desde o sul abaixo d’Asdoth-pisga.</p>
+<p><b>4.</b> Como também o termo de Og, rei de Basã, que era do resto dos gigantes, e que habitava em Astaroth e em Edrei;</p>
+<p><b>5.</b> E senhoreava no monte Hermon, e em Salcha, e em toda a Basã, até ao termo dos gesureos e dos maacateos, e metade de Gilead, termo de Sehon, rei de Hesbon.</p>
 <p><b>6.</b> A estes Moisés, servo do Senhor, e os filhos de Israel feriram: e Moisés, servo do Senhor, deu esta terra aos rubenitas, e aos gaditas, e á meia tribu de Manasseh em possessão.</p>
-<p><b>7.</b> E estes são os reis da terra aos quaes feriu Josué e os filhos de Israel d’àquem do Jordão para o occidente, desde Baal-gad, no vale do Libano, até ao monte calvo, que sobe a Seir: e Josué a deu às tribus de Israel em possessão, segundo as suas divisões;</p>
-<p><b>8.</b> O que havia nas montanhas, e nas planicies, e nas campinas, e nas descidas das aguas, e no deserto, e para o sul: o heteo, o amorrheo, e o cananeo, o pherezeo, o heveo, e o jebuseo.</p>
-<p><b>9.</b> O rei de Jericó, um; o rei d’Ai, que está ao lado de Betel, outro;</p>
-<p><b>10.</b> O rei de Jerusalem, outro; o rei d’Hebron, outro;</p>
-<p><b>11.</b> O rei de Jarmut, outro; o rei de Lachis, outro;</p>
+<p><b>7.</b> E estes são os reis da terra aos quaes feriu Josué e os filhos de Israel aquém do Jordão para o occidente, desde Baal-gad, no vale do Líbano, até ao monte calvo, que sobe a Seir: e Josué a deu às tribus de Israel em possessão, segundo as suas divisões;</p>
+<p><b>8.</b> O que havia nas montanhas, e nas planicies, e nas campinas, e nas descidas das àguas, e no deserto, e para o sul: o heteo, o amorreus, e o cananeus, o ferezeus, o heveus, e o jebuseus.</p>
+<p><b>9.</b> O rei de Jericó, um; o rei d’Ai, que está ao lado de Bethel, outro;</p>
+<p><b>10.</b> O rei de Jerusalém, outro; o rei d’Hebron, outro;</p>
+<p><b>11.</b> O rei de Jarmuth, outro; o rei de Lachis, outro;</p>
 <p><b>12.</b> O rei d’Eglon, outro; o rei de Geser, outro;</p>
 <p><b>13.</b> O rei de Debir, outro; o rei de Geder, outro;</p>
 <p><b>14.</b> O rei d’Horma, outro; o rei d’Harad, outro;</p>
 <p><b>15.</b> O rei de Libna, outro; o rei d’Adullam, outro;</p>
-<p><b>16.</b> O rei de Makeda, outro; o rei de Betel, outro;</p>
-<p><b>17.</b> O rei de Tappuah, outro; o rei d’Hefer, outro;</p>
-<p><b>18.</b> O rei d’Afek, outro; o rei de Lassaron, outro;</p>
+<p><b>16.</b> O rei de Makeda, outro; o rei de Bethel, outro;</p>
+<p><b>17.</b> O rei de Tappuah, outro; o rei d’Hepher, outro;</p>
+<p><b>18.</b> O rei d’Aphek, outro; o rei de Lassaron, outro;</p>
 <p><b>19.</b> O rei de Madon, outro; o rei d’Hazor, outro;</p>
-<p><b>20.</b> O rei de Simron-meron, outro; o rei d’Achsaf, outro;</p>
+<p><b>20.</b> O rei de Simron-meron, outro; o rei d’Achsaph, outro;</p>
 <p><b>21.</b> O rei de Taanach, outro; o rei de Megiddo, outro;</p>
 <p><b>22.</b> O rei de Kedes, outro; o rei de Jokneam do Carmel, outro;</p>
-<p><b>23.</b> O rei de Dor em Nafat-dor, outro; o rei das nações em Gilgal, outro;</p>
-<p><b>24.</b> O rei de Tirza, outro: trinta e um reis por todos. : Num. 21.24. Deu. 3.8. : ou, vale. : Num. 21.24. Deu. 2.33, 36 e 3.6, 16. : Deu. 3.17. cap. 13.20. : Num. 21.35. Deu. 3.4, 10, 11. Deu. 1.4. : Deu. 3.8. cap. 13.11. Deu. 3.14. : Num. 21.24, 33 e 32.29, 33. Deu. 3.11. cap. 13.8. : cap. 11.17. : Gen. 14.6 e 32.3. Deu. 2.1, 4. cap. 11.23. : cap. 10.40 e 11.16. Exo. 3.8 e 23.23. cap. 9.1. : cap. 6.2. cap. 8.29. : cap. 10.23. : cap. 10.33. : cap. 10.38. : cap. 10.29. : cap. 10.28. cap. 8.17. Jui. 1.22. : I Reis 4.10. : cap. 11.10. : cap. 11.1 e 19.15. : cap. 19.37. : cap. 11.2. Gen. 14.1. Isa. 9.1.</p>
+<p><b>23.</b> O rei de Dor em Nafath-dor, outro; o rei das nações em Gilgal, outro;</p>
+<p><b>24.</b> O rei de Tirza, outro: trinta e um reis por todos.</p>
 <h3>Josué 13</h3>
 <p><b>1.</b> Era, porém, Josué já velho, entrado em dias; e disse-lhe o Senhor: Já estàs velho, entrado em dias; e ainda muitissima terra ficou para possuir.</p>
-<p><b>2.</b> A terra que fica de resto é esta: todos os termos dos philisteos, e toda a Gesuri;</p>
-<p><b>3.</b> Desde Sihor, que está defronte do Egito, até ao termo de Ekron para o norte, que se conta ser dos cananeos: cinco príncipes dos philisteos, o gazeo, e o asdodeo, o ascalonita, o geteo, e o ekroneo, e os aveos;</p>
-<p><b>4.</b> Desde o sul, toda a terra dos cananeos, e Meara, que é dos sidoneos; até Afek: até ao termo dos amorrheos;</p>
-<p><b>5.</b> Como também a terra dos gibleos, e todo o Libano para o nascente do sol, desde Baal-gad, ao pé do monte Hermon, até á entrada d’Hamat;</p>
-<p><b>6.</b> Todos os que habitam nas montanhas desde o Libano até Misrefot-main, todos os sidoneos; eu os lançarei de diante dos filhos de Israel: tão somente faze que a terra caia a Israel em sorte por herança, como já t’o tenho mandado.</p>
+<p><b>2.</b> A terra que fica de resto é esta: todos os termos dos filisteus, e toda a Gesuri;</p>
+<p><b>3.</b> Desde Sihor, que está defronte do Egito, até ao termo de Ekron para o norte, que se conta ser dos cananeus: cinco príncipes dos filisteus, o gazeo, e o asdodeo, o ascalonita, o getheo, e o ekroneo, e os aveos;</p>
+<p><b>4.</b> Desde o sul, toda a terra dos cananeus, e Meara, que é dos sidoneos; até Aphek: até ao termo dos amorreus;</p>
+<p><b>5.</b> Como também a terra dos gibleos, e todo o Líbano para o nascente do sol, desde Baal-gad, ao pé do monte Hermon, até á entrada d’Hamath;</p>
+<p><b>6.</b> Todos os que habitam nas montanhas desde o Líbano até Misrephoth-main, todos os sidoneos; eu os lançarei de diante dos filhos de Israel: tão sómente faze que a terra caia a Israel em sorte por herança, como já t’o tenho mandado.</p>
 <p><b>7.</b> Reparte pois agora esta terra por herança às nove tribus e á meia tribu de Manasseh;</p>
-<p><b>8.</b> Com quem os rubenitas e os gaditas já receberam a sua herança; a qual lhes deu Moisés d’além do Jordão para o oriente; como já lhes tinha dado Moisés, servo do Senhor,</p>
+<p><b>8.</b> Com quem os rubenitas e os gaditas já receberam a sua herança; a qual lhes deu Moisés além do Jordão para o oriente; como já lhes tinha dado Moisés, servo do Senhor,</p>
 <p><b>9.</b> Desde Aroer, que está á borda do ribeiro d’Arnon, e a cidade que está no meio do vale, e toda a campina de Medeba até Dibon;</p>
-<p><b>10.</b> E todas as cidades de Sehon, rei dos amorrheos, que reinou em Hesbon, até ao termo dos filhos d’Ammon;</p>
-<p><b>11.</b> E Gilead, e o termo dos gesureos, e dos maacateos, e todo o monte Hermon, e toda a Basan até Salcha:</p>
-<p><b>12.</b> Todo o reino d’Og em Basan, que reinou em Astarot e em Edrei; este ficou do resto dos gigantes que Moisés feriu e expelliu.</p>
-<p><b>13.</b> Porém os filhos de Israel não expelliram os gesureos, nem os maacateos; antes Gesur e Maacat habitaram no meio de Israel até ao dia de hoje.</p>
-<p><b>14.</b> Tão somente á tribu de Levi não deu herança: os sacrificios queimados do Senhor Deus de Israel são a sua herança, como já lhe tinha dito.</p>
+<p><b>10.</b> E todas as cidades de Sehon, rei dos amorreus, que reinou em Hesbon, até ao termo dos filhos d’Ammon;</p>
+<p><b>11.</b> E Gilead, e o termo dos gesureos, e dos maacateos, e todo o monte Hermon, e toda a Basã até Salcha:</p>
+<p><b>12.</b> Todo o reino d’Og em Basã, que reinou em Astaroth e em Edrei; este ficou do resto dos gigantes que Moisés feriu e expelliu.</p>
+<p><b>13.</b> Porém os filhos de Israel não expelliram os gesureos, nem os maacateos; antes Gesur e Maacath habitaram no meio de Israel até ao dia de hoje.</p>
+<p><b>14.</b> Tão sómente á tribu de Levi não deu herança: os sacrificios queimados do Senhor Deus de Israel são a sua herança, como já lhe tinha dito.</p>
 <p><b>15.</b> Assim Moisés deu á tribu dos filhos de Ruben, conforme as suas famílias.</p>
 <p><b>16.</b> E foi o seu termo desde Aroer, que está á borda do ribeiro d’Arnon, e a cidade que está no meio do vale, e toda a campina até Medeba;</p>
-<p><b>17.</b> Hesbon e todas as suas cidades, que estão na campina: Dibon, e Bamot-baal, e Bet-baal-meon;</p>
-<p><b>18.</b> E Jahsa, e Kedemot, e Mefaat;</p>
-<p><b>19.</b> E Kiriataim, e Sibma, e Zeret, e Hassahar, no monte do vale;</p>
-<p><b>20.</b> E Bet-peor, e Asdot-pisga, e Bet-jesimot;</p>
-<p><b>21.</b> E todas as cidades da campina, e todo o reino de Sehon, rei dos amorrheos, que reinou em Hesbon, a quem Moisés feriu, como também aos príncipes de Midian, Evi, e Rekem, e Sur, e Hur, e Reba, príncipes de Sehon, moradores da terra.</p>
-<p><b>22.</b> Tambem os filhos de Israel mataram á espada a Balaão, filho de Beor, o adivinho, como os mais que por eles foram mortos.</p>
+<p><b>17.</b> Hesbon e todas as suas cidades, que estão na campina: Dibon, e Bamoth-baal, e Beth-baal-meon;</p>
+<p><b>18.</b> E Jahsa, e Kedemoth, e Mephaat;</p>
+<p><b>19.</b> E Kiriathaim, e Sibma, e Zereth, e Hassahar, no monte do vale;</p>
+<p><b>20.</b> E Beth-peor, e Asdoth-pisga, e Beth-jesimoth;</p>
+<p><b>21.</b> E todas as cidades da campina, e todo o reino de Sehon, rei dos amorreus, que reinou em Hesbon, a quem Moisés feriu, como também aos príncipes de Midian, Evi, e Rekem, e Sur, e Hur, e Reba, príncipes de Sehon, moradores da terra.</p>
+<p><b>22.</b> também os filhos de Israel mataram á espada a Balaão, filho de Beor, o adivinho, como os mais que por eles foram mortos.</p>
 <p><b>23.</b> E foi o termo dos filhos de Ruben o Jordão e o seu termo; esta é a herança dos filhos de Ruben, segundo as suas famílias, as cidades, e as suas aldeias.</p>
 <p><b>24.</b> E deu Moisés á tribu de Gad, aos filhos de Gad, segundo as suas famílias.</p>
 <p><b>25.</b> E foi o seu termo Jaezer, e todas as cidades de Gilead, e metade da terra dos filhos d’Ammon, até Aroer, que está defronte de Rabba;</p>
-<p><b>26.</b> E desde Hesbon até Ramat-mispe, e Betonim: e desde Mahanaim até ao termo de Debir;</p>
-<p><b>27.</b> E no vale Bet-aram, e Bet-nimra, e Succot, e Safon, que ficara do resto do reino do rei de Sehon em Hesbon, o Jordão e o seu termo, até á extremidade do mar de Cinneret d’além do Jordão para o oriente.</p>
+<p><b>26.</b> E desde Hesbon até Ramath-mispe, e Bethonim: e desde Mahanaim até ao termo de Debir;</p>
+<p><b>27.</b> E no vale Beth-aram, e Beth-nimra, e Succoth, e Saphon, que ficara do resto do reino do rei de Sehon em Hesbon, o Jordão e o seu termo, até á extremidade do mar de Cinnereth além do Jordão para o oriente.</p>
 <p><b>28.</b> Esta é a herança dos filhos de Gad, segundo as suas famílias, as cidades e as suas aldeias.</p>
 <p><b>29.</b> Deu também Moisés herança á meia tribu de Manasseh, que ficou á meia tribu dos filhos de Manasseh, segundo as suas famílias,</p>
-<p><b>30.</b> De maneira que o seu termo foi desde Mahanaim, todo o Basan, todo o reino d’Og, rei de Basan, e todas as aldeias de Jair, que estão em Basan, sessenta cidades,</p>
-<p><b>31.</b> E metade de Gilead, e Astarot, e Edrei, cidades do reino d’Og, em Basan, aos filhos de Machir, filho de Manasseh, a saber, á metade dos filhos de Machir, segundo as suas famílias.</p>
-<p><b>32.</b> Isto é o que Moisés repartiu em herança nas campinas de Moab, d’além do Jordão de Jericó para o oriente.</p>
-<p><b>33.</b> Porém á tribu de Levi Moisés não deu herança: o Senhor Deus de Israel é a sua herança, como já lhe tinha dito. : cap. 14.10 e 23.1. : Jui. 3.1. Joel 3.4. ver. 13. II Sam. 3.3 e 13.37, 38. : Jer. 2.18. : Jui. 3.3. I Sam. 6.4, 16. Sof. 2.5. : Deu. 2.23. : cap. 19.30. Jui. 1.34. : I Reis 5.18. Eze. 27.9. cap. 12.7. : cap. 11.8. cap. 23.13. Jui. 2.21, 23. : cap. 14.1. : Num. 32.33. Deu. 3.12. cap. 22.4. : ver. 16. Num. 21.30. : Num. 21.24, 25. : cap. 12.5. : Deu. 3.11. cap. 12.4. Num. 21.24, 35. : ver. 11. : Num. 18.20, 23, 24. cap. 14.3, 4. ver. 33. : cap. 12.2. Num. 21.28, 30. ver. 9. : Num. 21.33. : Num. 32.37, 38. : Deu. 3.17. cap. 12.3. : Deu. 3.10. : Num. 21.24 e 31.8. : Num. 22.5. : Num. 32.35 e 21.26, 28, 29. Deu. 2.19. Jui. 11.13, 15, etc. II Sam. 11.1 e 12.26. : Num. 32.36. Gen. 33.17. I Reis 7.46. : Num. 34.11. : Num. 32.41. I Chr. 2.23. : cap. 12.4. Num. 32.39, 40. : ver. 14. cap. 18.7. Num. 18.20. Deu. 10.9 e 18.1, 2.</p>
+<p><b>30.</b> De maneira que o seu termo foi desde Mahanaim, todo o Basã, todo o reino d’Og, rei de Basã, e todas as aldeias de Jair, que estão em Basã, sessenta cidades,</p>
+<p><b>31.</b> E metade de Gilead, e Astaroth, e Edrei, cidades do reino d’Og, em Basã, aos filhos de Machir, filho de Manasseh, a saber, á metade dos filhos de Machir, segundo as suas famílias.</p>
+<p><b>32.</b> Isto é o que Moisés repartiu em herança nas campinas de Moab, além do Jordão de Jericó para o oriente.</p>
+<p><b>33.</b> Porém á tribu de Levi Moisés não deu herança: o Senhor Deus de Israel é a sua herança, como já lhe tinha dito.</p>
 <h3>Josué 14</h3>
 <p><b>1.</b> Isto pois é o que os filhos de Israel tiveram em herança na terra de Canaan: o que Eleazar, o sacerdote, e Josué, filho de Nun, e os Cabeças dos paes das tribus dos filhos de Israel lhes fizeram repartir,</p>
 <p><b>2.</b> Por sorte da sua herança, come o Senhor ordenara, pelo ministerio de Moisés, àcerca das nove tribus e da meia tribu.</p>
-<p><b>3.</b> Porquanto às duas tribus e á meia tribu já deu Moisés herança d’além do Jordão: mas aos levitas não tinha dado herança entre eles.</p>
-<p><b>4.</b> Porque os filhos de José foram duas tribus, Manasseh e Efraim: e aos levitas não deram herança na terra, senão cidades em que habitassem, e os seus arrabaldes para seu gado e para sua possessão.</p>
-<p><b>5.</b> Como o Senhor ordenara a Moisés, assim fizeram os filhos d’Israel, e repartiram a terra.</p>
+<p><b>3.</b> Porquanto às duas tribus e á meia tribu já deu Moisés herança além do Jordão: mas aos levitas não tinha dado herança entre eles.</p>
+<p><b>4.</b> Porque os filhos de José foram duas tribus, Manasseh e Ephraim: e aos levitas não deram herança na terra, senão cidades em que habitassem, e os seus arrabaldes para seu gado e para sua possessão.</p>
+<p><b>5.</b> Como o Senhor ordenara a Moisés, assim fizeram os filhos de Israel, e repartiram a terra.</p>
 <p><b>6.</b> Então os filhos de Judah chegaram a Josué em Gilgal; e Caleb, filho de Jefoné o kenezeo, lhe disse: Tu sabes a palavra que o Senhor falou a Moisés, homem de Deus, em Cades-barnea, por causa de mim e de ti.</p>
-<p><b>7.</b> Da idade de quarenta anos era eu, quando Moisés, servo do Senhor, me enviou de Cades-barnea a espiar a terra: e eu lhe trouxe resposta, como sentia no meu coração:</p>
+<p><b>7.</b> Da edade de quarenta anos era eu, quando Moisés, servo do Senhor, me enviou de Cades-barnea a espiar a terra: e eu lhe trouxe resposta, como sentia no meu coração:</p>
 <p><b>8.</b> Mas meus irmãos, que subiram comigo, fizeram derreter o coração do povo; eu porém perseverei em seguir ao Senhor meu Deus.</p>
-<p><b>9.</b> Então Moisés n’aquele dia jurou, dizendo: Certamente a terra que pisou o teu pé será tua, e de teus filhos, em herança perpetuamente; pois perseveraste em seguir ao Senhor meu Deus.</p>
-<p><b>10.</b> E agora eis-que o Senhor me conservou em vida, como disse; quarenta e cinco anos ha agora, desde que o Senhor falou esta palavra a Moisés, andando Israel ainda no deserto: e agora eis-que já hoje sou de idade de oitenta e cinco anos.</p>
+<p><b>9.</b> Então Moisés naquele dia jurou, dizendo: Certamente a terra que pisou o teu pé será tua, e de teus filhos, em herança perpetuamente; pois perseveraste em seguir ao Senhor meu Deus.</p>
+<p><b>10.</b> E agora eis-que o Senhor me conservou em vida, como disse; quarenta e cinco anos ha agora, desde que o Senhor falou esta palavra a Moisés, andando Israel ainda no deserto: e agora eis-que já hoje sou de edade de oitenta e cinco anos.</p>
 <p><b>11.</b> E ainda hoje estou tão forte como no dia em que Moisés me enviou; qual a minha força então era, tal é agora a minha força, para a guerra, e para sair e para entrar.</p>
-<p><b>12.</b> Agora pois dá-me este monte de que o Senhor falou aquele dia: pois n’aquele dia tu ouviste que os anekins estão ali, e grandes e fortes cidades ha ali: porventura o Senhor será comigo, para os expellir, como o Senhor disse.</p>
+<p><b>12.</b> Agora pois dá-me este monte de que o Senhor falou aquele dia: pois naquele dia tu ouviste que os anekins estão ali, e grandes e fortes cidades ha ali: porventura o Senhor será comigo, para os expellir, como o Senhor disse.</p>
 <p><b>13.</b> E Josué o abençoou, e deu a Caleb, filho de Jefoné, a Hebron em herança.</p>
-<p><b>14.</b> Portanto Hebron foi de Caleb, filho de Jefoné o kenezeo, em herança até ao dia d’hoje: porquanto perseverara em seguir ao Senhor Deus d’Israel.</p>
-<p><b>15.</b> E era d’antes o nome d’Hebron Kiriat-arba, porque Arba foi um grande homem entre os anekins. E a terra repousou da guerra. : Num. 34.17, 18. : Num. 26.55 e 33.54 e 34.13. : Heb. pela mão. : cap. 13.8, 32, 33. : Gen. 48.5. I Chr. 5.1, 2. : Num. 35.2. cap. 21.2. : Num. 32.12. cap. 15.17. Num. 14.24, 30. Deu. 1.36, 38. : Num. 13.26. : Num. 13.6 e 14.6. : Num. 13.31, 32. Deu. 1.28. : Num. 14.24. Deu. 1.36. : Num. 14.23, 24. Deu. 1.36. cap. 1.3. Num. 13.22. : Num. 14.30. : Deu. 34.7 e 31.2. : Num. 13.28, 33. Psa. 18.33. Rom. 8.31. cap. 15.14. Jui. 1.20. : cap. 22.6 e 10.37 e 15.13. Jui. 1.20. cap. 21.11, 12. I Chr. 6.55, 56. : cap. 21.12. : ver. 8, 9. : que é, cidade de Arba. : Gen. 23.2. cap. 15.13 e 11.23.</p>
-  `,
+<p><b>14.</b> Portanto Hebron foi de Caleb, filho de Jefoné o kenezeo, em herança até ao dia d’hoje: porquanto perseverara em seguir ao Senhor Deus de Israel.</p>
+<p><b>15.</b> E era antes o nome d’Hebron Kiriath-arba, porque Arba foi um grande homem entre os anekins. E a terra repousou da guerra.</p>
+  `
   63: `
 <h3>Josué 15</h3>
 <p><b>1.</b> E foi a sorte da tribu dos filhos de Judah, segundo as suas famílias, até ao termo d’Edom, o deserto de Sin para o sul, até a extremidade da banda do sul.</p>
 <p><b>2.</b> E foi o seu termo para o sul, desde a ribeira do mar salgado, desde a bahia que olha para o sul;</p>
-<p><b>3.</b> E sai para o sul, até á subida d’Akrabbim, e passa a Sin, e sobe do sul a Cades-Barnea, e passa por Hezron, e sobe a Adar, e rodeia a Carca:</p>
-<p><b>4.</b> E passa Asmon, e sai ao ribeiro do Egito, e as saidas d’este termo irão até ao mar: este será o vosso termo da banda do sul.</p>
+<p><b>3.</b> E sae para o sul, até á subida d’Akrabbim, e passa a Sin, e sobe do sul a Cades-Barnea, e passa por Hezron, e sobe a Adar, e rodeia a Carca:</p>
+<p><b>4.</b> E passa Asmon, e sae ao ribeiro do Egito, e as saidas deste termo irão até ao mar: este será o vosso termo da banda do sul.</p>
 <p><b>5.</b> O termo porém para o oriente será o mar salgado, até á extremidade do Jordão: e o termo para o norte será da bahia do mar, desde a extremidade do Jordão.</p>
-<p><b>6.</b> E este termo subirá até Bet-hogla, e passará do norte a Bet-araba, e este termo subirá até á pedra de Bohan, filho de Ruben.</p>
-<p><b>7.</b> Subirá mais este termo a Debir desde o vale d’Acor, e olhará pelo norte para Gilgal, a qual está á subida d’Adummim, que está para o sul do ribeiro: então este termo passará até às aguas d’En-semes: e as suas saidas estarão da banda d’En-rogel.</p>
-<p><b>8.</b> E este termo passará pelo vale do filho d’Hinnom, da banda dos jebuseos do sul: esta é Jerusalem: e subirá este termo até ao cume do monte que está diante do vale d’Hinnom para o occidente, que está no fim do vale dos refains da banda do norte.</p>
-<p><b>9.</b> Então este termo irá desde a altura do monte até á fonte das aguas de Neftoah; e sairá até às cidades do monte d’Efron; irá mais este termo até Baala; esta é Kiriat-jearim:</p>
-<p><b>10.</b> Então tornará este termo desde Baala para o occidente, até às montanhas de Seir, e passará ao lado do monte de Jearim da banda do norte; esta é Kesalon, e descerá a Bet-semes, e passará por Timna.</p>
-<p><b>11.</b> Sairá este termo mais ao lado d’Ekron para o norte, e este termo irá a Sicron, e passará o monte de Baala, e sairá em Jabneel: e as saidas d’este termo eram no mar.</p>
+<p><b>6.</b> E este termo subirá até Beth-hogla, e passará do norte a Beth-araba, e este termo subirá até á pedra de Bohan, filho de Ruben.</p>
+<p><b>7.</b> Subirá mais este termo a Debir desde o vale d’Acor, e olhará pelo norte para Gilgal, a qual está á subida d’Adummim, que está para o sul do ribeiro: então este termo passará até às àguas d’En-semes: e as suas saidas estarão da banda d’En-rogel.</p>
+<p><b>8.</b> E este termo passará pelo vale do filho d’Hinnom, da banda dos jebuseus do sul: esta é Jerusalém: e subirá este termo até ao cume do monte que está diante do vale d’Hinnom para o occidente, que está no fim do vale dos rephains da banda do norte.</p>
+<p><b>9.</b> Então este termo irá desde a altura do monte até á fonte das àguas de Nephtoah; e sairá até às cidades do monte d’Ephron; irá mais este termo até Baala; esta é Kiriath-jearim:</p>
+<p><b>10.</b> Então tornará este termo desde Baala para o occidente, até às montanhas de Seir, e passará ao lado do monte de Jearim da banda do norte; esta é Kesalon, e descerá a Beth-semes, e passará por Timna.</p>
+<p><b>11.</b> Sairá este termo mais ao lado d’Ekron para o norte, e este termo irá a Sicron, e passará o monte de Baala, e sairá em Jabneel: e as saidas deste termo eram no mar.</p>
 <p><b>12.</b> Será porém o termo da banda do occidente o mar grande, e o seu termo: este é o termo dos filhos de Judah ao redor, segundo as suas famílias.</p>
 <p><b>13.</b> Mas a Caleb, filho de Jefoné, deu uma parte no meio dos filhos de Judah, conforme ao dito do Senhor a Josué: a saber, a cidade de Arba, pae d’Enak; este é Hebron.</p>
 <p><b>14.</b> E expelliu Caleb d’ali os três filhos d’Enak: Sesai, e Ahiman, e Talmai, gerados d’Enak.</p>
-<p><b>15.</b> E d’ali subiu aos habitantes de Debir: e fôra d’antes o nome de Debir Kiriat-sefer.</p>
-<p><b>16.</b> E disse Caleb: Quem ferir a Kiriat-sefer, e a tomar, lhe darei a minha filha Acsa por mulher.</p>
-<p><b>17.</b> Tomou-a pois Otniel, filho de Kenaz, irmão de Caleb: e deu-lhe a sua filha Acsa por mulher.</p>
+<p><b>15.</b> E d’ali subiu aos habitantes de Debir: e fôra antes o nome de Debir Kiriath-sepher.</p>
+<p><b>16.</b> E disse Caleb: Quem ferir a Kiriath-sepher, e a tomar, lhe darei a minha filha Acsa por mulher.</p>
+<p><b>17.</b> Tomou-a pois Othniel, filho de Kenaz, irmão de Caleb: e deu-lhe a sua filha Acsa por mulher.</p>
 <p><b>18.</b> E sucedeu que, vindo ela a ele, o persuadiu que pedisse um campo a seu pae: e ela se apeou do jumento: então Caleb lhe disse: Que é que tens?</p>
-<p><b>19.</b> E ela disse; Dá-me uma benção; pois me déste terra secca, dá-me também fontes de aguas. Então lhe deu as fontes superiores e as fontes inferiores.</p>
+<p><b>19.</b> E ela disse; Dá-me uma benção; pois me déste terra secca, dá-me também fontes de àguas. Então lhe deu as fontes superiores e as fontes inferiores.</p>
 <p><b>20.</b> Esta é a herança da tribu dos filhos de Judah, segundo as suas famílias.</p>
 <p><b>21.</b> São pois as cidades da extremidade da tribu dos filhos de Judah até ao termo d’Edom para o sul: Cabzeel, e Eder, e Jagur,</p>
 <p><b>22.</b> E Kina, e Dimona, e Adada,</p>
 <p><b>23.</b> E Kedes, e Hasor, e Itnan,</p>
-<p><b>24.</b> Zif, e Telem, e Bealot,</p>
-<p><b>25.</b> E Hasor, Hadatta, e Kiriot-hesron (que é Hasor),</p>
+<p><b>24.</b> Zif, e Telem, e Bealoth,</p>
+<p><b>25.</b> E Hasor, Hadattha, e Kirioth-hesron (que é Hasor),</p>
 <p><b>26.</b> Aman, e Sema, e Molada,</p>
-<p><b>27.</b> E Hasar-gadda, e Hesmone, e Bet-palet,</p>
+<p><b>27.</b> E Hasar-gadda, e Hesmone, e Beth-palet,</p>
 <p><b>28.</b> E Hasar-sual, e Beer-seba, e Bizjo-theja,</p>
 <p><b>29.</b> Baala, e Jim, e Ezem,</p>
 <p><b>30.</b> E Eltolad, e Chesil, e Horma,</p>
 <p><b>31.</b> E Siklag, e Madmanna, e Sansanna,</p>
-<p><b>32.</b> E Lebaot, e Silhim, e Ain, e Rimmon: todas as cidades e as suas aldeias, vinte e nove.</p>
-<p><b>33.</b> Nas planicies: Estaol, e Sora, e Asna,</p>
+<p><b>32.</b> E Lebaoth, e Silhim, e Ain, e Rimmon: todas as cidades e as suas aldeias, vinte e nove.</p>
+<p><b>33.</b> Nas planicies: Esthaol, e Sora, e Asna,</p>
 <p><b>34.</b> E Zanoah, e En-gannim, Tappuah, e Enam,</p>
-<p><b>35.</b> Iarmut, e Adullam, Socho, e Azeka,</p>
-<p><b>36.</b> E Saaraim, e Aditaim, e Gedera, e Gederotaim, quatorze cidades e as suas aldeias.</p>
+<p><b>35.</b> Iarmuth, e Adullam, Socho, e Azeka,</p>
+<p><b>36.</b> E Saaraim, e Adithaim, e Gedera, e Gederothaim, quatorze cidades e as suas aldeias.</p>
 <p><b>37.</b> Senan, e Hadasa, e Migdal-gad,</p>
 <p><b>38.</b> E Dilan, e Mispah, e Jokteel,</p>
-<p><b>39.</b> Lachis, e Boscat, e Eglon,</p>
+<p><b>39.</b> Lachis, e Boscath, e Eglon,</p>
 <p><b>40.</b> E Cabbon, e Lahmas, e Chitlis,</p>
-<p><b>41.</b> E Gederot, Bet-dagon, e Naama, e Makeda: dezeseis cidades e as suas aldeias.</p>
-<p><b>42.</b> Libna, e Eter, e Asan,</p>
-<p><b>43.</b> E Iftah, e Asna, e Nezib,</p>
+<p><b>41.</b> E Gederoth, Beth-dagon, e Naama, e Makeda: dezeseis cidades e as suas aldeias.</p>
+<p><b>42.</b> Libna, e Ether, e Asan,</p>
+<p><b>43.</b> E Iphtah, e Asna, e Nezib,</p>
 <p><b>44.</b> E Keila, e Aczib, e Maresa: nove cidades e as suas aldeias.</p>
-<p><b>45.</b> Ekron, e os logares da sua jurisdição, e as suas aldeias:</p>
+<p><b>45.</b> Ekron, e os lugares da sua jurisdicção, e as suas aldeias:</p>
 <p><b>46.</b> Desde Ekron, e até ao mar, todas as que estão da banda d’Asdod, e as suas aldeias.</p>
-<p><b>47.</b> Asdod, os logares da sua jurisdição, e as suas aldeias; Gaza, os logares da sua jurisdição, e as suas aldeias, até ao rio do Egito: e o mar grande e o seu termo.</p>
-<p><b>48.</b> E nas montanhas, Samir, Iattir, e Socoh,</p>
-<p><b>49.</b> E Danna, e Kiriat-sanna, que é Debir,</p>
+<p><b>47.</b> Asdod, os lugares da sua jurisdicção, e as suas aldeias; Gaza, os lugares da sua jurisdicção, e as suas aldeias, até ao rio do Egito: e o mar grande e o seu termo.</p>
+<p><b>48.</b> E nas montanhas, Samir, Iatthir, e Socoh,</p>
+<p><b>49.</b> E Danna, e Kiriath-sanna, que é Debir,</p>
 <p><b>50.</b> E Anab, Estemo, e Anim,</p>
 <p><b>51.</b> E Gosen, e Holon, e Gilo: onze cidades e as suas aldeias.</p>
 <p><b>52.</b> Arab, e Duma, e Esan,</p>
-<p><b>53.</b> E Ianum, e Bet-tappuah, e Afeka,</p>
-<p><b>54.</b> E Humta, e Kiriat-arba (que é Hebron), e Sihor: nove cidades e as suas aldeias.</p>
+<p><b>53.</b> E Ianum, e Beth-tappuah, e Apheka,</p>
+<p><b>54.</b> E Humta, e Kiriath-arba (que é Hebron), e Sihor: nove cidades e as suas aldeias.</p>
 <p><b>55.</b> Maon, Carmel, e Zif, e Iuta,</p>
 <p><b>56.</b> E Jezreel, e Jokdeam, e Zanoah,</p>
 <p><b>57.</b> Cain, Gibea, e Timna: dez cidades e as suas aldeias.</p>
-<p><b>58.</b> Halhul, Bet-sur, e Gedor,</p>
-<p><b>59.</b> E Maarat, e Bet-anot, e Eltekon: seis cidades e as suas aldeias.</p>
-<p><b>60.</b> Kiriat-baal (que é, Kiriat-jearim), e Rabba: duas cidades e as suas aldeias.</p>
-<p><b>61.</b> No deserto: Bet-araba, Middin, e Secaca,</p>
+<p><b>58.</b> Halhul, Beth-sur, e Gedor,</p>
+<p><b>59.</b> E Maarath, e Beth-anoth, e Eltekon: seis cidades e as suas aldeias.</p>
+<p><b>60.</b> Kiriath-baal (que é, Kiriath-jearim), e Rabba: duas cidades e as suas aldeias.</p>
+<p><b>61.</b> No deserto: Beth-araba, Middin, e Secaca,</p>
 <p><b>62.</b> E Nibsan, e a cidade do sal, e Engedi: seis cidades e as suas aldeias.</p>
-<p><b>63.</b> Não poderam porém os filhos de Judah expellir os jebuseos que habitavam em Jerusalem; assim habitaram os jebuseos com os filhos de Judah em Jerusalem, até ao dia de hoje. : Num. 34.3 e 33.36. : Heb. lingua. : Num. 34.4. : Num. 34.5. : cap. 18.19 e 18.17. : cap. 7.26. : II Sam. 17.17. I Reis 1.9. : cap. 18.16. II Sam. 23.10. Jer. 19.2, 6. cap. 12.28. Jui. 1.21 e 19.10. : cap. 18.16. : cap. 18.15. I Chr. 13.6. Jui. 18.12. : Gen. 38.13. Jui. 14.4. : cap. 19.43. : ver. 47. Num. 34.6, 7. : cap. 14.13, 15. : Jui. 1.10, 20. Num. 13.22. : cap. 10.28. Jui. 1.11. : Jui. 1.12. : Jui. 1.13 e 3.9. Num. 32.12. cap. 14.6. : Jui. 1.14. Gen. 24.64. I Sam. 25.23. : Gen. 33.11. : ou, um presente. : I Sam. 27.6. : Num. 13.23. : II Reis 14.7. : ver. 4. Num. 34.6. : cap. 10.41 e 11.16. : ver. 13. cap. 14.15. : cap. 18.14. : Jui. 1.8, 21. II Sam. 5.6. Jui. 1.21.</p>
+<p><b>63.</b> Não poderam porém os filhos de Judah expellir os jebuseus que habitavam em Jerusalém; assim habitaram os jebuseus com os filhos de Judah em Jerusalém, até ao dia de hoje.</p>
 <h3>Josué 16</h3>
-<p><b>1.</b> Saiu depois a sorte dos filhos de José, desde o Jordão de Jericó às aguas de Jericó, para o oriente, subindo ao deserto de Jericó pelas montanhas de Bet-el;</p>
-<p><b>2.</b> E de Bet-el sai a Luza, e passa ao termo dos archeos, até Atarot;</p>
-<p><b>3.</b> E desce da banda do occidente ao termo de Jafleti, até ao termo de Bet-horon de baixo, e até Gazer, sendo as suas saidas para o mar.</p>
-<p><b>4.</b> Assim alcançaram a sua herança os filhos de José, Manasseh e Efraim.</p>
-<p><b>5.</b> E foi o termo dos filhos de Efraim, segundo as suas famílias, a saber: o termo da sua herança para o oriente era Atharot-addar até Bet-horon de cima:</p>
-<p><b>6.</b> E sai este termo para o occidente junto a Mikametat, desde o norte, e torna este termo para o oriente a Thaanat-silo, e passa por ela desde o oriente a Janoha;</p>
-<p><b>7.</b> E desce desde Janoha a Atharot e a Naharat, e toca em Jericó, e vae sair ao Jordão.</p>
-<p><b>8.</b> De Tappuah vae este termo para o occidente ao ribeiro de Cana, e as suas saidas no mar: esta é a herança da tribu dos filhos de Efraim, segundo as suas famílias.</p>
-<p><b>9.</b> E as cidades que se separaram para os filhos de Efraim estavam no meio da herança dos filhos de Manasseh: todas aquelas cidades e as suas aldeias.</p>
-<p><b>10.</b> E não expelliram aos cananeos que habitavam em Gazer: e os cananeos habitaram no meio dos efraimitas até ao dia de hoje; porém serviam-n’os, sendo-lhes tributarios. : cap. 18.13. Jui. 1.26. : cap. 18.13. II Chr. 8.5. I Chr. 7.28. I Reis 9.15. : cap. 17.14. : cap. 18.13. II Chr. 8.5. : cap. 17.7. : I Chr. 7.28. : cap. 17.9. : cap. 17.9. : Jui. 1.29. I Reis 9.10.</p>
+<p><b>1.</b> Saiu depois a sorte dos filhos de José, desde o Jordão de Jericó às àguas de Jericó, para o oriente, subindo ao deserto de Jericó pelas montanhas de Beth-el;</p>
+<p><b>2.</b> E de Beth-el sae a Luza, e passa ao termo dos archeos, até Ataroth;</p>
+<p><b>3.</b> E desce da banda do occidente ao termo de Japhleti, até ao termo de Beth-horon de baixo, e até Gazer, sendo as suas saidas para o mar.</p>
+<p><b>4.</b> Assim alcançaram a sua herança os filhos de José, Manasseh e Ephraim.</p>
+<p><b>5.</b> E foi o termo dos filhos de Ephraim, segundo as suas famílias, a saber: o termo da sua herança para o oriente era Atharoth-addar até Beth-horon de cima:</p>
+<p><b>6.</b> E sae este termo para o occidente junto a Mikametath, desde o norte, e torna este termo para o oriente a Thaanat-silo, e passa por ela desde o oriente a Janoha;</p>
+<p><b>7.</b> E desce desde Janoha a Atharoth e a Naharath, e toca em Jericó, e vae sair ao Jordão.</p>
+<p><b>8.</b> De Tappuah vae este termo para o occidente ao ribeiro de Cana, e as suas saidas no mar: esta é a herança da tribu dos filhos de Ephraim, segundo as suas famílias.</p>
+<p><b>9.</b> E as cidades que se separaram para os filhos de Ephraim estavam no meio da herança dos filhos de Manasseh: todas aquelas cidades e as suas aldeias.</p>
+<p><b>10.</b> E não expelliram aos cananeus que habitavam em Gazer: e os cananeus habitaram no meio dos ephraimitas até ao dia de hoje; porém serviam-n’os, sendo-lhes tributarios.</p>
 <h3>Josué 17</h3>
-<p><b>1.</b> Tambem caiu a sorte á tribu de Manasseh, porquanto era o primogenito de José, a saber: Machir, o primogenito de Manasseh, pae de Gilead, porquanto era homem de guerra, teve a Gilead e Basan.</p>
-<p><b>2.</b> Tambem os mais filhos de Manasseh tiveram sorte, segundo as suas famílias, a saber: os filhos d’Abiezer, e os filhos de Helek, e os filhos d’Asriel, e os filhos de Sechem, e os filhos de Hefer, e os filhos de Semida: estes são os filhos machos de Manasseh, filho de José, segundo as suas famílias.</p>
-<p><b>3.</b> Selofad, porém, filho d’Hefer, o filho de Gilead, filho de Machir, o filho de Manasseh, não teve filhos, mas só filhas: e estes são os nomes de suas filhas: Machla, Noa, Hogla, Milka e Tirsa.</p>
-<p><b>4.</b> Estas, pois, chegaram diante d’Eleazar, o sacerdote, e diante de Josué, filho de Nun, e diante dos príncipes, dizendo: O Senhor ordenou a Moisés que se nos désse herança no meio de nossos irmãos: pelo que, conforme ao dito do Senhor, lhes deu herança no meio dos irmãos de seu pae.</p>
-<p><b>5.</b> E cairam a Manasseh dez quinhões, afóra a terra de Gilead, e Basan que está d’além do Jordão;</p>
+<p><b>1.</b> também caiu a sorte á tribu de Manasseh, porquanto era o primogenito de José, a saber: Machir, o primogenito de Manasseh, pae de Gilead, porquanto era homem de guerra, teve a Gilead e Basã.</p>
+<p><b>2.</b> também os mais filhos de Manasseh tiveram sorte, segundo as suas famílias, a saber: os filhos d’Abiezer, e os filhos de Helek, e os filhos d’Asriel, e os filhos de Sechem, e os filhos de Hepher, e os filhos de Semida: estes são os filhos machos de Manasseh, filho de José, segundo as suas famílias.</p>
+<p><b>3.</b> Selofad, porém, filho d’Hepher, o filho de Gilead, filho de Machir, o filho de Manasseh, não teve filhos, mas só filhas: e estes são os nomes de suas filhas: Machla, Noa, Hogla, Milka e Tirsa.</p>
+<p><b>4.</b> Estas, pois, chegaram diante deleazar, o sacerdote, e diante de Josué, filho de Nun, e diante dos príncipes, dizendo: O Senhor ordenou a Moisés que se nos désse herança no meio de nossos irmãos: pelo que, conforme ao dito do Senhor, lhes deu herança no meio dos irmãos de seu pae.</p>
+<p><b>5.</b> E cairam a Manasseh dez quinhões, afora a terra de Gilead, e Basã que está além do Jordão;</p>
 <p><b>6.</b> Porque as filhas de Manasseh no meio de seus filhos possuiram herança: e a terra de Gilead tiveram os outros filhos de Manasseh.</p>
-<p><b>7.</b> E o termo de Manasseh foi desde Aser até Mikmetat, que está diante de Sechem: e vae este termo á mão direita, até aos moradores d’En-tappuah.</p>
-<p><b>8.</b> Tinha Manasseh a terra de Tappuah: porém a Tappuah, no termo de Manasseh, tinham os filhos d’Efraim.</p>
-<p><b>9.</b> Então desce este termo ao ribeiro de Cana, para o sul do ribeiro: d’Efraim são estas cidades no meio das cidades de Manasseh: e o termo de Manasseh está ao norte do ribeiro, sendo as suas saidas no mar.</p>
-<p><b>10.</b> Efraim ao sul, e Manasseh ao norte, e o mar é o seu termo: pelo norte tocam em Aser, e pelo oriente em Issacar.</p>
-<p><b>11.</b> Porque em Issacar e em Aser tinha Manasseh a Bet-sean e os logares da sua jurisdição, e Ibleam e os logares da sua jurisdição, e os habitantes de Dor e os logares da sua jurisdição, e os habitantes d’En-dor e os logares da sua jurisdição, e os habitantes de Thaanak e os logares da sua jurisdição, e os habitantes de Megiddo e os logares da sua jurisdição: três comarcas.</p>
-<p><b>12.</b> E os filhos de Manasseh não poderam expellir os habitantes d’aquelas cidades: porquanto os cananeos queriam habitar na mesma terra.</p>
-<p><b>13.</b> E sucedeu que, engrossando em forças os filhos de Israel, fizeram tributarios aos cananeos; porém não os expelliram de todo.</p>
+<p><b>7.</b> E o termo de Manasseh foi desde Aser até Mikmetath, que está diante de Sechem: e vae este termo á mão direita, até aos moradores d’En-tappuah.</p>
+<p><b>8.</b> Tinha Manasseh a terra de Tappuah: porém a Tappuah, no termo de Manasseh, tinham os filhos d’Ephraim.</p>
+<p><b>9.</b> Então desce este termo ao ribeiro de Cana, para o sul do ribeiro: d’Ephraim são estas cidades no meio das cidades de Manasseh: e o termo de Manasseh está ao norte do ribeiro, sendo as suas saidas no mar.</p>
+<p><b>10.</b> Ephraim ao sul, e Manasseh ao norte, e o mar é o seu termo: pelo norte tocam em Aser, e pelo oriente em Issacar.</p>
+<p><b>11.</b> Porque em Issacar e em Aser tinha Manasseh a Beth-sean e os lugares da sua jurisdicção, e Ibleam e os lugares da sua jurisdicção, e os habitantes de Dor e os lugares da sua jurisdicção, e os habitantes d’En-dor e os lugares da sua jurisdicção, e os habitantes de Thaanak e os lugares da sua jurisdicção, e os habitantes de Megiddo e os lugares da sua jurisdicção: três comarcas.</p>
+<p><b>12.</b> E os filhos de Manasseh não poderam expellir os habitantes daquelas cidades: porquanto os cananeus queriam habitar na mesma terra.</p>
+<p><b>13.</b> E sucedeu que, engrossando em forças os filhos de Israel, fizeram tributarios aos cananeus; porém não os expelliram de todo.</p>
 <p><b>14.</b> Então os filhos de José falaram a Josué, dizendo: Porque me déste por herança só uma sorte e um quinhão, sendo eu um tão grande povo, visto que o Senhor até aqui me tem abençoado?</p>
-<p><b>15.</b> E disse-lhes Josué: Se tão grande povo és, sobe ao bosque, e corta para ti ali logar na terra dos phereseos e dos refains: pois que as montanhas de Efraim te são tão estreitas.</p>
-<p><b>16.</b> Então disseram os filhos de José: As montanhas nos não bastariam: também carros ferrados ha entre todos os cananeos que habitam na terra do vale, entre os de Bet-sean e os logares da sua jurisdição, e entre os que estão no vale de Jezreel.</p>
-<p><b>17.</b> Então Josué falou á casa de José, a Efraim e a Manasseh, dizendo: Grande povo és, e grande força tens; uma só sorte não teràs;</p>
-<p><b>18.</b> Porém as montanhas serão tuas: e, pois que bosque é, corta-o, e as suas saidas serão tuas: porque expelliràs os cananeos, ainda que tenham carros ferrados, ainda que sejam fortes. : Gen. 41.51 e 46.20 e 48.18 e 50.23. Num. 26.29 e 32.39. I Chr. 7.14. Deu. 3.15. : Num. 26.29-32. : I Chr. 7.18. Num. 26.31, 32. : Num. 26.33 e 27.1 e 36.2. : cap. 14.1. : Num. 27.6. : cap. 16.6. : cap. 16.8. : cap. 16.9. : I Chr. 7.29. I Sam. 31.10. I Reis 4.12. : Jui. 1.27. : cap. 16.10. : cap. 16.4. Gen. 48.22 e 48.19. Num. 26.34. : Jui. 1.19 e 4.3. cap. 19.18. I Reis 2.12. : Deu. 20.1.</p>
+<p><b>15.</b> E disse-lhes Josué: Se tão grande povo és, sobe ao bosque, e corta para ti ali lugar na terra dos phereseos e dos rephains: pois que as montanhas de Ephraim te são tão estreitas.</p>
+<p><b>16.</b> Então disseram os filhos de José: As montanhas nos não bastariam: também carros ferrados ha entre todos os cananeus que habitam na terra do vale, entre os de Beth-sean e os lugares da sua jurisdicção, e entre os que estão no vale de Jezreel.</p>
+<p><b>17.</b> Então Josué falou á casa de José, a Ephraim e a Manasseh, dizendo: Grande povo és, e grande força tens; uma só sorte não teràs;</p>
+<p><b>18.</b> Porém as montanhas serão tuas: e, pois que bosque é, corta-o, e as suas saidas serão tuas: porque expelliràs os cananeus, ainda que tenham carros ferrados, ainda que sejam fortes.</p>
 <h3>Josué 18</h3>
-<p><b>1.</b> E toda a congregação dos filhos de Israel se ajuntou em Silo, e ali armaram a tenda da congregação, depois que a terra foi sujeita diante d’eles.</p>
+<p><b>1.</b> E toda a congregação dos filhos de Israel se ajuntou em Silo, e ali armaram a tenda da congregação, depois que a terra foi sujeita diante deles.</p>
 <p><b>2.</b> E d’entre os filhos de Israel ficaram sete tribus que ainda não tinham repartido a sua herança.</p>
 <p><b>3.</b> E disse Josué aos filhos de Israel: Até quando sereis negligentes a passardes para possuir a terra que o Senhor Deus de vossos paes vos deu?</p>
 <p><b>4.</b> De cada tribu escolhei vós três homens, para que eu os envie, e se levantem, e corram a terra, e a descrevam segundo as suas heranças, e se tornem a mim.</p>
 <p><b>5.</b> E a repartirão em sete partes: Judah ficará no seu termo para o sul, e a casa de José ficará no seu termo para o norte.</p>
-<p><b>6.</b> E vós descrevereis a terra em sete partes, e m’a trareis a mim aqui descrita: para que eu aqui lance as sortes perante o Senhor nosso Deus.</p>
-<p><b>7.</b> Porquanto os levitas não têm parte no meio de vós, porém o sacerdocio do Senhor é a sua parte: e Gad, e Ruben e a meia tribu de Manasseh tomaram a sua herança d’além do Jordão para o oriente, a qual lhes deu Moisés, o servo do Senhor.</p>
+<p><b>6.</b> E vós descrevereis a terra em sete partes, e m’a trareis a mim aqui descripta: para que eu aqui lance as sortes perante o Senhor nosso Deus.</p>
+<p><b>7.</b> Porquanto os levitas não têm parte no meio de vós, porém o sacerdocio do Senhor é a sua parte: e Gad, e Ruben e a meia tribu de Manasseh tomaram a sua herança além do Jordão para o oriente, a qual lhes deu Moisés, o servo do Senhor.</p>
 <p><b>8.</b> Então aqueles homens se levantaram, e se foram: e Josué deu ordem aos que iam descrever a terra, dizendo: Ide, e correi a terra, e descrevei-a, e então tornae a mim, e aqui vos lançarei as sortes perante o Senhor, em Silo.</p>
-<p><b>9.</b> Foram pois aqueles homens, e passaram pela terra, e a descreveram, segundo as cidades, em sete partes, n’um livro: e voltaram a Josué, ao arraial em Silo.</p>
+<p><b>9.</b> Foram pois aqueles homens, e passaram pela terra, e a descreveram, segundo as cidades, em sete partes, num livro: e voltaram a Josué, ao arraial em Silo.</p>
 <p><b>10.</b> Então Josué lhes lançou as sortes, em Silo, perante o Senhor; e ali repartiu Josué a terra aos filhos de Israel, conforme às suas divisões.</p>
 <p><b>11.</b> E subiu a sorte da tribu dos filhos de Benjamin, segundo as suas famílias: e saiu o termo da sua sorte entre os filhos de Judah e os filhos de José.</p>
-<p><b>12.</b> E o seu termo foi para a banda do norte, desde o Jordão: e sobe este termo ao lado de Jericó para o norte, e sobe pela montanha para o occidente, sendo as suas saidas no deserto de Bet-aven.</p>
-<p><b>13.</b> E d’ali passa este termo a Luza, ao lado de Luza (que é Bet-el) para o sul: e desce este termo a Atarot-adar, ao pé do monte que está da banda do sul de Bet-horon a baixa.</p>
-<p><b>14.</b> E vae este termo e torna á banda do occidente para o sul do monte que está defronte de Bet-horon, para o sul, e as suas saidas vão para Kiriat-baal (que é Kiriat-jearim), cidade dos filhos de Judah: esta é a sua extensão para o occidente.</p>
-<p><b>15.</b> E a sua extensão para o sul está á extremidade de Kiriat-jearim: e sai este termo ao occidente, e vem a sair á fonte das aguas de Neftoah.</p>
-<p><b>16.</b> E desce este termo até á extremidade do monte que está defronte do vale do filho de Hinnom, que está no vale dos refains, para o norte, e desce pelo vale de Hinnom da banda dos jebuseos para o sul; e então desce á fonte de Rogel;</p>
-<p><b>17.</b> E vae desde o norte, e sai a Ensemes; e d’ali sai a Gelilot, que está defronte da subida de Adummim, e desce á pedra de Bohan, filho de Ruben;</p>
+<p><b>12.</b> E o seu termo foi para a banda do norte, desde o Jordão: e sobe este termo ao lado de Jericó para o norte, e sobe pela montanha para o occidente, sendo as suas saidas no deserto de Beth-aven.</p>
+<p><b>13.</b> E d’ali passa este termo a Luza, ao lado de Luza (que é Beth-el) para o sul: e desce este termo a Ataroth-adar, ao pé do monte que está da banda do sul de Beth-horon a baixa.</p>
+<p><b>14.</b> E vae este termo e torna á banda do occidente para o sul do monte que está defronte de Beth-horon, para o sul, e as suas saidas vão para Kiriath-baal (que é Kiriath-jearim), cidade dos filhos de Judah: esta é a sua extensão para o occidente.</p>
+<p><b>15.</b> E a sua extensão para o sul está á extremidade de Kiriath-jearim: e sae este termo ao occidente, e vem a sair á fonte das àguas de Nephtoah.</p>
+<p><b>16.</b> E desce este termo até á extremidade do monte que está defronte do vale do filho de Hinnom, que está no vale dos rephains, para o norte, e desce pelo vale de Hinnom da banda dos jebuseus para o sul; e então desce á fonte de Rogel;</p>
+<p><b>17.</b> E vae desde o norte, e sae a Ensemes; e d’ali sae a Geliloth, que está defronte da subida de Adummim, e desce á pedra de Bohan, filho de Ruben;</p>
 <p><b>18.</b> E passa até ao lado defronte d’Araba para o norte, e desce a Araba;</p>
-<p><b>19.</b> Passa mais este termo até ao lado de Bet-hogla para o norte, estando as saidas d’este termo na lingua do mar salgado para o norte, na extremidade do Jordão para o sul: este é o termo do sul.</p>
+<p><b>19.</b> Passa mais este termo até ao lado de Beth-hogla para o norte, estando as saidas deste termo na lingua do mar salgado para o norte, na extremidade do Jordão para o sul: este é o termo do sul.</p>
 <p><b>20.</b> E termina o Jordão da banda do oriente: esta é a herança dos filhos de Benjamin, nos seus termos em redor, segundo as suas famílias.</p>
-<p><b>21.</b> E as cidades da tribu dos filhos de Benjamin, segundo as suas famílias, são: Jericó, e Bet-hogla, e Emekkesis,</p>
-<p><b>22.</b> E Bet-araba, e Semaraim, e Bet-el,</p>
-<p><b>23.</b> E Havvim, e Para, e Ofra,</p>
-<p><b>24.</b> E Chefar-haammonai, e Ofni, e Gaba: doze cidades e as suas aldeias:</p>
-<p><b>25.</b> Gibeon, e Rama, e Beerot,</p>
-<p><b>26.</b> E Mispah, e Chefira, e Mosa,</p>
+<p><b>21.</b> E as cidades da tribu dos filhos de Benjamin, segundo as suas famílias, são: Jericó, e Beth-hogla, e Emekkesis,</p>
+<p><b>22.</b> E Beth-araba, e Semaraim, e Beth-el,</p>
+<p><b>23.</b> E Havvim, e Para, e Ophra,</p>
+<p><b>24.</b> E Chephar-haammonai, e Ophni, e Gaba: doze cidades e as suas aldeias:</p>
+<p><b>25.</b> Gibeão, e Rama, e Beeroth,</p>
+<p><b>26.</b> E Mispah, e Chephira, e Mosa,</p>
 <p><b>27.</b> E Rekem, e Irpeel, e Tharala,</p>
-<p><b>28.</b> E Sela, Elef, e Jebusi (esta é Jerusalem), Gibeat e Kiriat: quatorze cidades com as suas aldeias: esta é a herança dos filhos de Benjamin, segundo as suas famílias. : cap. 19.51 e 21.2 e 22.9. Jer. 7.12. Jui. 18.31. I Sam. 1.3, 24 e 4.3, 4. : Jui. 18.9. : cap. 15.1 e 16.1, 4. : ver. 10. cap. 14.2. : cap. 13.33. : cap. 13.8. : cap. 16.1. : Gen. 28.19. Jui. 1.23. cap. 16.3. : cap. 15.9. : cap. 15.9. : cap. 15.8. : cap. 15.6. : cap. 15.6. : cap. 15.8.</p>
-  `,
+<p><b>28.</b> E Sela, Eleph, e Jebusi (esta é Jerusalém), Gibeath e Kiriath: quatorze cidades com as suas aldeias: esta é a herança dos filhos de Benjamin, segundo as suas famílias.</p>
+  `
   64: `
 <h3>Josué 19</h3>
 <p><b>1.</b> E saiu a segunda sorte por Simeão, pela tribu dos filhos de Simeão, segundo as suas famílias: e foi a sua herança no meio da herança dos filhos de Judah.</p>
 <p><b>2.</b> E tiveram na sua herança: Beer-seba, e Seba, e Molada,</p>
 <p><b>3.</b> E Hassar-sual, e Bala, e Asem,</p>
-<p><b>4.</b> E Eltolad, e Betul, e Horma,</p>
-<p><b>5.</b> E Siklag, e Bet-hammarcabot, e Hassar-susa,</p>
-<p><b>6.</b> E Bet-lebaot, e Saruhen: treze cidades e as suas aldeias.</p>
-<p><b>7.</b> Ain, e Rimmon, e Eter, e Asan: quatro cidades e as suas aldeias.</p>
-<p><b>8.</b> E todas as aldeias que havia em redor d’estas cidades, até Baalat-beer, que é Ramat do sul: esta é a herança da tribu dos filhos de Simeão, segundo as suas famílias.</p>
-<p><b>9.</b> A herança dos filhos de Simeão está entre o quinhão dos de Judah; porquanto a herança dos filhos de Judah era demasiadamente grande para eles: pelo que os filhos de Simeão tiveram a sua herança no meio d’eles.</p>
+<p><b>4.</b> E Eltholad, e Bethul, e Horma,</p>
+<p><b>5.</b> E Siklag, e Beth-hammarcaboth, e Hassar-susa,</p>
+<p><b>6.</b> E Beth-lebaoth, e Saruhen: treze cidades e as suas aldeias.</p>
+<p><b>7.</b> Ain, e Rimmon, e Ether, e Asan: quatro cidades e as suas aldeias.</p>
+<p><b>8.</b> E todas as aldeias que havia em redor destas cidades, até Baalath-beer, que é Ramath do sul: esta é a herança da tribu dos filhos de Simeão, segundo as suas famílias.</p>
+<p><b>9.</b> A herança dos filhos de Simeão está entre o quinhão dos de Judah; porquanto a herança dos filhos de Judah era demasiadamente grande para eles: pelo que os filhos de Simeão tiveram a sua herança no meio deles.</p>
 <p><b>10.</b> E saiu a terceira sorte pelos filhos de Zebulon, segundo as suas famílias: e foi o termo da sua herança até Sarid.</p>
-<p><b>11.</b> E sobe o seu termo pelo occidente a Marala, e chega até Dabbeset: chega também até ao ribeiro que está defronte de Jokneam.</p>
-<p><b>12.</b> E de Sarid volta para o oriente, para o nascente do sol, até ao termo de Chislot-tabor, e sai a Dobrat, e vae subindo a Jafia.</p>
-<p><b>13.</b> E d’ali passa pelo oriente para o nascente, a Gat-hefer, em Etcasin; e sai a Rimmon-metoar, que é Nea.</p>
-<p><b>14.</b> E torna este termo para o norte a Hannaton: e as suas saidas são o vale de Iftah-el,</p>
-<p><b>15.</b> E Cattat, e Nahalal, e Simron, e Idala, e Bet-lehem: doze cidades e as suas aldeias.</p>
+<p><b>11.</b> E sobe o seu termo pelo occidente a Marala, e chega até Dabbeseth: chega também até ao ribeiro que está defronte de Jokneam.</p>
+<p><b>12.</b> E de Sarid volta para o oriente, para o nascente do sol, até ao termo de Chisloth-tabor, e sae a Dobrath, e vae subindo a Japhia.</p>
+<p><b>13.</b> E d’ali passa pelo oriente para o nascente, a Gath-hepher, em Ethcasin; e sae a Rimmon-methoar, que é Nea.</p>
+<p><b>14.</b> E torna este termo para o norte a Hannathon: e as suas saidas são o vale de Iphtah-el,</p>
+<p><b>15.</b> E Cattath, e Nahalal, e Simron, e Idala, e Beth-lehem: doze cidades e as suas aldeias.</p>
 <p><b>16.</b> Esta é a herança dos filhos de Zebulon, segundo as suas famílias: estas cidades e as suas aldeias.</p>
 <p><b>17.</b> A quarta sorte saiu por Issacar: pelos filhos d’Issacar, segundo as suas famílias.</p>
-<p><b>18.</b> E foi o seu termo Jezreela, e Chesullot, e Sunem,</p>
-<p><b>19.</b> E Hafaraim, e Sion, e Anacarat,</p>
-<p><b>20.</b> E Rabbit, e Kision, e Ebes,</p>
-<p><b>21.</b> E Remet, e En-gannim, e En-hadda, e Bet-patses.</p>
-<p><b>22.</b> E chega este termo até Tabor, e Sahasima, e Bet-semes; e as saidas do seu termo estão para o Jordão: dezeseis cidades e as suas aldeias.</p>
+<p><b>18.</b> E foi o seu termo Jezreela, e Chesulloth, e Sunem,</p>
+<p><b>19.</b> E Hapharaim, e Sion, e Anacarath,</p>
+<p><b>20.</b> E Rabbith, e Kision, e Ebes,</p>
+<p><b>21.</b> E Remeth, e En-gannim, e En-hadda, e Beth-patses.</p>
+<p><b>22.</b> E chega este termo até Tabor, e Sahasima, e Beth-semes; e as saidas do seu termo estão para o Jordão: dezeseis cidades e as suas aldeias.</p>
 <p><b>23.</b> Esta é a herança da tribu dos filhos d’Issacar, segundo as suas famílias: estas cidades e as suas aldeias.</p>
 <p><b>24.</b> E saiu a quinta sorte pela tribu dos filhos d’Aser, segundo as suas famílias.</p>
-<p><b>25.</b> E foi o seu termo Helkat, e Hali, e Beten, e Acsaf,</p>
-<p><b>26.</b> E Alammelech, e Amad, e Misal: e chega a Carmel para o occidente, e a Sihor-libnat;</p>
-<p><b>27.</b> E volta do nascente do sol a Bet-dagon, e chega a Zebulon e ao vale de Iftah-el, ao norte de Bet-emek e de Neiel, e vem sair a Cabul pela esquerda,</p>
+<p><b>25.</b> E foi o seu termo Helkath, e Hali, e Beten, e Acsaph,</p>
+<p><b>26.</b> E Alammelech, e Amad, e Misal: e chega a Carmel para o occidente, e a Sihor-libnath;</p>
+<p><b>27.</b> E volta do nascente do sol a Beth-dagon, e chega a Zebulon e ao vale de Iphtah-el, ao norte de Beth-emek e de Neiel, e vem sair a Cabul pela esquerda,</p>
 <p><b>28.</b> E Ebron, e Rehob, e Hammon, e Cana, até á grande Sidon.</p>
 <p><b>29.</b> E volta este termo a Rama, e até á forte cidade de Tyro: então torna este termo a Hosa, e as suas saidas estão para o mar, desde o quinhão da terra até Achzib;</p>
-<p><b>30.</b> E Uma, e Afek, e Rechob: vinte e duas cidades e as suas aldeias.</p>
+<p><b>30.</b> E Uma, e Aphek, e Rechob: vinte e duas cidades e as suas aldeias.</p>
 <p><b>31.</b> Esta é a herança da tribu dos filhos d’Aser, segundo as suas famílias: estas cidades e as suas aldeias.</p>
-<p><b>32.</b> E saiu a sexta sorte pelos filhos de Naftali; para os filhos de Naftali, segundo as suas famílias.</p>
-<p><b>33.</b> E foi o seu termo desde Helef e desde Allon em Saanannim, e Adami, Nekeb, e Jabneel, até Lakum: e estão as suas saidas no Jordão.</p>
-<p><b>34.</b> E volta este termo pelo occidente a Azmot-tabor, e d’ali passa a Huccok: e chega a Zebulon para o sul, e chega a Aser para o occidente, e a Judah pelo Jordão, para o nascente do sol.</p>
-<p><b>35.</b> E são as cidades fortes: Siddim, Ser, e Hammat, Raccat, e Chinneret,</p>
+<p><b>32.</b> E saiu a sexta sorte pelos filhos de Naphtali; para os filhos de Naphtali, segundo as suas famílias.</p>
+<p><b>33.</b> E foi o seu termo desde Heleph e desde Allon em Saanannim, e Adami, Nekeb, e Jabneel, até Lakum: e estão as suas saidas no Jordão.</p>
+<p><b>34.</b> E volta este termo pelo occidente a Azmoth-tabor, e d’ali passa a Huccok: e chega a Zebulon para o sul, e chega a Aser para o occidente, e a Judah pelo Jordão, para o nascente do sol.</p>
+<p><b>35.</b> E são as cidades fortes: Siddim, Ser, e Hammath, Raccath, e Chinnereth,</p>
 <p><b>36.</b> E Adama, e Rama, e Hasor,</p>
 <p><b>37.</b> E Kedes, e Edrei, e En-hazor,</p>
-<p><b>38.</b> E Iron, e Migdal-el, Horem, e Bet-anat, e Bet-semes: dezenove cidades e as suas aldeias.</p>
-<p><b>39.</b> Esta é a herança da tribu dos filhos de Naftali, segundo as suas famílias: estas cidades e as suas aldeias.</p>
+<p><b>38.</b> E Iron, e Migdal-el, Horem, e Beth-anath, e Beth-semes: dezenove cidades e as suas aldeias.</p>
+<p><b>39.</b> Esta é a herança da tribu dos filhos de Naphtali, segundo as suas famílias: estas cidades e as suas aldeias.</p>
 <p><b>40.</b> A setima sorte saiu pela tribu dos filhos de Dan, segundo as suas famílias.</p>
 <p><b>41.</b> E foi o termo da sua herança, Sora, e Estaol, e Ir-semes,</p>
-<p><b>42.</b> E Saalabbin, e Ayalon, e Itla,</p>
-<p><b>43.</b> E Elon, e Timnat, e Ekron,</p>
-<p><b>44.</b> E Elteke, e Gibton, e Baalat,</p>
-<p><b>45.</b> E Jehud, e Bene-berak, e Gat-rimmon,</p>
-<p><b>46.</b> E Me-jarcom, e Raccon: com o termo defronte de Jafo:</p>
+<p><b>42.</b> E Saalabbin, e Ayalon, e Ithla,</p>
+<p><b>43.</b> E Elon, e Timnath, e Ekron,</p>
+<p><b>44.</b> E Elteke, e Gibthon, e Baalath,</p>
+<p><b>45.</b> E Jehud, e Bene-berak, e Gath-rimmon,</p>
+<p><b>46.</b> E Me-jarcom, e Raccon: com o termo defronte de Japho:</p>
 <p><b>47.</b> Saiu porém pequeno o termo aos filhos de Dan: pelo que subiram os filhos de Dan, e pelejaram contra Lesem, e a tomaram, e a feriram ao fio da espada, e a possuiram e habitaram n’ela, e a Lesem chamaram Dan, conforme ao nome de Dan seu pae.</p>
 <p><b>48.</b> Esta é a herança da tribu dos filhos de Dan, segundo as suas famílias; estas cidades e as suas aldeias.</p>
-<p><b>49.</b> Acabando pois de repartir a terra em herança segundo os seus termos, deram os filhos d’Israel a Josué, filho de Nun, herança no meio d’eles.</p>
-<p><b>50.</b> Segundo o dito do Senhor lhe deram a cidade que pediu, a Timnat-serah, na montanha de Efraim: e reedificou aquela cidade, e habitou n’ela.</p>
-<p><b>51.</b> Estas são as heranças que Eleazar o sacerdote, e Josué filho de Nun, e os Cabeças dos paes das famílias por sorte em herança repartiram às tribus dos filhos d’Israel em Silo, perante o Senhor, á porta da tenda da congregação. E assim acabaram de repartir a terra. : ver. 9. : I Chr. 4.28. : ver. 1. : Gen. 49.13. cap. 12.22. : cap. 11.8. Jui. 1.31. : Gen. 38.5. Jui. 1.31. Miq. 1.14. : Deu. 33.32. : Jui. 1.35. : ou, Joppa. : Jui. 18. : Jui. 18.29. : cap. 24.30. I Chr. 7.24. : Num. 34.17. cap. 14.1. : cap. 18.1, 10.</p>
+<p><b>49.</b> Acabando pois de repartir a terra em herança segundo os seus termos, deram os filhos de Israel a Josué, filho de Nun, herança no meio deles.</p>
+<p><b>50.</b> Segundo o dito do Senhor lhe deram a cidade que pediu, a Timnath-serah, na montanha de Ephraim: e reedificou aquela cidade, e habitou n’ela.</p>
+<p><b>51.</b> Estas são as heranças que Eleazar o sacerdote, e Josué filho de Nun, e os Cabeças dos paes das famílias por sorte em herança repartiram às tribus dos filhos de Israel em Silo, perante o Senhor, á porta da tenda da congregação. E assim acabaram de repartir a terra.</p>
 <h3>Josué 20</h3>
-<p><b>1.</b> Fallou mais o Senhor a Josué, dizendo:</p>
-<p><b>2.</b> Falla aos filhos d’Israel, dizendo: Apartae-vos as cidades de refugio, de que vos fallei pelo ministerio de Moisés:</p>
+<p><b>1.</b> falou mais o Senhor a Josué, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, dizendo: Apartae-vos as cidades de refugio, de que vos fallei pelo ministerio de Moisés:</p>
 <p><b>3.</b> Para que fuja para ali o homicida, que matar alguma pessoa por erro, e não com intento: para que vos sejam por refugio do vingador do sangue.</p>
-<p><b>4.</b> E, fugindo para alguma d’aquelas cidades, por-se-ha á porta da cidade, e proporá as suas palavras perante os ouvidos dos anciãos da tal cidade: então o tomarão comsigo na cidade: e lhe darão logar, para que habite com eles.</p>
-<p><b>5.</b> E, se o vingador do sangue o seguir, não entregarão na sua mão o homicida: porquanto não feriu a seu proximo com intento, e o não aborreceu d’antes.</p>
-<p><b>6.</b> E habitará na mesma cidade, até que se ponha a juizo perante a congregação, até que morra o summo sacerdote que houver n’aqueles dias: então o homicida voltará, e virá á sua cidade, e á sua casa, á cidade d’onde fugiu.</p>
-<p><b>7.</b> Então apartaram a Kedes em Galilea, na montanha de Naftali, e a Sichem na montanha d’Efraim, e a Kiriat-arba, esta é Hebron, na montanha de Judah.</p>
-<p><b>8.</b> E, d’além do Jordão de Jericó para o oriente, apartaram a Beser, no deserto, na campina da tribu de Ruben, e a Ramot em Gilead da tribu de Gad, e a Golan em Basan da tribu de Manasseh.</p>
-<p><b>9.</b> Estas são as cidades que foram designadas para todos os filhos d’Israel, e para o estrangeiro que andasse entre eles; para que se acolhesse a elas todo aquele que ferisse alguma pessoa por erro: para que não morresse às mãos do vingador do sangue, até se pôr diante da congregação. : Exo. 21.13. Num. 35.6, 11, 14. Deu. 19.2, 9. : Rut 4.1. : Num. 35.12. : Num. 35.12, 25. : Heb. sanctificaram. : cap. 21.32. I Chr. 6.76. : cap. 21.21. II Chr. 10.1. cap. 14.15 e 21.11, 13. Luc. 1.39. : Deu. 4.43. cap. 21.36. I Chr. 6.78. cap. 21.38. I Reis 22.3. cap. 21.27. : Num. 35.15. : ver. 6.</p>
+<p><b>4.</b> E, fugindo para alguma daquelas cidades, por-se-ha á porta da cidade, e proporá as suas palavras perante os ouvidos dos anciãos da tal cidade: então o tomarão comsigo na cidade: e lhe darão lugar, para que habite com eles.</p>
+<p><b>5.</b> E, se o vingador do sangue o seguir, não entregarão na sua mão o homicida: porquanto não feriu a seu proximo com intento, e o não aborreceu antes.</p>
+<p><b>6.</b> E habitará na mesma cidade, até que se ponha a juizo perante a congregação, até que morra o summo sacerdote que houver naqueles dias: então o homicida voltará, e virá á sua cidade, e á sua casa, á cidade de onde fugiu.</p>
+<p><b>7.</b> Então apartaram a Kedes em Galilea, na montanha de Naphtali, e a Sichem na montanha d’Ephraim, e a Kiriath-arba, esta é Hebron, na montanha de Judah.</p>
+<p><b>8.</b> E, além do Jordão de Jericó para o oriente, apartaram a Beser, no deserto, na campina da tribu de Ruben, e a Ramoth em Gilead da tribu de Gad, e a Golan em Basã da tribu de Manasseh.</p>
+<p><b>9.</b> Estas são as cidades que foram designadas para todos os filhos de Israel, e para o estrangeiro que andasse entre eles; para que se acolhesse a elas todo aquele que ferisse alguma pessoa por erro: para que não morresse às mãos do vingador do sangue, até se pôr diante da congregação.</p>
 <h3>Josué 21</h3>
-<p><b>1.</b> Então os Cabeças dos paes dos levitas se achegaram a Eleazar o sacerdote, e a Josué, filho de Nun, e aos Cabeças dos paes das tribus dos filhos d’Israel;</p>
+<p><b>1.</b> Então os Cabeças dos paes dos levitas se achegaram a Eleazar o sacerdote, e a Josué, filho de Nun, e aos Cabeças dos paes das tribus dos filhos de Israel;</p>
 <p><b>2.</b> E falaram-lhes em Silo na terra de Canaan, dizendo: O Senhor ordenou, pelo ministerio de Moisés, que se nos déssem cidades para habitar, e os seus arrabaldes para os nossos animaes.</p>
-<p><b>3.</b> Pelo que os filhos d’Israel deram aos levitas da sua herança, conforme ao dito do Senhor, estas cidades e os seus arrabaldes.</p>
-<p><b>4.</b> E saiu a sorte pelas famílias dos kohatitas: e aos filhos de Aarão, o sacerdote, d’entre os levitas, cairam por sorte da tribu de Judah, e da tribu de Simeão, e da tribu de Benjamin, treze cidades;</p>
-<p><b>5.</b> E aos outros filhos de Kohat cairam por sorte das famílias da tribu d’Efraim, e da tribu de Dan, e da meia tribu de Manasseh, dez cidades;</p>
-<p><b>6.</b> E aos filhos de Gerson cairam por sorte das famílias da tribu d’Issacar, e da tribu d’Aser, e da tribu de Naftali, e da meia tribu de Manasseh em Basan, treze cidades;</p>
+<p><b>3.</b> Pelo que os filhos de Israel deram aos levitas da sua herança, conforme ao dito do Senhor, estas cidades e os seus arrabaldes.</p>
+<p><b>4.</b> E saiu a sorte pelas famílias dos kohathitas: e aos filhos de Aarão, o sacerdote, d’entre os levitas, cairam por sorte da tribu de Judah, e da tribu de Simeão, e da tribu de Benjamin, treze cidades;</p>
+<p><b>5.</b> E aos outros filhos de Kohath cairam por sorte das famílias da tribu d’Ephraim, e da tribu de Dan, e da meia tribu de Manasseh, dez cidades;</p>
+<p><b>6.</b> E aos filhos de Gerson cairam por sorte das famílias da tribu d’Issacar, e da tribu d’Aser, e da tribu de Naphtali, e da meia tribu de Manasseh em Basã, treze cidades;</p>
 <p><b>7.</b> Aos filhos de Merari, segundo as suas famílias, da tribu de Ruben, e da tribu de Gad, e da tribu de Zebulon, doze cidades.</p>
 <p><b>8.</b> E deram os filhos de Israel aos levitas estas cidades e os seus arrabaldes por sorte, como o Senhor ordenara pelo ministerio de Moisés.</p>
 <p><b>9.</b> Deram mais da tribu dos filhos de Judah e da tribu dos filhos de Simeão estas cidades, que por nome foram nomeadas:</p>
-<p><b>10.</b> Para que fossem dos filhos d’Aarão, das famílias dos kohatitas, dos filhos de Levi; porquanto a primeira sorte foi sua.</p>
-<p><b>11.</b> Assim lhes deram a cidade d’Arba, do pae d’Anok (esta é Hebron), no monte de Judah, e os seus arrabaldes em redor d’ela.</p>
+<p><b>10.</b> Para que fossem dos filhos d’Aarão, das famílias dos kohathitas, dos filhos de Levi; porquanto a primeira sorte foi sua.</p>
+<p><b>11.</b> Assim lhes deram a cidade d’Arba, do pae d’Anok (esta é Hebron), no monte de Judah, e os seus arrabaldes em redor dela.</p>
 <p><b>12.</b> Porém o campo da cidade, e as suas aldeias, deram a Caleb, filho de Jefoné, por sua possessão.</p>
 <p><b>13.</b> Assim aos filhos d’Aarão, o sacerdote, deram a cidade do refugio do homicida, Hebron, e os seus arrabaldes, e Libna, e os seus arrabaldes;</p>
-<p><b>14.</b> E Jattir, e os seus arrabaldes, e Estmoa, e os seus arrabaldes;</p>
+<p><b>14.</b> E Jatthir, e os seus arrabaldes, e Estmoa, e os seus arrabaldes;</p>
 <p><b>15.</b> E Cholon, e os seus arrabaldes, e Debir, e os seus arrabaldes,</p>
-<p><b>16.</b> E Ain, e os seus arrabaldes, e Jutta, e os seus arrabaldes, e Bet-semes e os seus arrabaldes: nove cidades d’estas duas tribus.</p>
-<p><b>17.</b> E da tribu de Benjamin, Gibeon, e os seus arrabaldes, Geba, e os seus arrabaldes;</p>
-<p><b>18.</b> Anathot, e os seus arrabaldes, e Almon, e os seus arrabaldes; quatro cidades.</p>
+<p><b>16.</b> E Ain, e os seus arrabaldes, e Jutta, e os seus arrabaldes, e Beth-semes e os seus arrabaldes: nove cidades destas duas tribus.</p>
+<p><b>17.</b> E da tribu de Benjamin, Gibeão, e os seus arrabaldes, Geba, e os seus arrabaldes;</p>
+<p><b>18.</b> Anathoth, e os seus arrabaldes, e Almon, e os seus arrabaldes; quatro cidades.</p>
 <p><b>19.</b> Todas as cidades dos sacerdotes, filhos d’Aarão, foram treze cidades e os seus arrabaldes.</p>
-<p><b>20.</b> E as famílias dos filhos de Kohat, levitas, que ficaram dos filhos de Kohat, tiveram as cidades da sua sorte da tribu d’Efraim.</p>
-<p><b>21.</b> E deram-lhes Sichem, cidade do refugio do homicida, e os seus arrabaldes, no monte de Efraim, e Gezer, e os seus arrabaldes;</p>
-<p><b>22.</b> E Kibsaim, e os seus arrabaldes, e Bet-horon, e os seus arrabaldes: quatro cidades.</p>
-<p><b>23.</b> E da tribu de Dan, Elteke, e os seus arrabaldes, Gibbeton, e os seus arrabaldes;</p>
-<p><b>24.</b> Ajalon, e os seus arrabaldes, Gat-rimmon, e os seus arrabaldes: quatro cidades.</p>
-<p><b>25.</b> E da meia tribu de Manasseh, Taanach, e os seus arrabaldes, e Gat-rimmon, e os seus arrabaldes: duas cidades.</p>
-<p><b>26.</b> Todas as cidades para as famílias dos filhos de Kohat que ficavam, foram dez, e os seus arrabaldes.</p>
-<p><b>27.</b> E aos filhos de Gerson, das famílias dos levitas, Golan da meia tribu de Manasseh, cidade do refugio do homicida, em Basan, e os seus arrabaldes, e Be-estra, e os seus arrabaldes: duas cidades.</p>
-<p><b>28.</b> E da tribu de Issacar, Kisjon, e os seus arrabaldes: Daberat, e os seus arrabaldes;</p>
-<p><b>29.</b> Jarmut, e os seus arrabaldes, En-gannim, e os seus arrabaldes: quatro cidades.</p>
+<p><b>20.</b> E as famílias dos filhos de Kohath, levitas, que ficaram dos filhos de Kohath, tiveram as cidades da sua sorte da tribu d’Ephraim.</p>
+<p><b>21.</b> E deram-lhes Sichem, cidade do refugio do homicida, e os seus arrabaldes, no monte de Ephraim, e Gezer, e os seus arrabaldes;</p>
+<p><b>22.</b> E Kibsaim, e os seus arrabaldes, e Beth-horon, e os seus arrabaldes: quatro cidades.</p>
+<p><b>23.</b> E da tribu de Dan, Elteke, e os seus arrabaldes, Gibbethon, e os seus arrabaldes;</p>
+<p><b>24.</b> Ajalon, e os seus arrabaldes, Gath-rimmon, e os seus arrabaldes: quatro cidades.</p>
+<p><b>25.</b> E da meia tribu de Manasseh, Taanach, e os seus arrabaldes, e Gath-rimmon, e os seus arrabaldes: duas cidades.</p>
+<p><b>26.</b> Todas as cidades para as famílias dos filhos de Kohath que ficavam, foram dez, e os seus arrabaldes.</p>
+<p><b>27.</b> E aos filhos de Gerson, das famílias dos levitas, Golan da meia tribu de Manasseh, cidade do refugio do homicida, em Basã, e os seus arrabaldes, e Be-estra, e os seus arrabaldes: duas cidades.</p>
+<p><b>28.</b> E da tribu de Issacar, Kisjon, e os seus arrabaldes: Daberath, e os seus arrabaldes;</p>
+<p><b>29.</b> Jarmuth, e os seus arrabaldes, En-gannim, e os seus arrabaldes: quatro cidades.</p>
 <p><b>30.</b> E da tribu d’Aser, Misal, e os seus arrabaldes, Abdon, e os seus arrabaldes;</p>
-<p><b>31.</b> Helkat, e os seus arrabaldes, e Rohob, e os seus arrabaldes; quatro cidades.</p>
-<p><b>32.</b> E da tribu de Naftali, Kedes, cidade do refugio do homicida, em Galilea, e os seus arrabaldes, e Hamot-dor, e os seus arrabaldes; e Cartan, e os seus arrabaldes: três cidades.</p>
+<p><b>31.</b> Helkath, e os seus arrabaldes, e Rohob, e os seus arrabaldes; quatro cidades.</p>
+<p><b>32.</b> E da tribu de Naphtali, Kedes, cidade do refugio do homicida, em Galilea, e os seus arrabaldes, e Hamoth-dor, e os seus arrabaldes; e Cartan, e os seus arrabaldes: três cidades.</p>
 <p><b>33.</b> Todas as cidades dos gersonitas, segundo as suas famílias, foram treze cidades e os seus arrabaldes.</p>
 <p><b>34.</b> E às famílias dos filhos de Merari, dos levitas que ficavam, foram dadas da tribu de Zebulon, Jokneam e os seus arrabaldes, Carta e os seus arrabaldes,</p>
 <p><b>35.</b> Dimna e os seus arrabaldes, Nahalal e os seus arrabaldes: quatro cidades.</p>
 <p><b>36.</b> E da tribu de Ruben, Beser, e os seus arrabaldes, e Jahaz, e os seus arrabaldes;</p>
-<p><b>37.</b> Kedemot, e os seus arrabaldes, e Mefaat, e os seus arrabaldes: quatro cidades.</p>
-<p><b>38.</b> E da tribu de Gad, Ramot, cidade do refugio do homicida, em Gilead, e os seus arrabaldes, e Mahanaim, e os seus arrabaldes;</p>
+<p><b>37.</b> Kedemoth, e os seus arrabaldes, e Mephaath, e os seus arrabaldes: quatro cidades.</p>
+<p><b>38.</b> E da tribu de Gad, Ramoth, cidade do refugio do homicida, em Gilead, e os seus arrabaldes, e Mahanaim, e os seus arrabaldes;</p>
 <p><b>39.</b> Hesbon, e os seus arrabaldes, Jaezer e os seus arrabaldes: por todas, quatro cidades.</p>
 <p><b>40.</b> Todas estas cidades foram dos filhos de Merari, segundo as suas famílias, que ainda restavam das famílias dos levitas; e foi a sua sorte doze cidades.</p>
-<p><b>41.</b> Todas as cidades dos levitas, no meio da herança dos filhos d’Israel, foram quarenta e oito cidades e os seus arrabaldes.</p>
-<p><b>42.</b> Estavam estas cidades cada qual com os seus arrabaldes em redor d’elas: assim estavam todas estas cidades.</p>
-<p><b>43.</b> D’esta sorte deu o Senhor a Israel toda a terra que jurara dar a seus paes: e a possuiram e habitaram n’ela.</p>
-<p><b>44.</b> E o Senhor lhes deu repouso em redor, conforme a tudo quanto jurara a seus paes; e nenhum de todos os seus inimigos ficou em pé diante d’eles; todos os seus inimigos o Senhor deu na sua mão.</p>
-<p><b>45.</b> Palavra alguma falhou de todas as boas palavras que o Senhor falara á casa d’Israel: tudo se cumpriu. : cap. 14.1 e 17.4. : cap. 18.1. Num. 35.2. : ver. 8, 19. cap. 24.33. : ver. 20, etc. : ver. 27, etc. : ver. 34, etc. : ver. 3. Num. 35.2. : ver. 4. : I Chr. 6.55. cap. 15.13. : cap. 20.7. Luc. 1.39. : cap. 14.14. I Chr. 6.56. : I Chr. 6.57, etc. cap. 15.54 e 20.7. : cap. 15.42. : cap. 15.48, 50. : I Chr. 6.58. cap. 15.51 e 15.49. : I Chr. 6.59. cap. 15.10, 42, 55. : cap. 18.24, 25. : I Chr. 6.60. : ver. 5. I Chr. 6.66. : cap. 20.7. : ver. 6. I Chr. 6.71. : cap. 20.8. : cap. 20.7. : ver. 7. I Chr. 6.77. : cap. 20.8. : cap. 20.8. : Num. 35.7. : Gen. 13.15 e 15.18 e 26.3 e 28.4, 13. : cap. 11.23 e 22.4. : Deu. 7.24. : cap. 23.14.</p>
-  `,
+<p><b>41.</b> Todas as cidades dos levitas, no meio da herança dos filhos de Israel, foram quarenta e oito cidades e os seus arrabaldes.</p>
+<p><b>42.</b> Estavam estas cidades cada qual com os seus arrabaldes em redor delas: assim estavam todas estas cidades.</p>
+<p><b>43.</b> desta sorte deu o Senhor a Israel toda a terra que jurara dar a seus paes: e a possuiram e habitaram n’ela.</p>
+<p><b>44.</b> E o Senhor lhes deu repouso em redor, conforme a tudo quanto jurara a seus paes; e nenhum de todos os seus inimigos ficou em pé diante deles; todos os seus inimigos o Senhor deu na sua mão.</p>
+<p><b>45.</b> Palavra alguma falhou de todas as boas palavras que o Senhor falara á casa de Israel: tudo se cumpriu.</p>
+  `
   65: `
 <h3>Josué 22</h3>
 <p><b>1.</b> Então Josué chamou os rubenitas, e os gaditas, e a meia tribu de Manasseh,</p>
 <p><b>2.</b> E disse-lhes: Tudo quanto Moisés, o servo do Senhor, vos ordenou, guardastes: e á minha voz obedecestes em tudo quanto vos ordenei.</p>
 <p><b>3.</b> A vossos irmãos por tanto tempo até ao dia d’hoje não desamparastes: antes tivestes cuidado da guarda do mandamento do Senhor vosso Deus.</p>
-<p><b>4.</b> E agora o Senhor vosso Deus deu repouso a vossos irmãos, como lhes tinha promettido: voltae-vos pois agora, e ide-vos a vossas tendas, á terra da vossa possessão, que Moisés, o servo do Senhor, vos deu d’além do Jordão.</p>
-<p><b>5.</b> Tão somente tende cuidado de guardar com diligencia o mandamento e a lei que Moisés, o servo do Senhor, vos mandou: que ameis ao Senhor vosso Deus, e andeis em todos os seus caminhos, e guardeis os seus mandamentos, e vos achegueis a ele, e o sirvaes com todo o vosso coração, e com toda a vossa alma.</p>
+<p><b>4.</b> E agora o Senhor vosso Deus deu repouso a vossos irmãos, como lhes tinha promettido: voltae-vos pois agora, e ide-vos a vossas tendas, á terra da vossa possessão, que Moisés, o servo do Senhor, vos deu além do Jordão.</p>
+<p><b>5.</b> Tão sómente tende cuidado de guardar com diligencia o mandamento e a lei que Moisés, o servo do Senhor, vos mandou: que ameis ao Senhor vosso Deus, e andeis em todos os seus caminhos, e guardeis os seus mandamentos, e vos achegueis a ele, e o sirvaes com todo o vosso coração, e com toda a vossa alma.</p>
 <p><b>6.</b> Assim Josué os abençoou; e despediu-os, e foram-se às suas tendas.</p>
-<p><b>7.</b> Porquanto Moisés déra herança em Basan a meia tribu de Manasseh; porém á outra metade deu Josué entre seus irmãos, d’àquem do Jordão para o occidente; e enviando-os Josué também á suas tendas, os abençoou;</p>
-<p><b>8.</b> E falou-lhes, dizendo: Voltae-vos às vossas tendas com grandes riquezas, e com muitíssimo gado, com prata, e com oiro, e com metal, e com ferro, e com muitíssimos vestidos: e com vossos irmãos reparti o despojo dos vossos inimigos.</p>
+<p><b>7.</b> Porquanto Moisés déra herança em Basã a meia tribu de Manasseh; porém á outra metade deu Josué entre seus irmãos, aquém do Jordão para o occidente; e enviando-os Josué também á suas tendas, os abençoou;</p>
+<p><b>8.</b> E falou-lhes, dizendo: Voltae-vos às vossas tendas com grandes riquezas, e com muitissimo gado, com prata, e com oiro, e com metal, e com ferro, e com muitissimos vestidos: e com vossos irmãos reparti o despojo dos vossos inimigos.</p>
 <p><b>9.</b> Assim os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh voltaram, e partiram dos filhos de Israel, de Silo, que está na terra de Canaan; para se irem á terra de Gilead, á terra da sua possessão, de que foram feitos possuidores, conforme ao dito do Senhor pelo ministerio de Moisés.</p>
 <p><b>10.</b> E, vindo eles aos limites do Jordão, que estão na terra de Canaan, ali os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh edificaram um altar junto ao Jordão, um altar de grande apparencia.</p>
-<p><b>11.</b> E ouviram os filhos d’Israel dizer: Eis que os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh edificaram um altar na frente da terra de Canaan, nos limites do Jordão, da banda dos filhos d’Israel.</p>
-<p><b>12.</b> O que os filhos d’Israel ouvindo, ajuntou-se toda a congregação dos filhos de Israel em Silo, para sairem contra eles em exercito.</p>
+<p><b>11.</b> E ouviram os filhos de Israel dizer: Eis que os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh edificaram um altar na frente da terra de Canaan, nos limites do Jordão, da banda dos filhos de Israel.</p>
+<p><b>12.</b> O que os filhos de Israel ouvindo, ajuntou-se toda a congregação dos filhos de Israel em Silo, para sairem contra eles em exercito.</p>
 <p><b>13.</b> E enviaram os filhos de Israel aos filhos de Ruben, e aos filhos de Gad, e á meia tribu de Manasseh, para a terra de Gilead, a Phineas, filho de Eleazar, o sacerdote;</p>
 <p><b>14.</b> E a dez príncipes com ele, de cada casa paterna um principe, de todas as tribus de Israel: e cada um era Cabeça da casa de seus paes nos milhares de Israel.</p>
 <p><b>15.</b> E, vindo eles, aos filhos de Ruben, e aos filhos de Gad, e á meia tribu de Manasseh, á terra de Gilead, falaram com eles, dizendo:</p>
-<p><b>16.</b> Assim diz toda a congregação do Senhor: Que transgressão é esta, com que transgredistes contra o Deus d’Israel, tornando-vos hoje d’após do Senhor, edificando-vos um altar, para vos rebellardes contra o Senhor?</p>
+<p><b>16.</b> Assim diz toda a congregação do Senhor: Que transgressão é esta, com que transgredistes contra o Deus de Israel, tornando-vos hoje d’após do Senhor, edificando-vos um altar, para vos rebellardes contra o Senhor?</p>
 <p><b>17.</b> Foi-nos pouco a iniquidade de Peor? de que ainda até ao dia de hoje não estamos purificados, ainda que houve castigo na congregação do Senhor?</p>
-<p><b>18.</b> E hoje vos tornaes d’após do Senhor: será que, rebellando-vos hoje contra o Senhor, amanhã se irará contra toda a congregação de Israel.</p>
-<p><b>19.</b> Se é, porém, que a terra da vossa possessão é immunda, passai-vos para a terra da possessão do Senhor, onde habita o tabernaculo do Senhor, e tomae possessão entre nós: mas não vos rebelleis contra o Senhor, nem tão pouco vos rebelleis contra nós, edificando-vos um altar, afóra do altar do Senhor nosso Deus.</p>
-<p><b>20.</b> Não commetteu Acan, filho de Zera, transgressão no tocante ao anatema? e não veio ira sobre toda a congregação d’Israel? assim que aquele homem não morreu só na sua iniquidade.</p>
+<p><b>18.</b> E hoje vos tornaes d’após do Senhor: será que, rebellando-vos hoje contra o Senhor, àmanhã se irará contra toda a congregação de Israel.</p>
+<p><b>19.</b> Se é, porém, que a terra da vossa possessão é immunda, passae-vos para a terra da possessão do Senhor, onde habita o tabernaculo do Senhor, e tomae possessão entre nós: mas não vos rebelleis contra o Senhor, nem tão pouco vos rebelleis contra nós, edificando-vos um altar, afora do altar do Senhor nosso Deus.</p>
+<p><b>20.</b> Não commetteu Acan, filho de Zera, transgressão no tocante ao anathema? e não veio ira sobre toda a congregação de Israel? assim que aquele homem não morreu só na sua iniquidade.</p>
 <p><b>21.</b> Então responderam os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh, e disseram aos Cabeças dos milhares de Israel:</p>
 <p><b>22.</b> O Deus dos deuses, o Senhor, ele o sabe, e Israel mesmo o saberá; se é por rebeldia, ou por transgressão contra o Senhor, hoje não nos preserve;</p>
 <p><b>23.</b> Se nós edificàmos altar para nos tornar d’após do Senhor, ou para sobre ele oferecer holocausto e ofertas de manjares, ou sobre ele fazer ofertas pacifica, o Senhor mesmo de nós o requeira.</p>
 <p><b>24.</b> E, se o não fizemos por receio d’isto, dizendo: Amanhã vossos filhos virão a falar a nossos filhos, dizendo: Que tendes vós com o Senhor Deus de Israel?</p>
 <p><b>25.</b> Pois o Senhor poz o Jordão por termo entre nós e vós, ó filhos de Ruben, e filhos de Gad; não tendes parte no Senhor: e assim bem poderiam vossos filhos fazer desistir a nossos filhos de temer ao Senhor.</p>
 <p><b>26.</b> Pelo que dissemos: Façamos agora, e nos edifiquemos um altar: não para holocausto, nem para sacrificio,</p>
-<p><b>27.</b> Mas para que entre nós e vós, e entre as nossas gerações depois de nós, nos seja em testemunho, para podermos exercitar o serviço do Senhor diante d’ele com os nossos holocaustos, e com os nossos sacrificios, e com as nossas ofertas pacificas: e para que vossos filhos não digam amanhã a nossos filhos: Não tendes parte no Senhor.</p>
-<p><b>28.</b> Pelo que dissemos: Quando fôr que amanhã assim nos digam a nós e às nossas gerações, então diremos: Vêde o modelo do altar do Senhor que fizeram nossos paes, não para holocausto nem para sacrificio, porém para ser testemunho entre nós e vós.</p>
-<p><b>29.</b> Nunca tal nos aconteça, que nos rebellassemos contra o Senhor, ou que hoje nos tornassemos d’após do Senhor, edificando altar para holocausto, ofertas de manjares ou sacrificio, fóra do altar do Senhor nosso Deus, que está perante o seu tabernaculo.</p>
+<p><b>27.</b> Mas para que entre nós e vós, e entre as nossas gerações depois de nós, nos seja em testemunho, para podermos exercitar o serviço do Senhor diante dele com os nossos holocaustos, e com os nossos sacrificios, e com as nossas ofertas pacificas: e para que vossos filhos não digam àmanhã a nossos filhos: Não tendes parte no Senhor.</p>
+<p><b>28.</b> Pelo que dissemos: Quando fôr que àmanhã assim nos digam a nós e às nossas gerações, então diremos: Vêde o modelo do altar do Senhor que fizeram nossos paes, não para holocausto nem para sacrificio, porém para ser testemunho entre nós e vós.</p>
+<p><b>29.</b> Nunca tal nos aconteça, que nos rebellassemos contra o Senhor, ou que hoje nos tornassemos d’após do Senhor, edificando altar para holocausto, ofertas de manjares ou sacrificio, fora do altar do Senhor nosso Deus, que está perante o seu tabernaculo.</p>
 <p><b>30.</b> Ouvindo pois Phineas, o sacerdote, e os príncipes da congregação, e os Cabeças dos milhares de Israel, que com ele estavam, as palavras que disseram os filhos de Ruben, e os filhos de Gad, e os filhos de Manasseh, pareceu bem aos seus olhos.</p>
 <p><b>31.</b> E disse Phineas, filho de Eleazar, o sacerdote, aos filhos de Ruben, e aos filhos de Gad, e aos filhos de Manasseh: Hoje sabemos que o Senhor está no meio de nós; porquanto não commettestes transgressão contra o Senhor: agora livrastes os filhos de Israel da mão do Senhor.</p>
 <p><b>32.</b> E tornou-se Phineas, filho de Eleazar, o sacerdote, com os príncipes, de com os filhos de Ruben, e de com os filhos de Gad, da terra de Gilead á terra de Canaan, aos filhos de Israel: e trouxeram-lhes a resposta.</p>
-<p><b>33.</b> E pareceu a resposta boa aos olhos dos filhos d’Israel, e os filhos d’Israel louvaram a Deus: e não falaram mais de subir contra eles em exercito, para destruirem a terra em que habitavam os filhos de Ruben e os filhos de Gad.</p>
-<p><b>34.</b> E os filhos de Ruben e os filhos de Gad pozeram ao altar o nome Ed: para que seja testemunho entre nós que o Senhor é Deus. : Num. 32.20. Deu. 3.18. cap. 1.16, 17. : Num. 32.33. Deu. 29.8. cap. 13.8. : Deu. 6.6, 17 e 11.22 e 10.22. : Gen. 47.7. Exo. 39.43. cap. 14.13. II Sam. 6.18. Luc. 24.50. : cap. 17.5. : Num. 31.27. I Sam. 30.24. : Num. 22.1, 26, 29. : ou, um altar grande, para que o avistassem. : Deu. 13.12, etc. Jui. 20.12. : Jui. 20.1. : Deu. 13.14. Jui. 20.12. : Exo. 6.25. Num. 25.7. : Num. 1.4. : Lev. 17.8, 9. Deu. 12.13, 14. : Num. 25.3, 4. : Num. 16.22. : cap. 18.1. : cap. 7.1, 5. : Heb. á coisa consagrada. : Deu. 10.17. I Reis 8.39. Job 10.7. Psa. 44.21. Jer. 12.13. II Cor. 11.11, 31. : Deu. 18.19. I Sam. 20.16. : Gen. 31.48. cap. 24.27. ver. 34. Deu. 12.5, 6, 11, 12, 17, 18, 26. : Deu. 12.13. : Lev. 26.11. II Chr. 15.2. : I Chr. 29.20. Neh. 8.6. Dan. 2.19. Luc. 2.28. : que é, testemunho.</p>
+<p><b>33.</b> E pareceu a resposta boa aos olhos dos filhos de Israel, e os filhos de Israel louvaram a Deus: e não falaram mais de subir contra eles em exercito, para destruirem a terra em que habitavam os filhos de Ruben e os filhos de Gad.</p>
+<p><b>34.</b> E os filhos de Ruben e os filhos de Gad pozeram ao altar o nome Ed: para que seja testemunho entre nós que o Senhor é Deus.</p>
 <h3>Josué 23</h3>
 <p><b>1.</b> E sucedeu que, muitos dias depois que o Senhor déra repouso a Israel de todos os seus inimigos em redor, e Josué já fosse velho e entrado em dias,</p>
 <p><b>2.</b> Chamou Josué a todo o Israel, aos seus anciãos, e aos seus Cabeças, e aos seus juizes, e aos seus officiaes, e disse-lhes: Eu já sou velho e entrado em dias;</p>
 <p><b>3.</b> E vós já tendes visto tudo quanto o Senhor vosso Deus fez a todas estas nações por causa de vós: porque o Senhor vosso Deus é o que pelejou por vós.</p>
 <p><b>4.</b> Vêdes aqui que vos fiz cair em sorte às vossas tribus estas nações que ficam desde o Jordão, com todas as nações que tenho destruido, até ao grande mar para o pôr do sol.</p>
 <p><b>5.</b> E o Senhor vosso Deus as empuxará de diante de vós, e as expellirá de diante de vós: e vós possuireis a sua terra, como o Senhor vosso Deus vos tem dito.</p>
-<p><b>6.</b> Esforçae-vos pois muito para guardardes e para fazerdes tudo quanto está escrito no livro da lei de Moisés: para que d’ele não vos aparteis, nem para a direita nem para a esquerda;</p>
+<p><b>6.</b> Esforçae-vos pois muito para guardardes e para fazerdes tudo quanto está escrito no livro da lei de Moisés: para que dele não vos aparteis, nem para a direita nem para a esquerda;</p>
 <p><b>7.</b> Por não entrardes a estas nações que ainda ficaram comvosco: e dos nomes de seus deuses não façaes menção, nem por eles façaes jurar, nem os sirvaes, nem a eles vos inclineis.</p>
 <p><b>8.</b> Mas ao Senhor vosso Deus vos achegareis, como fizestes até ao dia de hoje;</p>
-<p><b>9.</b> Pois o Senhor expelliu de diante de vós grandes e numerosas nações: e, quanto a vós, ninguem ficou em pé diante de vós até ao dia de hoje.</p>
+<p><b>9.</b> Pois o Senhor expelliu de diante de vós grandes e numerosas nações: e, quanto a vós, ninguém ficou em pé diante de vós até ao dia de hoje.</p>
 <p><b>10.</b> Um só homem d’entre vós perseguirá a mil: pois é o mesmo Senhor vosso Deus o que peleja por vós, como já vos tem dito.</p>
 <p><b>11.</b> Portanto, guardae muito as vossas almas, para amardes ao Senhor vosso Deus.</p>
-<p><b>12.</b> Porque se d’alguma maneira vos apartardes, e vos achegardes ao resto d’estas nações que ainda ficou comvosco, e com elas vos aparentardes, e vós a elas entrardes, e elas a vós,</p>
-<p><b>13.</b> Sabei certamente que o Senhor vosso Deus não continuará mais a expellir estas nações de diante de vós, mas vos serão por laço e rede, e açoite às vossas ilhargas, e espinhos aos vossos olhos; até que pereçaes d’esta boa terra que vos deu o Senhor vosso Deus.</p>
-<p><b>14.</b> E eis aqui eu vou hoje pelo caminho de toda a terra: e vós bem sabeis, com todo o vosso coração, e com toda a vossa alma, que nem uma só palavra caiu de todas as boas palavras que falou de vós o Senhor vosso Deus; todas vos sobrevieram, nem d’elas caiu uma só palavra.</p>
+<p><b>12.</b> Porque se d’alguma maneira vos apartardes, e vos achegardes ao resto destas nações que ainda ficou comvosco, e com elas vos aparentardes, e vós a elas entrardes, e elas a vós,</p>
+<p><b>13.</b> Sabei certamente que o Senhor vosso Deus não continuará mais a expellir estas nações de diante de vós, mas vos serão por laço e rede, e açoite às vossas ilhargas, e espinhos aos vossos olhos; até que pereçaes desta boa terra que vos deu o Senhor vosso Deus.</p>
+<p><b>14.</b> E eis aqui eu vou hoje pelo caminho de toda a terra: e vós bem sabeis, com todo o vosso coração, e com toda a vossa alma, que nem uma só palavra caiu de todas as boas palavras que falou de vós o Senhor vosso Deus; todas vos sobrevieram, nem delas caiu uma só palavra.</p>
 <p><b>15.</b> E será que, assim como sobre vós vieram todas estas boas coisas, que o Senhor vosso Deus vos disse, assim trará o Senhor sobre vós todas aquelas màs coisas, até vos destruir de sobre a boa terra que vos deu o Senhor vosso Deus.</p>
-<p><b>16.</b> Quando traspassardes o concerto do Senhor vosso Deus, que vos tem ordenado, e fôrdes e servirdes a outros deuses, e a eles vos inclinardes, então a ira do Senhor sobre vós se accenderá, e logo perecereis de sobre a boa terra que vos deu. : cap. 21.44 e 22.4. : cap. 13.1. : Deu. 31.28. cap. 24.1. I Chr. 28.1. : Exo. 14.14. cap. 10.14, 42. : cap. 13.2, 6 e 18.10. : Exo. 23.30 e 33.2 e 34.11. Deu. 11.23. cap. 13.6. : Num. 33.53. : cap. 1.7. Deu. 5.32 e 28.14. : Exo. 23.33. Deu. 7.2. Pro. 4.14. Ef. 5.11. Exo. 23.13. Jer. 5.7. Sof. 1.5. Num. 32.38. : Deu. 10.20 e 11.22. cap. 22.5. : Deu. 11.23. cap. 22.5. : Lev. 26.8. Deu. 32.30. Jui. 3.31 e 15.15. II Sam. 23.8. Exo. 14.14 e 23.27. Deu. 3.22. : cap. 22.5. : Heb. 10.38, 39. II Ped. 2.20. Deu. 7.3. : Jui. 2.3. : Exo. 23.33. Num. 33.55. Deu. 7.16. I Reis 11.4. : I Reis 2.2. Heb. 9.27. cap. 21.45. Luc. 21.33. : Deu. 28.63. Lev. 26.16. Deu. 28.15, 16, etc.</p>
+<p><b>16.</b> Quando traspassardes o concerto do Senhor vosso Deus, que vos tem ordenado, e fôrdes e servirdes a outros deuses, e a eles vos inclinardes, então a ira do Senhor sobre vós se accenderá, e logo perecereis de sobre a boa terra que vos deu.</p>
 <h3>Josué 24</h3>
-<p><b>1.</b> Depois ajuntou Josué todas as tribus d’Israel em Sichem: e chamou os anciãos d’Israel, e os seus Cabeças, e os seus juizes, e os seus officiaes: e eles se apresentaram diante de Deus.</p>
-<p><b>2.</b> Então Josué disse a todo o povo: Assim diz o Senhor Deus d’Israel: D’além do rio antigamente habitaram vossos paes, Terah, pae d’Abrahão e pae de Nachor: e serviram a outros deuses.</p>
-<p><b>3.</b> Eu porém tomei a vosso pae Abrahão d’além do rio, e o fiz andar por toda a terra de Canaan: também multipliquei a sua semente, e dei-lhe a Isaac.</p>
+<p><b>1.</b> Depois ajuntou Josué todas as tribus de Israel em Sichem: e chamou os anciãos de Israel, e os seus Cabeças, e os seus juizes, e os seus officiaes: e eles se apresentaram diante de Deus.</p>
+<p><b>2.</b> Então Josué disse a todo o povo: Assim diz o Senhor Deus de Israel: além do rio antigamente habitaram vossos paes, Terah, pae d’Abrahão e pae de Nachor: e serviram a outros deuses.</p>
+<p><b>3.</b> Eu porém tomei a vosso pae Abrahão além do rio, e o fiz andar por toda a terra de Canaan: também multipliquei a sua semente, e dei-lhe a Isaac.</p>
 <p><b>4.</b> E a Isaac dei a Jacob e a Esaú: e a Esaú dei a montanha de Seir, para a possuir: porém Jacob e seus filhos desceram para o Egito.</p>
-<p><b>5.</b> Então enviei a Moisés e a Aarão, e feri ao Egito, como o fiz no meio d’ele; e depois vos tirei de lá.</p>
+<p><b>5.</b> Então enviei a Moisés e a Aarão, e feri ao Egito, como o fiz no meio dele; e depois vos tirei de lá.</p>
 <p><b>6.</b> E, tirando eu a vossos paes do Egito, viestes ao mar: e os egypcios perseguiram a vossos paes, com carros e com cavalleiros, até ao Mar Vermelho.</p>
 <p><b>7.</b> E clamaram ao Senhor, e poz uma escuridão entre vós e os egypcios, e trouxe o mar sobre eles, e os cobriu, e os vossos olhos viram o que eu fiz no Egito: depois habitastes no deserto muitos dias.</p>
-<p><b>8.</b> Então eu vos trouxe á terra dos amorrheos, que habitavam d’além do Jordão, os quaes pelejaram contra vós: porém os dei na vossa mão, e possuistes a sua terra, e os destrui diante de vós.</p>
+<p><b>8.</b> Então eu vos trouxe á terra dos amorreus, que habitavam além do Jordão, os quaes pelejaram contra vós: porém os dei na vossa mão, e possuistes a sua terra, e os destrui diante de vós.</p>
 <p><b>9.</b> Levantou-se também Balac, filho de Zippor, rei dos moabitas, e pelejou contra Israel: e enviou e chamou a Balaão, filho de Beor, para que vos amaldiçoasse.</p>
 <p><b>10.</b> Porém eu não quiz ouvir a Balaão: pelo que, abençoando-vos, abençoou, e livrei-vos da sua mão.</p>
-<p><b>11.</b> E, passando vós o Jordão, e vindo a Jericó, os habitantes de Jericó pelejaram contra vós, os amorrheos, e os pherezeos, e os cananeos, e os heteos, e os girgaseos, e os heveos, e os jebuseos; porém os dei na vossa mão.</p>
-<p><b>12.</b> E enviei vespões diante de vós, que os expelliram de diante de vós, como a ambos os reis dos amorrheos: não com a tua espada, nem com o teu arco.</p>
+<p><b>11.</b> E, passando vós o Jordão, e vindo a Jericó, os habitantes de Jericó pelejaram contra vós, os amorreus, e os ferezeus, e os cananeus, e os heteus, e os girgaseos, e os heveus, e os jebuseus; porém os dei na vossa mão.</p>
+<p><b>12.</b> E enviei vespões diante de vós, que os expelliram de diante de vós, como a ambos os reis dos amorreus: não com a tua espada, nem com o teu arco.</p>
 <p><b>13.</b> E eu vos dei a terra em que não trabalhastes, e cidades que não edificastes, e habitaes n’elas, e comeis das vinhas e dos olivaes que não plantastes.</p>
-<p><b>14.</b> Agora pois temei ao Senhor, e servi-o com sinceridade e com verdade: e deitae fóra os deuses aos quaes serviram vossos paes d’além do rio e no Egito, e servi ao Senhor.</p>
-<p><b>15.</b> Porém, se vos parece mal aos vossos olhos servir ao Senhor, escolhei-vos hoje a quem sirvaes: se os deuses a quem serviram vossos paes, que estavam d’além do rio, ou os deuses dos amorrheos, em cuja terra habitaes: porém eu e a minha casa serviremos ao Senhor.</p>
+<p><b>14.</b> Agora pois temei ao Senhor, e servi-o com sinceridade e com verdade: e deitae fora os deuses aos quaes serviram vossos paes além do rio e no Egito, e servi ao Senhor.</p>
+<p><b>15.</b> Porém, se vos parece mal aos vossos olhos servir ao Senhor, escolhei-vos hoje a quem sirvaes: se os deuses a quem serviram vossos paes, que estavam além do rio, ou os deuses dos amorreus, em cuja terra habitaes: porém eu e a minha casa serviremos ao Senhor.</p>
 <p><b>16.</b> Então respondeu o povo, e disse: Nunca nos aconteça que deixemos ao Senhor para servirmos a outros deuses;</p>
 <p><b>17.</b> Porque o Senhor é o nosso Deus; ele é o que nos fez subir, a nós e a nossos paes, da terra do Egito, da casa da servidão, e o que tem feito estes grandes signaes aos nossos olhos, e nos guardou por todo o caminho que andàmos, e entre todos os povos pelo meio dos quaes passàmos.</p>
-<p><b>18.</b> E o Senhor expelliu de diante de nós a todas estas gentes, até ao amorrheo, morador da terra: também nós serviremos ao Senhor, porquanto é nosso Deus.</p>
+<p><b>18.</b> E o Senhor expelliu de diante de nós a todas estas gentes, até ao amorreus, morador da terra: também nós serviremos ao Senhor, porquanto é nosso Deus.</p>
 <p><b>19.</b> Então Josué disse ao povo: Não podereis servir ao Senhor, porquanto é Deus santo, é Deus zeloso, que não perdoará a vossa transgressão nem os vossos pecados.</p>
 <p><b>20.</b> Se deixardes ao Senhor, e servirdes a deuses estranhos, então se tornará, e vos fará mal, e vos consumirá, depois de vos fazer bem.</p>
 <p><b>21.</b> Então disse o povo a Josué: Não, antes ao Senhor serviremos.</p>
 <p><b>22.</b> E Josué disse ao povo: Sois testemunhas contra vós mesmos de que vós escolhestes ao Senhor, para o servir. E disseram: Somos testemunhas.</p>
-<p><b>23.</b> Deitae pois agora fóra aos deuses estranhos que ha no meio de vós: e inclinae o vosso coração ao Senhor Deus d’Israel.</p>
+<p><b>23.</b> Deitae pois agora fora aos deuses estranhos que ha no meio de vós: e inclinae o vosso coração ao Senhor Deus de Israel.</p>
 <p><b>24.</b> E disse o povo a Josué: Serviremos ao Senhor nosso Deus, e obedeceremos á sua voz.</p>
-<p><b>25.</b> Assim fez Josué concerto n’aquele dia com o povo, e lh’o poz por estatuto e direito em Sichem.</p>
+<p><b>25.</b> Assim fez Josué concerto naquele dia com o povo, e lh’o poz por estatuto e direito em Sichem.</p>
 <p><b>26.</b> E Josué escreveu estas palavras no livro da lei de Deus: e tomou uma grande pedra, e a erigiu ali debaixo do carvalho que estava junto ao sanctuario do Senhor.</p>
 <p><b>27.</b> E disse Josué a todo o povo: Eis que esta pedra nos será por testemunho; pois ela ouviu todas as palavras que o Senhor nos tem dito: e também será testemunho contra vós, para que não mintaes a vosso Deus.</p>
 <p><b>28.</b> Então Josué enviou o povo, a cada um para a sua herdade.</p>
-<p><b>29.</b> E depois d’estas coisas sucedeu que Josué, filho de Nun, o servo do Senhor, falleceu, sendo da idade de cento e dez anos.</p>
-<p><b>30.</b> E sepultaram-n’o no termo da sua herdade, em Timnat-sera, que está no monte d’Efraim, para o norte do monte de Gaas.</p>
+<p><b>29.</b> E depois destas coisas sucedeu que Josué, filho de Nun, o servo do Senhor, falleceu, sendo da edade de cento e dez anos.</p>
+<p><b>30.</b> E sepultaram-n’o no termo da sua herdade, em Timnath-sera, que está no monte d’Ephraim, para o norte do monte de Gaas.</p>
 <p><b>31.</b> Serviu pois Israel ao Senhor todos os dias de Josué, e todos os dias dos anciãos que ainda viveram muito depois de Josué, e sabiam toda a obra que o Senhor tinha feito a Israel.</p>
-<p><b>32.</b> Tambem enterraram em Sichem os ossos de José, que os filhos d’Israel trouxeram do Egito, n’aquela parte do campo que Jacob comprara aos filhos d’Hemor, pae de Sichem, por cem peças de prata: porquanto foram em herança para os filhos de José.</p>
-<p><b>33.</b> Falleceu também Eleazar, filho d’Aarão, e o sepultaram no outeiro de Phineas, seu filho, que lhe fôra dado na montanha de Efraim. : Gen. 35.4. cap. 23.2. I Sam. 10.19. : Gen. 11.26, 31. : Gen. 31.53. : Gen. 12.1. Act. 7.2, 3. : Gen. 21.2 e 25.24, 25, 26 e 36.8. Deu. 2.5. Gen. 46.1, 6. Act. 7.15. : Exo. 3.10 e 7 e 8 e 9 e 10.12. : Exo. 12.37, 51 e 14.2, 9. : Exo. 14.10, 20, 27, 28. : Deu. 4.34 e 29.2. cap. 5.6. : Num. 21.21, 33. Deu. 2.32 e 3.1. : Jui. 11.25. Num. 22.5. Deu. 23.4. : Deu. 23.5. Num. 23.11, 20 e 24.10. : cap. 3.14, 17 e 4.10, 11, 12 e 6.1 e 10.1 e 11.1. : Exo. 23.28. Deu. 7.20. Psa. 49.4, 7. : Deu. 6.10, 11. cap. 11.13. : Deu. 10.12. I Sam. 12.24. Gen. 17.1. Deu. 18.13. II Cor. 1.12. Ef. 6.24. ver. 2, 23. Lev. 17.7. Eze. 20.18. : Rut 1.15. I Reis 18.21. Eze. 20.39. João 6.67. Exo. 23.24, 32, 33 e 34.15. Deu. 13.7 e 29.18. Jui. 6.10. Gen. 18.19. : Mat. 6.24. Lev. 19.2. I Sam. 6.20. Psa. 100.5, 9. Isa. 5.16. Exo. 20.5 e 23.21. : I Chr. 28.9. II Chr. 15.2. Esd. 8.22. Isa. 1.28 e 65.11, 12. Jer. 17.13. cap. 23.15. Isa. 63.10. Act. 7.42. : Psa. 119.173. : ver. 14. Gen. 35.2. Jui. 10.16. I Sam. 7.3. : Exo. 15.25. II Reis 11.17. ver. 26. : Deu. 31.24. Jui. 9.6. Gen. 28.18. cap. 4.3. Gen. 35.4. : Gen. 31.48, 52. Deu. 31.19, 21, 26. cap. 22.27, 28, 34. Deu. 32.1. : Jui. 2.6. : Jui. 2.8. : cap. 19.50. Jui. 2.9. : Jui. 2.7. Deu. 11.2 e 31.13. : Gen. 50.25. Exo. 13.19. : Gen. 33.19. : Exo. 6.25. Jui. 20.28.</p>
-  `,
+<p><b>32.</b> também enterraram em Sichem os ossos de José, que os filhos de Israel trouxeram do Egito, naquela parte do campo que Jacob comprara aos filhos d’Hemor, pae de Sichem, por cem peças de prata: porquanto foram em herança para os filhos de José.</p>
+<p><b>33.</b> Falleceu também Eleazar, filho d’Aarão, e o sepultaram no outeiro de Phineas, seu filho, que lhe fôra dado na montanha de Ephraim.</p>
+  `
   66: `
 <h3>Juizes 1</h3>
 <p><b>1.</b> E sucedeu, depois da morte de Josué, que os filhos de Israel perguntaram ao Senhor, dizendo: Quem d’entre nós primeiro subirá aos cananeos, para pelejar contra eles?</p>
