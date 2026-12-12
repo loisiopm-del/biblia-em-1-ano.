@@ -3458,6 +3458,276 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> Fareis pois differença entre os animaes limpos e immundos, e entre as aves immundas e as limpas; e as vossas almas não fareis abominaveis por causa dos animaes, ou das aves, ou de tudo o que se arrasta sobre a terra; as quaes coisas apartae de vós, para tel-as por immundas.</p>
 <p><b>26.</b> E ser-me-heis sanctos, porque Eu, o Senhor, sou sancto, e separei-vos dos povos, para serdes meus.</p>
 <p><b>27.</b> Quando pois algum homem ou mulher em si tiver um espirito adivinho, ou fôr encantador, certamente morrerão: com pedras se apedrejarão; o seu sangue é sobre elles.</p>
+  `,
+  35: `
+<h3>Levítico 21</h3>
+<p><b>1.</b> Depois disse o Senhor a Moysés: Falla aos sacerdotes, filhos d'Aarão, e dize-lhes: O sacerdote não se contaminará por causa d'um morto entre os seus povos,</p>
+<p><b>2.</b> Salvo por seu parente mais chegado a ele: por sua mãe, e por seu pai, e por seu filho, e sua filha, e por seu irmão,</p>
+<p><b>3.</b> E por sua irmã virgem, chegada a ele, que ainda não teve marido: por ela se contaminará.</p>
+<p><b>4.</b> Não se contaminará por principe entre os seus povos, para se profanar.</p>
+<p><b>5.</b> Não farão calva na sua cabeça, e não raparão a ponta da sua barba, nem darão golpes na sua carne.</p>
+<p><b>6.</b> Sanctos serão a seu Deus, e não profanarão o nome do seu Deus, porque offerecem as offertas queimadas do Senhor, o pão do seu Deus: portanto serão sanctos.</p>
+<p><b>7.</b> Não tomarão mulher prostituta ou infame, nem tomarão mulher repudiada de seu marido; pois sancto é a seu Deus.</p>
+<p><b>8.</b> Portanto o sanctificarás, porquanto offerece o pão do teu Deus: sancto será para ti, pois Eu, o Senhor que vos sanctifica, sou sancto.</p>
+<p><b>9.</b> E quando a filha d'um sacerdote começar a fornicar, profana a seu pai; com fogo será queimada.</p>
+<p><b>10.</b> E o summo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o azeite da uncção, e que fôr sagrado para vestir os vestidos, não descobrirá a sua cabeça nem rasgará os seus vestidos;</p>
+<p><b>11.</b> E não se chegará a cadaver algum, nem por causa de seu pai, nem por sua mãe, se contaminará;</p>
+<p><b>12.</b> Nem sairá do sanctuario, para que não profane o sanctuario do seu Deus, pois a corôa do azeite da uncção do seu Deus está sobre ele; Eu sou o Senhor.</p>
+<p><b>13.</b> E ele tomará uma mulher na sua virgindade.</p>
+<p><b>14.</b> Viuva, ou repudiada, ou deshonrada, ou prostituta, estas não tomará, mas virgem dos seus povos tomará por mulher.</p>
+<p><b>15.</b> E não profanará a sua semente entre os seus povos; porque Eu sou o Senhor que o sanctifico.</p>
+<p><b>16.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>17.</b> Falla a Aarão, dizendo: Ninguem da tua semente, nas suas gerações, em que houver alguma falta, se chegará a offerecer o pão do seu Deus.</p>
+<p><b>18.</b> Pois nenhum homem em quem houver alguma deformidade se chegará: como homem cego, ou côxo, ou de nariz chato, ou de membros demasiadamente compridos,</p>
+<p><b>19.</b> Ou homem que tiver quebrado o pé, ou quebrada a mão,</p>
+<p><b>20.</b> Ou corcovado, ou anão, ou que tiver belida no olho, ou sarna, ou impigens, ou que tiver testiculo quebrado.</p>
+<p><b>21.</b> Nenhum homem da semente de Aarão, o sacerdote, em quem houver alguma deformidade, se chegará para offerecer as offertas queimadas do Senhor: falta n'ele ha; não se chegará para offerecer o pão do seu Deus.</p>
+<p><b>22.</b> O pão do seu Deus das sanctidades de sanctidades e das coisas sanctas poderá comer.</p>
+<p><b>23.</b> Porém até ao véu não entrará, nem se chegará ao altar, porquanto falta ha n'ele, para que não profane os meus sanctuarios; porque Eu sou o Senhor que os sanctifico.</p>
+<p><b>24.</b> E Moysés fallou isto a Aarão e a seus filhos, e a todos os filhos de Israel.</p>
+<h3>Levítico 22</h3>
+<p><b>1.</b> Depois fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Dize a Aarão e a seus filhos que se apartem das coisas sanctas dos filhos de Israel, que a mim me sanctificam, para que não profanem o nome da minha sanctidade: Eu sou o Senhor.</p>
+<p><b>3.</b> Dize-lhes: Todo o homem, que entre as vossas gerações, de toda a vossa semente, se chegar ás coisas sanctas que os filhos de Israel sanctificam ao Senhor, tendo sobre si a sua immundicia, aquella alma será extirpada de diante da minha face: Eu sou o Senhor.</p>
+<p><b>4.</b> Ninguem da semente d'Aarão, que fôr leproso, ou tiver fluxo, comerá das coisas sanctas, até que seja limpo: como também o que tocar alguma coisa immunda de cadaver, ou aquelle de que sair a semente da copula,</p>
+<p><b>5.</b> Ou qualquer que tocar a algum reptil, pelo que se fez immundo, ou a algum homem, pelo que se fez immundo, segundo toda a sua immundicia.</p>
+<p><b>6.</b> O homem que o tocar será immundo até á tarde, e não comerá das coisas sanctas, mas banhará a sua carne em agua.</p>
+<p><b>7.</b> E havendo-se o sol já posto, então será limpo, e depois comerá das coisas sanctas; porque este é o seu pão.</p>
+<p><b>8.</b> O corpo morto e o dilacerado não comerá, para n'ele se não contaminar: Eu sou o Senhor.</p>
+<p><b>9.</b> Guardarão pois o meu mandamento, para que por isso não levem peccado, e morram n'ele, havendo-as profanado: Eu sou o Senhor que os sanctifico.</p>
+<p><b>10.</b> Tambem nenhum estranho comerá das coisas sanctas: nem o hospede do sacerdote nem o jornaleiro comerão das coisas sanctas.</p>
+<p><b>11.</b> Mas quando o sacerdote comprar alguma alma com o seu dinheiro, aquella comerá d'ellas, e o nascido na sua casa: estes comerão do seu pão.</p>
+<p><b>12.</b> E, quando a filha do sacerdote se casar com homem estranho, ela não comerá da offerta movida das coisas sanctas.</p>
+<p><b>13.</b> Mas quando a filha do sacerdote fôr viuva ou repudiada, e não tiver semente, e se houver tornado á casa de seu pai, como na sua mocidade, do pão de seu pai comerá; mas nenhum estranho comerá d'ele.</p>
+<p><b>14.</b> E quando alguem por erro comer a coisa sancta, sobre ela accrescentará seu quinto, e o dará ao sacerdote com a coisa sancta.</p>
+<p><b>15.</b> Assim não profanarão as coisas sanctas dos filhos de Israel, que offerecem ao Senhor,</p>
+<p><b>16.</b> Nem os farão levar a iniquidade da culpa, comendo as suas coisas sanctas: pois Eu sou o Senhor que as sanctifico.</p>
+<p><b>17.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>18.</b> Falla a Aarão, e a seus filhos, e a todos os filhos de Israel, e dize-lhes: Qualquer que, da casa de Israel, ou dos estrangeiros em Israel, offerecer a sua offerta, quer dos seus votos, quer das suas offertas voluntarias, que offerecerem ao Senhor em holocausto,</p>
+<p><b>19.</b> Segundo a sua vontade, offerecerá macho sem mancha, das vaccas, dos cordeiros, ou das cabras.</p>
+<p><b>20.</b> Nenhuma coisa em que haja defeito offerecereis, porque não seria acceita por vós.</p>
+<p><b>21.</b> E, quando alguem offerecer sacrificio pacifico ao Senhor, separando das vaccas ou das ovelhas um voto, ou offerta voluntaria, sem mancha será, para que seja acceito; nenhum defeito haverá n'ele.</p>
+<p><b>22.</b> O cego, ou quebrado, ou aleijado, o verrugoso, ou sarnoso, ou cheio de impigens, este não offerecereis ao Senhor, e d'elles não poreis offerta queimada ao Senhor sobre o altar.</p>
+<p><b>23.</b> Porém boi, ou gado miudo, comprido ou curto de membros, poderás offerecer por offerta voluntaria, mas por voto não será acceito.</p>
+<p><b>24.</b> O machucado, ou moido, ou despedaçado, ou cortado, não offerecereis ao Senhor: não fareis isto na vossa terra.</p>
+<p><b>25.</b> Tambem da mão do estrangeiro nenhum manjar offerecereis ao vosso Deus, de todas estas coisas, pois a sua corrupção está n'ellas; falta n'ellas ha; não serão acceitas por vós.</p>
+<p><b>26.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>27.</b> Quando nascer o boi, ou cordeiro, ou cabra, sete dias estará debaixo de sua mãe; depois, desde o dia oitavo em diante, será acceito por offerta queimada ao Senhor.</p>
+<p><b>28.</b> Tambem boi ou gado miudo, a ele e a seu filho não degolareis n'um dia.</p>
+<p><b>29.</b> E, quando sacrificardes sacrificio de louvores ao Senhor, o sacrificareis da vossa vontade.</p>
+<p><b>30.</b> No mesmo dia se comerá; nada deixareis ficar até á manhã: Eu sou o Senhor.</p>
+<p><b>31.</b> Pelo que guardareis os meus mandamentos, e os fareis: Eu sou o Senhor.</p>
+<p><b>32.</b> E não profanareis o meu sancto nome, para que eu seja sanctificado no meio dos filhos de Israel: Eu sou o Senhor que vos sanctifico;</p>
+<p><b>33.</b> Que vos tirei da terra do Egypto, para vos ser por Deus: Eu sou o Senhor.</p>
+<h3>Levítico 23</h3>
+<p><b>1.</b> Depois fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, e dize-lhes: As solemnidades do Senhor, que convocareis, serão sanctas convocações: estas são as minhas solemnidades:</p>
+<p><b>3.</b> Seis dias obra se fará, mas ao setimo dia será o sabbado do descanço, sancta convocação; nenhuma obra fareis; sabbado do Senhor é em todas as vossas habitações.</p>
+<p><b>4.</b> Estas são as solemnidades do Senhor, as sanctas convocações, que convocareis ao seu tempo determinado;</p>
+<p><b>5.</b> No mez primeiro, aos quatorze do mez, pela tarde, é a paschoa do Senhor.</p>
+<p><b>6.</b> E aos quinze dias d'este mez é a festa dos asmos do Senhor: sete dias comereis asmos.</p>
+<p><b>7.</b> No primeiro dia tereis sancta convocação: nenhuma obra servil fareis;</p>
+<p><b>8.</b> Mas sete dias offerecereis offerta queimada ao Senhor: ao setimo dia haverá sancta convocação: nenhuma obra servil fareis.</p>
+<p><b>9.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>10.</b> Falla aos filhos de Israel, e dize-lhes: Quando houverdes entrado na terra, que vos hei de dar, e segardes a sua sega, então trareis um mólho das primicias da vossa sega ao sacerdote:</p>
+<p><b>11.</b> E ele moverá o mólho perante o Senhor, para que sejaes acceitos: ao seguinte dia do sabbado o moverá o sacerdote.</p>
+<p><b>12.</b> E no dia em que moverdes o mólho, preparareis um cordeiro sem mancha, de um anno, em holocausto ao Senhor,</p>
+<p><b>13.</b> E a sua offerta de manjares, duas dizimas de flor de farinha, amassada com azeite, para offerta queimada em cheiro suave ao Senhor, e a sua libação de vinho, o quarto de um hin.</p>
+<p><b>14.</b> E não comereis pão, nem trigo tostado, nem espigas verdes, até áquelle mesmo dia em que trouxerdes a offerta do vosso Deus: estatuto perpetuo é por vossas gerações, em todas as vossas habitações.</p>
+<p><b>15.</b> Depois para vós contareis desde o dia seguinte ao sabbado, desde o dia em que trouxerdes o mólho da offerta movida: sete semanas inteiras serão.</p>
+<p><b>16.</b> Até ao dia seguinte, ao setimo sabbado, contareis cincoenta dias: então offerecereis nova offerta de manjares ao Senhor.</p>
+<p><b>17.</b> Das vossas habitações trareis dois pães de movimento: de duas dizimas de farinha serão, levedados se cozerão: primicias são ao Senhor.</p>
+<p><b>18.</b> Tambem com o pão offerecereis sete cordeiros sem mancha, de um anno, e um novilho, e dois carneiros; holocausto serão ao Senhor, com a sua offerta de manjares, e as suas libações, por offerta queimada de cheiro suave ao Senhor.</p>
+<p><b>19.</b> Tambem offerecereis um bode para expiação do peccado, e dois cordeiros de um anno por sacrificio pacifico.</p>
+<p><b>20.</b> Então o sacerdote os moverá com o pão das primicias por offerta movida perante o Senhor, com os dois cordeiros: sanctidade serão ao Senhor para o sacerdote.</p>
+<p><b>21.</b> E n'aquelle mesmo dia apregoareis que tereis sancta convocação: nenhuma obra servil fareis: estatuto perpetuo é em todas as vossas habitações pelas vossas gerações.</p>
+<p><b>22.</b> E, quando segardes a sega da vossa terra, não acabarás de segar os cantos do teu campo, nem colhereis as espigas caidas da tua sega; para o pobre e para o estrangeiro as deixarás: Eu sou o Senhor vosso Deus.</p>
+<p><b>23.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>24.</b> Falla aos filhos de Israel, dizendo: No mez setimo, ao primeiro do mez, tereis descanço, memoria da jubilação, sancta convocação.</p>
+<p><b>25.</b> Nenhuma obra servil fareis, mas offerecereis offerta queimada ao Senhor.</p>
+<p><b>26.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>27.</b> Mas aos dez d'este mez setimo será o dia da expiação: tereis sancta convocação, e affligireis as vossas almas; e offerecereis offerta queimada ao Senhor.</p>
+<p><b>28.</b> E n'aquelle mesmo dia nenhuma obra fareis, porque é o dia da expiação, para fazer expiação por vós perante o Senhor vosso Deus.</p>
+<p><b>29.</b> Porque toda a alma, que n'aquelle mesmo dia se não affligir, será extirpada do seu povo.</p>
+<p><b>30.</b> Tambem toda a alma, que n'aquelle mesmo dia fizer alguma obra, aquella alma eu destruirei do meio do seu povo.</p>
+<p><b>31.</b> Nenhuma obra fareis: estatuto perpetuo é pelas vossas gerações em todas as vossas habitações.</p>
+<p><b>32.</b> Sabbado de descanço vos será; então affligireis as vossas almas: aos nove do mez á tarde, d'uma tarde a outra tarde, celebrareis o vosso sabbado.</p>
+<p><b>33.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>34.</b> Falla aos filhos de Israel, dizendo: Aos quinze dias d'este mez setimo será a festa dos tabernaculos ao Senhor por sete dias.</p>
+<p><b>35.</b> Ao primeiro dia haverá sancta convocação: nenhuma obra servil fareis.</p>
+<p><b>36.</b> Sete dias offerecereis offertas queimadas ao Senhor: ao dia oitavo tereis sancta convocação, e offerecereis offertas queimadas ao Senhor: dia de prohibição é, nenhuma obra servil fareis.</p>
+<p><b>37.</b> Estas são as solemnidades do Senhor, que apregoareis para sanctas convocações, para offerecer ao Senhor offerta queimada, holocausto e offerta de manjares, sacrificio e libações, cada qual em seu dia proprio:</p>
+<p><b>38.</b> Além dos sabbados do Senhor, e além dos vossos dons, e além de todos os vossos votos, e além de todas as vossas offertas voluntarias que dareis ao Senhor.</p>
+<p><b>39.</b> Porém aos quinze dias do mez setimo, quando tiverdes recolhido a novidade da terra, celebrareis a festa do Senhor por sete dias; ao dia primeiro haverá descanço, e ao dia oitavo haverá descanço.</p>
+<p><b>40.</b> E ao primeiro dia tomareis para vós ramos de formosas arvores, ramos de palmas, ramos de arvores espessas, e salgueiros de ribeiras; e vos alegrareis perante o Senhor vosso Deus por sete dias.</p>
+<p><b>41.</b> E celebrareis esta festa ao Senhor por sete dias cada anno: estatuto perpetuo é pelas vossas gerações; no mez setimo a celebrareis.</p>
+<p><b>42.</b> Sete dias habitareis debaixo de tendas: todos os naturaes em Israel habitarão em tendas:</p>
+<p><b>43.</b> Para que saibam as vossas gerações que eu fiz habitar os filhos de Israel em tendas, quando os tirei da terra do Egypto; Eu sou o Senhor vosso Deus.</p>
+<p><b>44.</b> Assim pronunciou Moysés as solemnidades do Senhor aos filhos de Israel.</p>
+<h3>Levítico 24</h3>
+<p><b>1.</b> E Fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Ordena aos filhos d'Israel que te tragam azeite de oliveiras, puro, batido, para a luminaria, para accender as lampadas continuamente.</p>
+<p><b>3.</b> Aarão as porá em ordem perante o Senhor continuamente, desde a tarde até á manhã, fóra do véu do testemunho, na tenda da congregação: estatuto perpetuo é pelas vossas gerações.</p>
+<p><b>4.</b> Sobre o castiçal puro porá em ordem as lampadas perante o Senhor continuamente.</p>
+<p><b>5.</b> Tambem tomarás da flor de farinha, e d'ela cozerás doze bolos: cada bolo será de duas dizimas.</p>
+<p><b>6.</b> E os porás em duas fileiras, seis em cada fileira, sobre a mesa pura, perante o Senhor.</p>
+<p><b>7.</b> E sobre cada fileira porás incenso puro, para que seja para o pão por offerta memorial; offerta queimada é ao Senhor.</p>
+<p><b>8.</b> Em cada dia de sabbado, isto se porá em ordem perante o Senhor continuamente, pelos filhos de Israel, por concerto perpetuo.</p>
+<p><b>9.</b> E será de Aarão e de seus filhos, os quaes o comerão no lugar sancto, porque uma coisa sanctissima é para ele, das offertas queimadas ao Senhor, por estatuto perpetuo.</p>
+<p><b>10.</b> E saiu um filho d'uma mulher israelita, o qual era filho d'um homem egypcio, no meio dos filhos de Israel; e o filho da israelita e um homem israelita porfiaram no arraial.</p>
+<p><b>11.</b> Então o filho da mulher israelita blasphemou o nome do Senhor, e o amaldiçoou, pelo que o trouxeram a Moysés: e o nome de sua mãe era Shelomith, filha de Dibri, da tribu de Dan.</p>
+<p><b>12.</b> E o levaram á prisão, até que se lhes fizesse declaração pela bocca do Senhor.</p>
+<p><b>13.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>14.</b> Tira o que tem blasphemado para fóra do arraial; e todos os que o ouviram porão as suas mãos sobre a sua cabeça: então toda a congregação o apedrejará.</p>
+<p><b>15.</b> E aos filhos de Israel fallarás, dizendo: Qualquer que amaldiçoar o seu Deus, levará sobre si o seu peccado.</p>
+<p><b>16.</b> E aquelle que blasphemar o nome do Senhor, certamente morrerá; toda a congregação certamente o apedrejará; assim o estrangeiro como o natural, blasphemando o nome do Senhor, será morto.</p>
+<p><b>17.</b> E quem matar a alguem certamente morrerá.</p>
+<p><b>18.</b> Mas quem matar um animal, o restituirá, vida por vida.</p>
+<p><b>19.</b> Quando também alguem desfigurar o seu proximo, como ele fez assim lhe será feito:</p>
+<p><b>20.</b> Quebradura por quebradura, olho por olho, dente por dente: como ele tiver desfigurado a algum homem, assim se lhe fará.</p>
+<p><b>21.</b> Quem pois matar um animal, restituil-o-ha, mas quem matar um homem será morto.</p>
+<p><b>22.</b> Uma mesma lei tereis; assim será o estrangeiro como o natural; pois eu sou o Senhor vosso Deus.</p>
+<p><b>23.</b> E disse Moysés aos filhos de Israel que levassem o que tinha blasphemado para fóra do arraial, e o apedrejassem com pedras: e fizeram os filhos de Israel como o Senhor ordenara a Moysés.</p>
+  `,
+  36: `
+<h3>Levítico 25</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés no monte de Sinai, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, e dize-lhes: Quando tiverdes entrado na terra, que eu vos dou, então a terra descançará um sabbado ao Senhor.</p>
+<p><b>3.</b> Seis annos semearás a tua terra, e seis annos podarás a tua vinha, e colherás a sua novidade:</p>
+<p><b>4.</b> Porém ao setimo anno haverá sabbado de descanço para a terra, um sabbado ao Senhor: não semearás o teu campo nem podarás a tua vinha.</p>
+<p><b>5.</b> O que nascer de si mesmo da tua sega não segarás, e as uvas da tua separação não vindimarás: anno de descanço será para a terra.</p>
+<p><b>6.</b> E o sabbado da terra vos será por alimento, a ti, e ao teu servo, e á tua serva, e ao teu jornaleiro, e ao estrangeiro que peregrina contigo;</p>
+<p><b>7.</b> E ao teu gado, e aos teus animaes, que estão na tua terra, toda a sua novidade será por mantimento.</p>
+<p><b>8.</b> Tambem contarás sete semanas d'annos, sete vezes sete annos: de maneira que os dias das sete semanas d'annos te serão quarenta e nove annos.</p>
+<p><b>9.</b> Então no mez setimo, aos dez do mez, farás passar a trombeta do jubileu: no dia da expiação fareis passar a trombeta por toda a vossa terra.</p>
+<p><b>10.</b> E sanctificareis o anno quinquagesimo, e apregoareis liberdade na terra a todos os seus moradores: anno de jubileu vos será, e tornareis, cada um á sua possessão, e tornareis, cada um á sua familia.</p>
+<p><b>11.</b> O anno quinquagesimo vos será jubileu: não semearás nem segarás o que n'ele nascer de si mesmo, nem n'ele vindimareis as uvas das separações,</p>
+<p><b>12.</b> Porque jubileu é, sancto será para vós: a novidade do campo comereis.</p>
+<p><b>13.</b> N'este anno do jubileu tornareis cada um á sua possessão.</p>
+<p><b>14.</b> E quando venderdes alguma coisa ao vosso proximo, ou a comprardes da mão do vosso proximo, ninguem opprima a seu irmão:</p>
+<p><b>15.</b> Conforme ao numero dos annos desde o jubileu, comprarás ao teu proximo; e conforme ao numero dos annos das novidades, ele a venderá a ti.</p>
+<p><b>16.</b> Conforme á multidão dos annos, augmentarás o seu preço, e conforme á diminuição dos annos abaixarás o seu preço; porque conforme ao numero das novidades é que ele te vende.</p>
+<p><b>17.</b> Ninguem pois opprima ao seu proximo; mas terás temor do teu Deus: porque Eu sou o Senhor vosso Deus.</p>
+<p><b>18.</b> E fazei os meus estatutos, e guardae os meus juizos, e fazei-os: assim habitareis seguros na terra.</p>
+<p><b>19.</b> E a terra dará o seu fruto, e comereis a fartar, e n'ela habitareis seguros.</p>
+<p><b>20.</b> E se disserdes: Que comeremos no anno setimo? eis que não havemos de semear nem colher a nossa novidade;</p>
+<p><b>21.</b> Então eu mandarei a minha benção sobre vós no sexto anno, para que dê fruto por tres annos.</p>
+<p><b>22.</b> E no oitavo anno semeareis, e comereis da novidade velha até ao anno nono: até que venha a sua novidade, comereis a velha.</p>
+<p><b>23.</b> Tambem a terra não se venderá em perpetuidade, porque a terra é minha: pois vós sois estrangeiros e peregrinos comigo.</p>
+<p><b>24.</b> Portanto em toda a terra da vossa possessão dareis resgate á terra.</p>
+<p><b>25.</b> Quando teu irmão empobrecer e vender alguma porção da sua possessão, então virá o seu resgatador, seu parente, e resgatará o que vendeu seu irmão.</p>
+<p><b>26.</b> E se alguem não tiver resgatador, porém a sua mão alcançar e achar o que basta para o seu resgate,</p>
+<p><b>27.</b> Então contará os annos desde a sua venda, e o que ficar restituirá ao homem a quem o vendeu, e tornará á sua possessão.</p>
+<p><b>28.</b> Mas, se a sua mão não alcançar o que basta para restituir-lh'a, então a que fôr vendida ficará na mão do comprador até ao anno do jubileu: porém no anno do jubileu sairá, e ele tornará á sua possessão.</p>
+<p><b>29.</b> E, quando algum vender uma casa de moradia em cidade murada, então a pode resgatar até que se cumpra o anno da sua venda; durante um anno inteiro será licito o seu resgate.</p>
+<p><b>30.</b> Mas, se, cumprindo-se-lhe um anno inteiro, ainda não fôr resgatada, então a casa, que estiver na cidade que tem muro, em perpetuidade ficará ao que a comprou, pelas suas gerações: não sairá no jubileu.</p>
+<p><b>31.</b> Mas as casas das aldeias que não teem muro em roda serão estimadas como o campo da terra: para ellas haverá resgate, e sairão no jubileu.</p>
+<p><b>32.</b> Mas, tocante ás cidades dos levitas, ás casas das cidades da sua possessão, direito perpetuo de resgate terão os levitas.</p>
+<p><b>33.</b> E, havendo feito resgate um dos levitas, então a compra da casa e da cidade da sua possessão sairá no jubileu: porque as casas das cidades dos levitas são a sua possessão no meio dos filhos de Israel.</p>
+<p><b>34.</b> Mas o campo do arrabalde das suas cidades não se venderá, porque lhes é possessão perpetua.</p>
+<p><b>35.</b> E, quando teu irmão empobrecer, e as suas forças decairem, então sustental-o-has, como estrangeiro e peregrino, para que viva contigo.</p>
+<p><b>36.</b> Não tomarás d'ele usura nem ganho; mas do teu Deus terás temor, para que teu irmão viva contigo.</p>
+<p><b>37.</b> Não lhe darás teu dinheiro com usura, nem darás o teu manjar por interesse.</p>
+<p><b>38.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra do Egypto, para vos dar a terra de Canaan, para ser vosso Deus.</p>
+<p><b>39.</b> Quando também teu irmão empobrecer, estando ele contigo, e se vender a ti, não o farás servir serviço de escravo.</p>
+<p><b>40.</b> Como jornaleiro, como peregrino estará contigo; até ao anno do jubileu te servirá:</p>
+<p><b>41.</b> Então sairá do teu serviço, ele e seus filhos com ele, e tornará á sua familia, e á possessão de seus paes tornará.</p>
+<p><b>42.</b> Porque são meus servos, que tirei da terra do Egypto: não serão vendidos como se vendem os escravos.</p>
+<p><b>43.</b> Não te assenhorearás d'ele com rigor, mas do teu Deus terás temor.</p>
+<p><b>44.</b> E quanto a teu escravo ou a tua escrava que tiveres, serão das gentes que estão ao redor de vós; d'elles comprareis escravos e escravas.</p>
+<p><b>45.</b> Tambem os comprareis dos filhos dos forasteiros que peregrinam entre vós, d'elles e das suas gerações que estiverem comvosco, que tiverem gerado na vossa terra; e vos serão por possessão.</p>
+<p><b>46.</b> E possuil-os-heis por herança para vossos filhos depois de vós, para herdarem a possessão; perpetuamente os fareis servir: mas sobre vossos irmãos, os filhos de Israel, cada um sobre seu irmão, não vos assenhoreareis d'ele com rigor.</p>
+<p><b>47.</b> E quando a mão do estrangeiro e peregrino que está contigo alcançar riqueza, e teu irmão, que está com ele, empobrecer, e se vender ao estrangeiro ou peregrino que está contigo, ou á raça da linhagem do estrangeiro.</p>
+<p><b>48.</b> Depois que se houver vendido, haverá resgate para ele: um de seus irmãos o resgatará;</p>
+<p><b>49.</b> Ou seu tio, ou o filho de seu tio o resgatará; ou um dos seus parentes, da sua familia, o resgatará; ou, se a sua mão alcançar riqueza, se resgatará a si mesmo.</p>
+<p><b>50.</b> E contará com aquelle que o comprou, desde o anno que se vendeu a ele até ao anno do jubileu, e o dinheiro da sua venda será conforme ao numero dos annos: conforme aos dias de um jornaleiro estará com ele.</p>
+<p><b>51.</b> Se ainda muitos annos faltarem, conforme a elles restituirá o seu resgate do dinheiro pelo qual foi vendido,</p>
+<p><b>52.</b> E se ainda restarem poucos annos até ao anno do jubileu, então fará contas com ele: segundo os seus annos restituirá o seu resgate.</p>
+<p><b>53.</b> Como jornaleiro, de anno em anno, estará com ele: não se assenhoreará sobre ele com rigor diante dos teus olhos.</p>
+<p><b>54.</b> E, se d'esta sorte se não resgatar, sairá no anno do jubileu, ele e seus filhos com ele.</p>
+<p><b>55.</b> Porque os filhos de Israel me são servos; meus servos são elles, que tirei da terra do Egypto: Eu sou o Senhor vosso Deus.</p>
+<h3>Levítico 26</h3>
+<p><b>1.</b> Não fareis para vós idolos, nem vos levantareis imagem de esculptura nem estatua, nem poreis pedra figurada na vossa terra, para inclinar-vos a ela: porque Eu sou o Senhor vosso Deus.</p>
+<p><b>2.</b> Guardareis os meus sabbados, e reverenciareis o meu sanctuario: Eu sou o Senhor.</p>
+<p><b>3.</b> Se andardes nos meus estatutos, e guardardes os meus mandamentos, e os fizerdes,</p>
+<p><b>4.</b> Então eu vos darei as vossas chuvas a seu tempo; e a terra dará a sua novidade, e a arvore do campo dará o seu fruto:</p>
+<p><b>5.</b> E a debulha se vos chegará á vindima, e a vindima se chegará á sementeira: e comereis o vosso pão a fartar, e habitareis seguros na vossa terra.</p>
+<p><b>6.</b> Tambem darei paz na terra, e dormireis seguros, e não haverá quem vos espante: e farei cessar as más bestas da terra, e pela vossa terra não passará espada.</p>
+<p><b>7.</b> E perseguireis os vossos inimigos, e cairão á espada diante de vós.</p>
+<p><b>8.</b> Cinco de vós perseguirão um cento, e cem de vós perseguirão dez mil; e os vossos inimigos cairão á espada diante de vós.</p>
+<p><b>9.</b> E para vós olharei, e vos farei fructificar, e vos multiplicarei, e confirmarei o meu concerto comvosco.</p>
+<p><b>10.</b> E comereis o deposito velho, depois de envelhecido; e tirareis fóra o velho por causa do novo.</p>
+<p><b>11.</b> E porei o meu tabernaculo no meio de vós, e a minha alma de vós não se enfadará.</p>
+<p><b>12.</b> E andarei no meio de vós, e eu vos serei por Deus, e vós me sereis por povo.</p>
+<p><b>13.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra dos egypcios, para que não fosseis seus escravos: e quebrantei os timões do vosso jugo, e vos fiz andar direitos.</p>
+<p><b>14.</b> Mas, se me não ouvirdes, e não fizerdes todos estes mandamentos,</p>
+<p><b>15.</b> E se rejeitardes os meus estatutos, e a vossa alma se enfadar dos meus juizos, não fazendo todos os meus mandamentos, para invalidar o meu concerto.</p>
+<p><b>16.</b> Então eu também vos farei isto: porei sobre vós terror, a tisica e a febre ardente, que consumam os olhos e atormentem a alma: e semeareis debalde a vossa semente, e os vossos inimigos a comerão.</p>
+<p><b>17.</b> E porei a minha face contra vós, e sereis feridos diante de vossos inimigos; e os que vos aborrecerem de vós se assenhorearão, e fugireis, sem ninguem vos perseguir.</p>
+<p><b>18.</b> E, se ainda com estas coisas não me ouvirdes, então eu proseguirei a castigar-vos sete vezes mais por causa dos vossos peccados.</p>
+<p><b>19.</b> Porque quebrantarei a soberba da vossa força; e farei que os vossos céus sejam como ferro e a vossa terra como cobre.</p>
+<p><b>20.</b> E debalde se gastará a sua força: a vossa terra não dará a sua novidade, e as arvores da terra não darão o seu fruto.</p>
+<p><b>21.</b> E se andardes contrariamente para comigo, e não me quizerdes ouvir, trazer-vos-hei pragas sete vezes mais, conforme aos vossos peccados.</p>
+<p><b>22.</b> Porque enviarei entre vós as feras do campo, as quaes vos destilharão, e desfarão o vosso gado, e vos apoucarão; e os vossos caminhos serão desertos.</p>
+<p><b>23.</b> Se ainda com estas coisas não fôrdes restaurados por mim, mas ainda andardes contrariamente comigo,</p>
+<p><b>24.</b> Eu também comvosco andarei contrariamente, e eu, mesmo eu, vos ferirei sete vezes mais por causa dos vossos peccados.</p>
+<p><b>25.</b> Porque trarei sobre vós a espada, que executará a vingança do concerto; e ajuntados estareis nas vossas cidades: então enviarei a peste entre vós, e sereis entregues na mão do inimigo.</p>
+<p><b>26.</b> Quando eu vos quebrantar o sustento do pão, então dez mulheres cozerão o vosso pão n'um forno, e tornar-vos-hão o vosso pão por peso; e comereis, mas não vos fartareis.</p>
+<p><b>27.</b> E se com isto me não ouvirdes, mas ainda andardes contrariamente comigo,</p>
+<p><b>28.</b> Tambem eu comvosco andarei contrariamente em furor; e vos castigarei sete vezes mais por causa dos vossos peccados.</p>
+<p><b>29.</b> Porque comereis a carne de vossos filhos, e a carne de vossas filhas comereis.</p>
+<p><b>30.</b> E destruirei os vossos altos, e desfarei as vossas imagens do sol, e lançarei os vossos cadaveres sobre os cadaveres mortos dos vossos deuses; a minha alma se enfadará de vós.</p>
+<p><b>31.</b> E porei as vossas cidades por deserto, e assolarei os vossos sanctuarios, e não cheirarei o vosso cheiro suave.</p>
+<p><b>32.</b> E assolarei a terra e se espantarão d'isso os vossos inimigos que n'ela morarem.</p>
+<p><b>33.</b> E vos espalharei entre as nações, e desembainharei a espada após de vós; e a vossa terra será assolada, e as vossas cidades serão desertas.</p>
+<p><b>34.</b> Então a terra folgará nos seus sabbados, todos os dias da sua assolação, e vós estareis na terra dos vossos inimigos; então a terra descançará, e folgará nos seus sabbados.</p>
+<p><b>35.</b> Todos os dias da assolação descançará, porque não descançou nos vossos sabbados, quando habitaveis n'ela.</p>
+<p><b>36.</b> E, quanto aos que de vós ficarem, eu metterei tal pavor nos seus corações, nas terras dos seus inimigos, que o sonido d'uma folha movida os perseguirá; e fugirão como de fugida da espada; e cairão sem ninguem os perseguir.</p>
+<p><b>37.</b> E cairão uns sobre os outros como de diante da espada, sem ninguem os perseguir; e não podereis parar diante dos vossos inimigos.</p>
+<p><b>38.</b> E perecereis entre as gentes, e a terra dos vossos inimigos vos consumirá.</p>
+<p><b>39.</b> E aquelles que entre vós ficarem se derreterão pela sua iniquidade nas terras dos vossos inimigos, e pela iniquidade de seus paes com elles se derreterão.</p>
+<p><b>40.</b> Então confessarão a sua iniquidade, e a iniquidade de seus paes, com os seus trespassos, com que trespassaram contra mim; como também elles andaram contrariamente para comigo,</p>
+<p><b>41.</b> Eu também andei com elles contrariamente, e os fiz entrar na terra dos seus inimigos; se então o seu coração incircumciso se humilhar, e então tomarem por bem o castigo da sua iniquidade,</p>
+<p><b>42.</b> Tambem eu me lembrarei do meu concerto com Jacob, e também do meu concerto com Isaac, e também do meu concerto com Abrahão me lembrarei, e da terra me lembrarei.</p>
+<p><b>43.</b> E a terra será desamparada d'elles, e folgará nos seus sabbados, sendo assolada por causa d'elles; e tomarão por bem o castigo da sua iniquidade, em razão mesmo de que rejeitaram os meus juizos e a sua alma se enfastiou dos meus estatutos.</p>
+<p><b>44.</b> E, demais d'isto também, estando elles na terra dos seus inimigos, não os rejeitarei nem me enfadarei d'elles, para consumil-os e invalidar o meu concerto com elles, porque Eu sou o Senhor seu Deus.</p>
+<p><b>45.</b> Antes por amor d'elles me lembrarei do concerto com os seus antepassados, que tirei da terra do Egypto perante os olhos das nações, para lhes ser por Deus: Eu sou o Senhor.</p>
+<p><b>46.</b> Estes são os estatutos, e os juizos, e as leis que deu o Senhor entre si e os filhos de Israel, no monte Sinai, pela mão de Moysés.</p>
+<h3>Levítico 27</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, e dize-lhes: Quando alguem fizer particular voto, segundo a tua avaliação serão as pessoas ao Senhor.</p>
+<p><b>3.</b> Se fôr a tua avaliação d'um macho, da edade de vinte annos até á edade de sessenta, será a tua avaliação de cincoenta siclos de prata, segundo o siclo do sanctuario.</p>
+<p><b>4.</b> Porém, se fôr femea, a tua avaliação será de trinta siclos.</p>
+<p><b>5.</b> E, se fôr de cinco annos até vinte, a tua avaliação d'um macho será vinte siclos, e da femea dez siclos.</p>
+<p><b>6.</b> E, se fôr d'um mez até cinco annos, a tua avaliação d'um macho será de cinco siclos de prata, e a tua avaliação pela femea será de tres siclos de prata.</p>
+<p><b>7.</b> E, se fôr de sessenta annos e acima, pelo macho a tua avaliação será de quinze siclos, e pela femea dez siclos.</p>
+<p><b>8.</b> Mas, se fôr mais pobre do que a tua avaliação, então apresentar-se-ha diante do sacerdote, para que o sacerdote o avalie: conforme ao que alcançar a mão do que fez o voto, o avaliará o sacerdote.</p>
+<p><b>9.</b> E, se fôr animal de que se offerece offerta ao Senhor, tudo quanto der d'ele ao Senhor será sancto.</p>
+<p><b>10.</b> Não o mudará, nem o trocará bom por mau, ou mau por bom: se porém em alguma maneira trocar animal por animal, o tal e o trocado serão ambos sanctos.</p>
+<p><b>11.</b> E, se fôr algum animal immundo, dos que se não offerecem em offerta ao Senhor, então apresentará o animal diante do sacerdote,</p>
+<p><b>12.</b> E o sacerdote o avaliará, seja bom ou seja mau: segundo a avaliação do sacerdote, assim será.</p>
+<p><b>13.</b> Porém, se em alguma maneira o resgatar, então accrescentará o seu quinto além da tua avaliação.</p>
+<p><b>14.</b> E quando algum sanctificar a sua casa para ser sancta ao Senhor, o sacerdote a avaliará, seja boa ou seja má: como o sacerdote a avaliar, assim será.</p>
+<p><b>15.</b> Mas, se o que sanctificou resgatar a sua casa, então accrescentará o quinto a mais do dinheiro da tua avaliação, e será sua.</p>
+<p><b>16.</b> Se também algum sanctificar ao Senhor uma parte do campo da sua possessão, então a tua avaliação será segundo a sua semente: um homer de semente de cevada será avaliado por cincoenta siclos de prata.</p>
+<p><b>17.</b> Se sanctificar o seu campo desde o anno do jubileu, conforme á tua avaliação ficará.</p>
+<p><b>18.</b> Mas, se sanctificar o seu campo depois do anno do jubileu, então o sacerdote lhe contará o dinheiro conforme aos annos restantes até ao anno do jubileu, e isto se abaterá da tua avaliação.</p>
+<p><b>19.</b> E se aquelle que sanctificou o campo d'alguma maneira o resgatar, então accrescentará o quinto, a mais do dinheiro da tua avaliação, e lhe ficará.</p>
+<p><b>20.</b> E se não resgatar o campo, ou se vender o campo a outro homem, nunca mais se resgatará.</p>
+<p><b>21.</b> Porém, havendo o campo saido no anno do jubileu, será sancto ao Senhor, como campo consagrado: a possessão d'ele será do sacerdote.</p>
+<p><b>22.</b> E se sanctificar ao Senhor o campo que comprou, e não fôr do campo da sua possessão,</p>
+<p><b>23.</b> Então o sacerdote lhe contará a somma da tua avaliação até ao anno do jubileu; e no mesmo dia dará a tua avaliação por sanctidade ao Senhor.</p>
+<p><b>24.</b> No anno do jubileu o campo tornará áquelle de quem o comprou, áquelle cuja era a possessão do campo.</p>
+<p><b>25.</b> E toda a tua avaliação se fará conforme ao siclo do sanctuario: o siclo será de vinte geras.</p>
+<p><b>26.</b> Mas o que primeiro nascer d'um animal, ninguem ao Senhor sanctificará; seja boi ou gado miudo, do Senhor é.</p>
+<p><b>27.</b> Mas, se fôr d'um animal immundo, o resgatará, segundo a tua estimação, e sobre ele accrescentará o seu quinto: e, se não se resgatar, vender-se-ha segundo a tua estimação.</p>
+<p><b>28.</b> Todavia, nenhuma coisa consagrada, que algum consagrar ao Senhor de tudo o que tem, d'homem, ou d'animal, ou do campo da sua possessão, se venderá nem resgatará: toda a coisa consagrada será uma coisa sanctissima ao Senhor.</p>
+<p><b>29.</b> Toda a coisa consagrada que fôr consagrada do homem, não será resgatada: certamente morrerá.</p>
+<p><b>30.</b> Tambem todas as dizimas do campo, da semente do campo, do fruto das arvores, são do Senhor: sanctas são ao Senhor.</p>
+<p><b>31.</b> Porém, se algum das suas dizimas resgatar alguma coisa, accrescentará o seu quinto sobre ela.</p>
+<p><b>32.</b> Tocante a todas as dizimas de vaccas e ovelhas, tudo o que passar debaixo da vara, o dizimo será sancto ao Senhor.</p>
+<p><b>33.</b> Não esquadrinhará entre o bom e o mau, nem o trocará: mas, se em alguma maneira o trocar, o tal e o trocado será sancto; não será resgatado.</p>
+<p><b>34.</b> Estes são os mandamentos que o Senhor ordenou a Moysés, para os filhos de Israel, no monte de Sinai.</p>
   `
 
 };
