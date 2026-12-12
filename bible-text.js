@@ -542,5 +542,88 @@ window.BIBLE_READINGS = {
 <p><b>37.</b> E pariu a primogênita um filho, e chamou o seu nome Moabe; este é o pai dos moabitas, até ao dia d'hoje.</p>
 <p><b>38.</b> E a menor também pariu um filho, e chamou o seu nome Benammi; este é o pai dos filhos de Amom, até o dia d'hoje.</p>
   `,
+  7: `
+  <h3>Gênesis 20 — Abraão e Sara em Gerar</h3>
+  <p><b>1.</b> E partiu-se Abraão d'ali para a terra do sul, e habitou entre Kades e Sur; e peregrinou em Gerar.</p>
+  <p><b>2.</b> E havendo Abraão dito de Sara sua mulher; É minha irmã, enviou Abimeleque, rei de Gerar, e tomou a Sara.</p>
+  <p><b>3.</b> Deus porém veio a Abimeleque em sonhos de noite, e disse-lhe: Eis que morto és por causa da mulher que tomaste; porque ela está casada com marido.</p>
+  <p><b>4.</b> Mas Abimeleque ainda não se tinha chegado a ela; por isso disse: Senhor, mataràs tambem uma nação justa?</p>
+  <p><b>5.</b> Não me disse ele mesmo: É minha irmã? e ela tambem disse: É meu irmão. Em sinceridade do coração e em pureza das minhas mãos tenho feito isto.</p>
+  <p><b>6.</b> E disse-lhe Deus em sonhos: Bem sei eu que na sinceridade do teu coração fizeste isto; e tambem eu te tenho impedido de pecar contra mim; por isso te não permitti tocal-a;</p>
+  <p><b>7.</b> Agora pois restitue a mulher ao seu marido, porque propheta é, e rogará por ti, para que vivas; porém senão lh'a restituires, sabe que certamente morreràs, tu e tudo o que é teu.</p>
+  <p><b>8.</b> E levantou-se Abimeleque pela manhã de madrugada, chamou a todos os seus servos, e fallou todas estas palavras em seus ouvidos; e temeram muito aqueles varões.</p>
+  <p><b>9.</b> Então chamou Abimeleque a Abraão e disse-lhe: Que nos fizeste? e em que pequei contra ti, para trazeres sobre o meu reino tamanho pecado? Tu me fizeste aquillo que não deverias ter feito.</p>
+  <p><b>10.</b> Disse mais Abimeleque a Abraão: Que tens visto, para fazer tal coisa?</p>
+  <p><b>11.</b> E disse Abraão: Porque eu dizia comigo: Certamente não ha temor de Deus neste lugar, e elles me matarão por amor da minha mulher.</p>
+  <p><b>12.</b> E, na verdade, é ela tambem minha irmã, filha de meu pai, mas não filha da minha mãe; e veio a ser minha mulher:</p>
+  <p><b>13.</b> E aconteceu que, fazendo-me Deus sair errante da casa de meu pai, eu lhe disse: Seja está a graça que me faràs em todo o lugar aonde viermos: diz de mim: É meu irmão.</p>
+  <p><b>14.</b> Então tomou Abimeleque ovelhas e vaccas, e servos e servas, e os deu a Abraão; e restituiu-lhe Sara, sua mulher.</p>
+  <p><b>15.</b> E disse Abimeleque: Eis que a minha terra está diante da tua face: habita onde bom fôr aos teus olhos.</p>
+  <p><b>16.</b> E a Sara disse: Vês que tenho dado ao teu irmão mil moedas de prata: eis que ele te seja por véu dos olhos para com todos os que contigo estão, e até para com todos os outros; e estàs advertida.</p>
+  <p><b>17.</b> E orou Abraão a Deus, e sarou Deus a Abimeleque, e á sua mulher, e ás suas servas, de maneira que pariram;</p>
+  <p><b>18.</b> Porque o Senhor havia fechado totalmente todas as madres da casa de Abimeleque, por causa de Sara, mulher de Abraão.</p>
+
+  <h3>Gênesis 21 — O nascimento de Isaque e a aliança em Berseba</h3>
+  <p><b>1.</b> E o Senhor visitou a Sara, como tinha dito; e fez o Senhor a Sara como tinha fallado.</p>
+  <p><b>2.</b> E concebeu Sara, e pariu a Abraão um filho na sua velhice, ao tempo determinado, que Deus lhe tinha dito.</p>
+  <p><b>3.</b> E chamou Abraão o nome de seu filho que lhe nascera, que Sara lhe parira, Isaque.</p>
+  <p><b>4.</b> E Abraão circumcidou o seu filho Isaque, quando era da edade de oito dias, como Deus lhe tinha ordenado.</p>
+  <p><b>5.</b> E era Abraão da edade de cem annos, quando lhe nasceu Isaque seu filho.</p>
+  <p><b>6.</b> E disse Sara: Deus me tem feito riso: todo aquele que o ouvir, se rirá comigo.</p>
+  <p><b>7.</b> Disse mais: Quem diria a Abraão, que Sara daria de mamar a filhos? porque pari-lhe um filho na sua velhice.</p>
+  <p><b>8.</b> E cresceu o menino, e foi desmamado; então Abraão fez um grande banquete no dia em que Isaque foi desmamado.</p>
+  <p><b>9.</b> E viu Sara que zombava o filho de Agar a Egypcia, o qual tinha parido a Abraão.</p>
+  <p><b>10.</b> E disse a Abraão: Deita fóra está serva e o seu filho; porque o filho desta serva não herdará com meu filho, com Isaque.</p>
+  <p><b>11.</b> E pareceu está palavra mui má aos olhos de Abraão, por causa de seu filho.</p>
+  <p><b>12.</b> Porém Deus disse a Abraão: Não te pareça mal aos teus olhos ácerca do moço, e ácerca da tua serva; em tudo o que Sara te diz, ouve a sua voz; porque em Isaque será chamada a tua semente.</p>
+  <p><b>13.</b> Mas tambem do filho desta serva farei uma nação, porquanto é tua semente.</p>
+  <p><b>14.</b> Então se levantou Abraão pela manhã de madrugada, e tomou pão, e um odre de água, e os deu a Agar, pondo-os sobre o seu hombro; tambem lhe deu o menino, e despediu-a; e ela foi-se, andando errante no deserto de Berseba.</p>
+  <p><b>15.</b> E consumida a agua do odre, lançou o menino debaixo de uma das arvores.</p>
+  <p><b>16.</b> E foi-se, e assentou-se em frente, afastando-se a distancia de um tiro d'arco; porque dizia: Que não veja morrer o menino. E assentou-se em frente, e levantou a sua voz, e chorou.</p>
+  <p><b>17.</b> E ouviu Deus a voz do menino, e bradou o anjo de Deus a Agar desde os céus, e disse-lhe: Que tens, Agar? não temas, porque Deus ouviu a voz do moço desde o lugar onde está.</p>
+  <p><b>18.</b> Ergue-te, levanta o moço, e pega-lhe pela mão, porque d'ele farei uma grande nação.</p>
+  <p><b>19.</b> E abriu-lhe Deus os olhos, e viu um poço de água: e foi-se, e encheu o odre de água, e deu de beber ao moço.</p>
+  <p><b>20.</b> E era Deus com o moço, que cresceu; e habitou no deserto, e foi frecheiro.</p>
+  <p><b>21.</b> E habitou no deserto de Paran; e sua mãe tomou-lhe mulher da terra do Egito.</p>
+  <p><b>22.</b> E aconteceu n'aquele mesmo tempo que Abimeleque, com Phichol, príncipe do seu exército, fallou com Abraão, dizendo: Deus é contigo em tudo o que fazes;</p>
+  <p><b>23.</b> Agora pois, jura-me aqui por Deus que me não mentiràs a mim, nem a meu filho, nem a meu neto: segundo a beneficencia que te fiz, me faràs a mim, e á terra onde peregrinaste.</p>
+  <p><b>24.</b> E disse Abraão: Eu jurarei.</p>
+  <p><b>25.</b> Abraão, porém, reprehendeu a Abimeleque por causa de um poço de água, que os servos de Abimeleque haviam tomado por força.</p>
+  <p><b>26.</b> Então disse Abimeleque: Eu não sei quem fez isto; e tambem tu mo não fizeste saber, nem eu o ouvi senão hoje.</p>
+  <p><b>27.</b> E tomou Abraão ovelhas e vaccas, e deu-as a Abimeleque; e fizeram ambos concerto.</p>
+  <p><b>28.</b> Poz Abraão, porém, á parte sete cordeiras do rebanho.</p>
+  <p><b>29.</b> E Abimeleque disse a Abraão: Para que estão aqui estas sete cordeiras, que pozeste á parte?</p>
+  <p><b>30.</b> E disse: Tomaràs estas sete cordeiras de minha mão, para que sejam em testemunho que eu cavei este poço.</p>
+  <p><b>31.</b> Por isso se chamou aquele lugar Berseba, porquanto ambos juraram ali.</p>
+  <p><b>32.</b> Assim fizeram concerto em Berseba. Depois se levantou Abimeleque e Phichol, príncipe do seu exército, e tornaram-se para a terra dos filisteus.</p>
+  <p><b>33.</b> E plantou um bosque em Berseba, e invocou lá o nome do Senhor, Deus eterno.</p>
+  <p><b>34.</b> E peregrinou Abraão na terra dos filisteus muitos dias.</p>
+
+  <h3>Gênesis 22 — A prova de Abraão</h3>
+  <p><b>1.</b> E aconteceu depois destas coisas, que tentou Deus a Abraão, e disse-lhe: Abraão! E ele disse: Eis-me aqui.</p>
+  <p><b>2.</b> E disse: Toma agora o teu filho, o teu único filho, Isaque, a quem amas, e vae-te á terra de Moriah, e offerece-o ali em holocausto sobre uma das montanhas, que eu te direi.</p>
+  <p><b>3.</b> Então se levantou Abraão pela manhã de madrugada, e albardou o seu jumento, e tomou consigo dois de seus moços e Isaque seu filho; e fendeu lenha para o holocausto, e levantou-se, e foi ao lugar que Deus lhe dissera.</p>
+  <p><b>4.</b> Ao terceiro dia levantou Abraão os seus olhos, e viu o lugar de longe.</p>
+  <p><b>5.</b> E disse Abraão a seus moços: Ficae-vos aqui com o jumento, e eu e o moço iremos até ali; e havendo adorado, tornaremos a vós.</p>
+  <p><b>6.</b> E tomou Abraão a lenha do holocausto, e pôl-a sobre Isaque seu filho; e ele tomou o fogo e o cutelo na sua mão, e foram ambos juntos.</p>
+  <p><b>7.</b> Então fallou Isaque a Abraão seu pai, e disse: Meu pai! E ele disse: Eis-me aqui, meu filho! E ele disse: Eis aqui o fogo e a lenha, mas onde está o cordeiro para o holocausto?</p>
+  <p><b>8.</b> E disse Abraão: Deus proverá para si o cordeiro para o holocausto, meu filho. Assim caminharam ambos juntos.</p>
+  <p><b>9.</b> E vieram ao lugar que Deus lhe dissera, e edificou Abraão ali um altar, e poz em ordem a lenha, e amarrou a Isaque seu filho, e deitou-o sobre o altar em cima da lenha.</p>
+  <p><b>10.</b> E estendeu Abraão a sua mão, e tomou o cutelo para immolar o seu filho;</p>
+  <p><b>11.</b> Mas o anjo do Senhor lhe bradou desde os céus, e disse: Abraão, Abraão! E ele disse: Eis-me aqui.</p>
+  <p><b>12.</b> Então disse: Não estendas a tua mão sobre o moço, e não lhe faças nada: porquanto agora sei que temes a Deus, e não me negaste o teu filho, o teu único.</p>
+  <p><b>13.</b> Então levantou Abraão os seus olhos, e olhou; e eis um carneiro detraz d'ele, travado pelas suas pontas num matto; e foi Abraão, e tomou o carneiro, e offereceu-o em holocausto, em lugar de seu filho.</p>
+  <p><b>14.</b> E chamou Abraão o nome d'aquele lugar, o Senhor proverá; d'onde se diz até ao dia de hoje: No monte do Senhor se proverá.</p>
+  <p><b>15.</b> Então o anjo do Senhor bradou a Abraão pela segunda vez desde os céus,</p>
+  <p><b>16.</b> E disse: Por mim mesmo, jurei, diz o Senhor: Porquanto fizeste está acção, e não negaste o teu filho, o teu único,</p>
+  <p><b>17.</b> Que deveras te abençoarei, e grandissimamente multiplicarei a tua semente como as estrellas dos céus, e como a areia que está na praia do mar; e a tua semente possuirá a porta dos seus inimigos;</p>
+  <p><b>18.</b> E em tua semente serão bemditas todas as nações da terra; porquanto obedeceste á minha voz.</p>
+  <p><b>19.</b> Então Abraão tornou aos seus moços, e levantaram-se, e foram juntos para Berseba; e Abraão habitou em Berseba.</p>
+  <p><b>20.</b> E succedeu depois destas coisas, que annunciaram a Abraão, dizendo: Eis que tambem Milcah pariu filhos a Nahor teu irmão:</p>
+  <p><b>21.</b> Uz o seu primogenito, e Buz seu irmão, e Kemuel, pai d'Aram,</p>
+  <p><b>22.</b> E Chesed, e Hazo, e Pildas, e Jidlaph, e Bethuel.</p>
+  <p><b>23.</b> E Bethuel gerou Rebecca: estes oito pariu Milcah a Nahor, irmão de Abraão.</p>
+  <p><b>24.</b> E a sua concubina, cujo nome era Reuma, ela pariu tambem a Tebah, e Gaham, e Tahash e Maacah.</p>
+  `,
 
 };
