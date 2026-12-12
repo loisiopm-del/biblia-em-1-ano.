@@ -89,4 +89,93 @@ window.BIBLE_READINGS = {
   <p><b>23.</b> O Senhor Deus, pois, o enviou fora do jardim do Éden, para lavrar a terra de que fora tomado.</p>
   <p><b>24.</b> E havendo lançado fora o homem, pôs querubins ao oriente do jardim do Éden, e uma espada inflamada que andava ao redor, para guardar o caminho da árvore da vida.</p>
   `
+
+  2: `
+  <h3>Gênesis 4 — Caim e Abel</h3>
+  <p><b>1.</b> E conheceu Adão a Eva, sua mulher, e ela concebeu e pariu a Caim, e disse: Alcancei do Senhor um varão.</p>
+  <p><b>2.</b> E pariu mais a seu irmão Abel: e Abel foi pastor de ovelhas, e Caim foi lavrador da terra.</p>
+  <p><b>3.</b> E aconteceu ao cabo de dias que Caim trouxe do fruto da terra uma oferta ao Senhor.</p>
+  <p><b>4.</b> E Abel também trouxe dos primogênitos das suas ovelhas, e da sua gordura: e atentou o Senhor para Abel e para a sua oferta,</p>
+  <p><b>5.</b> Mas para Caim e para a sua oferta não atentou. E irou-se Caim fortemente, e descaiu-lhe o seu semblante.</p>
+  <p><b>6.</b> E o Senhor disse a Caim: Porque te iraste? E porque descaiu o teu semblante?</p>
+  <p><b>7.</b> Se bem fizeres, não haverá aceitação para ti? se não fizeres bem, o pecado jaz à porta, e para ti será o seu desejo, e sobre ele dominarás.</p>
+  <p><b>8.</b> E falou Caim com o seu irmão Abel: e sucedeu que, estando eles no campo, se levantou Caim contra o seu irmão Abel, e o matou.</p>
+  <p><b>9.</b> E disse o Senhor a Caim: Onde está Abel, teu irmão? E ele disse: Não sei: sou eu guardador do meu irmão?</p>
+  <p><b>10.</b> E disse Deus: Que fizeste? A voz do sangue do teu irmão clama a mim desde a terra.</p>
+  <p><b>11.</b> E agora maldito és tu desde a terra, que abriu a sua boca para receber o sangue do teu irmão da tua mão.</p>
+  <p><b>12.</b> Quando lavrares a terra, não te dará mais a sua força: fugitivo e vagabundo serás na terra.</p>
+  <p><b>13.</b> Então disse Caim ao Senhor: É maior a minha maldade que a que possa ser perdoada.</p>
+  <p><b>14.</b> Eis que hoje me lanças da face da terra, e da tua face me esconderei; e serei fugitivo e vagabundo na terra, e será que todo aquele que me achar, me matará.</p>
+  <p><b>15.</b> O Senhor porém disse-lhe: Portanto qualquer que matar a Caim, sete vezes será castigado. E pôs o Senhor um sinal em Caim, para que o não ferisse qualquer que o achasse.</p>
+  <p><b>16.</b> E saiu Caim de diante da face do Senhor, e habitou na terra de Nod, da banda do oriente do Éden.</p>
+  <p><b>17.</b> E conheceu Caim a sua mulher, e ela concebeu, e pariu a Enoc: e ele edificou uma cidade, e chamou o nome da cidade pelo nome de seu filho Enoc:</p>
+  <p><b>18.</b> E a Enoc nasceu Irad, e Irad gerou a Meujael, e Meujael gerou a Metusael e Metusael gerou a Lamec.</p>
+  <p><b>19.</b> E tomou Lamec para si duas mulheres: o nome de uma era Ada, e o nome da outra, Zilá.</p>
+  <p><b>20.</b> E Ada pariu a Jabal: este foi o pai dos que habitam em tendas, e têm gado.</p>
+  <p><b>21.</b> E o nome do seu irmão era Jubal: este foi o pai de todos os que tocam harpa e órgão.</p>
+  <p><b>22.</b> E Zilá também pariu a Tubalcaim, mestre de toda a obra de cobre e de ferro: e a irmã de Tubalcaim foi Naamá.</p>
+  <p><b>23.</b> E disse Lamec a suas mulheres: Ada e Zilá, ouvi a minha voz; vós, mulheres de Lamec, escutai o meu dito; porque eu matei um varão por minha ferida, e um mancebo por minha pisadura.</p>
+  <p><b>24.</b> Porque sete vezes Caim será castigado; mas Lamec setenta vezes sete.</p>
+  <p><b>25.</b> E tornou Adão a conhecer a sua mulher; e ela pariu um filho, e chamou o seu nome Sete; porque, disse ela, Deus me deu outra semente em lugar de Abel; porquanto Caim o matou.</p>
+  <p><b>26.</b> E a Sete mesmo também nasceu um filho; e chamou o seu nome Enos: então se começou a invocar o nome do Senhor.</p>
+
+  <h3>Gênesis 5 — A genealogia de Adão</h3>
+  <p><b>1.</b> Este é o livro das gerações de Adão. No dia em que Deus criou o homem, à semelhança de Deus o fez.</p>
+  <p><b>2.</b> Macho e fêmea os criou; e os abençoou, e chamou o seu nome Adão, no dia em que foram criados.</p>
+  <p><b>3.</b> E Adão viveu cento e trinta anos, e gerou um filho à sua semelhança, conforme à sua imagem e chamou o seu nome Sete.</p>
+  <p><b>4.</b> E foram os dias de Adão, depois que gerou a Sete, oitocentos anos: e gerou filhos e filhas.</p>
+  <p><b>5.</b> E foram todos os dias que Adão viveu, novecentos e trinta anos; e morreu.</p>
+  <p><b>6.</b> E viveu Sete cento e cinco anos, e gerou a Enos.</p>
+  <p><b>7.</b> E viveu Sete, depois que gerou a Enos, oitocentos e sete anos, e gerou filhos e filhas.</p>
+  <p><b>8.</b> E foram todos os dias de Sete novecentos e doze anos; e morreu.</p>
+  <p><b>9.</b> E viveu Enos noventa anos; e gerou a Cainan.</p>
+  <p><b>10.</b> E viveu Enos, depois que gerou a Cainan, oitocentos e quinze anos; e gerou filhos e filhas.</p>
+  <p><b>11.</b> E foram todos os dias de Enos novecentos e cinco anos; e morreu.</p>
+  <p><b>12.</b> E viveu Cainan, setenta anos; e gerou a Maalalel.</p>
+  <p><b>13.</b> E viveu Cainan, depois que gerou a Maalalel, oitocentos e quarenta anos; e gerou filhos e filhas.</p>
+  <p><b>14.</b> E foram todos os dias de Cainan novecentos e dez anos; e morreu.</p>
+  <p><b>15.</b> E viveu Maalalel sessenta e cinco anos; e gerou a Jared.</p>
+  <p><b>16.</b> E viveu Maalalel, depois que gerou a Jared, oitocentos e trinta anos; e gerou filhos e filhas.</p>
+  <p><b>17.</b> E foram todos os dias de Maalalel oitocentos e noventa e cinco anos; e morreu.</p>
+  <p><b>18.</b> E viveu Jared cento e sessenta e dois anos; e gerou a Enoc.</p>
+  <p><b>19.</b> E viveu Jared, depois que gerou a Enoc, oitocentos anos; e gerou filhos e filhas.</p>
+  <p><b>20.</b> E foram todos os dias de Jared novecentos e sessenta e dois anos; e morreu.</p>
+  <p><b>21.</b> E viveu Enoc sessenta e cinco anos; e gerou a Metusala.</p>
+  <p><b>22.</b> E andou Enoc com Deus, depois que gerou a Metusala, trezentos anos; e gerou filhos e filhas.</p>
+  <p><b>23.</b> E foram todos os dias de Enoc trezentos e sessenta e cinco anos.</p>
+  <p><b>24.</b> E andou Enoc com Deus; e não estava mais; porquanto Deus para si o tomou.</p>
+  <p><b>25.</b> E viveu Metusala cento e oitenta e sete anos; e gerou a Lamec.</p>
+  <p><b>26.</b> E viveu Metusala, depois que gerou a Lamec, setecentos e oitenta e dois anos; e gerou filhos e filhas.</p>
+  <p><b>27.</b> E foram todos os dias de Metusala novecentos e sessenta e nove anos; e morreu.</p>
+  <p><b>28.</b> E viveu Lamec cento e oitenta e dois anos; e gerou um filho,</p>
+  <p><b>29.</b> E chamou o seu nome Noé, dizendo: Este nos consolará acerca de nossas obras, e do trabalho de nossas mãos, por causa da terra que o Senhor amaldiçoou.</p>
+  <p><b>30.</b> E viveu Lamec, depois que gerou a Noé, quinhentos e noventa e cinco anos; e gerou filhos e filhas.</p>
+  <p><b>31.</b> E foram todos os dias de Lamec setecentos e setenta e sete anos; e morreu.</p>
+  <p><b>32.</b> E era Noé da idade de quinhentos anos; e gerou Noé a Sem, Cão, e Jafé.</p>
+
+  <h3>Gênesis 6 — A corrupção da humanidade e o anúncio do dilúvio</h3>
+  <p><b>1.</b> E aconteceu que, como os homens se começaram a multiplicar sobre a face da terra, e lhes nasceram filhas;</p>
+  <p><b>2.</b> Viram os filhos de Deus que as filhas dos homens eram formosas; e tomaram para si mulheres de todas as que escolheram.</p>
+  <p><b>3.</b> Então disse o Senhor: Não contenderá o meu Espírito para sempre com o homem; porque ele também é carne: porém os seus dias serão cento e vinte anos.</p>
+  <p><b>4.</b> Havia naqueles dias gigantes na terra; e também depois, quando os filhos de Deus entraram às filhas dos homens, e delas geraram filhos: estes eram os valentes que houve na antiguidade, os varões de fama.</p>
+  <p><b>5.</b> E viu o Senhor que a maldade do homem se multiplicara sobre a terra, e que toda a imaginação dos pensamentos de seu coração era só má continuamente.</p>
+  <p><b>6.</b> Então arrependeu-se o Senhor de haver feito o homem sobre a terra, e pesou-lhe em seu coração.</p>
+  <p><b>7.</b> E disse o Senhor: Destruirei o homem que criei de sobre a face da terra, desde o homem até ao animal, até ao réptil, e até à ave dos céus; porque me arrependo de os haver feito.</p>
+  <p><b>8.</b> Noé porém achou graça aos olhos do Senhor.</p>
+  <p><b>9.</b> Estas são as gerações de Noé: Noé era varão justo e reto em suas gerações: Noé andava com Deus.</p>
+  <p><b>10.</b> E gerou Noé três filhos: Sem, Cão, e Jafé.</p>
+  <p><b>11.</b> A terra porém estava corrompida diante da face de Deus: e encheu-se a terra de violência.</p>
+  <p><b>12.</b> E viu Deus a terra, e eis que estava corrompida; porque toda a carne havia corrompido o seu caminho sobre a terra.</p>
+  <p><b>13.</b> Então disse Deus a Noé: O fim de toda a carne é vindo perante a minha face; porque a terra está cheia de violência; e eis que os desfarei com a terra.</p>
+  <p><b>14.</b> Faze para ti uma arca da madeira de Gofer: farás compartimentos na arca, e a betumarás por dentro e por fora com betume.</p>
+  <p><b>15.</b> E desta maneira a farás: De trezentos côvados o comprimento da arca, e de cinquenta côvados a sua largura, e de trinta côvados a sua altura.</p>
+  <p><b>16.</b> Farás na arca uma janela, e de um côvado a acabarás em cima; e a porta da arca porás ao seu lado; far-lhe-ás andares baixos, segundos e terceiros.</p>
+  <p><b>17.</b> Porque eis que Eu trago um dilúvio de águas sobre a terra, para desfazer toda a carne em que há espírito de vida debaixo dos céus: tudo o que há na terra expirará.</p>
+  <p><b>18.</b> Mas contigo estabelecerei o meu pacto; e entrarás na arca tu e os teus filhos, e a tua mulher, e as mulheres de teus filhos contigo.</p>
+  <p><b>19.</b> E de tudo o que vive, de toda a carne, dois de cada espécie, meterás na arca, para os conservar vivos contigo; macho e fêmea serão.</p>
+  <p><b>20.</b> Das aves conforme a sua espécie, e das bestas conforme a sua espécie, de todo o réptil da terra conforme a sua espécie, dois de cada espécie virão a ti, para os conservarem em vida.</p>
+  <p><b>21.</b> E tu toma para ti de toda a comida que se come, e ajunta-a para ti; e te será para mantimento para ti e para eles.</p>
+  <p><b>22.</b> Assim fez Noé: conforme a tudo o que Deus lhe mandou, assim o fez.</p>
+  `
+
 };
