@@ -4394,6 +4394,78 @@ window.BIBLE_READINGS = {
 <p><b>48.</b> E estava em pé entre os mortos e os vivos; e cessou a praga.</p>
 <p><b>49.</b> E os que morreram d’aquella praga foram quatorze mil e setecentos, fóra os que morreram pela causa de Coré.</p>
 <p><b>50.</b> E voltou Aarão a Moysés á porta da tenda da congregação: e cessou a praga.</p>
+  `,
+  42: `
+<h3>Números 17</h3>
+<p><b>1.</b> Então fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos d’Israel, e toma d’elles uma vara por cada casa paterna de todos os seus principes, segundo as casas de seus paes doze varas; e escreverás o nome de cada um sobre a sua vara.</p>
+<p><b>3.</b> Porém o nome de Aarão escreverás sobre a vara de Levi; porque cada cabeça da casa de seus paes terá uma vara.</p>
+<p><b>4.</b> E as porás na tenda da congregação, perante o testemunho, onde eu virei a vós.</p>
+<p><b>5.</b> E será que a vara do homem que eu tiver escolhido florescerá; assim farei cessar as murmurações dos filhos d’Israel contra mim, com que murmuram contra vós.</p>
+<p><b>6.</b> Fallou pois Moysés aos filhos d’Israel: e todos os seus maioraes deram-lhe cada um uma vara, por cada maioral uma vara, segundo as casas de seus paes; doze varas; e a vara d’Aarão estava entre as suas varas.</p>
+<p><b>7.</b> E Moysés poz estas varas perante o Senhor na tenda do testemunho.</p>
+<p><b>8.</b> Succedeu pois que no dia seguinte Moysés entrou na tenda do testemunho, e eis-que a vara d’Aarão, pela casa de Levi, florescia; porque produzira flores, e brotara renovos e dera amendoas.</p>
+<p><b>9.</b> Então Moysés tirou todas as varas de diante do Senhor a todos os filhos d’Israel; e elles o viram, e tomaram cada um a sua vara.</p>
+<p><b>10.</b> Então o Senhor disse a Moysés: Torna a pôr a vara d’Aarão perante o testemunho, para que se guarde por signal para os filhos rebeldes: assim farás acabar as suas murmurações contra mim, e não morrerão.</p>
+<p><b>11.</b> E Moysés fez assim; como lhe ordenára o Senhor, assim fez.</p>
+<p><b>12.</b> Então fallaram os filhos de Israel a Moysés, dizendo: Eis-aqui, nós expiramos, perecemos, nós perecemos todos.</p>
+<p><b>13.</b> Todo aquelle que se approximar do tabernaculo do Senhor, morrerá: seremos pois todos consumidos?</p>
+<h3>Números 18</h3>
+<p><b>1.</b> Então disse o Senhor a Aarão: Tu, e teus filhos, e a casa de teu pae comtigo, levareis sobre vós a iniquidade do sanctuario: e tu e teus filhos comtigo levareis sobre vós a iniquidade do vosso sacerdocio.</p>
+<p><b>2.</b> E tambem farás chegar comtigo a teus irmãos, a tribu de Levi, a tribu de teu pae, para que se ajuntem a ti, e te sirvam; mas tu e teus filhos comtigo estareis perante a tenda do testemunho.</p>
+<p><b>3.</b> E elles farão a tua guarda, a guarda de toda a tenda: mas não se chegarão aos vasos do sanctuario, e ao altar, para que não morram, tanto elles como vós.</p>
+<p><b>4.</b> Mas se ajuntarão a ti, e farão a guarda da tenda da congregação em todo o ministerio da tenda; e o estranho não se chegará a vós.</p>
+<p><b>5.</b> Vós pois fareis a guarda do sanctuario e a guarda do altar; para que não haja outra vez furor sobre os filhos d’Israel.</p>
+<p><b>6.</b> E eu, eis-que eu tenho tomado vossos irmãos, os levitas, do meio dos filhos d’Israel: a vós são dados em dadiva pelo Senhor, para administrar o ministerio da tenda da congregação.</p>
+<p><b>7.</b> Mas tu e teus filhos comtigo guardareis o vosso sacerdocio em todo o negocio do altar, e no que estiver dentro do véu, isto administrareis: eu vos tenho dado o vosso sacerdocio em dadiva ministerial, e o estranho que se chegar morrerá.</p>
+<p><b>8.</b> Disse mais o Senhor a Aarão: E eu, eis-que te tenho dado a guarda das minhas offertas alçadas, com todas as coisas sanctas dos filhos d’Israel; por causa da uncção as tenho dado a ti e a teus filhos por estatuto perpetuo.</p>
+<p><b>9.</b> Isto terás das coisas sanctissimas do fogo: todas as suas offertas com todas as suas offertas de manjares, e com todas as suas expiações do peccado, e com todas as suas expiações da culpa, que me restituirão; será coisa sanctissima para ti e para teus filhos.</p>
+<p><b>10.</b> No logar sanctissimo o comerás: todo o macho o comerá; sanctidade será para ti.</p>
+<p><b>11.</b> Tambem isto será teu: a offerta alçada dos seus dons com todas as offertas movidas dos filhos d’Israel; a ti, a teus filhos, e a tuas filhas comtigo, as tenho dado por estatuto perpetuo; todo o que estiver limpo na tua casa as comerá.</p>
+<p><b>12.</b> Tudo o melhor do azeite, e tudo o melhor do mosto e do grão, as suas primicias que derem ao Senhor, as tenho dado a ti.</p>
+<p><b>13.</b> Os primeiros fructos de tudo que houver na terra, que trouxerem ao Senhor, serão teus: todo o que estiver limpo na tua casa os comerá.</p>
+<p><b>14.</b> Toda a coisa consagrada em Israel será tua.</p>
+<p><b>15.</b> Tudo o que abrir a madre, de toda a carne que trouxerem ao Senhor, tanto d’homens como d’animaes, será teu; porém os primogenitos dos homens resgatarás; tambem os primogenitos dos animaes immundos resgatarás.</p>
+<p><b>16.</b> Os que pois d’elles se houverem de resgatar resgatarás, da edade d’um mez, segundo a tua avaliação, por cinco siclos de dinheiro, segundo o siclo do sanctuario, que é de vinte geras.</p>
+<p><b>17.</b> Mas o primogenito de vacca, ou primogenito d’ovelha, ou primogenito de cabra, não resgatarás, sanctos são: o seu sangue espargirás sobre o altar, e a sua gordura queimarás em offerta queimada de cheiro suave ao Senhor.</p>
+<p><b>18.</b> E a carne d’elles será tua: assim como o peito do movimento, e como o hombro direito, tua será.</p>
+<p><b>19.</b> Todas as offertas alçadas das sanctidades, que os filhos de Israel offerecerem ao Senhor, tenho dado a ti, e a teus filhos e a tuas filhas comtigo, por estatuto perpetuo: concerto perpetuo de sal perante o Senhor é, para ti e para a tua semente comtigo.</p>
+<p><b>20.</b> Disse tambem o Senhor a Aarão: Na sua terra possessão nenhuma terás, e no meio d’elles, nenhuma parte terás: eu sou a tua parte e a tua herança no meio dos filhos d’Israel.</p>
+<p><b>21.</b> E eis-que aos filhos de Levi tenho dado todos os dizimos em Israel por herança, pelo seu ministerio que administra, o ministerio da tenda da congregação.</p>
+<p><b>22.</b> E nunca mais os filhos de Israel se chegarão á tenda da congregação, para que não levem sobre si o peccado, e morram.</p>
+<p><b>23.</b> Mas os levitas administrarão o ministerio da tenda da congregação, e elles levarão sobre si a sua iniquidade: pelas vossas gerações estatuto perpetuo será; e no meio dos filhos d’Israel nenhuma herança herdarão.</p>
+<p><b>24.</b> Porque os dizimos dos filhos d’Israel, que offerecerem ao Senhor em offerta alçada, tenho dado por herança aos levitas: porquanto eu lhes disse: No meio dos filhos de Israel nenhuma herança herdarão.</p>
+<p><b>25.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>26.</b> Tambem fallarás aos levitas, e dir-lhes-has: Quando receberdes os dizimos dos filhos de Israel, que eu d’elles vos tenho dado em vossa herança, d’elles offerecereis uma offerta alçada ao Senhor; os dizimos dos dizimos.</p>
+<p><b>27.</b> E contar-se-vos-ha a vossa offerta alçada, como grão da eira, e como plenitude do lagar.</p>
+<p><b>28.</b> Assim tambem offerecereis ao Senhor uma offerta alçada de todos os vossos dizimos, que receberdes dos filhos d’Israel, e d’elles dareis a offerta alçada do Senhor a Aarão, o sacerdote.</p>
+<p><b>29.</b> De todos os vossos dons offerecereis toda a offerta alçada do Senhor: de tudo o melhor d’elles, a sua sancta parte.</p>
+<p><b>30.</b> Dir-lhes-has pois: Quando offerecerdes o melhor d’elles, como novidade da eira, e como novidade do lagar, se contará aos levitas.</p>
+<p><b>31.</b> E o comereis em todo o logar, vós e a vossa casa, porque vosso galardão é pelo vosso ministerio na tenda da congregação.</p>
+<p><b>32.</b> Pelo que não levareis sobre vós o peccado, quando d’elles offerecerdes o melhor: e não profanareis as coisas sanctas dos filhos de Israel, para que não morraes.</p>
+<h3>Números 19</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>2.</b> Este é o estatuto da lei, que o Senhor ordenou, dizendo: Dize aos filhos de Israel que te tragam uma bezerra ruiva sem defeito, que não tenha mancha, e sobre que não subiu jugo.</p>
+<p><b>3.</b> E a dareis a Eleazar, o sacerdote; e a tirará fóra do arraial, e se degolará diante d’elle.</p>
+<p><b>4.</b> E Eleazar, o sacerdote, tomará do seu sangue com o seu dedo, e d’elle espargirá para a frente da tenda da congregação sete vezes.</p>
+<p><b>5.</b> Então queimará a bezerra perante os seus olhos; o seu coiro, e a sua carne, e o seu sangue, com o seu esterco se queimará.</p>
+<p><b>6.</b> E o sacerdote tomará pau de cedro, e hyssopo, e carmezim, e os lançará no meio do incendio da bezerra.</p>
+<p><b>7.</b> Então o sacerdote lavará os seus vestidos, e banhará a sua carne na agua, e depois entrará no arraial, e o sacerdote será immundo até á tarde.</p>
+<p><b>8.</b> Tambem o que a queimou lavará os seus vestidos com agua, e em agua banhará a sua carne, e immundo será até á tarde.</p>
+<p><b>9.</b> E um homem limpo ajuntará a cinza da bezerra, e a porá fóra do arraial, n’um logar limpo, e estará ella em guarda para a congregação dos filhos d’Israel, para a agua da separação: expiação é.</p>
+<p><b>10.</b> E o que apanhou a cinza da bezerra lavará os seus vestidos, e será immundo até á tarde: isto será por estatuto perpetuo aos filhos d’Israel e ao estrangeiro que peregrina no meio d’elles.</p>
+<p><b>11.</b> Aquelle que tocar a algum morto, cadaver d’algum homem, immundo será sete dias.</p>
+<p><b>12.</b> Ao terceiro dia se purificará com ella, e ao setimo dia será limpo: mas, se ao terceiro dia se não purificar, não será limpo ao setimo dia.</p>
+<p><b>13.</b> Todo aquelle que tocar a algum morto, cadaver d’algum homem, que estiver morto, e não se purificar, contamina o tabernaculo do Senhor: e aquella alma será extirpada d’Israel: porque a agua da separação não foi espargida sobre elle, immundo será: está n’elle ainda a sua immundicia.</p>
+<p><b>14.</b> Esta é a lei, quando morrer algum homem em alguma tenda: todo aquelle que entrar n’aquella tenda, e todo aquelle que estiver n’aquella tenda, será immundo sete dias.</p>
+<p><b>15.</b> Tambem todo o vaso aberto, sobre que não houver panno atado, será immundo.</p>
+<p><b>16.</b> E todo aquelle que sobre a face do campo tocar a algum que fôr morto pela espada, ou outro morto, ou aos ossos d’algum homem, ou a uma sepultura, será immundo sete dias.</p>
+<p><b>17.</b> Para um immundo pois tomarão do pó da queima da expiação, e sobre elle porão agua viva n’um vaso.</p>
+<p><b>18.</b> E um homem limpo tomará hyssopo, e o molhará n’aquella agua, e a espargirá sobre aquella tenda, e sobre todo o fato, e sobre as almas que ali estiverem: como tambem sobre aquelle que tocar os ossos, ou a algum que foi morto, ou que falleceu, ou uma sepultura.</p>
+<p><b>19.</b> E o limpo ao terceiro e setimo dia espargirá sobre o immundo: e ao setimo dia o purificará; e lavará os seus vestidos, e se banhará na agua, e á tarde será limpo.</p>
+<p><b>20.</b> Porém o que fôr immundo, e se não purificar, a tal alma do meio da congregação será extirpada; porquanto contaminou o sanctuario do Senhor: agua de separação sobre elle não foi espargida; immundo é.</p>
+<p><b>21.</b> Isto lhes será por estatuto perpetuo: e o que espargir a agua da separação lavará os seus vestidos; e o que tocar a agua da separação será immundo até á tarde.</p>
+<p><b>22.</b> E tudo o que tocar ao immundo tambem será immundo; e a alma que o tocar será immunda até á tarde.</p>
   `
 
 };
