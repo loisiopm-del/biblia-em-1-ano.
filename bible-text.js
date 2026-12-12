@@ -178,4 +178,88 @@ window.BIBLE_READINGS = {
   <p><b>22.</b> Assim fez Noé: conforme a tudo o que Deus lhe mandou, assim o fez.</p>
   `
 
+
+  3: `
+  <h3>Gênesis 7 — O dilúvio</h3>
+  <p><b>1.</b> Depois disse o Senhor a Noé: Entra tu e toda a tua casa na arca: porque te hei visto justo diante de mim nesta geração.</p>
+  <p><b>2.</b> De todo o animal limpo tomarás para ti sete e sete, macho e sua fêmea; mas dos animais que não são limpos, dois, o macho e sua fêmea.</p>
+  <p><b>3.</b> Também das aves dos céus sete e sete, macho e fêmea, para conservar em vida a semente sobre a face de toda a terra.</p>
+  <p><b>4.</b> Porque, passados ainda sete dias, farei chover sobre a terra quarenta dias e quarenta noites; e desfarei de sobre a face da terra toda a substância que fiz.</p>
+  <p><b>5.</b> E fez Noé conforme a tudo o que o Senhor lhe ordenara.</p>
+  <p><b>6.</b> E era Noé da idade de seiscentos anos, quando o dilúvio das águas veio sobre a terra.</p>
+  <p><b>7.</b> E entrou Noé, e seus filhos, e sua mulher, e as mulheres de seus filhos com ele na arca, por causa das águas do dilúvio.</p>
+  <p><b>8.</b> Dos animais limpos, e dos animais que não são limpos, e das aves, e de todo o réptil sobre a terra,</p>
+  <p><b>9.</b> Entraram de dois em dois a Noé na arca, macho e fêmea, como Deus ordenara a Noé.</p>
+  <p><b>10.</b> E aconteceu que, passados sete dias, vieram sobre a terra as águas do dilúvio.</p>
+  <p><b>11.</b> No ano seiscentos da vida de Noé, no mês segundo, aos dezessete dias do mês, naquele mesmo dia se romperam todas as fontes do grande abismo, e as janelas dos céus se abriram,</p>
+  <p><b>12.</b> E houve chuva sobre a terra quarenta dias e quarenta noites.</p>
+  <p><b>13.</b> E no mesmo dia entrou Noé, e Sem, e Cão, e Jafé, os filhos de Noé, como também a mulher de Noé, e as três mulheres de seus filhos com ele na arca.</p>
+  <p><b>14.</b> Eles, e todo o animal conforme a sua espécie, e todo o gado conforme a sua espécie, e todo o réptil que se roja sobre a terra conforme a sua espécie, e toda a ave conforme a sua espécie, todo o pássaro de toda a qualidade.</p>
+  <p><b>15.</b> E de toda a carne, em que havia espírito de vida, entraram de dois em dois a Noé na arca.</p>
+  <p><b>16.</b> E os que entraram, macho e fêmea de toda a carne entraram, como Deus lhe tinha ordenado: e o Senhor o fechou por fora.</p>
+  <p><b>17.</b> E esteve o dilúvio quarenta dias sobre a terra, e cresceram as águas, e levantaram a arca, e ela se elevou sobre a terra.</p>
+  <p><b>18.</b> E prevaleceram as águas, e cresceram grandemente sobre a terra; e a arca andava sobre as águas.</p>
+  <p><b>19.</b> E as águas prevaleceram excessivamente sobre a terra; e todos os altos montes, que havia debaixo de todo o céu, foram cobertos.</p>
+  <p><b>20.</b> Quinze côvados acima prevaleceram as águas; e os montes foram cobertos.</p>
+  <p><b>21.</b> E expirou toda a carne que se movia sobre a terra, tanto de ave como de gado e de feras, e de todo o réptil que se roja sobre a terra, e todo o homem.</p>
+  <p><b>22.</b> Tudo o que tinha fôlego de espírito de vida em seus narizes, tudo o que havia no seco, morreu.</p>
+  <p><b>23.</b> Assim foi desfeita toda a substância que havia sobre a face da terra, desde o homem até ao animal, até ao réptil, e até à ave dos céus; e foram extintos da terra: e ficou somente Noé, e os que com ele estavam na arca.</p>
+  <p><b>24.</b> E prevaleceram as águas sobre a terra cento e cinquenta dias.</p>
+
+  <h3>Gênesis 8 — As águas diminuem</h3>
+  <p><b>1.</b> E lembrou-se Deus de Noé, e de toda a besta, e de todo o animal, e de toda a rês que com ele estava na arca: e Deus fez passar um vento sobre a terra, e aquietaram-se as águas.</p>
+  <p><b>2.</b> Cerraram-se também as fontes do abismo, e as janelas dos céus, e a chuva dos céus deteve-se.</p>
+  <p><b>3.</b> E as águas tornaram de sobre a terra continuamente, e ao cabo de cento e cinquenta dias as águas minguaram.</p>
+  <p><b>4.</b> E a arca repousou, no sétimo mês, no dia dezessete do mês, sobre os montes de Ararat.</p>
+  <p><b>5.</b> E foram as águas indo e minguando até ao décimo mês: no décimo mês, no primeiro dia do mês, apareceram os cumes dos montes.</p>
+  <p><b>6.</b> E aconteceu que, ao cabo de quarenta dias, abriu Noé a janela da arca que tinha feito.</p>
+  <p><b>7.</b> E soltou um corvo, que saiu, indo e voltando, até que as águas se secaram de sobre a terra.</p>
+  <p><b>8.</b> Depois soltou uma pomba, a ver se as águas tinham minguado de sobre a face da terra.</p>
+  <p><b>9.</b> A pomba porém não achou repouso para a planta do seu pé, e voltou a ele para a arca; porque as águas estavam sobre a face de toda a terra: e ele estendeu a sua mão, e tomou-a, e meteu-a consigo na arca.</p>
+  <p><b>10.</b> E esperou ainda outros sete dias, e tornou a enviar a pomba fora da arca.</p>
+  <p><b>11.</b> E a pomba voltou a ele sobre a tarde; e eis, arrancada, uma folha de oliveira no seu bico: e conheceu Noé que as águas tinham minguado sobre a terra.</p>
+  <p><b>12.</b> Então esperou ainda outros sete dias; e enviou fora a pomba, mas não tornou mais a ele.</p>
+  <p><b>13.</b> E aconteceu que no ano seiscentos e um, no mês primeiro, no primeiro dia do mês, as águas se secaram de sobre a terra: então Noé tirou a cobertura da arca, e olhou, e eis que a face da terra estava enxuta.</p>
+  <p><b>14.</b> E no segundo mês, aos vinte e sete dias do mês, a terra estava seca.</p>
+  <p><b>15.</b> Então falou Deus a Noé, dizendo:</p>
+  <p><b>16.</b> Sai da arca, tu, e tua mulher, e teus filhos, e as mulheres de teus filhos contigo.</p>
+  <p><b>17.</b> Todo o animal que está contigo, de toda a carne, de ave, e de gado, e de todo o réptil que se roja sobre a terra traze fora contigo; e povoem abundantemente a terra, e frutifiquem, e se multipliquem sobre a terra.</p>
+  <p><b>18.</b> Então saiu Noé, e seus filhos, e sua mulher, e as mulheres de seus filhos com ele,</p>
+  <p><b>19.</b> Todo o animal, todo o réptil, e toda a ave, e tudo o que se move sobre a terra, conforme as suas famílias, saiu para fora da arca.</p>
+  <p><b>20.</b> E edificou Noé um altar ao Senhor; e tomou de todo o animal limpo, e de toda a ave limpa, e ofereceu holocaustos sobre o altar.</p>
+  <p><b>21.</b> E o Senhor cheirou o suave cheiro, e disse o Senhor em seu coração: Não tornarei mais a amaldiçoar a terra por causa do homem; porque a imaginação do coração do homem é má desde a sua meninice, nem tornarei mais a ferir todo o vivente, como fiz.</p>
+  <p><b>22.</b> Enquanto a terra durar, sementeira e sega, e frio e calor, e verão e inverno, e dia e noite, não cessarão.</p>
+
+  <h3>Gênesis 9 — O pacto de Deus com Noé</h3>
+  <p><b>1.</b> E abençoou Deus a Noé e a seus filhos, e disse-lhes: Frutificai e multiplicai-vos, e enchei a terra.</p>
+  <p><b>2.</b> E será o vosso temor e o vosso pavor sobre todo o animal da terra, e sobre toda a ave dos céus: tudo o que se move sobre a terra, e todos os peixes do mar, na vossa mão são entregues.</p>
+  <p><b>3.</b> Tudo quanto se move, que é vivente, será para vosso mantimento: tudo vos tenho dado como erva verde.</p>
+  <p><b>4.</b> A carne, porém, com sua vida, isto é, com seu sangue, não comereis.</p>
+  <p><b>5.</b> E certamente requererei o vosso sangue, o sangue das vossas vidas; da mão de todo o animal o requererei: como também da mão do homem, e da mão do irmão de cada um requererei a vida do homem.</p>
+  <p><b>6.</b> Quem derramar o sangue do homem, pelo homem o seu sangue será derramado: porque Deus fez o homem conforme à sua imagem.</p>
+  <p><b>7.</b> Mas vós frutificai e multiplicai-vos: povoai abundantemente a terra, e multiplicai-vos nela.</p>
+  <p><b>8.</b> E falou Deus a Noé, e a seus filhos com ele, dizendo:</p>
+  <p><b>9.</b> E eu, eis que estabeleço o meu concerto convosco e com a vossa semente depois de vós,</p>
+  <p><b>10.</b> E com toda a alma vivente, que convosco está, de aves, de rezes, e de todo o animal da terra convosco: desde todos que saíram da arca, até todo o animal da terra.</p>
+  <p><b>11.</b> E eu convosco estabeleço o meu concerto, que não será mais destruída toda a carne pelas águas do dilúvio: e que não haverá mais dilúvio, para destruir a terra.</p>
+  <p><b>12.</b> E disse Deus: Este é o sinal do concerto que ponho entre mim e vós, e entre toda a alma vivente, que está convosco, por gerações eternas.</p>
+  <p><b>13.</b> O meu arco tenho posto na nuvem: este será por sinal do concerto entre mim e a terra.</p>
+  <p><b>14.</b> E acontecerá que, quando eu trouxer nuvens sobre a terra, aparecerá o arco nas nuvens:</p>
+  <p><b>15.</b> Então me lembrarei do meu concerto, que está entre mim e vós, e entre toda a alma vivente de toda a carne: e as águas não se tornarão mais em dilúvio, para destruir toda a carne.</p>
+  <p><b>16.</b> E estará o arco nas nuvens, e eu o verei, para me lembrar do concerto eterno entre Deus e toda a alma vivente de toda a carne, que está sobre a terra.</p>
+  <p><b>17.</b> E disse Deus a Noé: Este é o sinal do concerto que tenho estabelecido entre mim e entre toda a carne, que está sobre a terra.</p>
+  <p><b>18.</b> E os filhos de Noé, que da arca saíram, foram Sem, e Cão, e Jafé; e Cão é o pai de Canaan.</p>
+  <p><b>19.</b> Estes três foram os filhos de Noé; e destes se povoou toda a terra.</p>
+  <p><b>20.</b> E começou Noé a ser lavrador da terra, e plantou uma vinha:</p>
+  <p><b>21.</b> E bebeu do vinho, e embebedou-se; e descobriu-se no meio de sua tenda.</p>
+  <p><b>22.</b> E viu Cão, o pai de Canaan, a nudez do seu pai, e fê-lo saber a ambos seus irmãos fora.</p>
+  <p><b>23.</b> Então tomaram Sem e Jafé uma capa, e puseram-na sobre ambos os seus ombros, e indo virados para trás, cobriram a nudez do seu pai, e os seus rostos eram virados, de maneira que não viram a nudez do seu pai.</p>
+  <p><b>24.</b> E despertou Noé do seu vinho, e soube o que seu filho menor lhe fizera.</p>
+  <p><b>25.</b> E disse: Maldito seja Canaan: servo dos servos seja aos seus irmãos.</p>
+  <p><b>26.</b> E disse: Bendito seja o Senhor Deus de Sem: e seja-lhe Canaan por servo.</p>
+  <p><b>27.</b> Alargue Deus a Jafé, e habite nas tendas de Sem: e seja-lhe Canaan por servo.</p>
+  <p><b>28.</b> E viveu Noé, depois do dilúvio, trezentos e cinquenta anos.</p>
+  <p><b>29.</b> E foram todos os dias de Noé novecentos e cinquenta anos, e morreu.</p>
+  `
+
 };
