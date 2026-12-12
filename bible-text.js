@@ -624,7 +624,7 @@ window.BIBLE_READINGS = {
   <p><b>22.</b> E Chesed, e Hazo, e Pildas, e Jidlaph, e Bethuel.</p>
   <p><b>23.</b> E Bethuel gerou Rebecca: estes oito pariu Milcah a Nahor, irmão de Abraão.</p>
   <p><b>24.</b> E a sua concubina, cujo nome era Reuma, ela pariu tambem a Tebah, e Gaham, e Tahash e Maacah.</p>
-  `,,
+  `,
   8: `
   <h3>Gênesis 23 — A morte de Sara e a compra da sepultura</h3>
   <p><b>1.</b> E foi a vida de Sara cento e vinte e sete anos: estes foram os anos da vida de Sara.</p>
