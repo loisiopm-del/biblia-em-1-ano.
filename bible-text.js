@@ -9373,11 +9373,11 @@ window.BIBLE_READINGS = {
 <p><b>33.</b> E assim fez à porta do templo ombreiras de madeira de oliveira, da quarta parte da parede.</p>
 <p><b>34.</b> E eram as duas portas de madeira de faia; e as duas folhas de uma porta eram dobradiças, assim como eram Também dobradiças as duas folhas entalhadas das outras portas.</p>
 <p><b>35.</b> E as lavrou de querubins, e de palmas, e de flores abertas, e as cobriu de ouro acommodado ao lavor.</p>
-<p><b>36.</b> Também edificou o pàtio interior de três ordens de pedras lavradas e de uma ordem de vigas de cedro.</p>
+<p><b>36.</b> Também edificou o pátio interior de três ordens de pedras lavradas e de uma ordem de vigas de cedro.</p>
 <p><b>37.</b> No ano quarto se pôs o fundamento da casa do Senhor, no mês de Ziv.</p>
 <p><b>38.</b> E no ano undecimo, no mês de Bul, que é o mês oitavo, se acabou esta casa com todos os seus aparelhos, e com tudo o que lhe convinha: e a edificou em sete anos.</p>
 
-<h3>1 Reis 7 — Salomão constrói o palàcio e os utensílios do templo.</h3>
+<h3>1 Reis 7 — Salomão constrói o palácio e os utensílios do templo.</h3>
 <p><b>1.</b> Porém a sua casa edificou Salomão em treze anos: e acabou toda a sua casa.</p>
 <p><b>2.</b> Também edificou a casa do bosque do Libano de cem côvados de comprimento, e de cinquenta côvados de largura, e de trinta côvados de altura, sobre quatro ordens de colunas de cedro, e vigas de cedro sobre as colunas.</p>
 <p><b>3.</b> E por cima estava coberta de cedro sobre as costas, que estavam sobre quarenta e cinco colunas, quinze em cada ordem.</p>
@@ -9385,11 +9385,11 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> Também todas as portas e ombreiras quadradas eram de uma mesma vista; e uma janela estava defronte da outra, em três ordens.</p>
 <p><b>6.</b> Depois fez um pórtico de colunas de cinquenta côvados de comprimento e de trinta côvados de largura; e o pórtico estava defronte delas, e as colunas com as grossas vigas defronte delas.</p>
 <p><b>7.</b> Também fez o pórtico para o trono onde julgava, para pórtico do juízo, que estava coberto de cedro de soalho a soalho.</p>
-<p><b>8.</b> E em sua casa em que morava havia outro pàtio por dentro do pórtico, de obra semelhante a este; também para a filhà de Faraó, que Salomão tomara por mulher, fez uma casa semelhante áquele pórtico.</p>
-<p><b>9.</b> Todas estas coisas eram de pedras finíssimas, cortadas à medida, serradas à serra por dentro e por fora; e isto desde o fundamento até às beiras do teto, e por fora até ao grande pàtio.</p>
+<p><b>8.</b> E em sua casa em que morava havia outro pátio por dentro do pórtico, de obra semelhante a este; também para a filhà de Faraó, que Salomão tomara por mulher, fez uma casa semelhante áquele pórtico.</p>
+<p><b>9.</b> Todas estas coisas eram de pedras finíssimas, cortadas à medida, serradas à serra por dentro e por fora; e isto desde o fundamento até às beiras do teto, e por fora até ao grande pátio.</p>
 <p><b>10.</b> Também estava fundado sobre pedras finas, pedras grandes; sobre pedras de dez côvados e pedras de oito côvados.</p>
 <p><b>11.</b> E em cima sobre pedras finas, lavradas segundo as medidas, e cedros.</p>
-<p><b>12.</b> E era o pàtio grande em redor de três ordens de pedras lavradas, com uma ordem de vigas de cedro: assim era Também o pàtio interior da casa do Senhor e o pórtico d’aquela casa.</p>
+<p><b>12.</b> E era o pátio grande em redor de três ordens de pedras lavradas, com uma ordem de vigas de cedro: assim era Também o pátio interior da casa do Senhor e o pórtico d’aquela casa.</p>
 <p><b>13.</b> E enviou o rei Salomão, e mandou trazer a Hirão de Tiro.</p>
 <p><b>14.</b> Era este filho de uma mulher viúva, da tribu de Naftali, e fora seu pai um homem de Tiro, que trabalhava em cobre; e era cheio de sabedoria, e de entendimento, e de ciência para fazer toda a obra de cobre: este veio ao rei Salomão, e fez toda a sua obra.</p>
 <p><b>15.</b> Porque formou duas colunas de cobre: a altura de cada coluna era de dezoito côvados, e um fio de doze côvados cercava cada uma das colunas.</p>
@@ -9417,12 +9417,12 @@ window.BIBLE_READINGS = {
 <p><b>37.</b> Conforme a esta fez as dez bases: todas tinham uma mesma fundição, uma mesma medida, e um mesmo entalhe.</p>
 <p><b>38.</b> Também fez duas pias de cobre: em cada pia cabiam quarenta batos, e cada pia era de quatro côvados, e sobre cada uma das dez bases estava uma pia.</p>
 <p><b>39.</b> E pôs cinco bases à direita da casa, e cinco à esquerda da casa: porém o mar pôs ao lado direito da casa para a banda do oriente, da parte do sul.</p>
-<p><b>40.</b> Depois fez Hirão as pias, e as pàs, e as bacias: e acabou Hirão de fazer toda a obra que fez para o rei Salomão, para a casa do Senhor:</p>
+<p><b>40.</b> Depois fez Hirão as pias, e as pás, e as bacias: e acabou Hirão de fazer toda a obra que fez para o rei Salomão, para a casa do Senhor:</p>
 <p><b>41.</b> A saber: as duas colunas, e os globos dos capitéis que estavam sobre a cabeça das duas colunas: e as duas redes, para cobrir os dois globos dos capitéis que estavam sobre a cabeça das colunas.</p>
 <p><b>42.</b> E as quatrocentas romãs para as duas redes, a saber: duas carreiras de romãs para cada rede, para cobrirem os dois globos dos capitéis que estavam em cima das colunas;</p>
 <p><b>43.</b> Juntamente com as dez bases, e as dez pias sobre as bases;</p>
 <p><b>44.</b> Como Também um mar, e os doze bois debaixo daquele mar;</p>
-<p><b>45.</b> E os caldeirões, e as pàs, e as bacias, e todos estes vasos que fez Hirão para o rei Salomão, para a casa do Senhor, todos eram de cobre burnido.</p>
+<p><b>45.</b> E os caldeirões, e as pás, e as bacias, e todos estes vasos que fez Hirão para o rei Salomão, para a casa do Senhor, todos eram de cobre burnido.</p>
 <p><b>46.</b> Na planície do Jordão, o rei os fundiu, em terra barrenta: entre Sucote e Zartã.</p>
 <p><b>47.</b> E deixou Salomão de pesar todos os vasos, pelo seu excessivo numero: nem se averiguou o peso do cobre.</p>
 <p><b>48.</b> Também fez Salomão todos os vasos que convinham à casa do Senhor: o altar de ouro, e a mesa de ouro, sobre a qual estavam os pães da proposição.</p>
@@ -9438,9 +9438,9 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> E o rei Salomão, e toda a congregação de Israel, que se congregara a ele, estava com ele diante da arca, sacrificando ovelhas e vacas, que se não podiam contar nem numerar pela multidão.</p>
 <p><b>6.</b> Assim trouxeram os sacerdotes a arca do concerto do Senhor ao seu lugar, ao oráculo da casa, ao lugar santíssimo, até debaixo das asas dos querubins.</p>
 <p><b>7.</b> Porque os querubins estendiam ambas as asas sobre o lugar da arca: e cobriam os querubins a arca e os seus varaes por cima.</p>
-<p><b>8.</b> E os varaes sobresairam tanto, que as pontas dos varaes se viam desde o santuàrio diante do oráculo, porém de fora se não viam: e ficaram ali até ao dia d’hoje.</p>
+<p><b>8.</b> E os varaes sobresairam tanto, que as pontas dos varaes se viam desde o santuário diante do oráculo, porém de fora se não viam: e ficaram ali até ao dia d’hoje.</p>
 <p><b>9.</b> Na arca nada havia, senão só as duas tábuas de pedra, que Moisés ali pusera junto a Horeb, quando o Senhor contratou com os filhos de Israel, saindo eles da terra do Egito.</p>
-<p><b>10.</b> E sucedeu que, saindo os sacerdotes do santuàrio, uma nuvem encheu a casa do Senhor.</p>
+<p><b>10.</b> E sucedeu que, saindo os sacerdotes do santuário, uma nuvem encheu a casa do Senhor.</p>
 <p><b>11.</b> E não podiam ter-se em pé os sacerdotes para ministrar, por causa da nuvem, porque a glória do Senhor enchera a casa do Senhor.</p>
 <p><b>12.</b> Então disse Salomão: O Senhor disse que habitaria nas trevas.</p>
 <p><b>13.</b> Certamente te edifiquei uma casa para morada, assento para a tua eterna habitação.</p>
@@ -9449,7 +9449,7 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Desde o dia em que eu tirei o meu povo Israel do Egito, não escolhi cidade alguma de todas as tribos de Israel, para edificar alguma casa para ali estabelecer o meu nome: porém escolhi a Davi, para que presidisse sobre o meu povo Israel.</p>
 <p><b>17.</b> Também Davi, meu pai, propusera em seu coração o edificar casa ao nome do Senhor, o Deus de Israel.</p>
 <p><b>18.</b> Porém o Senhor disse a Davi, meu pai: Porquanto propôseste no teu coração o edificar casa ao meu nome bem fizeste em o propôr no teu coração.</p>
-<p><b>19.</b> Todavia tu não edificaràs esta casa: porém teu filho, que sair de teus lombos, edificarà esta casa ao meu nome.</p>
+<p><b>19.</b> Todavia tu não edificarás esta casa: porém teu filho, que sair de teus lombos, edificarà esta casa ao meu nome.</p>
 <p><b>20.</b> Assim confirmou o Senhor a sua palavra que tinhà dito: porque me levantei em lugar de Davi, meu pai, e me assentei no trono de Israel, como tem dito o Senhor; e edifiquei uma casa ao nome do Senhor, o Deus de Israel.</p>
 <p><b>21.</b> E constitui ali lugar para a arca em que està o concerto do Senhor, o qual fez com nossos pais, quando os tirou da terra do Egito.</p>
 <p><b>22.</b> E pôs-se Salomão diante do altar do Senhor, em frente de toda a congregação de Israel: e estendeu as suas mãos para os céus,</p>
