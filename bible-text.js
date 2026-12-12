@@ -5640,6 +5640,175 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> Far-lhe-heis como cuidou fazer a seu irmão: e assim tirarás o mal do meio de ti.</p>
 <p><b>20.</b> Para que os que ficarem o ouçam e temam, e nunca mais tornem a fazer tal mal no meio de ti.</p>
 <p><b>21.</b> O teu olho não poupará: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.</p>
+  `,
+  54: `
+<h3>Deuteronômio 20</h3>
+<p><b>1.</b> Quando saires á peleja contra teus inimigos, e vires cavallos, e carros, e povo maior em numero do que tu, d’elles não terás temor; pois o Senhor teu Deus, que te tirou da terra do Egypto, está comtigo.</p>
+<p><b>2.</b> E será que, quando vos achegardes á peleja, o sacerdote se adiantará, e fallará ao povo,</p>
+<p><b>3.</b> E dir-lhe-ha: Ouve, ó Israel, hoje vos achegaes á peleja contra os vossos inimigos: que se não amolleça o vosso coração; não temaes nem tremaes, nem vos aterroriseis diante d’elles,</p>
+<p><b>4.</b> Pois o Senhor vosso Deus é o que vae comvosco, a pelejar contra os vossos inimigos, para salvar-vos.</p>
+<p><b>5.</b> Então os officiaes fallarão ao povo, dizendo: Qual é o homem que edificou casa nova e ainda a não consagrou? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro a consagre.</p>
+<p><b>6.</b> E qual é o homem que plantou uma vinha e ainda não logrou fructo d’ella? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro o logre.</p>
+<p><b>7.</b> E qual é o homem que está desposado com alguma mulher e ainda a não recebeu? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro homem a receba.</p>
+<p><b>8.</b> E continuarão os officiaes a fallar ao povo, dizendo: Qual é o homem medroso e de coração timido? vá, e torne-se á sua casa, para que o coração de seus irmãos se não derreta como o seu coração.</p>
+<p><b>9.</b> E será que, quando os officiaes acabarem de fallar ao povo, então ordenarão os maioraes dos exercitos na dianteira do povo.</p>
+<p><b>10.</b> Quando te achegares a alguma cidade a combatel-a, apregoar-lhe-has a paz.</p>
+<p><b>11.</b> E será que, se te responder em paz, e te abrir, todo o povo que se achar n’ella te será tributario e te servirá.</p>
+<p><b>12.</b> Porém, se ella não fizer paz comtigo, mas antes te fizer guerra, então a sitiarás.</p>
+<p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver n’ella passarás ao fio da espada,</p>
+<p><b>14.</b> Salvo sómente as mulheres, e as creanças, e os animaes; e tudo o que houver na cidade, todo o seu despojo, tomarás para ti; e comerás o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
+<p><b>15.</b> Assim farás a todas as cidades que estiverem mui longe de ti, que não forem das cidades d’estas nações.</p>
+<p><b>16.</b> Porém, das cidades d’estas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem folego deixarás com vida;</p>
+<p><b>17.</b> Antes destruil-as-has totalmente: aos hetheos, e aos amorrheos, e aos cananeos, e aos pherezeos, e aos heveos, e aos jebuseos, como te ordenou o Senhor teu Deus.</p>
+<p><b>18.</b> Para que vos não ensinem a fazer conforme a todas as suas abominações, que fizeram a seus deuses, e pequeis contra o Senhor vosso Deus.</p>
+<p><b>19.</b> Quando sitiares uma cidade por muitos dias, pelejando contra ella para a tomar, não destruirás o seu arvoredo, mettendo n’elle o machado, porque d’elle comerás: pelo que o não cortarás (pois o arvoredo do campo é o mantimento do homem), para que sirva de tranqueira diante de ti.</p>
+<p><b>20.</b> Mas as arvores que souberes que não são arvores de comer, destruil-as-has e cortal-as-has: e contra a cidade que guerrear contra ti edificarás tranqueiras, até que esta seja derribada.</p>
+<h3>Deuteronômio 21</h3>
+<p><b>1.</b> Quando na terra que te dér o Senhor teu Deus para possuil-a se achar algum morto, caido no campo, sem que se saiba quem o matou,</p>
+<p><b>2.</b> Então sairão os teus anciãos e os teus juizes, e medirão o espaço até ás cidades que estiverem em redor do morto;</p>
+<p><b>3.</b> E, na cidade mais chegada ao morto, os anciãos da mesma cidade tomarão uma bezerra da manada, que não tenha trabalhado nem tenha puxado com o jugo;</p>
+<p><b>4.</b> E os anciãos d’aquella cidade trarão a bezerra a um valle aspero, que nunca foi lavrado nem semeado: e ali, n’aquelle valle, degolarão a bezerra;</p>
+<p><b>5.</b> Então se achegarão os sacerdotes, filhos de Levi (pois o Senhor teu Deus os escolheu para o servirem, e para abençoarem em nome do Senhor; e pelo seu dito se determinará toda a demanda e toda a ferida);</p>
+<p><b>6.</b> E todos os anciãos da mesma cidade, mais chegados ao morto, lavarão as suas mãos sobre a bezerra degolada no valle;</p>
+<p><b>7.</b> E protestarão, e dirão: As nossas mãos não derramaram este sangue, e os nossos olhos o não viram.</p>
+<p><b>8.</b> Sê propicio ao teu povo Israel, que tu, ó Senhor, resgataste, e não ponhas o sangue innocente no meio do teu povo Israel. E aquelle sangue lhes será expiado.</p>
+<p><b>9.</b> Assim tirarás o sangue innocente do meio de ti: pois farás o que é recto aos olhos do Senhor.</p>
+<p><b>10.</b> Quando saires á peleja contra os teus inimigos, e o Senhor teu Deus os entregar nas tuas mãos, e tu d’elles levares prisioneiros,</p>
+<p><b>11.</b> E tu entre os presos vires uma mulher formosa á vista, e a cobiçares, e a tomares por mulher,</p>
+<p><b>12.</b> Então a trarás para a tua casa: e ella se rapará a cabeça e cortará as suas unhas,</p>
+<p><b>13.</b> E despirá o vestido do seu captiveiro, e se assentará na tua casa, e chorará a seu pae e a sua mãe um mez inteiro: e depois entrarás a ella, e tu serás seu marido e ella tua mulher.</p>
+<p><b>14.</b> E será que, se te não contentares d’ella, a deixarás ir á sua vontade; mas de sorte nenhuma a venderás por dinheiro, nem com ella mercadejarás, pois a tens humilhado.</p>
+<p><b>15.</b> Quando um homem tiver duas mulheres, uma a quem ama e outra a quem aborrece, e a amada e a aborrecida lhe parirem filhos, e o filho primogenito fôr da aborrecida,</p>
+<p><b>16.</b> Será que, no dia em que fizer herdar a seus filhos o que tiver, não poderá dar a primogenitura ao filho da amada, adiante do filho da aborrecida, que é o primogenito.</p>
+<p><b>17.</b> Mas o filho da aborrecida reconhecerá por primogenito, dando-lhe dobrada porção de tudo quanto tiver: porquanto aquelle é o principio da sua força, o direito da primogenitura seu é.</p>
+<p><b>18.</b> Quando alguem tiver um filho contumaz e rebelde, que não obedecer á voz de seu pae e á voz de sua mãe, e, castigando-o elles, lhes não dér ouvidos,</p>
+<p><b>19.</b> Então seu pae e sua mãe pegarão n’elle, e o levarão aos anciãos da sua cidade, e á porta do seu logar;</p>
+<p><b>20.</b> E dirão aos anciãos da cidade: Este nosso filho é rebelde e contumaz, não dá ouvidos á nossa voz: é um comilão e beberrão.</p>
+<p><b>21.</b> Então todos os homens da sua cidade o apedrejarão com pedras, até que morra; e tirarás o mal do meio de ti, para que todo o Israel o ouça, e tema.</p>
+<p><b>22.</b> Quando tambem em alguem houver peccado, digno do juizo de morte, e haja de morrer, e o pendurares n’um madeiro,</p>
+<p><b>23.</b> O seu cadaver não permanecerá no madeiro, mas certamente o enterrarás no mesmo dia: porquanto o pendurado é maldito de Deus: assim não contaminarás a tua terra, que o Senhor teu Deus te dá em herança.</p>
+<h3>Deuteronômio 22</h3>
+<p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderás d’elles: restituil-os-has sem falta a teu irmão.</p>
+<p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhel-os-has na tua casa, para que fiquem comtigo, até que teu irmão os busque, e tu lh’os tornarás a dar.</p>
+<p><b>3.</b> Assim tambem farás com o seu jumento, e assim farás com os seus vestidos; assim farás tambem com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderás esconder.</p>
+<p><b>4.</b> O jumento de teu irmão, ou o seu boi, não verás caidos no caminho, e d’elles te esconderás: com elle os levantarás sem falta.</p>
+<p><b>5.</b> Não haverá trajo de homem na mulher, e não vestirá o homem vestido de mulher: porque, qualquer que faz isto, abominação é ao Senhor teu Deus.</p>
+<p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma arvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomarás a mãe com os filhos;</p>
+<p><b>7.</b> Deixarás ir livremente a mãe, e os filhos tomarás para ti; para que bem te vá, e para que te prolongue os dias.</p>
+<p><b>8.</b> Quando edificares uma casa nova, farás no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguem d’alguma maneira cair d’ella.</p>
+<p><b>9.</b> Não semearás a tua vinha de differentes especies de semente, para que se não profane o fructo da semente que semeares, e a novidade da vinha.</p>
+<p><b>10.</b> Com boi e com jumento juntamente não lavrarás.</p>
+<p><b>11.</b> Não te vestirás de diversos estofos de lã e linho juntamente.</p>
+<p><b>12.</b> Franjas porás nas quatro bordas da tua manta, com que te cobrires.</p>
+<p><b>13.</b> Quando um homem tomar mulher e, entrando a ella, a aborrecer,</p>
+<p><b>14.</b> E lhe imputar coisas escandalosas, e contra ella divulgar má fama, dizendo: Tomei esta mulher, e me cheguei a ella, porém não a achei virgem;</p>
+<p><b>15.</b> Então o pae da moça e sua mãe tomarão os signaes da virgindade da moça, e leval-os-hão para fóra aos anciãos da cidade á porta;</p>
+<p><b>16.</b> E o pae da moça dirá aos anciãos; Eu dei minha filha por mulher a este homem, porém elle a aborreceu;</p>
+<p><b>17.</b> E eis que lhe imputou coisas escandalosas, dizendo: Não achei virgem tua filha: porém eis aqui os signaes da virgindade de minha filha. E estenderão o lençol diante dos anciãos da cidade.</p>
+<p><b>18.</b> Então os anciãos da mesma cidade tomarão aquelle homem, e o castigarão,</p>
+<p><b>19.</b> E o condemnarão em cem siclos de prata, e os darão ao pae da moça; porquanto divulgou má fama sobre uma virgem de Israel. E lhe será por mulher, em todos os seus dias não a poderá despedir.</p>
+<p><b>20.</b> Porém se este negocio fôr verdade, que a virgindade se não achou na moça,</p>
+<p><b>21.</b> Então tirarão a moça á porta da casa de seu pae, e os homens da sua cidade a apedrejarão com pedras, até que morra; pois fez loucura em Israel, fornicando na casa de seu pae: assim tirarás o mal do meio de ti.</p>
+<p><b>22.</b> Quando um homem fôr achado deitado com mulher casada com marido, então ambos morrerão, o homem que se deitou com a mulher, e a mulher: assim tirarás o mal d’Israel.</p>
+<p><b>23.</b> Quando houver moça virgem, desposada com algum homem, e um homem a achar na cidade, e se deitar com ella,</p>
+<p><b>24.</b> Então tirareis ambos á porta d’aquella cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu proximo: assim tirarás o mal do meio de ti.</p>
+<p><b>25.</b> E se algum homem no campo achar uma moça desposada, e o homem a forçar, e se deitar com ella, então morrera só o homem que se deitou com ella;</p>
+<p><b>26.</b> Porém á moça não farás nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu proximo, e lhe tira a vida, assim é este negocio.</p>
+<p><b>27.</b> Pois a achou no campo: a moça desposada gritou, e não houve quem a livrasse.</p>
+<p><b>28.</b> Quando um homem achar uma moça virgem, que não fôr desposada, e pegar n’ella, e se deitar com ella, e forem apanhados,</p>
+<p><b>29.</b> Então o homem que se deitou com ella dará ao pae da moça cincoenta siclos de prata: e porquanto a humilhou, lhe será por mulher; não a poderá despedir em todos os seus dias.</p>
+<p><b>30.</b> Nenhum homem tomará a mulher de seu pae, nem descobrirá a ourela de seu pae.</p>
+  `,
+  55: `
+<h3>Deuteronômio 23</h3>
+<p><b>1.</b> O quebrado de quebradura, e o castrado, não entrará na congregação do Senhor.</p>
+<p><b>2.</b> Nenhum bastardo entrará na congregação do Senhor: nem ainda a sua decima geração entrará na congregação do Senhor.</p>
+<p><b>3.</b> Nenhum ammonita nem moabita entrará na congregação do Senhor: nem ainda a sua decima geração entrará na congregação do Senhor eternamente.</p>
+<p><b>4.</b> Porquanto não sairam com pão e agua, a receber-vos no caminho, quando saíeis do Egypto; e porquanto alugou contra ti a Balaão, filho de Beor, de Pethor, de Mesopotamia, para te amaldiçoar.</p>
+<p><b>5.</b> Porém o Senhor teu Deus não quiz ouvir Balaão: antes o Senhor teu Deus trocou em benção a maldição; porquanto o Senhor teu Deus te amava.</p>
+<p><b>6.</b> Não lhes procurarás nem paz nem bem em todos os teus dias para sempre.</p>
+<p><b>7.</b> Não abominarás o edumeo, pois é teu irmão: nem abominarás o egypcio; pois estrangeiro foste na sua terra.</p>
+<p><b>8.</b> Os filhos que lhes nascerem na terceira geração, cada um d’elles entrará na congregação do Senhor.</p>
+<p><b>9.</b> Quando o exercito sair contra os teus inimigos, então te guardarás de toda a coisa má.</p>
+<p><b>10.</b> Quando entre ti houver algum que por algum accidente de noite não estiver limpo, sairá fóra do exercito; não entrará no meio do exercito.</p>
+<p><b>11.</b> Porém será que, declinando a tarde, se lavará em agua; e, em se pondo o sol, entrará no meio do arraial.</p>
+<p><b>12.</b> Tambem terás um logar fóra do arraial; e ali sairás fóra.</p>
+<p><b>13.</b> E entre as tuas armas terás uma pá; e será que, quando estiveres assentado fóra, então com ella cavarás, e, virando-te, cobrirás aquillo que saiu de ti.</p>
+<p><b>14.</b> Porquanto o Senhor teu Deus anda no meio do teu arraial, para te livrar, e entregar os teus inimigos diante de ti: pelo que o teu arraial será sancto: para que elle não veja coisa feia em ti, e se torne atraz de ti.</p>
+<p><b>15.</b> Não entregarás a seu senhor o servo que se acolher a ti de seu senhor;</p>
+<p><b>16.</b> Comtigo ficará no meio de ti, no logar que escolher em alguma das tuas portas, onde lhe estiver bem: não o opprimirás.</p>
+<p><b>17.</b> Não haverá rameira d’entre as filhas d’Israel; nem haverá sodomita d’entre os filhos d’Israel.</p>
+<p><b>18.</b> Não trarás salario de rameira nem preço de cão á casa do Senhor teu Deus por qualquer voto: porque estes ambos são egualmente abominação ao Senhor teu Deus.</p>
+<p><b>19.</b> A teu irmão não emprestarás á usura, nem á usura de dinheiro, nem á usura de comida, nem á usura de qualquer coisa que se empreste á usura.</p>
+<p><b>20.</b> Ao estranho emprestarás á usura, porém a teu irmão não emprestarás á usura: para que o Senhor teu Deus te abençoe em tudo no que pozeres a tua mão, na terra a qual vaes a possuir.</p>
+<p><b>21.</b> Quando votares algum voto ao Senhor teu Deus, não tardarás em pagal-o; porque o Senhor teu Deus certamente o requererá de ti, e em ti haverá peccado.</p>
+<p><b>22.</b> Porém, abstendo-te de votar, não haverá peccado em ti.</p>
+<p><b>23.</b> O que saiu da tua bocca guardarás, e o farás; trazendo a offerta voluntaria, assim como votaste ao Senhor teu Deus, o que declaraste pela tua bocca.</p>
+<p><b>24.</b> Quando entrares na vinha do teu proximo, comerás uvas conforme ao teu desejo até te fartares, porém não as porás no teu vaso.</p>
+<p><b>25.</b> Quando entrares na seara do teu proximo, com a tua mão arrancarás as espigas; porém não metterás a foice na seara do teu proximo.</p>
+<h3>Deuteronômio 24</h3>
+<p><b>1.</b> Quando um homem tomar uma mulher, e se casar com ella, então será que, se não achar graça em seus olhos, por n’ella achar coisa feia, elle lhe fará escripto de repudio, e lh’o dará na sua mão, e a despedirá da sua casa.</p>
+<p><b>2.</b> Se, pois, saindo da sua casa, fôr, e se casar com outro homem,</p>
+<p><b>3.</b> E este ultimo homem a aborrecer, e lhe fizer escripto de repudio, e lh’o dér na sua mão, e a despedir da sua casa, ou se este ultimo homem, que a tomou para si por mulher, vier a morrer,</p>
+<p><b>4.</b> Então seu primeiro marido, que a despediu, não poderá tornar a tomal-a, para que seja sua mulher, depois que foi contaminada: pois é abominação perante o Senhor; assim não farás peccar a terra que o Senhor teu Deus te dá por herança.</p>
+<p><b>5.</b> Quando algum homem tomar uma mulher nova não sairá á guerra, nem se lhe imporá carga alguma; por um anno inteiro ficará livre na sua casa, e alegrará a sua mulher, que tomou.</p>
+<p><b>6.</b> Não se tomarão em penhor as mós ambas, nem a mó de cima nem a de baixo; pois se penhoraria assim a vida.</p>
+<p><b>7.</b> Quando se achar alguem que furtar um d’entre os seus irmãos, dos filhos d’Israel, e com elle ganhar, e o vender, o tal ladrão morrerá, e tirarás o mal do meio de ti.</p>
+<p><b>8.</b> Guarda-te da praga da lepra, que tenhas grande cuidado de fazer conforme a tudo o que te ensinarem os sacerdotes levitas; como lhes tenho ordenado, terás cuidado de o fazer.</p>
+<p><b>9.</b> Lembra-te do que o Senhor teu Deus fez a Miriam no caminho, quando saiste do Egypto.</p>
+<p><b>10.</b> Quando emprestares alguma coisa ao teu proximo, não entrarás em sua casa, para lhe tirar o penhor.</p>
+<p><b>11.</b> Fóra estarás; e o homem, a quem emprestaste, te trará fóra o penhor.</p>
+<p><b>12.</b> Porém, se fôr homem pobre, te não deitarás com o seu penhor.</p>
+<p><b>13.</b> Em se pondo o sol, certamente lhe restituirás o penhor; para que durma na sua roupa, e te abençoe: e isto te será justiça diante do Senhor teu Deus.</p>
+<p><b>14.</b> Não opprimirás o jornaleiro pobre e necessitado de teus irmãos, ou de teus estrangeiros, que estão na tua terra e nas tuas portas.</p>
+<p><b>15.</b> No seu dia lhe darás o seu jornal, e o sol se não porá sobre isso: porquanto pobre é, e sua alma se atém a isso: para que não clame contra ti ao Senhor, e haja em ti peccado.</p>
+<p><b>16.</b> Os paes não morrerão pelos filhos, nem os filhos pelos paes: cada qual morrerá pelo seu peccado.</p>
+<p><b>17.</b> Não perverterás o direito do estrangeiro e do orphão; nem tomarás em penhor a roupa da viuva.</p>
+<p><b>18.</b> Mas lembrar-te-has de que foste servo no Egypto, e de que o Senhor te livrou d’ali: pelo que te ordeno que faças isto.</p>
+<p><b>19.</b> Quando no teu campo segares a tua sega, e esqueceres uma gavela no campo, não tornarás a tomal-a; para o estrangeiro, para o orphão, e para a viuva será; para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos.</p>
+<p><b>20.</b> Quando sacudires a tua oliveira, não tornarás atraz de ti a sacudir os ramos: para o estrangeiro, para o orphão, e para a viuva será.</p>
+<p><b>21.</b> Quando vindimares a tua vinha, não tornarás atraz de ti a rabiscal-a: para o estrangeiro, para o orphão, e para a viuva será.</p>
+<p><b>22.</b> E lembrar-te-has de que foste servo na terra do Egypto: pelo que te ordeno que faças isto.</p>
+<h3>Deuteronômio 25</h3>
+<p><b>1.</b> Quando houver contenda entre alguns, e vierem ao juizo, para que os julguem, ao justo justificarão, e ao injusto condemnarão.</p>
+<p><b>2.</b> E será que, se o injusto merecer açoites, o juiz o fará deitar, e o fará açoitar diante de si, quanto bastar pela sua injustiça, por certa conta.</p>
+<p><b>3.</b> Quarenta açoites lhe fará dar, não mais; para que, porventura, se lhe fizer dar mais açoites do que estes, teu irmão não fique envilecido aos teus olhos.</p>
+<p><b>4.</b> Não atarás a bocca ao boi, quando trilhar.</p>
+<p><b>5.</b> Quando alguns irmãos morarem juntos, e algum d’elles morrer, e não tiver filho, então a mulher do defunto não se casará com homem estranho de fóra; seu cunhado entrará a ella, e a tomará por mulher, e fará a obrigação de cunhado para com ella.</p>
+<p><b>6.</b> E será que o primogenito que ella parir estará em nome de seu irmão defunto; para que o seu nome se não apague em Israel.</p>
+<p><b>7.</b> Porém, se o tal homem não quizer tomar sua cunhada, subirá então sua cunhada á porta dos anciãos, e dirá: Meu cunhado recusa suscitar a seu irmão nome em Israel; não quer fazer para comigo o dever de cunhado.</p>
+<p><b>8.</b> Então os anciãos da sua cidade o chamarão, e com elle fallarão: e, se elle ficar n’isto, e disser; Não quero tomal-a;</p>
+<p><b>9.</b> Então sua cunhada se chegará a elle aos olhos dos anciãos; e lhe descalçará o sapato do pé, e lhe cuspirá no rosto, e protestará, e dirá: Assim se fará ao homem que não edificar a casa de seu irmão:</p>
+<p><b>10.</b> E o seu nome se chamará em Israel: A casa do descalçado.</p>
+<p><b>11.</b> Quando pelejarem dois homens, um contra o outro, e a mulher d’um chegar para livrar a seu marido da mão do que o fere, e ella estender a sua mão, e lhe pegar pelas suas vergonhas,</p>
+<p><b>12.</b> Então cortar-lhe-has a mão: não a poupará o teu olho.</p>
+<p><b>13.</b> Na tua bolsa não terás diversos pesos, um grande e um pequeno.</p>
+<p><b>14.</b> Na tua casa não terás duas sortes d’epha, uma grande e uma pequena.</p>
+<p><b>15.</b> Peso inteiro e justo terás; epha inteira e justa terás; para que se prolonguem os teus dias na terra que te dará o Senhor teu Deus.</p>
+<p><b>16.</b> Porque abominação é ao Senhor teu Deus todo aquelle que faz isto, todo aquelle que fizer injustiça.</p>
+<p><b>17.</b> Lembra-te do que te fez Amalek no caminho, quando saieis do Egypto;</p>
+<p><b>18.</b> Como te saiu ao encontro no caminho, e te derribou na rectaguarda todos os fracos que iam após ti, estando tu cançado e afadigado; e não temeu a Deus.</p>
+<p><b>19.</b> Será pois que, quando o Senhor teu Deus te tiver dado repouso de todos os teus inimigos em redor, na terra que o Senhor teu Deus te dará por herança, para possuil-a, então apagarás a memoria de Amalek de debaixo do céu: não te esqueças.</p>
+<h3>Deuteronômio 26</h3>
+<p><b>1.</b> E será que, quando entrares na terra que o Senhor teu Deus te dér por herança, e a possuires, e n’ella habitares,</p>
+<p><b>2.</b> Então tomarás das primicias de todos os fructos da terra, que trouxeres da tua terra, que te dá o Senhor teu Deus, e as porás n’um cesto, e irás ao logar que escolher o Senhor teu Deus, para ali fazer habitar o seu nome.</p>
+<p><b>3.</b> E virás ao sacerdote, que n’aquelles dias fôr, e dir-lhe-has: Hoje declaro perante o Senhor teu Deus que entrei na terra que o Senhor jurou a nossos paes dar-nos.</p>
+<p><b>4.</b> E o sacerdote tomará o cesto da tua mão, e o porá diante do altar do Senhor teu Deus.</p>
+<p><b>5.</b> Então protestarás perante o Senhor teu Deus, e dirás: Syro miseravel foi meu pae, e desceu ao Egypto, e ali peregrinou com pouca gente: porém ali cresceu até vir a ser nação grande, poderosa e numerosa.</p>
+<p><b>6.</b> Mas os egypcios nos maltrataram e nos affligiram, e sobre nós pozeram uma dura servidão.</p>
+<p><b>7.</b> Então clamámos ao Senhor Deus de nossos paes; e o Senhor ouviu a nossa voz, e attentou para a nossa miseria, e para o nosso trabalho, e para a nossa oppressão.</p>
+<p><b>8.</b> E o Senhor nos tirou do Egypto com mão forte, e com braço estendido, e com grande espanto, e com signaes, e com milagres;</p>
+<p><b>9.</b> E nos trouxe a este logar, e nos deu esta terra, terra que mana leite e mel.</p>
+<p><b>10.</b> E eis que agora eu trouxe as primicias dos fructos da terra que tu, ó Senhor, me déste. Então as porás perante o Senhor teu Deus, e te inclinarás perante o Senhor teu Deus.</p>
+<p><b>11.</b> E te alegrarás por todo o bem que o Senhor teu Deus te tem dado a ti e á tua casa, tu e o levita, e o estrangeiro que está no meio de ti.</p>
+<p><b>12.</b> Quando acabares de dizimar todos os dizimos da tua novidade no anno terceiro, que é o anno dos dizimos, então a darás ao levita, ao estrangeiro, ao orphão e á viuva, para que comam dentro das tuas portas, e se fartem:</p>
+<p><b>13.</b> E dirás perante o Senhor teu Deus: Tirei o que é consagrado de minha casa, e dei tambem ao levita, e ao estrangeiro, e ao orphão e á viuva, conforme a todos os teus mandamentos que me tens ordenado: nada traspassei dos teus mandamentos, nem d’elles me esqueci.</p>
+<p><b>14.</b> D’elle não comi na minha tristeza, nem d’elle nada tirei para immundicia, nem d’elle dei para algum morto: obedeci á voz do Senhor meu Deus; conforme a tudo o que me ordenaste, tenho feito.</p>
+<p><b>15.</b> Olha desde a tua sancta habitação, desde o céu, e abençoa o teu povo, a Israel, e a terra que nos déste, como juraste a nossos paes, terra que mana leite e mel.</p>
+<p><b>16.</b> N’este dia o Senhor teu Deus te manda fazer estes estatutos e juizos: guarda-os pois, e faze-os com todo o teu coração e com toda a tua alma.</p>
+<p><b>17.</b> Hoje fizeste dizer ao Senhor que te será por Deus, e que andarás nos seus caminhos, e guardarás os seus estatutos, e os seus mandamentos, e os seus juizos, e darás ouvidos á sua voz.</p>
+<p><b>18.</b> E o Senhor hoje te fez dizer que lhe serás por povo seu proprio, como te tem dito, e que guardarás todos os seus mandamentos.</p>
+<p><b>19.</b> Para assim te exaltar sobre todas as nações que fez, para louvor, e para fama, e para gloria, e para que sejas um povo sancto ao Senhor teu Deus, como tem dito.</p>
   `
 
 };
