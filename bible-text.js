@@ -88,8 +88,7 @@ window.BIBLE_READINGS = {
   <p><b>22.</b> Então disse o Senhor Deus: Eis que o homem é como um de Nós, sabendo o bem e o mal; ora, pois, para que não estenda a sua mão, e tome também da árvore da vida, e coma e viva eternamente:</p>
   <p><b>23.</b> O Senhor Deus, pois, o enviou fora do jardim do Éden, para lavrar a terra de que fora tomado.</p>
   <p><b>24.</b> E havendo lançado fora o homem, pôs querubins ao oriente do jardim do Éden, e uma espada inflamada que andava ao redor, para guardar o caminho da árvore da vida.</p>
-  `
-
+  `,
   2: `
   <h3>Gênesis 4 — Caim e Abel</h3>
   <p><b>1.</b> E conheceu Adão a Eva, sua mulher, e ela concebeu e pariu a Caim, e disse: Alcancei do Senhor um varão.</p>
@@ -176,9 +175,7 @@ window.BIBLE_READINGS = {
   <p><b>20.</b> Das aves conforme a sua espécie, e das bestas conforme a sua espécie, de todo o réptil da terra conforme a sua espécie, dois de cada espécie virão a ti, para os conservarem em vida.</p>
   <p><b>21.</b> E tu toma para ti de toda a comida que se come, e ajunta-a para ti; e te será para mantimento para ti e para eles.</p>
   <p><b>22.</b> Assim fez Noé: conforme a tudo o que Deus lhe mandou, assim o fez.</p>
-  `
-
-
+  `,
   3: `
   <h3>Gênesis 7 — O dilúvio</h3>
   <p><b>1.</b> Depois disse o Senhor a Noé: Entra tu e toda a tua casa na arca: porque te hei visto justo diante de mim nesta geração.</p>
