@@ -259,4 +259,116 @@ window.BIBLE_READINGS = {
   <p><b>29.</b> E foram todos os dias de Noé novecentos e cinquenta anos, e morreu.</p>
   `
 
+  4: `
+<h3>Gênesis 10 — Os descendentes de Noé</h3>
+<p><b>1.</b> Estas pois são as gerações dos filhos de Noé. Sem, Cão, e Jafé; e nasceram-lhe filhos depois do dilúvio.</p>
+<p><b>2.</b> Os filhos de Jafé, são: Gômer e Magog, e Madai, e Javan, e Tubal, e Mesec, e Tiras.</p>
+<p><b>3.</b> E os filhos de Gômer, são: Asquenaz, e Rifat, e Togarma.</p>
+<p><b>4.</b> E os filhos de Javan, são: Elisá e Társis, Quitim, e Dodanim.</p>
+<p><b>5.</b> Por estes foram repartidas as ilhas das nações nas suas terras, cada qual segundo a sua língua, segundo as suas famílias, entre as suas nações.</p>
+<p><b>6.</b> E os filhos de Cão, são: Cuxe, e Mizraim, e Put, e Canaan.</p>
+<p><b>7.</b> E os filhos de Cuxe, são: Seba, e Havilá, e Sabtá, e Raamá, e Sabtecá: e os filhos de Raamá são, Squeba e Dedan.</p>
+<p><b>8.</b> E Cuxe gerou a Nimrod: este começou a ser poderoso na terra.</p>
+<p><b>9.</b> E este foi poderoso caçador diante da face do Senhor: pelo que se diz: Como Nimrod, poderoso caçador diante do Senhor.</p>
+<p><b>10.</b> E o princípio do seu reino foi Babel, e Erec, e Acad, e Calné, na terra de Sinar.</p>
+<p><b>11.</b> Desta mesma terra saiu à Assíria e edificou a Nínive, e Reobot-Ir e Calá,</p>
+<p><b>12.</b> E Resém, entre Nínive e Calá (esta é a grande cidade).</p>
+<p><b>13.</b> E Mizraim gerou a Ludim, e a Anamim, e a Leabim, e a Naftuim,</p>
+<p><b>14.</b> E a Patrusim, e a Caslushim, (donde saíram os filisteus) e a Caftorim.</p>
+<p><b>15.</b> E Canaan gerou a Sidon, seu primogênito, e a Het;</p>
+<p><b>16.</b> E ao Jebuseu, e Amorreu, e Girgaseu,</p>
+<p><b>17.</b> E ao Heveu, e ao Arceu, e ao Sineu,</p>
+<p><b>18.</b> E ao Arvadeu, e ao Zemareu, e ao Hamateu, e depois se espalharam as famílias dos cananeus.</p>
+<p><b>19.</b> E foi o termo dos cananeus desde Sídon, indo para Gerar, até Gaza; indo para Sodoma, e Gomorra, e Adama e Zeboim, até Lasa.</p>
+<p><b>20.</b> Estes são os filhos de Cão segundo as suas famílias, segundo as suas línguas, em suas terras, em suas nações.</p>
+<p><b>21.</b> E a Sem nasceram filhos, e ele é o pai de todos os filhos de Héber, o irmão mais velho de Jafé.</p>
+<p><b>22.</b> Os filhos de Sem, são: Elão, e Assur, e Arpachshad, e Lud.</p>
+<p><b>23.</b> E os filhos de Aram são: Uz, e Hul, e Géter, e Mas.</p>
+<p><b>24.</b> E Arpachshad gerou a Selá: e Selá gerou a Héber.</p>
+<p><b>25.</b> E a Héber nasceram dois filhos: o nome de um foi Peleg, porquanto em seus dias se repartiu a terra, e o nome do seu irmão foi Joctan.</p>
+<p><b>26.</b> E Joctan gerou a Almodad, e a Selef, e a Hazarmavet, e a Jerá;</p>
+<p><b>27.</b> E a Hadoran, e a Uzal, e a Dicla;</p>
+<p><b>28.</b> E a Obal, e a Abimael, e a Seba;</p>
+<p><b>29.</b> E a Ofir, e a Havilá e a Jobab: todos estes foram filhos de Joctan.</p>
+<p><b>30.</b> E foi a sua habitação desde Messa, indo para Sefar, montanha do Oriente.</p>
+<p><b>31.</b> Estes são os filhos de Sem segundo as suas famílias, segundo as suas línguas, nas suas terras, segundo as suas nações.</p>
+<p><b>32.</b> Estas são as famílias dos filhos de Noé segundo as suas gerações, nas suas nações: e destes foram divididas as nações na terra depois do dilúvio.</p>
+
+<h3>Gênesis 11 — A torre de Babel e os descendentes de Sem</h3>
+<p><b>1.</b> E era toda a terra de uma mesma língua, e de uma mesma fala.</p>
+<p><b>2.</b> E aconteceu que, partindo eles do Oriente, acharam um vale na terra de Sinar; e habitaram ali.</p>
+<p><b>3.</b> E disseram uns aos outros: Eia, façamos tijolos, e queimemo-los bem. E foi-lhes o tijolo por pedra, e o betume por cal.</p>
+<p><b>4.</b> E disseram: Eia, edifiquemos nós uma cidade e uma torre cujo cume toque nos céus, e façamo-nos um nome, para que não sejamos espalhados sobre a face de toda a terra.</p>
+<p><b>5.</b> Então desceu o Senhor para ver a cidade e a torre que os filhos dos homens edificavam;</p>
+<p><b>6.</b> E disse: Eis que o povo é um, e todos têm uma mesma língua; e isto é o que começam a fazer: e agora, não haverá restrição para tudo o que eles intentarem fazer?</p>
+<p><b>7.</b> Eia, desçamos, e confundamos ali a sua língua, para que não entenda um a língua do outro.</p>
+<p><b>8.</b> Assim o Senhor os espalhou dali sobre a face de toda a terra: e cessaram de edificar a cidade.</p>
+<p><b>9.</b> Por isso se chamou o seu nome Babel, porquanto ali confundiu o Senhor a língua de toda a terra, e dali os espalhou o Senhor sobre a face de toda a terra.</p>
+<p><b>10.</b> Estas são as gerações de Sem: Sem era da idade de cem anos, e gerou a Arpachshad, dois anos depois do dilúvio.</p>
+<p><b>11.</b> E viveu Sem, depois que gerou a Arpachshad, quinhentos anos; e gerou filhos e filhas.</p>
+<p><b>12.</b> E viveu Arpachshad trinta e cinco anos, e gerou a Selá.</p>
+<p><b>13.</b> E viveu Arpachshad depois que gerou a Selá, quatrocentos e três anos; e gerou filhos e filhas.</p>
+<p><b>14.</b> E viveu Selá, trinta anos, e gerou a Héber:</p>
+<p><b>15.</b> E viveu Selá, depois que gerou a Héber, quatrocentos e três anos, e gerou filhos e filhas.</p>
+<p><b>16.</b> E viveu Héber trinta e quatro anos e gerou a Peleg:</p>
+<p><b>17.</b> E viveu Héber, depois que gerou a Peleg, quatrocentos e trinta anos, e gerou filhos e filhas.</p>
+<p><b>18.</b> E viveu Peleg trinta anos, e gerou a Reú:</p>
+<p><b>19.</b> E viveu Peleg, depois que gerou a Reú, duzentos e nove anos, e gerou filhos e filhas.</p>
+<p><b>20.</b> E viveu Reú, trinta e dois anos, e gerou a Serug:</p>
+<p><b>21.</b> E viveu Reú, depois que gerou a Serug, duzentos e sete anos e gerou filhos e filhas.</p>
+<p><b>22.</b> E viveu Serug trinta anos, e gerou a Naor:</p>
+<p><b>23.</b> E viveu Serug, depois que gerou a Naor, duzentos anos, e gerou filhos e filhas.</p>
+<p><b>24.</b> E viveu Naor vinte e nove anos, e gerou a Terá:</p>
+<p><b>25.</b> E viveu Naor, depois que gerou a Terá, cento e dezenove anos, e gerou filhos e filhas.</p>
+<p><b>26.</b> E viveu Terá, setenta anos, e gerou a Abrão, a Naor, e a Haran.</p>
+<p><b>27.</b> E estas são as gerações de Terá: Terá gerou a Abrão, a Naor, e a Haran: e Haran gerou a Lot.</p>
+<p><b>28.</b> E morreu Haran estando seu pai Terá, ainda vivo, na terra do seu nascimento, em Ur dos Caldeus.</p>
+<p><b>29.</b> E tomaram Abrão e Naor mulheres para si: o nome da mulher de Abrão era Sarai, e o nome da mulher de Naor era Milca, filha de Haran, pai de Milca, e pai de Iscá.</p>
+<p><b>30.</b> E Sarai foi estéril, e não tinha filhos.</p>
+<p><b>31.</b> E tomou Terá a Abrão seu filho, e a Lot filho de Haran, filho de seu filho, e a Sarai sua nora, mulher de seu filho Abrão, e saiu com eles de Ur dos Caldeus, para ir à terra de Canaan; e vieram até Haran, e habitaram ali.</p>
+<p><b>32.</b> E foram os dias de Terá duzentos e cinco anos: e morreu Terá em Haran.</p>
+
+<h3>Gênesis 12 — Deus chama Abrão</h3>
+<p><b>1.</b> Ora o Senhor disse a Abrão: Sai-te da tua terra, e da tua parentela, e da casa de teu pai, para a terra que eu te mostrarei.</p>
+<p><b>2.</b> E far-te-ei uma grande nação, e abençoar-te-ei, e engrandecerei o teu nome; e tu serás uma bênção.</p>
+<p><b>3.</b> E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti serão benditas todas as famílias da terra.</p>
+<p><b>4.</b> Assim partiu Abrão, como o Senhor lhe tinha dito, e foi Lot com ele: e era Abrão da idade de setenta e cinco anos, quando saiu de Haran.</p>
+<p><b>5.</b> E tomou Abrão a Sarai, sua mulher, e a Lot, filho de seu irmão, e toda a sua fazenda, que haviam adquirido, e as almas que lhe acresceram em Haran: e saíram para irem à terra de Canaan; e vieram à terra de Canaan.</p>
+<p><b>6.</b> E passou Abrão por aquela terra até ao lugar de Siquem, até ao carvalho de Moré; e estavam então os Cananeus na terra.</p>
+<p><b>7.</b> E apareceu o Senhor a Abrão, e disse: À tua semente darei esta terra. E edificou ali um altar ao Senhor, que lhe aparecera.</p>
+<p><b>8.</b> E moveu-se dali para a montanha à banda do Oriente de Betel, e armou a sua tenda, tendo Betel ao Ocidente, e Ai ao Oriente; e edificou ali um altar ao Senhor, e invocou o nome do Senhor.</p>
+<p><b>9.</b> Depois caminhou Abrão dali, seguindo ainda para a banda do Sul.</p>
+<p><b>10.</b> E havia fome naquela terra: e desceu Abrão ao Egito, para peregrinar ali, porquanto a fome era grande na terra.</p>
+<p><b>11.</b> E aconteceu que, chegando ele para entrar no Egito, disse a Sarai, sua mulher: Ora bem sei que és mulher formosa à vista;</p>
+<p><b>12.</b> E será que, quando os Egípcios te virem, dirão: Esta é sua mulher. E matar-me-ão a mim, e a ti te guardarão em vida.</p>
+<p><b>13.</b> Dize, peço-te, que és minha irmã, para que me vá bem por tua causa, e que viva a minha alma por amor de ti.</p>
+<p><b>14.</b> E aconteceu que, entrando Abrão no Egito, viram os Egípcios a mulher, que era mui formosa.</p>
+<p><b>15.</b> E viram-na os príncipes do Faraó, e gabaram-na diante do Faraó: e foi a mulher tomada para casa do Faraó.</p>
+<p><b>16.</b> E fez bem a Abrão por amor dela; e ele teve ovelhas, e vacas, e jumentos, e servos e servas, e jumentas, e camelos.</p>
+<p><b>17.</b> Feriu, porém, o Senhor o Faraó com grandes pragas, e a sua casa, por causa de Sarai, mulher de Abrão.</p>
+<p><b>18.</b> Então chamou o Faraó a Abrão, e disse: Que é isto que me fizeste? porque não me disseste que ela era tua mulher?</p>
+<p><b>19.</b> Porque disseste: É minha irmã? de maneira que a houvera tomado por minha mulher: agora, pois, eis aqui tua mulher; toma-a e vai-te.</p>
+<p><b>20.</b> E o Faraó, deu ordens aos seus varões a seu respeito, e acompanharam-no a ele, e a sua mulher, e a tudo o que tinha.</p>
+
+<h3>Gênesis 13 — Abrão e Lot se separam</h3>
+<p><b>1.</b> Subiu, pois, Abrão do Egito para a banda do Sul, ele e sua mulher, e tudo o que tinha, e com ele Lot.</p>
+<p><b>2.</b> E ia Abrão muito rico em gado, em prata, e em ouro.</p>
+<p><b>3.</b> E fez as suas jornadas do Sul até Betel, até ao lugar onde ao princípio estivera a sua tenda, entre Betel e Ai;</p>
+<p><b>4.</b> Até ao lugar do altar que dantes ali tinha feito; e Abrão invocou ali o nome do Senhor.</p>
+<p><b>5.</b> E também Lot, que ia com Abrão, tinha rebanhos, e vacas, e tendas.</p>
+<p><b>6.</b> E não tinha capacidade a terra para poderem habitar juntos; porque a sua fazenda era muita; de maneira que não podiam habitar juntos.</p>
+<p><b>7.</b> E houve contenda entre os pastores do gado de Abrão, e os pastores do gado de Lot: e os Cananeus e os Perizeus habitavam então na terra.</p>
+<p><b>8.</b> E disse Abrão a Lot: Ora não haja contenda entre mim e ti, e entre os meus pastores e os teus pastores, porque irmãos varões somos.</p>
+<p><b>9.</b> Não está toda a terra diante de ti? Eia, pois, aparta-te de mim; se escolheres a esquerda, irei para a direita; e se a direita escolheres, eu irei para a esquerda.</p>
+<p><b>10.</b> E levantou Lot os seus olhos, e viu toda a campina do Jordão, que era toda bem regada, antes do Senhor ter destruído Sodoma e Gomorra, e era como o jardim do Senhor, como a terra do Egito, quando se entra em Zoar.</p>
+<p><b>11.</b> Então Lot escolheu para si toda a campina do Jordão, e partiu Lot para o Oriente, e apartaram-se um do outro.</p>
+<p><b>12.</b> Habitou Abrão na terra de Canaan, e Lot habitou nas cidades da campina, e armou as suas tendas até Sodoma.</p>
+<p><b>13.</b> Ora eram maus os varões de Sodoma, e grandes pecadores contra o Senhor.</p>
+<p><b>14.</b> E disse o Senhor a Abrão, depois que Lot se apartou dele: Levanta agora os teus olhos, e olha desde o lugar onde estás, para a banda do Norte, e do Sul, e do Oriente, e do Ocidente;</p>
+<p><b>15.</b> Porque toda esta terra que vês, te hei de dar a ti, e à tua semente, para sempre.</p>
+<p><b>16.</b> E farei a tua semente como o pó da terra; de maneira que se alguém poder contar o pó da terra, também a tua semente será contada.</p>
+<p><b>17.</b> Levanta-te, percorre essa terra, no seu comprimento e na sua largura; porque a ti a darei.</p>
+<p><b>18.</b> E Abrão armou as suas tendas, e veio, e habitou nos carvalhais de Manre, que estão junto a Hebrom; e edificou ali um altar ao Senhor.</p>
+  `,
+
 };
