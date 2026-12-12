@@ -4466,6 +4466,260 @@ window.BIBLE_READINGS = {
 <p><b>20.</b> Porém o que fôr immundo, e se não purificar, a tal alma do meio da congregação será extirpada; porquanto contaminou o sanctuario do Senhor: agua de separação sobre elle não foi espargida; immundo é.</p>
 <p><b>21.</b> Isto lhes será por estatuto perpetuo: e o que espargir a agua da separação lavará os seus vestidos; e o que tocar a agua da separação será immundo até á tarde.</p>
 <p><b>22.</b> E tudo o que tocar ao immundo tambem será immundo; e a alma que o tocar será immunda até á tarde.</p>
+  `,
+  43: `
+<h3>Números 20</h3>
+<p><b>1.</b> Chegando os filhos d’Israel, toda a congregação, ao deserto de Zin, no mez primeiro, o povo ficou em Cades: e Miriam morreu ali, e ali foi sepultada.</p>
+<p><b>2.</b> E não havia agua para a congregação: então se congregaram contra Moysés e contra Aarão.</p>
+<p><b>3.</b> E o povo contendeu com Moysés, e fallaram, dizendo: Oxalá tivessemos expirado quando expiraram nossos irmãos perante o Senhor!</p>
+<p><b>4.</b> E porque trouxestes a congregação do Senhor a este deserto, para que morramos ali, nós e os nossos animaes?</p>
+<p><b>5.</b> E porque nos fizestes subir do Egypto, para nos trazer a este logar máu? logar não de semente, nem de figos, nem de vides, nem de romãs, nem d’agua para beber.</p>
+<p><b>6.</b> Então Moysés e Aarão se foram de diante da congregação á porta da tenda da congregação, e se lançaram sobre os seus rostos: e a gloria do Senhor lhes appareceu.</p>
+<p><b>7.</b> E o Senhor fallou a Moysés, dizendo:</p>
+<p><b>8.</b> Toma a vara, e ajunta a congregação, tu e Aarão, teu irmão, e fallae á rocha perante os seus olhos, e dará a sua agua: assim lhes tirarás agua da rocha, e darás a beber á congregação e aos seus animaes.</p>
+<p><b>9.</b> Então Moysés tomou a vara de diante do Senhor, como lhe tinha ordenado,</p>
+<p><b>10.</b> E Moysés e Aarão congregaram a congregação diante da rocha, e disse-lhes: Ouvi agora, rebeldes, porventura tiraremos agua d’esta rocha para vós?</p>
+<p><b>11.</b> Então Moysés levantou a sua mão, e feriu a rocha duas vezes com a sua vara, e sairam muitas aguas; e bebeu a congregação e os seus animaes.</p>
+<p><b>12.</b> E o Senhor disse a Moysés e a Aarão: Porquanto não me crestes a mim, para me sanctificar diante dos filhos de Israel, por isso não mettereis esta congregação na terra que lhes tenho dado.</p>
+<p><b>13.</b> Estas são as aguas de Meribah, porque os filhos de Israel contenderam com o Senhor: e se sanctificou n’elles.</p>
+<p><b>14.</b> Depois Moysés desde Cades mandou mensageiros ao rei d’Edom, dizendo: Assim diz teu irmão Israel: sabes todo o trabalho que nos sobreveiu:</p>
+<p><b>15.</b> Como nossos paes desceram ao Egypto, e nós no Egypto habitámos muitos dias; e como os egypcios nos maltrataram, a nós e a nossos paes:</p>
+<p><b>16.</b> E clamámos ao Senhor, e elle ouviu a nossa voz, e mandou um anjo, e nos tirou do Egypto: e eis que estamos em Cades, cidade na extremidade dos teus termos.</p>
+<p><b>17.</b> Deixa-nos pois passar pela tua terra; não passaremos pelo campo, nem pelas vinhas, nem beberemos a agua dos poços: iremos pela estrada real; não nos desviaremos para a direita nem para a esquerda, até que passemos pelos teus termos.</p>
+<p><b>18.</b> Porém Edom lhe disse: Não passarás por mim, para que porventura eu não saia á espada ao teu encontro.</p>
+<p><b>19.</b> Então os filhos d’Israel lhe disseram: Subiremos pelo caminho egualado, e se eu e o meu gado bebermos das tuas aguas, darei o preço d’ellas: sem alguma outra coisa sómente passarei a pé.</p>
+<p><b>20.</b> Porém elle disse: Não passarás. E saiu-lhe Edom ao encontro com muita gente, e com mão forte.</p>
+<p><b>21.</b> Assim recusou Edom deixar passar a Israel pelo seu termo: pelo que Israel se desviou d’elle.</p>
+<p><b>22.</b> Então partiram de Cades: e os filhos de Israel, toda a congregação, vieram ao monte de Hor.</p>
+<p><b>23.</b> E fallou o Senhor a Moysés e a Aarão no monte de Hor, nos termos da terra de Edom, dizendo:</p>
+<p><b>24.</b> Aarão recolhido será a seus povos, porque não entrará na terra que tenho dado aos filhos de Israel, porquanto rebeldes fostes á minha bocca, ás aguas de Meribah.</p>
+<p><b>25.</b> Toma a Aarão e a Eleazar, seu filho, e faze-os subir ao monte de Hor.</p>
+<p><b>26.</b> E despe a Aarão os seus vestidos, e veste-os a Eleazar, seu filho, porque Aarão será recolhido, e morrerá ali.</p>
+<p><b>27.</b> Fez pois Moysés como o Senhor lhe ordenara: porque subiram ao monte de Hor perante os olhos de toda a congregação.</p>
+<p><b>28.</b> E Moysés despiu a Aarão os vestidos, e os vestiu a Eleazar, seu filho; e morreu Aarão ali sobre o cume do monte; e desceram Moysés e Eleazar do monte.</p>
+<p><b>29.</b> Vendo pois toda a congregação que Aarão era morto, choraram a Aarão trinta dias, toda a casa de Israel.</p>
+<h3>Números 21</h3>
+<p><b>1.</b> Ouvindo o cananeo, o rei de Harad, que habitava para a banda do sul, que Israel vinha pelo caminho das espias, pelejou contra Israel, e d’elle levou alguns d’elles por prisioneiros.</p>
+<p><b>2.</b> Então Israel fez um voto ao Senhor, dizendo: Se totalmente entregares este povo na minha mão, destruirei totalmente as suas cidades.</p>
+<p><b>3.</b> O Senhor pois ouviu a voz de Israel, e entregou os cananeos, e os destruiu totalmente, a elles e ás suas cidades: e o nome d’aquelle logar chamou Horma.</p>
+<p><b>4.</b> Então partiram do monte de Hor, pelo caminho do Mar Vermelho, a rodear a terra de Edom: porém a alma do povo angustiou-se n’este caminho.</p>
+<p><b>5.</b> E o povo fallou contra Deus e contra Moysés: Porque nos fizestes subir do Egypto para que morressemos n’este deserto? pois aqui nem pão nem agua ha: e a nossa alma tem fastio d’este pão tão vil.</p>
+<p><b>6.</b> Então o Senhor mandou entre o povo serpentes ardentes, que morderam o povo; e morreu muito povo de Israel.</p>
+<p><b>7.</b> Pelo que o povo veiu a Moysés, e disse: Havemos peccado, porquanto temos fallado contra o Senhor e contra ti; ora ao Senhor que tire de nós estas serpentes. Então Moysés orou pelo povo.</p>
+<p><b>8.</b> E disse o Senhor a Moysés: Faze-te uma serpente ardente, e põe-n’a sobre uma haste: e será que viverá todo o mordido que attentar para ella.</p>
+<p><b>9.</b> E Moysés fez uma serpente de metal, e pôl-a sobre uma haste; e era que, mordendo alguma serpente a alguem, attentava para a serpente de metal, e ficava vivo.</p>
+<p><b>10.</b> Então os filhos de Israel partiram, e alojaram-se em Oboth.</p>
+<p><b>11.</b> Depois partiram de Oboth, e alojaram-se nos outeiros de Abarim, no deserto que está defronte de Moab, ao nascente do sol.</p>
+<p><b>12.</b> D’ali partiram, e alojaram-se junto ao ribeiro de Zered.</p>
+<p><b>13.</b> E d’ali partiram, e alojaram-se d’esta banda de Arnon, que está no deserto e sae dos termos dos amorrheos: porque Arnon é o termo de Moab, entre Moab e os amorrheos.</p>
+<p><b>14.</b> Pelo que se diz no livro das guerras do Senhor: Contra Vaheb em Supha, e contra os ribeiros de Arnon,</p>
+<p><b>15.</b> E contra a corrente dos ribeiros, que se volve para a situação de Ar, e se encosta aos termos de Moab.</p>
+<p><b>16.</b> E d’ali se partiram a Beer; este é o poço do qual o Senhor disse a Moysés: Ajunta o povo, e lhe darei agua</p>
+<p><b>17.</b> (Então Israel cantou este cantico: Sobe, poço, cantae d’elle:</p>
+<p><b>18.</b> Tu, poço, que cavaram os principes, que escavaram os nobres do povo, e o legislador com os seus bordões): e do deserto partiram para Mattana;</p>
+<p><b>19.</b> E de Mattana a Nahaliel, e de Nahaliel a Bamoth;</p>
+<p><b>20.</b> E de Bamoth ao valle que está no campo de Moab, no cume de Pisga, e á vista do deserto.</p>
+<p><b>21.</b> Então Israel mandou mensageiros a Sehon, rei dos amorrheos, dizendo:</p>
+<p><b>22.</b> Deixa-me passar pela tua terra; não nos desviaremos pelos campos nem pelas vinhas: as aguas dos poços não beberemos: iremos pela estrada real até que passemos os teus termos.</p>
+<p><b>23.</b> Porem Sehon não deixou passar a Israel pelos seus termos; antes Sehon congregou todo o seu povo, e saiu ao encontro de Israel ao deserto, e veiu a Jazha, e pelejou contra Israel.</p>
+<p><b>24.</b> Mas Israel o feriu ao fio da espada, e tomou a sua terra em possessão, desde Arnon até Jabbok, até aos filhos de Ammon: porquanto o termo dos filhos de Ammon era firme.</p>
+<p><b>25.</b> Assim Israel tomou todas estas cidades: e Israel habitou em todas as cidades dos amorrheos, em Hesbon e em todas as suas aldeias.</p>
+<p><b>26.</b> Porque Hesbon era cidade de Sehon, rei dos amorrheos, e tinha pelejado contra o precedente rei dos moabitas, e tinha tomado da sua mão toda a sua terra até Arnon.</p>
+<p><b>27.</b> Pelo que dizem os que fallam em proverbios: Vinde a Hesbon; edifique-se e fortifique-se a cidade de Sehon.</p>
+<p><b>28.</b> Porque fogo saiu de Hesbon, e uma chamma da cidade de Sehon: e consumiu a Ar dos moabitas, e os senhores dos altos de Arnon.</p>
+<p><b>29.</b> Ai de ti, Moab! perdido és, povo de Chamoz! entregou seus filhos, que iam fugindo, e suas filhas, a ser captivos a Sehon, rei dos amorrheos.</p>
+<p><b>30.</b> E nós os derribámos: Hesbon perdida é até Dibon, e os assolámos até Nophah, que se estende até Medeba.</p>
+<p><b>31.</b> Assim Israel habitou na terra dos amorrheos.</p>
+<p><b>32.</b> Depois mandou Moysés espiar a Jaezer, e tomaram as suas aldeias, e d’aquella possessão lançaram os amorrheos que estavam ali.</p>
+<p><b>33.</b> Então viraram-se, e subiram o caminho de Basan: e Og, rei de Basan, saiu contra elles, elle e todo o seu povo, á peleja em Edrei.</p>
+<p><b>34.</b> E disse o Senhor a Moysés: Não o temas, porque eu t’o tenho dado na tua mão, a elle, e a todo o seu povo, e a sua terra, e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbon.</p>
+<p><b>35.</b> E de tal maneira o feriram, a elle e a seus filhos, e a todo o seu povo, que nenhum d’elles escapou: e tomaram a sua terra em possessão.</p>
+<h3>Números 22</h3>
+<p><b>1.</b> Depois partiram os filhos de Israel, e acamparam-se nas campinas de Moab, d’esta banda do Jordão de Jericó.</p>
+<p><b>2.</b> Vendo pois Balac, filho de Zippor, tudo o que Israel fizera aos amorrheos,</p>
+<p><b>3.</b> Moab temeu muito diante d’este povo, porque era muito: e Moab andava angustiado por causa dos filhos de Israel.</p>
+<p><b>4.</b> Pelo que Moab disse aos anciãos dos midianitas: Agora lamberá esta congregação tudo quanto houver ao redor de nós, como o boi lambe a herva do campo. N’aquelle tempo Balac, filho de Zippor, era rei dos moabitas.</p>
+<p><b>5.</b> Este enviou mensageiros a Balaão, filho de Beor, a Pethor, que está junto ao rio, na terra dos filhos do seu povo, a chamal-o, dizendo: Eis que um povo saiu do Egypto; eis que cobre a face da terra, e parado está defronte de mim.</p>
+<p><b>6.</b> Vem pois agora, rogo-te, amaldiçoa-me este povo, pois mais poderoso é do que eu; porventura o poderei ferir, e o lançarei fóra da terra: porque eu sei que, a quem tu abençoares será abençoado, e a quem tu amaldiçoares será amaldiçoado.</p>
+<p><b>7.</b> Então foram-se os anciãos dos moabitas e os anciãos dos midianitas com o preço dos encantamentos nas suas mãos: e chegaram a Balaão, e lhe fallaram as palavras de Balac.</p>
+<p><b>8.</b> E elle lhes disse: Passae aqui esta noite, e vos trarei a resposta, como o Senhor me fallar: então os principes dos moabitas ficaram com Balaão.</p>
+<p><b>9.</b> E veiu Deus a Balaão, e disse: Quem são estes homens que estão comtigo?</p>
+<p><b>10.</b> E Balaão disse a Deus: Balac, filho de Zippor, rei dos moabitas, m’os enviou, dizendo:</p>
+<p><b>11.</b> Eis que o povo que saiu do Egypto cobriu a face da terra: vem agora, amaldiçoa-m’o; porventura poderei pelejar contra elle, e o lançarei fóra.</p>
+<p><b>12.</b> Então disse Deus a Balaão: Não irás com elles, nem amaldiçoarás a este povo, porquanto bemdito é.</p>
+<p><b>13.</b> Então Balaão levantou-se pela manhã, e disse aos principes de Balac: Ide á vossa terra, porque o Senhor recusa deixar-me ir comvosco.</p>
+<p><b>14.</b> E levantaram-se os principes dos moabitas, e vieram a Balac, e disseram: Balaão recusou vir comnosco.</p>
+<p><b>15.</b> Porém Balac proseguiu ainda em enviar mais principes, e mais honrados do que aquelles,</p>
+<p><b>16.</b> Os quaes vieram a Balaão, e lhe disseram: Assim diz Balac, filho de Zippor: Rogo-te que não te demores em vir a mim,</p>
+<p><b>17.</b> Porque grandemente te honrarei, e farei tudo o que me disseres: vem pois, rogo-te, amaldiçoa-me este povo.</p>
+<p><b>18.</b> Então Balaão respondeu, e disse aos servos de Balac: Ainda que Balac me désse a sua casa cheia de prata e de oiro, eu não poderia traspassar o mandado do Senhor meu Deus, para fazer coisa pequena ou grande;</p>
+<p><b>19.</b> Agora, pois, rogo-vos que tambem aqui fiqueis esta noite, para que eu saiba o que o Senhor me fallar mais.</p>
+<p><b>20.</b> Veiu pois o Senhor a Balaão, de noite, e disse-lhe: Se aquelles homens te vieram chamar, levanta-te, vae com elles; todavia, farás o que eu te disser.</p>
+<p><b>21.</b> Então Balaão levantou-se pela manhã, e albardou a sua jumenta, e foi-se com os principes de Moab.</p>
+<p><b>22.</b> E a ira de Deus accendeu-se, porque elle se ia: e o anjo do Senhor poz-se-lhe no caminho por adversario: e elle ia caminhando, montado na sua jumenta, e dois de seus moços com elle.</p>
+<p><b>23.</b> Viu pois a jumenta o anjo do Senhor, que estava no caminho, com a sua espada desembainhada na mão; pelo que desviou-se a jumenta do caminho, e foi-se pelo campo: então Balaão espancou a jumenta para fazel-a tornar ao caminho.</p>
+<p><b>24.</b> Mas o anjo do Senhor poz-se n’uma vereda de vinhas, havendo uma parede d’esta banda e uma parede da outra.</p>
+<p><b>25.</b> Vendo pois a jumenta o anjo do Senhor, apertou-se contra a parede, e apertou contra a parede o pé de Balaão; pelo que tornou a espancal-a.</p>
+<p><b>26.</b> Então o anjo do Senhor passou mais adiante, e poz-se n’um logar estreito, onde não havia caminho para se desviar nem para a direita nem para a esquerda.</p>
+<p><b>27.</b> E, vendo a jumenta o anjo do Senhor, deitou-se debaixo de Balaão: e a ira de Balaão accendeu-se, e espancou a jumenta com o bordão.</p>
+<p><b>28.</b> Então o Senhor abriu a bocca da jumenta, a qual disse a Balaão: Que te fiz eu, que me espancaste estas tres vezes?</p>
+<p><b>29.</b> E Balaão disse á jumenta: Porque zombaste de mim: oxalá tivesse eu uma espada na mão, porque agora te matara.</p>
+<p><b>30.</b> E a jumenta disse a Balaão: Porventura não sou a tua jumenta, em que cavalgaste desde o tempo que eu fui tua até hoje? costumei eu alguma vez de fazer assim comtigo? E elle respondeu: Não.</p>
+<p><b>31.</b> Então o Senhor abriu os olhos a Balaão, e elle viu o anjo do Senhor, que estava no caminho, e a sua espada desembainhada na mão: pelo que inclinou a cabeça, e prostrou-se sobre a sua face.</p>
+<p><b>32.</b> Então o anjo do Senhor lhe disse: Porque já tres vezes espancaste a tua jumenta? Eis que eu sahi para ser teu adversario, porquanto o teu caminho é perverso diante de mim:</p>
+<p><b>33.</b> Porém a jumenta me viu, e já tres vezes se desviou de diante de mim: se ella se não desviara de diante de mim, na verdade que eu agora te tivera matado, e a ella deixara com vida.</p>
+<p><b>34.</b> Então Balaão disse ao anjo do Senhor: Pequei, que não soube que estava n’este caminho para me oppôr: e agora, se parece mal aos teus olhos, tornar-me-hei.</p>
+<p><b>35.</b> E disse o anjo do Senhor a Balaão: Vae-te com estes homens; mas sómente a palavra que eu fallar a ti esta fallarás. Assim Balaão foi-se com os principes de Balac.</p>
+<p><b>36.</b> Ouvindo pois Balac que Balaão vinha, saiu-lhe ao encontro até á cidade de Moab, que está no termo de Arnon, na extremidade do termo d’elle.</p>
+<p><b>37.</b> E Balac disse a Balaão: Porventura não enviei diligentemente a chamar-te? porque não vieste a mim? não posso eu na verdade honrar-te?</p>
+<p><b>38.</b> Então Balaão disse a Balac: Eis que eu tenho vindo a ti: porventura poderei eu agora de alguma fórma fallar alguma coisa? a palavra que Deus pozer na minha bocca esta fallarei.</p>
+<p><b>39.</b> E Balaão foi com Balac, e vieram a Quiriath-huzoth.</p>
+<p><b>40.</b> Então Balac matou bois e ovelhas; e d’elles enviou a Balaão e aos principes que estavam com elle.</p>
+<p><b>41.</b> E succedeu que, pela manhã, Balac tomou a Balaão, e o fez subir aos altos de Baal, e viu elle d’ali a ultima parte do povo.</p>
+<h3>Números 23</h3>
+<p><b>1.</b> Então Balaão disse a Balac: Edifica-me aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros.</p>
+<p><b>2.</b> Fez pois Balac como Balaão dissera: e Balac e Balaão offereceram um bezerro e um carneiro sobre cada altar.</p>
+<p><b>3.</b> Então Balaão disse a Balac: Fica-te ao pé do teu holocausto, e eu irei; porventura o Senhor me sairá ao encontro, e o que me mostrar te notificarei. Então foi a um alto.</p>
+<p><b>4.</b> E, encontrando-se Deus com Balaão, lhe disse este: Preparei sete altares, e offereci um bezerro e um carneiro sobre cada altar.</p>
+<p><b>5.</b> Então o Senhor poz a palavra na bocca de Balaão, e disse: Torna-te para Balac, e falla assim.</p>
+<p><b>6.</b> E, tornando para elle, eis que estava ao pé do seu holocausto, elle e todos os principes dos moabitas.</p>
+<p><b>7.</b> Então alçou a sua parabola, e disse: Da Syria me mandou trazer Balac, rei dos moabitas, das montanhas do oriente, dizendo: Vem, amaldiçoa-me a Jacob; e vem, detesta a Israel.</p>
+<p><b>8.</b> Como amaldiçoarei o que Deus não amaldiçoa? e como detestarei, quando o Senhor não detesta?</p>
+<p><b>9.</b> Porque do cume das penhas o vejo, e dos outeiros o contemplo: eis que este povo habitará só, e entre as gentes não será contado.</p>
+<p><b>10.</b> Quem contará o pó de Jacob e o numero da quarta parte de Israel? a minha alma morra da morte dos justos, e seja o meu fim como o seu.</p>
+<p><b>11.</b> Então disse Balac a Balaão: Que me fizeste? chamei-te para amaldiçoar os meus inimigos, mas eis que inteiramente os abençoaste.</p>
+<p><b>12.</b> E elle respondeu, e disse: Porventura não terei cuidado de fallar o que o Senhor poz na minha bocca?</p>
+<p><b>13.</b> Então Balac lhe disse: Rogo-te que venhas comigo a outro logar, d’onde o verás; verás sómente a ultima parte d’elle, mas a todo elle não verás: e amaldiçoa-m’o d’ali.</p>
+<p><b>14.</b> Assim o tomou comsigo ao campo de Zophim, ao cume de Pisga: e edificou sete altares, e offereceu um bezerro e um carneiro sobre cada altar.</p>
+<p><b>15.</b> Então disse a Balac: Fica aqui ao pé do teu holocausto, e eu irei ali ao seu encontro.</p>
+<p><b>16.</b> E, encontrando-se o Senhor com Balaão, poz uma palavra na sua bocca, e disse: Torna para Balac, e falla assim.</p>
+<p><b>17.</b> E, vindo a elle, eis-que estava ao pé do holocausto, e os principes dos moabitas com elle: disse-lhe pois Balac: Que coisa fallou o Senhor?</p>
+<p><b>18.</b> Então alçou a sua parabola, e disse: Levanta-te, Balac, e ouve: inclina os teus ouvidos a mim, filho de Zippor.</p>
+<p><b>19.</b> Deus não é homem, para que minta; nem filho do homem, para que se arrependa: porventura diria elle, e não o faria? ou fallaria, e não o confirmaria?</p>
+<p><b>20.</b> Eis que recebi mandado de abençoar: pois elle tem abençoado, e eu não o posso revogar.</p>
+<p><b>21.</b> Não viu iniquidade em Israel, nem contemplou maldade em Jacob: o Senhor seu Deus é com elle, e n’elle, e entre elles se ouve o alarido d’um rei.</p>
+<p><b>22.</b> Deus os tirou do Egypto; as suas forças são como as do unicornio.</p>
+<p><b>23.</b> Pois contra Jacob não vale encantamento, nem adivinhação contra Israel: n’este tempo se dirá de Jacob e d’Israel: Que coisas Deus tem obrado!</p>
+<p><b>24.</b> Eis que o povo se levantará como leoa, e se exalçará como leão: não se deitará até que coma a presa, e beba o sangue de mortos.</p>
+<p><b>25.</b> Então Balac disse a Balaão: Nem totalmente o amaldiçoarás, nem totalmente o abençoarás.</p>
+<p><b>26.</b> Porém Balaão respondeu, e disse a Balac: Não te fallei eu, dizendo: Tudo o que o Senhor fallar aquillo farei?</p>
+<p><b>27.</b> Disse mais Balac a Balaão: Ora vem, e te levarei a outro logar: porventura bem parecerá aos olhos de Deus que d’ali m’o amaldiçoes.</p>
+<p><b>28.</b> Então Balac levou Balaão comsigo ao cume de Peor, que olha para a banda do deserto.</p>
+<p><b>29.</b> Balaão disse a Balac: Edifica-me aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros.</p>
+<p><b>30.</b> Balac pois fez como dissera Balaão; e offereceu um bezerro e um carneiro sobre cada altar.</p>
+  `,
+  44: `
+<h3>Números 24</h3>
+<p><b>1.</b> Vendo Balaão que bem parecia aos olhos do Senhor que abençoasse a Israel, não se foi esta vez como d’antes ao encontro dos encantamentos: mas poz o seu rosto para o deserto.</p>
+<p><b>2.</b> E, levantando Balaão os seus olhos, e vendo a Israel, que habitava segundo as suas tribus, veiu sobre elle o Espirito de Deus.</p>
+<p><b>3.</b> E alçou a sua parabola, e disse: Falla, Balaão, filho de Beor, e falla o homem d’olhos abertos;</p>
+<p><b>4.</b> Falla aquelle que ouviu os ditos de Deus, o que vê a visão do Todo-poderoso caido em extasis e d’olhos abertos:</p>
+<p><b>5.</b> Que boas são as tuas tendas, ó Jacob! as tuas moradas ó Israel.</p>
+<p><b>6.</b> Como ribeiros se estendam, como jardins ao pé dos rios: como arvores de sandalo o Senhor os plantou, como cedros junto ás aguas,</p>
+<p><b>7.</b> De seus baldes manarão aguas, e a sua semente estará em muitas aguas: e o seu rei se exalçará mais do que Agag, e o seu reino será levantado.</p>
+<p><b>8.</b> Deus o tirou do Egypto; as suas forças são como as do unicornio: consumirá as gentes, seus inimigos, e quebrará seus ossos, e com as suas settas os atravessará.</p>
+<p><b>9.</b> Encurvou-se, deitou-se como leão, e como leoa: quem o despertará? bemditos os que te abençoarem, e malditos os que te amaldiçoarem.</p>
+<p><b>10.</b> Então a ira de Balac se accendeu contra Balaão, e bateu elle as suas palmas: e Balac disse a Balaão: Para amaldiçoar os meus inimigos te tenho chamado; porém agora já tres vezes os abençoaste inteiramente.</p>
+<p><b>11.</b> Agora pois foge para o ten logar: eu tinha dito que te honraria grandemente; mas eis que o Senhor te privou d’esta honra.</p>
+<p><b>12.</b> Então Balaão disse a Balac: Não fallei eu tambem aos teus mensageiros, que me enviaste, dizendo:</p>
+<p><b>13.</b> Ainda que Balac me désse a sua casa cheia de prata e oiro, não posso traspassar o mandado do Senhor, fazendo bem ou mal de meu proprio coração: o que o Senhor fallar, isso fallarei eu.</p>
+<p><b>14.</b> Agora pois eis que me vou ao meu povo: vem, avisar-te-hei do que este povo fará ao teu povo nos ultimos dias.</p>
+<p><b>15.</b> Então alçou a sua parabola, e disse: Falla Balaão, filho de Beor, e falla o homem d’olhos abertos;</p>
+<p><b>16.</b> Falla aquelle que ouviu os ditos de Deus, e o que sabe a sciencia do Altissimo: o que viu a visão do Todo Poderoso, caido em extasis, e d’olhos abertos:</p>
+<p><b>17.</b> Vel-o-hei, mas não agora contemplal-o-hei mas não de perto: uma estrella procederá de Jacob, e um sceptro subirá de Israel, que ferirá os termos dos moabitas, e destruirá todos os filhos de Seth.</p>
+<p><b>18.</b> E Edom será uma possessão, e Seir tambem será uma possessão hereditaria para os seus inimigos: pois Israel fará proezas.</p>
+<p><b>19.</b> E dominará um de Jacob, e matará os que restam das cidades.</p>
+<p><b>20.</b> E vendo os amalequitas, alçou a sua parabola, e disse: Amalek é o primeiro das gentes; porém o seu fim será para perdição.</p>
+<p><b>21.</b> E vendo os quenitas, alçou a sua parabola, e disse: Firme está a tua habitação, e pozeste o teu ninho na penha.</p>
+<p><b>22.</b> Todavia o quenita será consumido, até que Assur te leve por prisioneiro.</p>
+<p><b>23.</b> E, alçando ainda a sua parabola, disse: Ai, quem viverá, quando Deus fizer isto?</p>
+<p><b>24.</b> E as naus das costas de Chittim affligirão a Assur; tambem affligirão a Heber; e tambem elle será para perdição.</p>
+<p><b>25.</b> Então Balaão levantou-se, e foi-se, e voltou ao seu logar, e tambem Balac foi-se pelo seu caminho.</p>
+<h3>Números 25</h3>
+<p><b>1.</b> E Israel deteve-se em Sittim, e o povo começou a fornicar com as filhas dos moabitas.</p>
+<p><b>2.</b> E convidaram o povo aos sacrificios dos seus deuses; e o povo comeu, e inclinou-se aos seus deuses.</p>
+<p><b>3.</b> Juntando-se pois Israel a Baalpeor, a ira do Senhor se accendeu contra Israel.</p>
+<p><b>4.</b> Disse o Senhor a Moysés: Toma todos os Cabeças do povo, e enforca-os ao Senhor diante do sol, e o ardor da ira do Senhor se retirará d’Israel.</p>
+<p><b>5.</b> Então Moysés disse aos juizes d’Israel: Cada um mate os seus homens que se conjuntaram a Baalpeor.</p>
+<p><b>6.</b> E eis que veiu um homem dos filhos de Israel, e trouxe a seus irmãos uma midianita aos olhos de Moysés, e aos olhos de toda a congregação dos filhos de Israel, chorando elles diante da tenda da congregação.</p>
+<p><b>7.</b> Vendo isso Phineas, filho de Eleazar, o filho d’Aarão, sacerdote, se levantou do meio da congregação, e tomou uma lança na sua mão;</p>
+<p><b>8.</b> E foi após do varão israelita até á tenda, e os atravessou a ambos, ao varão israelita e á mulher, pela sua barriga: então a praga cessou de sobre os filhos de Israel.</p>
+<p><b>9.</b> E os que morreram d’aquella praga foram vinte e quatro mil.</p>
+<p><b>10.</b> Então o Senhor fallou a Moysés, dizendo:</p>
+<p><b>11.</b> Phineas, filho d’Eleazar, o filho d’Aarão sacerdote, desviou a minha ira de sobre os filhos de Israel, pois zelou o meu zelo no meio d’elles; que no meu zelo não consumi os filhos d’Israel.</p>
+<p><b>12.</b> Portanto dize: Eis que lhe dou o meu concerto de paz,</p>
+<p><b>13.</b> E elle, e a sua semente depois d’elle, terá o concerto do sacerdocio perpetuo; porquanto teve zelo pelo seu Deus, e fez propiciação pelos filhos d’Israel.</p>
+<p><b>14.</b> E o nome do israelita morto, que foi morto com a midianita, era Zimri, filho de Salu, maioral da casa paterna dos simeonitas.</p>
+<p><b>15.</b> E o nome da mulher midianita, morta, era Cosbi, filha de Zur, cabeça do povo da casa paterna entre os midianitas.</p>
+<p><b>16.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>17.</b> Affligireis os midianitas e os ferireis,</p>
+<p><b>18.</b> Porque elles vos affligiram a vós outros com os seus enganos com que vos enganaram no negocio de Peor, e no negocio de Cosbi, filha do maioral dos midianitas, a irmã d’elles, que foi morta no dia da praga no negocio de Peor.</p>
+<h3>Números 26</h3>
+<p><b>1.</b> Aconteceu pois que, depois d’aquella praga, fallou o Senhor a Moysés, e a Eleazar, filho d’Aarão o sacerdote, dizendo:</p>
+<p><b>2.</b> Tomae a somma de toda a congregação dos filhos de Israel, da edade de vinte annos e para cima, segundo as casas de seus paes: todo o que em Israel sae ao exercito.</p>
+<p><b>3.</b> Fallou-lhes pois Moysés e Eleazar o sacerdote, nas campinas de Moab, ao pé do Jordão de Jericó, dizendo:</p>
+<p><b>4.</b> Conta o povo da edade de vinte annos e para cima, como o Senhor ordenara a Moysés e aos filhos d’Israel, que sairam do Egypto.</p>
+<p><b>5.</b> Ruben, o primogenito de Israel: os filhos de Ruben foram Hanoch, do qual era a familia dos hanochitas: de Pallu a familia dos palluitas;</p>
+<p><b>6.</b> De Hezrona, familia dos hezronitas: de Carmi, a familia dos carmitas:</p>
+<p><b>7.</b> Estas são as familias dos rubenitas: e os que foram d’elles contados, foram quarenta e tres mil e setecentos e trinta.</p>
+<p><b>8.</b> E os filhos de Pallu, Eliab:</p>
+<p><b>9.</b> E os filhos d’Eliab, Nemuel, e Dathan, e Abiram: estes, Dathan e Abiram, foram os afamados da congregação, que moveram a contenda contra Moysés e contra Aarão na congregação de Coré, quando moveram a contenda contra o Senhor;</p>
+<p><b>10.</b> E a terra abriu a sua bocca, e os tragou com Coré, quando morreu a congregação: quando o fogo consumiu duzentos e cincoenta homens, e foram por signal.</p>
+<p><b>11.</b> Mas os filhos de Coré não morreram.</p>
+<p><b>12.</b> Os filhos de Simeão, segundo as suas familias: de Nemuel, a familia dos nemuelitas: de Jamin, a familia dos jaminitas: de Jachin, a familia dos jachinitas:</p>
+<p><b>13.</b> De Zerah, a familia dos zerahitas: de Saul, a familia dos saulitas.</p>
+<p><b>14.</b> Estas são as familias dos simeonitas vinte e dois mil e duzentos.</p>
+<p><b>15.</b> Os filhos de Gad, segundo as suas gerações: de Zephon, a familia dos zephonitas: de Haggi, a familia dos haggitas: de Suni, a familia dos sunitas:</p>
+<p><b>16.</b> De Ozni, a familia dos oznitas: de Heri, a familia dos heritas:</p>
+<p><b>17.</b> De Arod, a familia dos aroditas: de Areli, a familia dos arelitas.</p>
+<p><b>18.</b> Estas são as familias dos filhos de Gad, segundo os que foram d’elles contados, quarenta mil e quinhentos.</p>
+<p><b>19.</b> Os filhos de Judah, Er e Onan: mas Er e Onan morreram na terra de Canaan.</p>
+<p><b>20.</b> Assim os filhos de Judah foram segundo as suas familias; de Selah a familia dos selanitas: de Pharez, a familia dos pharezitas; de Zerah, a familia dos zerahitas.</p>
+<p><b>21.</b> E os filhos de Pharez foram; de Hezron, a familia dos hezronitas: de Hamul, a familia doa hamulitas.</p>
+<p><b>22.</b> Estas são as familias de Judah, segundo os que foram d’elles contados, setenta e seis mil e quinhentos.</p>
+<p><b>23.</b> Os filhos d’Issacar, segundo as suas familias, foram; de Tola, a familia dos tolaitas: de Puva a familia dos puvitas,</p>
+<p><b>24.</b> De Jasub a familia dos jasubitas: de Simron, a familia dos simronitas.</p>
+<p><b>25.</b> Estas são as familias d’Issacar, segundo os que foram d’elles contados, sessenta e quatro mil e trezentos.</p>
+<p><b>26.</b> Os filhos de Zebulon, segundo as suas familias, foram; de Sered, a familia dos sereditas: d’Elon, a familia dos elonitas: de Jahleel, a familia dos jahleelitas.</p>
+<p><b>27.</b> Estas são as familias dos zebulonitas, segundo os que foram d’elles contados, sessenta mil e quinhentos.</p>
+<p><b>28.</b> Os filhos de José segundo as suas familias, foram Manasseh e Ephraim.</p>
+<p><b>29.</b> Os filhos de Manasseh foram; de Machir, a familia dos machiritas; e Machir gerou a Gilead: de Gilead, a familia dos gileaditas.</p>
+<p><b>30.</b> Estes são os filhos de Gilead: de Jezer, a familia dos jezeritas: de Helek, a familia das helekitas:</p>
+<p><b>31.</b> E d’Asriel, a familia dos asrielitas: e de Sechen, a familia dos sechenitas:</p>
+<p><b>32.</b> E de Semida, a familia dos semidaitas: e de Hepher, a familia dos hepheritas.</p>
+<p><b>33.</b> Porém Selofad, filho de Hepher, não tinha filhos, senão filhas: e os nomes das filhas de Selofad foram Machla, Noa, Hogla, Milca e Tirza.</p>
+<p><b>34.</b> Estas são as familias de Manasseh: e os que foram d’elles contados, foram cincoenta e dois mil e setecentos.</p>
+<p><b>35.</b> Estes são os filhos d’Ephraim, segundo as suas familias: de Sutelah, a familia dos sutelahitas: de Becher, a familia dos becheritas: de Tahan, a familia dos tahanitas.</p>
+<p><b>36.</b> E estes são os filhos de Sutelah: d’Eran, a familia dos eranitas.</p>
+<p><b>37.</b> Estas são as familias dos filhos d’Ephraim, segundo os que foram d’elles contados, trinta e dois mil e quinhentos: estes são os filhos de José, segundo as suas familias.</p>
+<p><b>38.</b> Os filhos de Benjamin, segundo as suas familias; de Bela, a familia dos belaitas: d’Asbel, a familia dos asbelitas: de Ahiram, a familia dos ahiramitas;</p>
+<p><b>39.</b> De Supham, a familia dos suphamitas: de Hupham, a familia dos huphamitas.</p>
+<p><b>40.</b> E os filhos de Bela foram Ard e Naaman: d’Ard a familia dos arditas: de Naaman a familia dos naamanitas.</p>
+<p><b>41.</b> Estes são os filhos de Benjamin, segundo as suas familias: e os que foram d’elles contados, foram quarenta e cinco mil e seiscentos.</p>
+<p><b>42.</b> Estes são os filhos de Dan, segundo as suas familias; de Suham a familia dos suhamitas: estas são as familias de Dan, segundo as suas familias.</p>
+<p><b>43.</b> Todas as familias dos suhamitas, secundo os que foram d’elles contados, foram sessenta e quatro mil e quatrocentos.</p>
+<p><b>44.</b> Os filhos d’Aser, segundo as suas familias, foram: d’Imna, a familia dos imnaitas: d’Isvi, a familia dos isvitas, de Berish, a familia dos beriitas.</p>
+<p><b>45.</b> Dos filhos de Beriah, foram; de Heber, a familia dos heberitas; de Malchiel, a familia dos malchielitas.</p>
+<p><b>46.</b> E o nome da filha d’Aser foi Serah.</p>
+<p><b>47.</b> Estas são as familias dos filhos d’Aser, segundo os que foram d’elles contados, cincoenta e tres mil e quatrocentos.</p>
+<p><b>48.</b> Os filhos de Naphtali, segundo as suas familias: de Jahzeel, a familia dos jahzeelitas: de Guni, a familia dos gunitas:</p>
+<p><b>49.</b> De Jezer, a familia dos jezeritas: de Sillem, a familia dos sillemitas.</p>
+<p><b>50.</b> Estas são as familias de Naphtali, segundo as suas familias: e os que foram d’elles contados, foram quarenta e cinco mil e quatrocentos.</p>
+<p><b>51.</b> Estes são os contados dos filhos d’Israel, seiscentos e um mil e setecentos e trinta.</p>
+<p><b>52.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>53.</b> A estes se repartirá a terra em herança, segundo o numero dos nomes.</p>
+<p><b>54.</b> Aos muitos multiplicarás a sua herança, e aos poucos diminuirás a sua herança: a cada qual se dará a sua herança, segundo os que foram d’elles contados.</p>
+<p><b>55.</b> Todavia a terra se repartirá por sortes: segundo os nomes das tribus de seus paes a herdarão.</p>
+<p><b>56.</b> Segundo sair a sorte, se repartirá a herança d’elles entre os muitos e poucos.</p>
+<p><b>57.</b> E estes são os que foram contados de Levi, segundo as suas familias: de Gerson, a familia dos gersonitas; de Kohath, a familia dos kohathitas; de Merari, a familia dos meraritas.</p>
+<p><b>58.</b> Estas são as familias de Levi: a familia dos libnitas, a familia dos hebronitas, a familia dos mahlitas, a familia dos musitas, a familia dos corhitas: e Kohath gerou a Amram.</p>
+<p><b>59.</b> E o nome da mulher de Amram foi Jochebed, filha de Levi, a qual a Levi nasceu no Egypto: e esta a Amram pariu Aarão, e Moysés, e Miriam, sua irmã.</p>
+<p><b>60.</b> E a Aarão nasceram Nadab, Abihu, Eleazar, e Ithamar.</p>
+<p><b>61.</b> Porém Nadab e Abihu morreram quando trouxeram fogo estranho perante o Senhor.</p>
+<p><b>62.</b> E foram os que foram d’elles contados vinte e tres mil, todo o macho da edade de um mez e para cima: porque estes não foram contados entre os filhos de Israel, porquanto lhes não foi dada herança entre os filhos de Israel.</p>
+<p><b>63.</b> Estes são os que foram contados por Moysés e Eleazar, o sacerdote, que contaram os filhos de Israel nas campinas de Moab, ao pé do Jordão de Jericó.</p>
+<p><b>64.</b> E entre estes nenhum houve dos que foram contados por Moysés e Aarão, o sacerdote; quando contaram aos filhos de Israel no deserto de Sinai.</p>
+<p><b>65.</b> Porque o Senhor dissera d’elles que certamente morreriam no deserto: e nenhum d’elles ficou, senão Caleb, filho de Jefoné, e Josué, filho de Nun.</p>
   `
 
 };
