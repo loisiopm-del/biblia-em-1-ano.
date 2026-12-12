@@ -9335,5 +9335,167 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> Então ele entrou, e pôs-se diante de seu senhor. E disse-lhe Eliseu: de onde vens, Geazi? E disse: Teu servo não foi nem a uma nem a outra parte.</p>
 <p><b>26.</b> Porém ele lhe disse: Porventura não foi contigo o meu coração, quando aquele homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
 <p><b>27.</b> Portanto a lepra de Naamã se pegará a ti e à tua semente para sempre. Então saiu de diante dele leproso, branco como a neve.</p>
+  `,
+  92: `
+<h3>1 Reis 6 — Salomão edifica o templo.</h3>
+<p><b>1.</b> E Sucedeu que no ano de quatrocentos e oitenta, depois de saírem os filhos de Israel do Egito, no ano quarto do reinado de Salomão sobre Israel, no mês de Ziv (este é o mês segundo), começou a edificar a casa do Senhor.</p>
+<p><b>2.</b> E a casa que o rei Salomão edificou ao Senhor era de sessenta côvados de comprimento, e de vinte côvados de largura, e de trinta côvados de altura.</p>
+<p><b>3.</b> E o pórtico diante do templo da casa era de vinte côvados de comprimento, segundo a largura da casa, e de dez côvados de largura diante da casa.</p>
+<p><b>4.</b> E fez à casa janelas de vista estreita.</p>
+<p><b>5.</b> Edificou em redor da parede da casa câmaras, em redor das paredes da casa, tanto do templo como do oráculo: e assim lhe fez câmaras colaterais em redor.</p>
+<p><b>6.</b> A camara de baixo era de cinco côvados de largura, e a do meio de seis côvados de largura, e a terceira de sete côvados de largura; porque pela parte de fora da casa em redor fizera encostos, para não travarem das paredes da casa.</p>
+<p><b>7.</b> E edificava-se a casa com pedras preparadas, como as traziam se edificava; de maneira que nem martelo, nem machado, nem nenhum outro instrumento de ferro se ouviu na casa quando a edificavam.</p>
+<p><b>8.</b> A porta da camara do meio estava à banda direita da casa, e por corações se subia á do meio, e da do meio á terceira.</p>
+<p><b>9.</b> Assim pois edificou a casa, e a aperfeiçoou: e cobriu a casa com pranchões e taboados de cedro.</p>
+<p><b>10.</b> Também edificou as câmaras a toda a casa de cinco côvados de altura, e as travou com a casa com madeira de cedro.</p>
+<p><b>11.</b> Então veio a palavra do Senhor a Salomão, dizendo:</p>
+<p><b>12.</b> Quanto a esta casa que tu edificas, se andares nos meus estatutos, e fizeres os meus juízos, e guardares todos os meus mandamentos, andando neles, confirmarei para contigo a minhá palavra, a qual falei a David, teu pai;</p>
+<p><b>13.</b> E habitarei no meio dos filhos de Israel, e não desampararei o meu povo de Israel.</p>
+<p><b>14.</b> Assim edificou Salomão aquella casa, e a aperfeiçoou.</p>
+<p><b>15.</b> Também cobriu as paredes da casa por dentro com tábuas de cedro; desde o soalho da casa até ao tecto tudo cobriu com madeira por dentro: e cobriu o soalho da casa com tábuas de faia.</p>
+<p><b>16.</b> Edificou mais vinte côvados de tábuas de cedro nos lados da casa, desde o soalho até ás paredes: e por dentro lh’as edificou para o oráculo, para o Santo dos Santos.</p>
+<p><b>17.</b> Era pois a casa de quarenta côvados, a saber: o templo interior.</p>
+<p><b>18.</b> E o cedro da casa por dentro era lavrado de botões e flores abertas: tudo era cedro, pedra nenhuma se via.</p>
+<p><b>19.</b> E por dentro da casa interior preparou o oráculo, para pôr ali a arca do concerto do Senhor.</p>
+<p><b>20.</b> E o oráculo no interior era de vinte côvados de comprimento, e de vinte côvados de largura, e de vinte côvados de altura: e o cobriu de ouro puro: Também cobriu de cedro o altar.</p>
+<p><b>21.</b> E cobriu Salomão a casa por dentro de ouro puro: e com cadeias de ouro pôs um véu diante do oráculo, e o cobriu com ouro.</p>
+<p><b>22.</b> Assim toda a casa cobriu de ouro, até acabar toda a casa: Também todo o altar que estava diante do oráculo cobriu de ouro.</p>
+<p><b>23.</b> E no oráculo fez dois querubins de madeira olearia, cada um da altura de dez côvados.</p>
+<p><b>24.</b> E uma asa de um cherubim era de cinco côvados, e a outra asa do cherubim de outros cinco côvados; dez côvados havia desde a extremidade de uma das suas asas até á extremidade da outra das suas asas.</p>
+<p><b>25.</b> Assim era Também de dez côvados o outro cherubim: ambos os querubins eram de uma mesma medida e de um mesmo talhe.</p>
+<p><b>26.</b> A altura de um cherubim de dez côvados, e assim a do outro cherubim.</p>
+<p><b>27.</b> E pôs a estes querubins no meio da casa de dentro; e os querubins estendiam as asas, de maneira que a asa de um tocava na parede, e a asa do outro cherubim tocava na outra parede: e as suas asas no meio da casa tocavam uma na outra.</p>
+<p><b>28.</b> E cobriu de ouro os querubins.</p>
+<p><b>29.</b> E todas as paredes da casa em redor lavrou de esculturas e entalhes de querubins, e de palmas, e de flores abertas, por dentro e por fora.</p>
+<p><b>30.</b> Também cobriu de ouro o soalho da casa, por dentro e por fora.</p>
+<p><b>31.</b> E à entrada do oráculo fez portas de madeira olearia: o umbral de cima com as ombreiras faziam a quinta parte da parede.</p>
+<p><b>32.</b> Também as duas portas eram de madeira olearia; e lavrou nelas entalhes de querubins, e de palmas, e de flores abertas, os quaes cobriu de ouro: Também estendeu ouro sobre os querubins e sobre as palmas.</p>
+<p><b>33.</b> E assim fez á porta do templo ombreiras de madeira olearia, da quarta parte da parede.</p>
+<p><b>34.</b> E eram as duas portas de madeira de faia; e as duas folhas de uma porta eram dobradiças, assim como eram Também dobradiças as duas folhas entalhadas das outras portas.</p>
+<p><b>35.</b> E as lavrou de querubins, e de palmas, e de flores abertas, e as cobriu de ouro acommodado ao lavor.</p>
+<p><b>36.</b> Também edificou o pátio interior de três ordens de pedras lavradas e de uma ordem de vigas de cedro.</p>
+<p><b>37.</b> No ano quarto se pôs o fundamento da casa do Senhor, no mês de Ziv.</p>
+<p><b>38.</b> E no ano undecimo, no mês de Bul, que é o mês oitavo, se acabou esta casa com todos os seus aparelhos, e com tudo o que lhe convinha: e a edificou em sete anos.</p>
+
+<h3>1 Reis 7 — Salomão constrói o palácio e os utensílios do templo.</h3>
+<p><b>1.</b> Porém a sua casa edificou Salomão em treze anos: e acabou toda a sua casa.</p>
+<p><b>2.</b> Também edificou a casa do bosque do Libano de cem côvados de comprimento, e de cinquenta côvados de largura, e de trinta côvados de altura, sobre quatro ordens de colunas de cedro, e vigas de cedro sobre as colunas.</p>
+<p><b>3.</b> E por cima estava coberta de cedro sobre as costas, que estavam sobre quarenta e cinco colunas, quinze em cada ordem.</p>
+<p><b>4.</b> E havia três ordens de janelas; e uma janela estava defronte da outra janela, em três ordens.</p>
+<p><b>5.</b> Também todas as portas e ombreiras quadradas eram de uma mesma vista; e uma janela estava defronte da outra, em três ordens.</p>
+<p><b>6.</b> Depois fez um pórtico de colunas de cinquenta côvados de comprimento e de trinta côvados de largura; e o pórtico estava defronte d’elas, e as colunas com as grossas vigas defronte d’elas.</p>
+<p><b>7.</b> Também fez o pórtico para o trono onde julgava, para pórtico do juízo, que estava coberto de cedro de soalho a soalho.</p>
+<p><b>8.</b> E em sua casa em que morava havia outro pátio por dentro do pórtico, de obra semelhante a este: Também para a filhá de Faraó, que Salomão tomara por mulher, fez uma casa semelhante áquelle pórtico.</p>
+<p><b>9.</b> Todas estas coisas eram de pedras finíssimas, cortadas á medida, serradas á serra por dentro e por fora; e isto desde o fundamento até ás beiras do tecto, e por fora até ao grande pátio.</p>
+<p><b>10.</b> Também estava fundado sobre pedras finas, pedras grandes; sobre pedras de dez côvados e pedras de oito côvados.</p>
+<p><b>11.</b> E em cima sobre pedras finas, lavradas segundo as medidas, e cedros.</p>
+<p><b>12.</b> E era o pátio grande em redor de três ordens de pedras lavradas, com uma ordem de vigas de cedro: assim era Também o pátio interior da casa do Senhor e o pórtico d’aquella casa.</p>
+<p><b>13.</b> E enviou o rei Salomão, e mandou trazer a Hirão de Tiro.</p>
+<p><b>14.</b> Era este filho de uma mulher viúva, da tribu de Naftali, e fora seu pai um homem de Tiro, que trabalhava em cobre; e era cheio de sabedoria, e de entendimento, e de ciência para fazer toda a obra de cobre: este veio ao rei Salomão, e fez toda a sua obra.</p>
+<p><b>15.</b> Porque formou duas colunas de cobre: a altura de cada coluna era de dezoito côvados, e um fio de doze côvados cercava cada uma das colunas.</p>
+<p><b>16.</b> Também fez dois capitéis de fundição de cobre para pôr sobre as cabeças das colunas: de cinco côvados era a altura de um capitel, e de cinco côvados a altura do outro capitel.</p>
+<p><b>17.</b> As redes eram de obra de rede, as ligas de obra de cadeia para os capitéis que estavam sobre a cabeça das colunas, sete para um capitel e sete para o outro capitel.</p>
+<p><b>18.</b> Assim fez as colunas, juntamente com duas fileiras em redor sobre uma rede, para cobrir os capitéis que estavam sobre a cabeça das romãs; assim Também fez com o outro capitel.</p>
+<p><b>19.</b> E os capitéis que estavam sobre a cabeça das colunas eram de obra de lírios no pórtico, de quatro côvados.</p>
+<p><b>20.</b> Os capitéis pois sobre as duas colunas estavam Também defronte, em cima da barriga que estava junto á rede; e duzentas romãs, em fileiras em redor, estavam Também sobre o outro capitel.</p>
+<p><b>21.</b> Depois levantou as colunas no pórtico do templo: e levantando a coluna direita, chamou o seu nome Jaquim; e levantando a coluna esquerda, chamou o seu nome Boaz.</p>
+<p><b>22.</b> E sobre a cabeça das colunas estava a obra de lírios: e assim se acabou a obra das colunas.</p>
+<p><b>23.</b> Fez mais o mar de fundição, de dez côvados de uma borda até á outra borda, redondo ao redor, e de cinco côvados de alto; e um cordão de trinta côvados o cingia em redor.</p>
+<p><b>24.</b> E por baixo da sua borda em redor havia botões que o cingiam; por dez côvados cercavam aquelle mar em redor; duas ordens destes botões foram fundidas na sua fundição.</p>
+<p><b>25.</b> E firmava-se sobre doze bois, três que olhavam para o norte, e três que olhavam para o occidente, e três que olhavam para o sul, e três que olhavam para o oriente: e o mar em cima estava sobre eles, e todas as suas partes posteriores para a banda de dentro.</p>
+<p><b>26.</b> E a grossura era de um palmo, e a sua borda como a obra da borda de um copo, ou de flor de lírios; elle levava dois mil batos.</p>
+<p><b>27.</b> Fez Também as dez bases de cobre: o comprimento de uma base de quatro côvados, e de quatro côvados a sua largura, e três côvados a sua altura.</p>
+<p><b>28.</b> E esta era a obra das bases: tinham cintas, e as cintas estavam entre as molduras.</p>
+<p><b>29.</b> E sobre as cintas que estavam entre as molduras havia leões, bois, e querubins, e sobre as molduras uma base por cima: e debaixo dos leões e dos bois junturas d’obra estendida.</p>
+<p><b>30.</b> E uma base tinhá quatro rodas de metal, e laminas de cobre; e os seus quatro cantos tinham ombros: debaixo da pia estavam estes ombros fundidos, da banda de cada uma das junturas.</p>
+<p><b>31.</b> E a sua boca estava dentro da coroa, e de um covado por cima: e era a sua boca redonda da obra da base de covado e meio: e Também sobre a sua boca havia entalhes, e as suas cintas eram quadradas, não redondas.</p>
+<p><b>32.</b> E as quatro rodas estavam debaixo das cintas, e os eixos das rodas na base: e era a altura de cada roda de covado e meio.</p>
+<p><b>33.</b> E era a obra das rodas como a obra da roda de carro: seus eixos, e suas caibras, e seus cubos, e seus raios, todos eram fundidos.</p>
+<p><b>34.</b> E havia quatro ombros aos quatro cantos de cada base: seus ombros saíam da base.</p>
+<p><b>35.</b> E no alto de cada base havia uma altura redonda de meio covado ao redor: Também sobre o alto de cada base havia asas e cintas, que saíam d’elas.</p>
+<p><b>36.</b> E nas pranchas das suas asas e nas suas cintas lavrou querubins, leões, e palmas, segundo o vazio de cada uma, e junturas em redor.</p>
+<p><b>37.</b> Conforme a esta fez as dez bases: todas tinham uma mesma fundição, uma mesma medida, e um mesmo entalhe.</p>
+<p><b>38.</b> Também fez duas pias de cobre: em cada pia cabiam quarenta batos, e cada pia era de quatro côvados, e sobre cada uma das dez bases estava uma pia.</p>
+<p><b>39.</b> E pôs cinco bases à direita da casa, e cinco à esquerda da casa: porém o mar pôs ao lado direito da casa para a banda do oriente, da parte do sul.</p>
+<p><b>40.</b> Depois fez Hirão as pias, e as pás, e as bacias: e acabou Hirão de fazer toda a obra que fez para o rei Salomão, para a casa do Senhor:</p>
+<p><b>41.</b> A saber: as duas colunas, e os globos dos capitéis que estavam sobre a cabeça das duas colunas: e as duas redes, para cobrir os dois globos dos capitéis que estavam sobre a cabeça das colunas.</p>
+<p><b>42.</b> E as quatrocentas romãs para as duas redes, a saber: duas carreiras de romãs para cada rede, para cobrirem os dois globos dos capitéis que estavam em cima das colunas;</p>
+<p><b>43.</b> Juntamente com as dez bases, e as dez pias sobre as bases;</p>
+<p><b>44.</b> Como Também um mar, e os doze bois debaixo daquele mar;</p>
+<p><b>45.</b> E os caldeirões, e as pás, e as bacias, e todos estes vasos que fez Hirão para o rei Salomão, para a casa do Senhor, todos eram de cobre burnido.</p>
+<p><b>46.</b> Na planície do Jordão, o rei os fundiu, em terra barrenta: entre Sucote e Zartã.</p>
+<p><b>47.</b> E deixou Salomão de pesar todos os vasos, pelo seu excessivo numero: nem se averiguou o peso do cobre.</p>
+<p><b>48.</b> Também fez Salomão todos os vasos que convinham à casa do Senhor: o altar de ouro, e a mesa de ouro, sobre a qual estavam os pães da proposição.</p>
+<p><b>49.</b> E os castiçais, cinco à direita e cinco à esquerda, diante do oráculo, de ouro finissimo; e as flores, e as lampadas, e os espevitadores, Também de ouro.</p>
+<p><b>50.</b> Como Também as taças, e os apagadores, e as bacias, e os perfumadores, e os brazeiros, de ouro finissimo: e as couceiras para as portas da casa interior para o lugar santíssimo, e as das portas da casa do templo, Também de ouro.</p>
+<p><b>51.</b> Assim se acabou toda a obra que fez o rei Salomão para a casa do Senhor: então trouxe Salomão as coisas santas de seu pai David; a prata, e o ouro, e os vasos pôs entre os tesouros da casa do Senhor.</p>
+
+<h3>1 Reis 8 — A dedicação do templo e a oração de Salomão.</h3>
+<p><b>1.</b> Então congregou Salomão os anciãos de Israel, e todos os Cabeças das tribos, os principes dos pais, d’entre os filhos de Israel, ao rei Salomão em Jerusalém; para fazerem subir a arca do concerto do Senhor da cidade de David, que é Sião.</p>
+<p><b>2.</b> E todos os homens de Israel se congregaram na festa, ao rei Salomão, no mês de Etanim, que é o sétimo mês.</p>
+<p><b>3.</b> E vieram todos os anciãos de Israel: e os sacerdotes alçaram a arca.</p>
+<p><b>4.</b> E trouxeram a arca do Senhor para cima, e o tabernaculo da congregação, juntamente com todos os vasos sagrados que havia no tabernaculo; assim os trouxeram para cima os sacerdotes e os levitas.</p>
+<p><b>5.</b> E o rei Salomão, e toda a congregação de Israel, que se congregara a elle, estava com elle diante da arca, sacrificando ovelhas e vacas, que se não podiam contar nem numerar pela multidão.</p>
+<p><b>6.</b> Assim trouxeram os sacerdotes a arca do concerto do Senhor ao seu lugar, ao oráculo da casa, ao lugar santíssimo, até debaixo das asas dos querubins.</p>
+<p><b>7.</b> Porque os querubins estendiam ambas as asas sobre o lugar da arca: e cobriam os querubins a arca e os seus varaes por cima.</p>
+<p><b>8.</b> E os varaes sobresairam tanto, que as pontas dos varaes se viam desde o santuário diante do oráculo, porém de fora se não viam: e ficaram ali até ao dia d’hoje.</p>
+<p><b>9.</b> Na arca nada havia, senão só as duas tábuas de pedra, que Moisés ali pusera junto a Horeb, quando o Senhor contratou com os filhos de Israel, saindo eles da terra do Egito.</p>
+<p><b>10.</b> E Sucedeu que, saindo os sacerdotes do santuário, uma nuvem encheu a casa do Senhor.</p>
+<p><b>11.</b> E não podiam ter-se em pé os sacerdotes para ministrar, por causa da nuvem, porque a glória do Senhor enchera a casa do Senhor.</p>
+<p><b>12.</b> Então disse Salomão: O Senhor disse que habitaria nas trevas.</p>
+<p><b>13.</b> Certamente te edifiquei uma casa para morada, assento para a tua eterna habitação.</p>
+<p><b>14.</b> Então virou o rei o seu rosto, e abençoou toda a congregação de Israel: e toda a congregação de Israel estava em pé.</p>
+<p><b>15.</b> E disse: Bendito seja o Senhor, o Deus de Israel, que falou pela sua boca a David meu pai, e pela sua mão o cumpriu, dizendo:</p>
+<p><b>16.</b> Desde o dia em que eu tirei o meu povo Israel do Egito, não escolhi cidade alguma de todas as tribos de Israel, para edificar alguma casa para ali estabelecer o meu nome: porém escolhi a David, para que presidisse sobre o meu povo Israel.</p>
+<p><b>17.</b> Também David, meu pai, propusera em seu coração o edificar casa ao nome do Senhor, o Deus de Israel.</p>
+<p><b>18.</b> Porém o Senhor disse a David, meu pai: Porquanto propôseste no teu coração o edificar casa ao meu nome bem fizeste em o propôr no teu coração.</p>
+<p><b>19.</b> Todavia tu não edificarás esta casa: porém teu filho, que sair de teus lombos, edificará esta casa ao meu nome.</p>
+<p><b>20.</b> Assim confirmou o Senhor a sua palavra que tinhá dito: porque me levantei em lugar de David, meu pai, e me assentei no trono de Israel, como tem dito o Senhor; e edifiquei uma casa ao nome do Senhor, o Deus de Israel.</p>
+<p><b>21.</b> E constitui ali lugar para a arca em que está o concerto do Senhor, o qual fez com nossos pais, quando os tirou da terra do Egito.</p>
+<p><b>22.</b> E pôs-se Salomão diante do altar do Senhor, em frente de toda a congregação de Israel: e estendeu as suas mãos para os céus,</p>
+<p><b>23.</b> E disse: Ó Senhor Deus de Israel, não há Deus como tu, em cima nos céus nem em baixo na terra: que guardas o concerto e a beneficencia a teus servos que andam com todo o seu coração diante de ti.</p>
+<p><b>24.</b> Que guardaste a teu servo David, meu pai, o que lhe disseras: porque com a tua boca o disseste, e com a tua mão o cumpriste, como neste dia se vê.</p>
+<p><b>25.</b> Agora pois, ó Senhor Deus de Israel, guarda a teu servo David, meu pai, o que lhe falaste, dizendo: Não te faltará sucessor diante de mim, que se assente no trono de Israel: somente que teus filhos guardem o seu caminho, para andarem diante de mim como tu andaste diante de mim.</p>
+<p><b>26.</b> Agora Também, ó Deus de Israel, cumpra-se a tua palavra que disseste a teu servo David, meu pai.</p>
+<p><b>27.</b> Mas, na verdade, habitaria Deus na terra? eis que os céus, e até o céu dos céus, te não compreenderiam, quanto menos esta casa que eu tenho edificado.</p>
+<p><b>28.</b> Volve-te pois para a oração de teu servo, e para a sua súplica, ó Senhor meu Deus, para ouvires o clamor e a oração que o teu servo hoje faz diante de ti.</p>
+<p><b>29.</b> Para que os teus olhos noite e dia estejam abertos sobre esta casa, sobre este lugar, do qual disseste: O meu nome estará ali; para ouvires a oração que o teu servo fizer neste lugar.</p>
+<p><b>30.</b> Ouve pois a súplica do teu servo, e do teu povo Israel, que orarem neste lugar; Também ouve tu no lugar da tua habitação nos céus; ouve Também, e perdoa.</p>
+<p><b>31.</b> Quando alguém peccar contra o seu proximo, e puserem sobre elle juramento de maldição, para o ajuramentarem a si mesmo, e vier juramento de maldição diante do teu altar n’esta casa,</p>
+<p><b>32.</b> Ouve tu então nos céus, e obra, e julga a teus servos, condenando ao injusto, fazendo recair o seu proceder sobre a sua cabeça, e justificando ao justo, rendendo-lhe segundo a sua justiça.</p>
+<p><b>33.</b> Quando o teu povo Israel for ferido diante do inimigo, por ter pecado contra ti, e se converterem a ti, e confessarem o teu nome, e orarem e suplicarem a ti n’esta casa,</p>
+<p><b>34.</b> Ouve tu então nos céus, e perdoa o pecado do teu povo Israel, e torna-o a levar à terra que tens dado a seus pais.</p>
+<p><b>35.</b> Quando os céus se cerrarem, e não houver chuva, por terem pecado contra ti, e orarem neste lugar, e confessarem o teu nome, e se converterem dos seus pecados, havendo-os tu afligido.</p>
+<p><b>36.</b> Ouve tu então nos céus, e perdoa o pecado de teus servos e do teu povo Israel, ensinando-lhe o bom caminho em que andem, e dá chuva na tua terra que deste ao teu povo em herança.</p>
+<p><b>37.</b> Quando houver fome na terra, quando houver peste, quando houver queima de searas, ferrugem, gafanhotos e pulgão, quando o seu inimigo o cercar na terra das suas portas, ou houver alguma praga ou doença.</p>
+<p><b>38.</b> Toda a oração, toda a súplica, que qualquer homem de todo o teu povo Israel fizer, conhecendo cada um a chaga do seu coração, e estendendo as suas mãos para esta casa.</p>
+<p><b>39.</b> Ouve tu então nos céus, assento da tua habitação, e perdoa, e obra, e dá a cada um conforme a todos os seus caminhos, e segundo vires o seu coração, porque só tu conheces o coração de todos os filhos dos homens.</p>
+<p><b>40.</b> Para que te temam todos os dias que viverem na terra que deste a nossos pais.</p>
+<p><b>41.</b> E Também ouve ao estrangeiro, que não for do teu povo Israel, porém vier de terras remotas, por amor do teu nome</p>
+<p><b>42.</b> (Porque ouvirão do teu grande nome, e da tua forte mão, e do teu braço estendido), e vier orar para esta casa,</p>
+<p><b>43.</b> Ouve tu nos céus, assento da tua habitação, e faze conforme a tudo o que o estrangeiro a ti clamar, a fim de que todos os povos da terra conheçam o teu nome, para te temerem como o teu povo Israel, e para saberem que o teu nome é invocado sobre esta casa que tenho edificado.</p>
+<p><b>44.</b> Quando o teu povo sair à guerra contra o seu inimigo, pelo caminho por que os enviares, e orarem ao Senhor, para a banda d’esta cidade, que tu elegeste, e d’esta casa, que edifiquei ao teu nome,</p>
+<p><b>45.</b> Ouve então nos céus a sua oração e a sua súplica, e faze-lhes justiça.</p>
+<p><b>46.</b> Quando peccarem contra ti (pois não há homem que não peque), e tu te indignares contra eles, e os entregares ás mãos do inimigo, para que os captivarem os levem em cativeiro à terra do inimigo, quer longe ou perto esteja,</p>
+<p><b>47.</b> E na terra aonde forem levados em cativeiro tornarem em si, e se converterem, e na terra do seu cativeiro te suplicarem, dizendo: Pecamos, e perversamente obramos, e commettemos iniquidade;</p>
+<p><b>48.</b> E se converterem a ti com todo o seu coração e com toda a sua alma, na terra de seus inimigos que os levaram em cativeiro, e orarem a ti para a banda da sua terra que deste a seus pais, para esta cidade que elegeste, e para esta casa que edifiquei ao teu nome;</p>
+<p><b>49.</b> Ouve então nos céus, assento da tua habitação, a sua oração e a sua súplica, e faze-lhes justiça;</p>
+<p><b>50.</b> E perdoa ao teu povo que houver pecado contra ti, e todas as suas prevaricações com que houverem prevaricado contra ti; e dá-lhes misericórdia perante aqueles que os teem captivos, para que deles tenham compaixão.</p>
+<p><b>51.</b> Porque são o teu povo e a tua herança que tiraste da terra do Egito, do meio do forno de ferro.</p>
+<p><b>52.</b> Para que teus olhos estejam abertos à súplica do teu servo e à súplica do teu povo Israel, a fim de os ouvirdes em tudo quanto clamarem a ti.</p>
+<p><b>53.</b> Pois tu para tua herança os elegeste de todos os povos da terra, como tens dito pelo ministério de Moisés, teu servo, quando tiraste a nossos pais do Egito, Senhor JEHOVAH.</p>
+<p><b>54.</b> Sucedeu pois que, acabando Salomão de fazer ao Senhor esta oração e esta súplica, estando de joelhos e com as mãos estendidas para os céus, se levantou de diante do altar do Senhor.</p>
+<p><b>55.</b> E pôs-se em pé, e abençoou a toda a congregação de Israel em alta voz, dizendo:</p>
+<p><b>56.</b> Bendito seja o Senhor, que deu repouso ao seu povo Israel, segundo tudo o que disse: nem uma só palavra caiu de todas as suas boas palavras que falou pelo ministério de Moisés, seu servo.</p>
+<p><b>57.</b> O Senhor nosso Deus seja conosco, como foi com nossos pais; não nos desampare, e não nos deixe.</p>
+<p><b>58.</b> Inclinando a si o nosso coração, para andar em todos os seus caminhos, e para guardar os seus mandamentos, e os seus estatutos, e os seus juízos que ordenou a nossos pais.</p>
+<p><b>59.</b> E que estas minhas palavras, com que suppliquei perante o Senhor, estejam perto, diante do Senhor nosso Deus, de dia e de noite, para que execute o juízo do seu servo e o juízo do seu povo Israel, a cada qual no seu dia,</p>
+<p><b>60.</b> Para que todos os povos da terra saibam que o Senhor é Deus, e que não há outro.</p>
+<p><b>61.</b> E seja o vosso coração inteiro para com o Senhor nosso Deus, para andardes nos seus estatutos, e guardardes os seus mandamentos como hoje.</p>
+<p><b>62.</b> E o rei e todo o Israel com elle sacrificaram sacrifícios perante a face do Senhor.</p>
+<p><b>63.</b> E offereceu Salomão em sacrificio pacifico o que sacrificou ao Senhor, vinte e duas mil vacas e cento e vinte mil ovelhas: assim o rei e todos os filhos de Israel consagraram a casa do Senhor.</p>
+<p><b>64.</b> No mesmo dia santificou o rei o meio do átrio que estava diante da casa do Senhor; porquanto ali preparara os holocaustos e as ofertas com a gordura dos sacrifícios pacificos: porque o altar de cobre que estava diante da face do Senhor era muito pequeno para nele caberem os holocaustos, e as ofertas, e a gordura dos sacrifícios pacificos.</p>
+<p><b>65.</b> No mesmo tempo celebrou Salomão a festa, e todo o Israel com elle, uma grande congregação, desde a entrada de Hamath até ao rio do Egito, perante a face do Senhor nosso Deus; por sete dias, e mais sete dias: quatorze dias.</p>
+<p><b>66.</b> E no oitavo dia despediu o povo, e eles abençoaram o rei: então se foram às suas tendas, alegres e gozosos de coração, por causa de todo o bem que o Senhor fizera a David seu servo, e a Israel seu povo.</p>
   `
 };
