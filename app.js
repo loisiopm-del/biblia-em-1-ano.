@@ -26,5 +26,5 @@ $("complete-reading").addEventListener("click",()=>{const d=Number($("complete-r
 $("previous-day").addEventListener("click",()=>showReader(currentReaderDay-1));$("next-day").addEventListener("click",()=>showReader(currentReaderDay+1));
 $("close-celebration").addEventListener("click",()=>{$("celebration").classList.add("hidden");render()});
 $("share-app").addEventListener("click",async()=>{const url=location.href;if(navigator.share){try{await navigator.share({title:"Bíblia em 1 Ano",text:"Vamos ler a Bíblia em 1 ano?",url})}catch{}}else if(navigator.clipboard){await navigator.clipboard.writeText(url);$("share-app").textContent="Link copiado!"}});
-if("serviceWorker"in navigator&&location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}))}
+if("serviceWorker"in navigator&&location.protocol!=="file:"){window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("./service-worker.js",{updateViaCache:"none"});reg.update().catch(()=>{});let hadController=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(hadController)return;hadController=true;location.reload()})}catch(e){}})}
 render();
