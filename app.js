@@ -12,7 +12,8 @@ function firstPending(){for(let i=1;i<=365;i++)if(!state.done.includes(i))return
 function dayDate(day){return addDays(state.startDate||state.signupDate,day-1+state.dateShift)}
 function adjustSchedule(){if(!state.startDate)return;const next=firstPending();if(!next)return;if(state.done.length&&!state.schedulePolicyVersion){const target=addDays(today(),1);state.dateShift+=Math.round((fromISO(target)-fromISO(dayDate(next)))/86400000);state.schedulePolicyVersion=1;save()}const expected=dayDate(next);if(expected<today()){state.dateShift+=Math.round((fromISO(today())-fromISO(expected))/86400000);save()}}
 function chapterAt(global){let n=global;for(const [name,count] of BOOKS){if(n<=count)return [name,n];n-=count}return ["Apocalipse",22]}
-function dayIcon(day){if(day%4!==0)return "";const icons=["😄","🌼","🤠","🦋","🐱","🌻","🎈","☀️","🐢","🍀","🐧","🌈"];return icons[(Math.floor(day/4)-1)%icons.length]}\nfunction refFor(day){const total=BOOKS.reduce((s,b)=>s+b[1],0);const start=Math.floor((day-1)*total/365)+1;const end=Math.floor(day*total/365);const a=chapterAt(start),b=chapterAt(end);return a[0]===b[0]?a[0]+" "+a[1]+(a[1]===b[1]?"":"–"+b[1]):a[0]+" "+a[1]+" – "+b[0]+" "+b[1]}
+function dayIcon(day){if(day%4!==0)return "";const icons=["😄","🌼","🤠","🦋","🐱","🌻","🎈","☀️","🐢","🍀","🐧","🌈"];return icons[(Math.floor(day/4)-1)%icons.length]}
+function refFor(day){const total=BOOKS.reduce((s,b)=>s+b[1],0);const start=Math.floor((day-1)*total/365)+1;const end=Math.floor(day*total/365);const a=chapterAt(start),b=chapterAt(end);return a[0]===b[0]?a[0]+" "+a[1]+(a[1]===b[1]?"":"–"+b[1]):a[0]+" "+a[1]+" – "+b[0]+" "+b[1]}
 const $=id=>document.getElementById(id);
 function show(id){["welcome","home","reader"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
 function fmt(s){return fromISO(s).toLocaleDateString("pt-BR",{day:"2-digit",month:"long",year:"numeric"})}
