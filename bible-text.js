@@ -9227,113 +9227,113 @@ window.BIBLE_READINGS = {
 <p><b>46.</b> E o rei mandou a Benaia, filho de Joiada, o qual saiu, e deu sobre ele, e morreu: assim foi confirmado o reino na mão de Salomão.</p>
   `,
   91: `
-<h3>II Reis 3</h3>
-<h4>Eliseo salva tres reis com os seus exércitos.</h4>
-<p><b>1.</b> E Jorão, filho de Achab, começou a reinar sobre Israel em Samaria no décimo oitavo ano de Josaphat, rei de Judah: e reinou doze anos.</p>
+<h3>2 Reis 3</h3>
+<h4>Eliseu salva três reis com os seus exércitos.</h4>
+<p><b>1.</b> E Jorão, filho de Acabe, começou a reinar sobre Israel em Samaria no décimo oitavo ano de Josafá, rei de Judá: e reinou doze anos.</p>
 <p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estátua de Baal, que seu pai fizera.</p>
-<p><b>3.</b> contudo aderiu aos pecados de Jeroboão, filho de Nebat, que fizera pecar a Israel; não se apartou deles.</p>
-<p><b>4.</b> Então Mesa, rei dos moabitas, era contratante de gado, e pagava ao rei de Israel cem mil cordeiros, e cem mil carneiros com a sua lã.</p>
-<p><b>5.</b> sucedeu porém que, morrendo Achab, se rebelou o rei dos moabitas contra o rei de Israel.</p>
+<p><b>3.</b> contudo aderiu aos pecados de Jeroboão, filho de Nebate, que fizera pecar a Israel; não se apartou deles.</p>
+<p><b>4.</b> Então Mesa, rei dos moabitas, era criador de gado, e pagava ao rei de Israel cem mil cordeiros, e cem mil carneiros com a sua lã.</p>
+<p><b>5.</b> Sucedeu porém que, morrendo Acabe, se rebelou o rei dos moabitas contra o rei de Israel.</p>
 <p><b>6.</b> Por isso Jorão ao mesmo tempo saiu de Samaria, e fez revista de todo o Israel.</p>
-<p><b>7.</b> E foi, e enviou a Josaphat, rei de Judah, dizendo: O rei dos moabitas se rebelou contra mim; irás tu comigo à guerra contra os moabitas? E disse ele: Subirei; e eu serei como tu, o meu povo como o teu povo, e os meus cavalos como os teus cavalos.</p>
+<p><b>7.</b> E foi, e enviou a Josafá, rei de Judá, dizendo: O rei dos moabitas se rebelou contra mim; iràs tu comigo à guerra contra os moabitas? E disse ele: Subirei; e eu serei como tu, o meu povo como o teu povo, e os meus cavalos como os teus cavalos.</p>
 <p><b>8.</b> E ele disse: Por que caminho subiremos? Então disse ele: Pelo caminho do deserto de Edom.</p>
-<p><b>9.</b> E partiu o rei de Israel, e o rei de Judah, e o rei de Edom; e andaram rodeando com uma marcha de sete dias, e o exercito, e o gado que os seguia não tinham água.</p>
-<p><b>10.</b> Então disse o rei de Israel: Ah! que o Senhor chamou a estes tres reis, para os entregar nas mãos dos moabitas.</p>
-<p><b>11.</b> E disse Josaphat: Não ha aqui algum profeta do Senhor, para que consultemos ao Senhor por ele? Então respondeu um dos servos do rei de Israel, e disse: Aqui está Eliseo, filho de Saphat, que deitava água sobre as mãos de Elias.</p>
-<p><b>12.</b> E disse Josaphat: Está com ele a palavra do Senhor. Então o rei de Israel, e Josaphat e o rei de Edom desceram a ele.</p>
-<p><b>13.</b> Mas Eliseo disse ao rei de Israel: Que tenho eu comtigo? vai aos profetas de teu pai e aos profetas de tua mãe. Porém o rei de Israel lhe disse: Não, porque o Senhor chamou a estes tres reis para os entregar nas mãos dos moabitas.</p>
-<p><b>14.</b> E disse Eliseo: Vive o Senhor dos exércitos, em cuja presença estou, que se eu não respeitasse a presença de Josaphat, rei de Judah, não olharia para ti nem te veria.</p>
+<p><b>9.</b> E partiu o rei de Israel, e o rei de Judá, e o rei de Edom; e andaram rodeando com uma marcha de sete dias, e o exército, e o gado que os seguia não tinham água.</p>
+<p><b>10.</b> Então disse o rei de Israel: Ah! que o Senhor chamou a estes três reis, para os entregar nas mãos dos moabitas.</p>
+<p><b>11.</b> E disse Josafá: Não há aqui algum profeta do Senhor, para que consultemos ao Senhor por ele? Então respondeu um dos servos do rei de Israel, e disse: Aqui está Eliseu, filho de Safate, que derramava água sobre as mãos de Elias.</p>
+<p><b>12.</b> E disse Josafá: Está com ele a palavra do Senhor. Então o rei de Israel, e Josafá e o rei de Edom desceram a ele.</p>
+<p><b>13.</b> Mas Eliseu disse ao rei de Israel: Que tenho eu contigo? vai aos profetas de teu pai e aos profetas de tua mãe. Porém o rei de Israel lhe disse: Não, porque o Senhor chamou a estes três reis para os entregar nas mãos dos moabitas.</p>
+<p><b>14.</b> E disse Eliseu: Vive o Senhor dos exércitos, em cuja presença estou, que se eu não respeitasse a presença de Josafá, rei de Judá, não olharia para ti nem te veria.</p>
 <p><b>15.</b> Ora, pois, trazei-me um tangedor. E sucedeu que, tangendo o tangedor, veio sobre ele a mão do Senhor.</p>
-<p><b>16.</b> E disse: Assim diz o Senhor: Fazei neste valle muitas covas;</p>
-<p><b>17.</b> Porque assim diz o Senhor: Não vereis vento, e não vereis chuva; todavia este valle se encherá de tanta água, que bebereis vós, e o vosso gado e os vossos animaes.</p>
-<p><b>18.</b> E ainda isto é pouco aos olhos do Senhor: tambem entregará ele os moabitas nas vossas mãos.</p>
-<p><b>19.</b> E ferireis a todas as cidades fortes, e a todas as cidades escolhidas, e todas as boas arvores cortareis, e entupireis todas as fontes de água, e damnificareis com pedras todos os bons campos.</p>
-<p><b>20.</b> E sucedeu que pela manhã, offerecendo-se a oferta de manjares, eis que vinham as águas pelo caminho de Edom: e a terra se encheu de água.</p>
-<p><b>21.</b> Ouvindo pois todos os moabitas que os reis tinham subido para pelejarem contra eles, convocaram a todos os que cingiam cinto e de ahi para cima, e pozeram-se ás fronteiras.</p>
+<p><b>16.</b> E disse: Assim diz o Senhor: Fazei neste vale muitas covas;</p>
+<p><b>17.</b> Porque assim diz o Senhor: Não vereis vento, e não vereis chuva; todavia este vale se encherá de tanta água, que bebereis vós, e o vosso gado e os vossos animais.</p>
+<p><b>18.</b> E ainda isto é pouco aos olhos do Senhor: também entregará ele os moabitas nas vossas mãos.</p>
+<p><b>19.</b> E ferireis a todas as cidades fortes, e a todas as cidades escolhidas, e todas as boas árvores cortareis, e entupireis todas as fontes de água, e danificareis com pedras todos os bons campos.</p>
+<p><b>20.</b> E sucedeu que pela manhã, oferecendo-se a oferta de manjares, eis que vinham as águas pelo caminho de Edom: e a terra se encheu de água.</p>
+<p><b>21.</b> Ouvindo pois todos os moabitas que os reis tinham subido para pelejarem contra eles, convocaram a todos os que cingiam cinto e de aí para cima, e puseram-se ás fronteiras.</p>
 <p><b>22.</b> E, levantando-se de madrugada, e saindo o sol sobre as águas, viram os moabitas defronte deles as águas vermelhas como o sangue.</p>
-<p><b>23.</b> E disseram: Isto é sangue; certamente que os reis se destruiram à espada e se mataram um ao outro! agora pois à preza, moabitas!</p>
-<p><b>24.</b> Porém, chegando eles ao arraial de Israel, os israelitas se levantaram, e feriram os moabitas, os quaes fugiram diante deles; e ainda os feriram nas suas terras, ferindo ali tambem os moabitas.</p>
-<p><b>25.</b> E arrazaram as cidades, e cada um lançou a sua pedra em todos os bons campos, e os entulharam, e entupiram todas as fontes de águas, e cortaram todas as boas arvores, até que só em Kir-hareseth deixaram ficar as pedras, mas os fundeiros a cercaram e a feriram.</p>
-<p><b>26.</b> Mas, vendo o rei dos moabitas que a peleja prevalecia contra ele, tomou comsigo setecentos homens que arrancavam espada, para romperem contra o rei de Edom, porém não poderam.</p>
-<p><b>27.</b> Então tomou a seu filho primogenito, que havia de reinar em seu lugar, e o ofereceu em holocausto sobre o muro; pelo que houve grande indignação em Israel: por isso retiraram-se dele, e voltaram para a sua terra.</p>
-<h3>II Reis 4</h3>
-<h4>Eliseo augmenta o azeite da viuva.</h4>
-<p><b>1.</b> E uma mulher das mulheres dos filhos dos profetas, clamou a Eliseo, dizendo: Meu marido, teu servo, morreu; e tu sabes que o teu servo temia ao Senhor; e veio o credor, a levar-me os meus dois filhos para serem servos.</p>
-<p><b>2.</b> E Eliseo lhe disse: Que te hei de eu fazer? declara-me que é o que tens em casa. E ela disse: Tua serva não tem nada em casa, senão uma botija de azeite.</p>
-<p><b>3.</b> Então disse ele: vai, pede para ti vasos emprestados, a todos os teus visinhos, vasos vasios, não poucos.</p>
+<p><b>23.</b> E disseram: Isto é sangue; certamente que os reis se destruíram à espada e se mataram um ao outro! agora pois à preza, moabitas!</p>
+<p><b>24.</b> Porém, chegando eles ao arraial de Israel, os israelitas se levantaram, e feriram os moabitas, os quais fugiram diante deles; e ainda os feriram nas suas terras, ferindo ali também os moabitas.</p>
+<p><b>25.</b> E arrazaram as cidades, e cada um lançou a sua pedra em todos os bons campos, e os entulharam, e entupiram todas as fontes de águas, e cortaram todas as boas árvores, até que só em Kir-hareseth deixaram ficar as pedras, mas os fundeiros a cercaram e a feriram.</p>
+<p><b>26.</b> Mas, vendo o rei dos moabitas que a peleja prevalecia contra ele, tomou consigo setecentos homens que arrancavam espada, para romperem contra o rei de Edom, porém não puderam.</p>
+<p><b>27.</b> Então tomou a seu filho primogênito, que havia de reinar em seu lugar, e o ofereceu em holocausto sobre o muro; pelo que houve grande indignação em Israel: por isso retiraram-se dele, e voltaram para a sua terra.</p>
+<h3>2 Reis 4</h3>
+<h4>Eliseu aumenta o azeite da viúva.</h4>
+<p><b>1.</b> E uma mulher das mulheres dos filhos dos profetas, clamou a Eliseu, dizendo: Meu marido, teu servo, morreu; e tu sabes que o teu servo temia ao Senhor; e veio o credor, a levar-me os meus dois filhos para serem servos.</p>
+<p><b>2.</b> E Eliseu lhe disse: Que te hei de eu fazer? declara-me que é o que tens em casa. E ela disse: Tua serva não tem nada em casa, senão uma botija de azeite.</p>
+<p><b>3.</b> Então disse ele: vai, pede para ti vasos emprestados, a todos os teus vizinhos, vasos vazios, não poucos.</p>
 <p><b>4.</b> Então entra, e fecha a porta sobre ti, e sobre teus filhos, e deita o azeite em todos aqueles vasos, e põe à parte o que estiver cheio.</p>
 <p><b>5.</b> Partiu pois dele, e fechou a porta sobre si e sobre seus filhos; e eles lhe traziam os vasos, e ela os enchia.</p>
-<p><b>6.</b> E sucedeu que, cheios que foram os vasos, disse a seu filho: Traze-me ainda um vaso. Porém ele lhe disse: Não ha mais vaso nenhum. Então o azeite parou.</p>
+<p><b>6.</b> E sucedeu que, cheios que foram os vasos, disse a seu filho: Traze-me ainda um vaso. Porém ele lhe disse: Não há mais vaso nenhum. Então o azeite parou.</p>
 <p><b>7.</b> Então veio ela, e o fez saber ao homem de Deus; e disse ele: vai, vende o azeite, e paga a tua dívida; e tu e teus filhos vivei do resto.</p>
 <h4>A sunamita e o seu filho.</h4>
-<p><b>8.</b> sucedeu tambem um dia que, indo Eliseo a Sunem, havia ali uma mulher grave, a qual o reteve a comer pão: e sucedeu que todas as vezes que passava para ali se retirava a comer pão.</p>
+<p><b>8.</b> Sucedeu também um dia que, indo Eliseu a Sunem, havia ali uma mulher grave, a qual o reteve a comer pão: e sucedeu que todas as vezes que passava para ali se retirava a comer pão.</p>
 <p><b>9.</b> E ela disse a seu marido: Eis que tenho observado, que este que sempre passa por nós é um santo homem de Deus.</p>
-<p><b>10.</b> Façamos-lhe pois um pequeno quarto junto ao muro, e ali lhe ponhamos uma cama, e uma mesa, e uma cadeira e um candieiro: e ha de ser que, vindo ele a nós, para ali se retirará.</p>
+<p><b>10.</b> Façamos-lhe pois um pequeno quarto junto ao muro, e ali lhe ponhamos uma cama, e uma mesa, e uma cadeira e um candeeiro: e há de ser que, vindo ele a nós, para ali se retirará.</p>
 <p><b>11.</b> E sucedeu um dia que veio ali, e retirou-se àquele quarto, e se deitou ali.</p>
 <p><b>12.</b> Então disse ao seu moço Geazi: Chama esta sunamita. E chamando-a ele, ela se pôs diante dele.</p>
-<p><b>13.</b> Porque lhe tinha dito: Dize-lhe: Eis que tu nos tens tratado com todo o desvelo; que se ha de fazer por ti? haverá alguma coisa de que se fale por ti ao rei, ou ao chefe do exercito? E dissera ela: Eu habito no meio do meu povo.</p>
-<p><b>14.</b> Então disse ele: Que se ha de fazer pois por ela? E Geazi disse: Ora ela não tem filho, e seu marido é velho.</p>
+<p><b>13.</b> Porque lhe tinha dito: Dize-lhe: Eis que tu nos tens tratado com todo o cuidado; que se há de fazer por ti? haverá alguma coisa de que se fale por ti ao rei, ou ao chefe do exército? E dissera ela: Eu habito no meio do meu povo.</p>
+<p><b>14.</b> Então disse ele: Que se há de fazer pois por ela? E Geazi disse: Ora ela não tem filho, e seu marido é velho.</p>
 <p><b>15.</b> Pelo que disse ele: Chama-a. E, chamando-a ele, ela se pôs à porta.</p>
-<p><b>16.</b> E ele disse: A este tempo determinado, segundo o tempo da vida, abraçarás um filho. E disse ela: Não, meu senhor, homem de Deus, não mintas à tua serva.</p>
-<p><b>17.</b> E concebeu a mulher, e pariu um filho, ao tal tempo determinado, segundo o tempo da vida que Eliseo lhe dissera.</p>
+<p><b>16.</b> E ele disse: A este tempo determinado, segundo o tempo da vida, abraçaràs um filho. E disse ela: Não, meu senhor, homem de Deus, não mintas à tua serva.</p>
+<p><b>17.</b> E concebeu a mulher, e deu à luz um filho, ao tal tempo determinado, segundo o tempo da vida que Eliseu lhe dissera.</p>
 <p><b>18.</b> E, crescendo o filho, sucedeu que um dia saiu para seu pai que estava com os segadores.</p>
 <p><b>19.</b> E disse a seu pai: Ai, a minha cabeça! ai, a minha cabeça! Então disse a um moço: Leva-o a sua mãe.</p>
 <p><b>20.</b> E ele o tomou, e o levou a sua mãe: e esteve sobre os seus joelhos até ao meio dia, e morreu.</p>
 <p><b>21.</b> E subiu ela, e o deitou sobre a cama do homem de Deus; e fechou sobre ele a porta, e saiu.</p>
 <p><b>22.</b> E chamou a seu marido, e disse: Manda-me já um dos moços, e uma das jumentas, para que corra ao homem de Deus, e para que volte.</p>
-<p><b>23.</b> E disse ele: Porque vaes a ele hoje? não é lua nova nem sábado. E ela disse: Tudo vai bem.</p>
+<p><b>23.</b> E disse ele: Porque vaes a ele hoje? não é lua nova nem sàbado. E ela disse: Tudo vai bem.</p>
 <p><b>24.</b> Então albardou a jumenta, e disse ao seu moço: Guia e anda, e não te detenhas no caminhar, senão quando eu to disser.</p>
-<p><b>25.</b> Partiu ela pois e veio ao homem de Deus, ao monte Carmelo: e sucedeu que, vendo-a o homem de Deus de longe, disse a Geazi, seu moço: Eis ahi a sunamita.</p>
-<p><b>26.</b> Agora pois corre-lhe ao encontro e dize-lhe: vai bem comtigo? vai bem com teu marido? vai bem com teu filho? E ela disse: vai bem.</p>
-<p><b>27.</b> Chegando ela pois ao homem de Deus, ao monte, pegou nos seus pés; mas chegou Geazi para empuxal-a: disse porém o homem de Deus: Deixa-a, porque a sua alma nela está triste de amargura, e o Senhor mo encobriu, e não mo manifestou.</p>
+<p><b>25.</b> Partiu ela pois e veio ao homem de Deus, ao monte Carmelo: e sucedeu que, vendo-a o homem de Deus de longe, disse a Geazi, seu moço: Eis aí a sunamita.</p>
+<p><b>26.</b> Agora pois corre-lhe ao encontro e dize-lhe: vai bem contigo? vai bem com teu marido? vai bem com teu filho? E ela disse: vai bem.</p>
+<p><b>27.</b> Chegando ela pois ao homem de Deus, ao monte, pegou nos seus pés; mas chegou Geazi para empurrá-la: disse porém o homem de Deus: Deixa-a, porque a sua alma nela está triste de amargura, e o Senhor mo encobriu, e não mo manifestou.</p>
 <p><b>28.</b> E disse ela: Pedi eu a meu senhor algum filho? Não disse eu: Não me enganes?</p>
-<p><b>29.</b> E ele disse a Geazi: Cinge os teus lombos, e toma o meu bordão na tua mão, e vai; se encontrares alguem, não o saudes; e se alguem te saudar, não lhe respondas: e põe o meu bordão sobre o rosto do menino.</p>
+<p><b>29.</b> E ele disse a Geazi: Cinge os teus lombos, e toma o meu bordão na tua mão, e vai; se encontrares alguém, não o saúdes; e se alguém te saudar, não lhe respondas: e põe o meu bordão sobre o rosto do menino.</p>
 <p><b>30.</b> Porém disse a mãe do menino: Vive o Senhor, e vive a tua alma, que não te hei de deixar. Então ele se levantou, e a seguiu.</p>
 <p><b>31.</b> E Geazi passou diante deles, e pôs o bordão sobre o rosto do menino; porém não havia nele voz nem sentido; e voltou a encontrar-se com ele, e lhe trouxe aviso, dizendo: Não despertou o menino.</p>
-<p><b>32.</b> E, chegando Eliseo áquella casa, eis que o menino jazia morto sobre a sua cama.</p>
+<p><b>32.</b> E, chegando Eliseu áquella casa, eis que o menino jazia morto sobre a sua cama.</p>
 <p><b>33.</b> Então entrou ele, e fechou a porta sobre eles ambos, e orou ao Senhor.</p>
 <p><b>34.</b> E subiu, e deitou-se sobre o menino, e, pondo a sua boca sobre a boca dele, e os seus olhos sobre os olhos dele, e as suas mãos sobre as mãos dele, se estendeu sobre ele: e a carne do menino aqueceu.</p>
 <p><b>35.</b> Depois voltou, e passeou naquela casa de uma parte para a outra, e tornou a subir, e se estendeu sobre ele; então o menino espirrou sete vezes, e o menino abriu os olhos.</p>
 <p><b>36.</b> Então chamou a Geazi, e disse: Chama esta sunamita. E chamou-a, e veio a ele. E disse ele: Toma o teu filho.</p>
 <p><b>37.</b> E veio ela, e se prostrou a seus pés, e se inclinou à terra; e tomou o seu filho, e saiu.</p>
 <h4>A morte que havia na panela é tirada.</h4>
-<p><b>38.</b> E, voltando Eliseo a Gilgal, havia fome naquela terra, e os filhos dos profetas estavam assentados na sua presença: e disse ao seu moço: Põe a panela grande ao lume, e faze um caldo de ervas para os filhos dos profetas.</p>
+<p><b>38.</b> E, voltando Eliseu a Gilgal, havia fome naquela terra, e os filhos dos profetas estavam assentados na sua presença: e disse ao seu moço: Põe a panela grande ao lume, e faze um caldo de ervas para os filhos dos profetas.</p>
 <p><b>39.</b> Então um saiu ao campo a apanhar ervas, e achou uma parra brava, e colheu dela a sua capa cheia de coloquintidas: e veio, e as cortou na panela do caldo; porque as não conheciam.</p>
-<p><b>40.</b> Assim tiraram de comer para os homens. E sucedeu que, comendo eles daquele caldo, clamaram e disseram: Homem de Deus, ha morte na panela. Não poderam comer.</p>
+<p><b>40.</b> Assim tiraram de comer para os homens. E sucedeu que, comendo eles daquele caldo, clamaram e disseram: Homem de Deus, há morte na panela. Não puderam comer.</p>
 <p><b>41.</b> Porém ele disse: Trazei pois farinha. E deitou-a na panela, e disse: Tirae de comer para o povo. Então não havia mal nenhum na panela.</p>
 <h4>Vinte pães satisfazem cem homens.</h4>
 <p><b>42.</b> E um homem veio de Baal-salisha, e trouxe ao homem de Deus pães das primícias, vinte pães de cevada, e espigas verdes na sua palha, e disse: Dá ao povo, para que coma.</p>
-<p><b>43.</b> Porém seu servo disse: Como hei de eu pôr isto diante de cem homens? E disse ele: Dá-o ao povo, para que coma; porque assim diz o Senhor: Comer-se-ha, e sobejará.</p>
-<p><b>44.</b> Então lhos pôs diante, e comeram, e deixaram sobejos, conforme a palavra do Senhor.</p>
-<h3>II Reis 5</h3>
-<h4>Naaman é curado da lepra.</h4>
-<p><b>1.</b> E Naaman, chefe do exercito do rei da Síria, era um grande homem diante do seu senhor, e de muito respeito; porque por ele o Senhor déra livremente aos sírios: e era este varão homem valoroso, porém leproso.</p>
-<p><b>2.</b> E sairam tropas da Síria, da terra de Israel e, levaram presa uma menina que ficou ao serviço da mulher de Naaman.</p>
+<p><b>43.</b> Porém seu servo disse: Como hei de eu pôr isto diante de cem homens? E disse ele: Dá-o ao povo, para que coma; porque assim diz o Senhor: Comer-se-há, e sobejará.</p>
+<p><b>44.</b> Então lhos pôs diante, e comeram, e deixaram sobras, conforme a palavra do Senhor.</p>
+<h3>2 Reis 5</h3>
+<h4>Naamã é curado da lepra.</h4>
+<p><b>1.</b> E Naamã, chefe do exército do rei da Síria, era um grande homem diante do seu senhor, e de muito respeito; porque por ele o Senhor déra livremente aos sírios: e era este varão homem valoroso, porém leproso.</p>
+<p><b>2.</b> E saíram tropas da Síria, da terra de Israel e, levaram presa uma menina que ficou ao serviço da mulher de Naamã.</p>
 <p><b>3.</b> E disse esta à sua senhora: Oxalá que o meu senhor estivesse diante do profeta que está em Samaria: ele o restauraria da sua lepra.</p>
-<p><b>4.</b> Então entrou Naaman e o notificou a seu senhor, dizendo: Assim e assim falou a menina que é da terra de Israel.</p>
+<p><b>4.</b> Então entrou Naamã e o notificou a seu senhor, dizendo: Assim e assim falou a menina que é da terra de Israel.</p>
 <p><b>5.</b> Então disse o rei da Síria: vai, anda, e enviarei a carta ao rei de Israel. E foi, e tomou na sua mão dez talentos de prata, e seis mil siclos de ouro e dez mudas de vestidos.</p>
-<p><b>6.</b> E levou a carta ao rei de Israel, dizendo: Logo, em chegando a ti esta carta, saibas que eu te enviei Naaman, meu servo, para que o restaures da sua lepra.</p>
-<p><b>7.</b> E sucedeu que, lendo o rei de Israel a carta, rasgou os seus vestidos, e disse: Sou eu Deus, para matar e para vivificar, para que este envie a mim, para eu restaurar a um homem da sua lepra? Pelo que devéras notae, peço-vos, e vede que busca ocasião contra mim.</p>
-<p><b>8.</b> sucedeu porém que, ouvindo Eliseo, homem de Deus, que o rei de Israel rasgara os seus vestidos, mandou dizer ao rei: Porque rasgaste os teus vestidos? deixa-o vir a mim, e saberá que ha profeta em Israel.</p>
-<p><b>9.</b> veio pois Naaman com os seus cavalos, e com o seu carro, e parou à porta da casa de Eliseo.</p>
-<p><b>10.</b> Então Eliseo lhe mandou um mensageiro, dizendo: vai, e lava-te sete vezes no Jordão, e a tua carne te tornará, e ficarás purificado.</p>
-<p><b>11.</b> Porém Naaman muito se indignou, e se foi dizendo: Eis que eu dizia comigo: Certamente ele sairá, pôr-se-ha em pé, e invocará o nome do Senhor seu Deus, e passará a sua mão sobre o lugar, e restaurará o leproso.</p>
+<p><b>6.</b> E levou a carta ao rei de Israel, dizendo: Logo, em chegando a ti esta carta, saibas que eu te enviei Naamã, meu servo, para que o restaures da sua lepra.</p>
+<p><b>7.</b> E sucedeu que, lendo o rei de Israel a carta, rasgou os seus vestidos, e disse: Sou eu Deus, para matar e para vivificar, para que este envie a mim, para eu restaurar a um homem da sua lepra? Pelo que deveras notai, peço-vos, e vede que busca ocasião contra mim.</p>
+<p><b>8.</b> Sucedeu, porém que, ouvindo Eliseu, homem de Deus, que o rei de Israel rasgara os seus vestidos, mandou dizer ao rei: Porque rasgaste os teus vestidos? deixa-o vir a mim, e saberá que há profeta em Israel.</p>
+<p><b>9.</b> Veio pois Naamã com os seus cavalos, e com o seu carro, e parou à porta da casa de Eliseu.</p>
+<p><b>10.</b> Então Eliseu lhe mandou um mensageiro, dizendo: vai, e lava-te sete vezes no Jordão, e a tua carne te tornará, e ficaràs purificado.</p>
+<p><b>11.</b> Porém Naamã muito se indignou, e se foi dizendo: Eis que eu dizia comigo: Certamente ele sairá, pôr-se-há em pé, e invocará o nome do Senhor seu Deus, e passará a sua mão sobre o lugar, e restaurará o leproso.</p>
 <p><b>12.</b> Não são porventura Abana e Farfar, rios de Damasco, melhores do que todas as águas de Israel? Não me poderia eu lavar neles, e ficar purificado? E voltou-se, e se foi com indignação.</p>
-<p><b>13.</b> Então chegaram-se a ele os seus servos, e lhe falaram, e disseram: Meu pai, se o profeta te dissera alguma grande coisa, porventura não a farias? Quanto mais, dizendo-te ele: Lava-te, e ficarás purificado.</p>
+<p><b>13.</b> Então chegaram-se a ele os seus servos, e lhe falaram, e disseram: Meu pai, se o profeta te dissera alguma grande coisa, porventura não a farias? Quanto mais, dizendo-te ele: Lava-te, e ficaràs purificado.</p>
 <p><b>14.</b> Então desceu, e mergulhou no Jordão sete vezes, conforme a palavra do homem de Deus: e a sua carne tornou, como a carne de um menino, e ficou purificado.</p>
-<p><b>15.</b> Então voltou ao homem de Deus, ele e toda a sua comitiva, e veio, e pôs-se diante dele, e disse: Eis que tenho conhecido que em toda a terra não ha Deus senão em Israel: agora pois te peço que tomes uma bênção do teu servo.</p>
+<p><b>15.</b> Então voltou ao homem de Deus, ele e toda a sua comitiva, e veio, e pôs-se diante dele, e disse: Eis que tenho conhecido que em toda a terra não há Deus senão em Israel: agora pois te peço que tomes uma bênção do teu servo.</p>
 <p><b>16.</b> Porém ele disse: Vive o Senhor, em cuja presença estou, que a não tomarei. E instou com ele para que a tomasse, mas ele recusou.</p>
-<p><b>17.</b> E disse Naaman: Quando não, contudo dê-se a este teu servo uma carga de terra de um jugo de mulas; porque nunca mais oferecerá este teu servo holocausto nem sacrificio a outros deuses, senão ao Senhor.</p>
-<p><b>18.</b> nisto perdoe o Senhor a teu servo: quando meu senhor entra na casa de Rimmon para ali se encurvar, e ele se encosta na minha mão, e eu tambem me hei de encurvar na casa de Rimmon; quando assim me encurvar na casa de Rimmon, nisto perdoe o Senhor a teu servo.</p>
+<p><b>17.</b> E disse Naamã: Quando não, contudo dê-se a este teu servo uma carga de terra de um jugo de mulas; porque nunca mais oferecerá este teu servo holocausto nem sacrificio a outros deuses, senão ao Senhor.</p>
+<p><b>18.</b> Nisto perdoe o Senhor a teu servo: quando meu senhor entra na casa de Rimom para ali se encurvar, e ele se encosta na minha mão, e eu também me hei de encurvar na casa de Rimom; quando assim me encurvar na casa de Rimom, nisto perdoe o Senhor a teu servo.</p>
 <p><b>19.</b> E ele lhe disse: vai em paz. E foi-se dele a uma pequena distancia.</p>
 <h4>Geazi é atacado de lepra.</h4>
-<p><b>20.</b> Então Geazi, moço de Eliseo, homem de Deus, disse: Eis que meu senhor impediu a este sírio Naaman que da sua mão se désse alguma coisa do que trazia; porém, vive o Senhor que hei de correr atraz dele, e tomar dele alguma coisa.</p>
-<p><b>21.</b> E foi Geazi em alcance de Naaman; e Naaman, vendo que corria atraz dele, saltou do carro a encontral-o, e disse-lhe: vai tudo bem?</p>
+<p><b>20.</b> Então Geazi, moço de Eliseu, homem de Deus, disse: Eis que meu senhor impediu a este sírio Naamã que da sua mão se désse alguma coisa do que trazia; porém, vive o Senhor que hei de correr atràs dele, e tomar dele alguma coisa.</p>
+<p><b>21.</b> E foi Geazi em alcance de Naamã; e Naamã, vendo que corria atràs dele, saltou do carro a encontral-o, e disse-lhe: vai tudo bem?</p>
 <p><b>22.</b> E ele disse: Tudo vai bem; meu senhor me mandou dizer: Eis que agora mesmo vieram a mim dois rapazes dos filhos dos profetas da montanha de Efraim; dá-lhes pois um talento de prata e duas mudas de vestidos.</p>
-<p><b>23.</b> E disse Naaman: Sê servido tomar dois talentos. E instou com ele, e amarrou dois talentos de prata em dois sacos, com duas mudas de vestidos; e pô-los sobre dois dos seus moços, os quaes os levaram diante dele.</p>
+<p><b>23.</b> E disse Naamã: Sê servido tomar dois talentos. E instou com ele, e amarrou dois talentos de prata em dois sacos, com duas mudas de vestidos; e pô-los sobre dois dos seus moços, os quais os levaram diante dele.</p>
 <p><b>24.</b> E, chegando ele à altura, tomou-os das suas mãos, e os depositou na casa: e despediu aqueles homens, e foram-se.</p>
-<p><b>25.</b> Então ele entrou, e pôs-se diante de seu senhor. E disse-lhe Eliseo: de onde vens, Geazi? E disse: Teu servo não foi nem a uma nem a outra parte.</p>
-<p><b>26.</b> Porém ele lhe disse: Porventura não foi comtigo o meu coração, quando aquele homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
-<p><b>27.</b> Portanto a lepra de Naaman se pegará a ti e à tua semente para sempre. Então saiu de diante dele leproso, branco como a neve.</p>
+<p><b>25.</b> Então ele entrou, e pôs-se diante de seu senhor. E disse-lhe Eliseu: de onde vens, Geazi? E disse: Teu servo não foi nem a uma nem a outra parte.</p>
+<p><b>26.</b> Porém ele lhe disse: Porventura não foi contigo o meu coração, quando aquele homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
+<p><b>27.</b> Portanto a lepra de Naamã se pegará a ti e à tua semente para sempre. Então saiu de diante dele leproso, branco como a neve.</p>
   `
 };
