@@ -624,6 +624,132 @@ window.BIBLE_READINGS = {
   <p><b>22.</b> E Chesed, e Hazo, e Pildas, e Jidlaph, e Bethuel.</p>
   <p><b>23.</b> E Bethuel gerou Rebecca: estes oito pariu Milcah a Nahor, irmão de Abraão.</p>
   <p><b>24.</b> E a sua concubina, cujo nome era Reuma, ela pariu tambem a Tebah, e Gaham, e Tahash e Maacah.</p>
-  `,
+  `,,
+  8: `
+  <h3>Gênesis 23 — A morte de Sara e a compra da sepultura</h3>
+  <p><b>1.</b> E foi a vida de Sara cento e vinte e sete anos: estes foram os anos da vida de Sara.</p>
+  <p><b>2.</b> E morreu Sara em Quiriate-Arba, que é Hebrom, na terra de Canaã; e veio Abraão lamentar a Sara e chorar por ela.</p>
+  <p><b>3.</b> Depois se levantou Abraão de diante do seu morto, e falou aos filhos de Hete, dizendo:</p>
+  <p><b>4.</b> Estrangeiro e peregrino sou entre vós: dae-me possessão de sepultura convosco, para que eu sepulte o meu morto de diante da minha face.</p>
+  <p><b>5.</b> E responderam os filhos de Hete a Abraão, dizendo-lhe:</p>
+  <p><b>6.</b> Ouve-nos, meu senhor; principe de Deus és no meio de nós; enterra o teu morto na mais escolhida de nossas sepulturas; nenhum de nós te vedará a sua sepultura, para enterrar o teu morto.</p>
+  <p><b>7.</b> Então se levantou Abraão, e inclinou-se diante do povo da terra, diante dos filhos de Hete.</p>
+  <p><b>8.</b> E falou com elles, dizendo: Se é de vossa vontade que eu sepulte o meu morto de diante de minha face, ouvi-me e fallae por mim a Efrom, filho de Zohar,</p>
+  <p><b>9.</b> Que ele me dê a cova de Macpela, que ele tem no fim do seu campo; que m’a dê pelo devido preço em herança de sepulchro no meio de vós.</p>
+  <p><b>10.</b> Ora Efrom habitava no meio dos filhos de Hete: e respondeu Efrom hetheo a Abraão, aos ouvidos dos filhos de Hete, de todos os que entravam pela porta da sua cidade, dizendo:</p>
+  <p><b>11.</b> Não, meu senhor: ouve-me, o campo te dou, tambem te dou a cova que n’ele está, diante dos olhos dos filhos do meu povo t’a dou; sepulta o teu morto.</p>
+  <p><b>12.</b> Então Abraão se inclinou diante da face do povo da terra,</p>
+  <p><b>13.</b> E falou a Efrom, aos ouvidos do povo da terra, dizendo: Mas se tu estas por isto, ouve-me, peço-te: o preço do campo o darei; toma-o de mim, e sepultarei ali o meu morto.</p>
+  <p><b>14.</b> E respondeu Efrom a Abraão, dizendo-lhe:</p>
+  <p><b>15.</b> Meu senhor, ouve-me, a terra é de quatrocentos siclos de prata; que é isto entre mim e ti? sepulta o teu morto.</p>
+  <p><b>16.</b> E Abraão deu ouvidos a Efrom e Abraão pesou a Efrom a prata de que tinha falado aos ouvidos dos filhos de Hete, quatrocentos siclos de prata, correntes entre mercadores.</p>
+  <p><b>17.</b> Assim o campo de Efrom, que estava em Macpela, em frente de Mamre, o campo e a cova que n’ele estava, e todo o arvoredo que no campo havia, que estava em todo o seu contorno ao redor,</p>
+  <p><b>18.</b> Se confirmou a Abraão em possessão diante dos olhos dos filhos de Hete, de todos os que entravam pela porta da sua cidade.</p>
+  <p><b>19.</b> E depois sepultou Abraão a Sara sua mulher na cova do campo de Macpela, em frente de Mamre, que é Hebrom, na terra de Canaã.</p>
+  <p><b>20.</b> Assim o campo e a cova que n’ele estava se confirmou a Abraão em possessão de sepultura pelos filhos de Hete.</p>
+  <h3>Gênesis 24 — A escolha de uma esposa para Isaque</h3>
+  <p><b>1.</b> E era Abraão já velho e adiantado em idade, e o Senhor havia abençoado a Abraão em tudo.</p>
+  <p><b>2.</b> E disse Abraão ao seu servo, o mais velho da casa, que tinha o governo sobre tudo o que possuia: Põe agora a tua mão debaixo da minha coxa,</p>
+  <p><b>3.</b> Para que eu te faça jurar pelo Senhor Deus dos céus e Deus da terra, que não tomaras para meu filho mulher das filhas dos cananeus no meio dos quaes eu habito,</p>
+  <p><b>4.</b> Mas que iras á minha terra e á minha parentela, e d’aí tomaras mulher para meu filho Isaque.</p>
+  <p><b>5.</b> E disse-lhe o servo: Porventura não quererá seguir-me a mulher a esta terra. Farei pois tornar o teu filho á terra d’onde saiste?</p>
+  <p><b>6.</b> E Abraão lhe disse: Guarda-te, que não faças lá tornar o meu filho.</p>
+  <p><b>7.</b> O Senhor, Deus dos céus, que me tomou da casa de meu pai e da terra da minha parentela, e que me falou, e que me jurou, dizendo: Á tua semente darei esta terra: Elle enviará o seu anjo adiante da tua face, para que tomes mulher de lá para meu filho.</p>
+  <p><b>8.</b> Se a mulher, porém, não quiser seguir-te, seras livre d’este meu juramento; sómente não faças lá tornar a meu filho.</p>
+  <p><b>9.</b> Então pôs o servo a sua mão debaixo da coxa de Abraão seu senhor, e jurou-lhe sobre este negocio.</p>
+  <p><b>10.</b> E o servo tomou dez camelos, dos camelos do seu senhor, e partiu, pois que toda a fazenda de seu senhor estava em sua mão, e levantou-se e partiu para Mesopotamia, para a cidade de Naor,</p>
+  <p><b>11.</b> E fez ajoelhar os camelos fóra da cidade, junto a um poço d’água, pela tarde, ao tempo que as moças sahiam a tirar água.</p>
+  <p><b>12.</b> E disse: Ó Senhor, Deus de meu senhor Abraão! dá-me hoje bom encontro, e faze beneficência ao meu senhor Abraão!</p>
+  <p><b>13.</b> Eis que eu estou em pé junto á fonte d’água, e as filhas dous varões d’esta cidade saem para tirar água;</p>
+  <p><b>14.</b> Seja pois que a donzella, a quem eu disser: Abaixa agora o teu cantaro para que eu beba; e ela disser: Bebe, e tambem darei de beber aos teus camelos; esta seja a quem designaste ao teu servo Isaque, e que eu conheça n’isso que fizeste beneficência a meu senhor.</p>
+  <p><b>15.</b> E succedeu que, antes que ele acabasse de falar, eis que Rebeca, que havia nascido a Betuel, filho de Milcah, mulher de Naor, irmão de Abraão, sahia com o seu cantaro sobre o seu hombro.</p>
+  <p><b>16.</b> E a donzella era mui formosa á vista, virgem, a quem varão não havia conhecido: e desceu á fonte, e encheu o seu cantaro, e subiu.</p>
+  <p><b>17.</b> Então o servo correu-lhe ao encontro, e disse: Ora deixa-me beber uma pouca d’água do teu cantaro.</p>
+  <p><b>18.</b> E ela disse: Bebe, meu senhor. E apressou-se, e abaixou o seu cantaro sobre a sua mão, e deu-lhe de beber.</p>
+  <p><b>19.</b> E, acabando ela de lhe dar de beber, disse: Tirarei tambem água para os teus camelos, até que acabem de beber.</p>
+  <p><b>20.</b> E apressou-se, e vasou o seu cantaro na pia, e correu outra vez ao poço para tirar água, e tirou para todos os seus camelos.</p>
+  <p><b>21.</b> E o varão estava admirado de vel-a, calando-se, para saber se o Senhor havia prosperado a sua jornada, ou não.</p>
+  <p><b>22.</b> E aconteceu que, acabando os camelos de beber, tomou o varão um pendente de ouro de meio siclo de peso, e duas pulseiras para as suas mãos, do peso de dez siclos de ouro.</p>
+  <p><b>23.</b> E disse: De quem és filha? faze-m’o saber, peço-te; há tambem em casa de teu pai logar para nós pousarmos?</p>
+  <p><b>24.</b> E ela lhe disse: Eu sou a filha de Betuel, filho de Milcah, o qual ela pariu a Naor.</p>
+  <p><b>25.</b> Disse-lhe mais: Tambem temos palha e muito pasto, e logar para passar a noite.</p>
+  <p><b>26.</b> Então inclinou-se aquelle varão, e adorou ao Senhor,</p>
+  <p><b>27.</b> E disse: Bemdito seja o Senhor Deus de meu senhor Abraão, que não retirou a sua beneficência e a sua verdade de meu senhor: quanto a mim, o Senhor me guiou no caminho á casa dos irmãos de meu senhor.</p>
+  <p><b>28.</b> E a donzella correu, e fez saber estas coisas na casa de sua mãe.</p>
+  <p><b>29.</b> E Rebeca tinha um irmão, cujo nome era Labão; e Labão correu ao encontro d’aquelle varão á fonte.</p>
+  <p><b>30.</b> E aconteceu que, quando ele viu o pendente, e as pulseiras sobre as mãos de sua irmã, e quando ouviu as palavras de sua irmã Rebeca, que dizia: Assim me falou aquelle varão; veio o varão, e eis que estava em pé junto aos camelos á fonte.</p>
+  <p><b>31.</b> E disse: Entra, bemdito do Senhor, porque estaras fóra? pois eu já preparei a casa, e o logar para os camelos.</p>
+  <p><b>32.</b> Então veio aquelle varão á casa, e desataram os camelos, e deram palha e pasto aos camelos, e água para lavar os pés d’ele e os pés dos varões que estavam com ele.</p>
+  <p><b>33.</b> Depois puseram de comer diante d’ele; ele porém disse: Não comerei, até que tenha dito as minhas palavras. E ele disse: Falla.</p>
+  <p><b>34.</b> Então disse: Eu sou o servo d’Abraão.</p>
+  <p><b>35.</b> E o Senhor abençoou muito o meu senhor, de maneira que foi engrandecido, e deu-lhe ovelhas e vaccas, e prata e ouro, e servos e servas, e camelos e jumentos.</p>
+  <p><b>36.</b> E Sara, a mulher do meu senhor, pariu um filho a meu senhor depois da sua velhice, e ele deu-lhe tudo quanto tem.</p>
+  <p><b>37.</b> E meu senhor me fez jurar, dizendo: Não tomaras mulher para meu filho das filhas dos cananeus, em cuja terra habito:</p>
+  <p><b>38.</b> Iras porém á casa de meu pai, e á minha familia, e tomaras mulher para meu filho.</p>
+  <p><b>39.</b> Então disse eu ao meu senhor: Porventura não me seguirá a mulher.</p>
+  <p><b>40.</b> E ele me disse: O Senhor, em cuja presença tenho andado, enviará o seu anjo comtigo, e prosperará o teu caminho, para que tomes mulher para meu filho da minha familia e da casa de meu pai:</p>
+  <p><b>41.</b> Então seras livre do meu juramento, quando fores á minha familia; e se não t’a derem, livre seras do meu juramento.</p>
+  <p><b>42.</b> E hoje cheguei á fonte, e disse: Ó Senhor, Deus de meu senhor Abraão! se tu agora prosperas o meu caminho, no qual eu ando,</p>
+  <p><b>43.</b> Eis que estou junto á fonte d’água: seja pois que a donzella que sair para tirar água e á qual eu disser: Ora dá-me uma pouca d’água do teu cantaro;</p>
+  <p><b>44.</b> E ela me disser: Bebe tu tambem, e tambem tirarei água para os teus camelos; esta seja a mulher que o Senhor designou ao filho de meu senhor.</p>
+  <p><b>45.</b> E antes que eu acabasse de falar no meu coração, eis que Rebeca sahia com o seu cantaro sobre o seu hombro, e desceu á fonte, e tirou água; e eu lhe disse: Ora dá-me de beber.</p>
+  <p><b>46.</b> E ela se apressou, e abaixou o seu cantaro de sobre si, e disse: Bebe, e tambem darei de beber aos teus camelos; e bebi, e ela deu tambem de beber aos camelos.</p>
+  <p><b>47.</b> Então lhe perguntei, e disse: De quem és filha? E ela disse: Filha de Betuel, filho de Naor, que lhe pariu Milcah. Então eu puz o pendente no seu rosto, e as pulseiras sobre as suas mãos;</p>
+  <p><b>48.</b> E inclinando-me adorei ao Senhor, e bemdisse ao Senhor, Deus do meu senhor Abraão, que me havia encaminhado pelo caminho da verdade, para tomar a filha do irmão de meu senhor para seu filho.</p>
+  <p><b>49.</b> Agora pois, se vós haveis de fazer beneficência e verdade a meu senhor, fazei-m’o saber; e se não tambem m’o fazei saber, para que eu olhe á mão direita, ou á esquerda.</p>
+  <p><b>50.</b> Então responderam Labão e Betuel, e disseram: Do Senhor procedeu este negocio; não podemos falar-te mal ou bem.</p>
+  <p><b>51.</b> Eis que, Rebeca está diante da tua face; toma-a, e vae-te; seja a mulher do filho de teu senhor, como tem dito o Senhor.</p>
+  <p><b>52.</b> E aconteceu que, o servo de Abraão, ouvindo as suas palavras, inclinou-se á terra diante do Senhor,</p>
+  <p><b>53.</b> E tirou o servo vasos de prata e vasos de ouro, e vestidos, e deu-os a Rebeca; tambem deu coisas preciosas a seu irmão e a sua mãe.</p>
+  <p><b>54.</b> Então comeram e beberam, ele e os varões que com ele estavam, e passaram a noite. E levantaram-se pela manhã, e disse: Deixae-me ir a meu senhor.</p>
+  <p><b>55.</b> Então disseram seu irmão e sua mãe: Fique a donzella conosco alguns dias, ou pelo menos dez dias, depois irá.</p>
+  <p><b>56.</b> Elle porém lhes disse: Não me detenhaes, pois o Senhor tem prosperado o meu caminho; deixai-me partir, que eu volte a meu senhor.</p>
+  <p><b>57.</b> E disseram: Chamemos a donzella, e perguntemos-lh’o.</p>
+  <p><b>58.</b> E chamaram a Rebeca, e disseram-lhe: Iras tu com este varão? Ella respondeu: Irei.</p>
+  <p><b>59.</b> Então despediram a Rebeca sua irmã, e sua ama, e o servo de Abraão, e seus varões.</p>
+  <p><b>60.</b> E abençoaram a Rebeca, e disseram-lhe: O nossa irmã, sejas tu em milhares de milhares, e que a tua semente possua a porta de seus aborrecedores!</p>
+  <p><b>61.</b> E Rebeca se levantou com as suas moças, e subiram sobre os camelos, e seguiram o varão: e tomou aquelle servo a Rebeca, e partiu.</p>
+  <p><b>62.</b> Ora Isaque vinha d’onde se vem do poço de Lahai-roi; porque habitava na terra do sul.</p>
+  <p><b>63.</b> E Isaque saira a orar no campo, sobre a tarde: e levantou os seus olhos, e olhou, e eis que os camelos vinham.</p>
+  <p><b>64.</b> Rebeca tambem levantou seus olhos, e viu a Isaque, e lançou-se do camelo.</p>
+  <p><b>65.</b> E disse ao servo: Quem é aquelle varão que vem pelo campo ao nosso encontro? E o servo disse: Este é meu senhor. Então tomou ela o véu, e cobriu-se.</p>
+  <p><b>66.</b> E o servo contou a Isaque todas as coisas que fizera.</p>
+  <p><b>67.</b> E Isaque trouxe-a para a tenda de sua mãe Sara, e tomou a Rebeca, e foi-lhe por mulher, e amou-a. Assim Isaque foi consolado depois da morte de sua mãe.</p>
+  <h3>Gênesis 25 — A família de Abraão e os filhos de Isaque</h3>
+  <p><b>1.</b> E Abraão tomou outra mulher; e o seu nome era Quetura;</p>
+  <p><b>2.</b> E pariu-lhe Zimran, e Jocsã, e Medan, e Midian, e Jisbaque, e Suá.</p>
+  <p><b>3.</b> E Jocsã gerou Seba e Dedan: e os filhos de Dedan foram Assurim, e Letusim e Leummim.</p>
+  <p><b>4.</b> E os filhos de Midian foram Epha, e Epher, e Henoch, e Abidah, e Eldah: estes todos foram filhos de Quetura.</p>
+  <p><b>5.</b> Porém Abraão deu tudo o que tinha a Isaque;</p>
+  <p><b>6.</b> Mas aos filhos das concubinas que Abraão tinha, deu Abraão presentes, e, vivendo ele ainda, despediu-os do seu filho Isaque, ao oriente, para a terra oriental.</p>
+  <p><b>7.</b> Estes pois são os dias dos anos da vida de Abraão, que viveu cento e setenta e cinco anos.</p>
+  <p><b>8.</b> E Abraão expirou e morreu em boa velhice, velho e farto de dias: e foi congregado ao seu povo;</p>
+  <p><b>9.</b> E sepultaram-o Isaque e Ismael, seus filhos, na cova de Macpela, no campo d’Efrom, filho de Zohar hetheo, que estava em frente de Mamre,</p>
+  <p><b>10.</b> O campo que Abraão comprara aos filhos de Hete. Ali está sepultado Abraão, e Sara sua mulher.</p>
+  <p><b>11.</b> E aconteceu depois da morte de Abraão, que Deus abençoou a Isaque seu filho; e habitava Isaque junto ao poço Lahai-roi.</p>
+  <p><b>12.</b> Estas porém são as gerações de Ismael filho de Abraão, que a serva de Sara, Agar egípcia, pariu a Abraão.</p>
+  <p><b>13.</b> E estes são os nomes dos filhos de Ismael pelos seus nomes, segundo as suas gerações: o primogênito de Ismael era Nebaiote, depois Quedar, e Abdeel, e Mibsão,</p>
+  <p><b>14.</b> E Misá, e Dumá, e Massa,</p>
+  <p><b>15.</b> Hadade, e Tema, Jeture, Nafis, e Quedemá.</p>
+  <p><b>16.</b> Estes são os filhos de Ismael, e estes são os seus nomes pelas suas villas e pelos seus castellos: doze príncipes segundo as suas familias.</p>
+  <p><b>17.</b> E estes são os anos da vida de Ismael, cento e trinta e sete anos; e ele expirou, e morreu, e foi congregado ao seu povo.</p>
+  <p><b>18.</b> E habitaram desde Havila até Sur, que está em frente do Egito, indo para Assur; e fez o seu assento diante da face de todos os seus irmãos.</p>
+  <p><b>19.</b> E estas são as gerações de Isaque, filho de Abraão: Abraão gerou a Isaque:</p>
+  <p><b>20.</b> E era Isaque da idade de quarenta anos, quando tomou a Rebeca, filha de Betuel arameo de Paddan-aram, irmã de Labão arameo, por sua mulher.</p>
+  <p><b>21.</b> E Isaque orou instantemente ao Senhor por sua mulher, porquanto era estéril; e o Senhor ouviu as suas orações, e Rebeca sua mulher concebeu.</p>
+  <p><b>22.</b> E os filhos luctavam dentro d’ela; então disse: Se assim é, porque sou eu assim? E foi-se a perguntar ao Senhor.</p>
+  <p><b>23.</b> E o Senhor lhe disse: Duas nações há no teu ventre, e dois povos se dividirão das tuas entranhas, e um povo será mais forte do que o outro povo, e o maior servirá ao menor.</p>
+  <p><b>24.</b> E cumprindo-se os seus dias para parir, eis gemeos no seu ventre.</p>
+  <p><b>25.</b> E saiu o primeiro ruivo e todo como um vestido cabelludo; por isso chamaram o seu nome Esaú.</p>
+  <p><b>26.</b> E depois saiu o seu irmão, agarrada sua mão ao calcanhar de Esaú; por isso se chamou o seu nome Jacó. E era Isaque da idade de sessenta anos quando os gerou.</p>
+  <p><b>27.</b> E cresceram os meninos, e Esaú foi varão perito na caça, varão do campo; mas Jacó era varão simples, habitando em tendas.</p>
+  <p><b>28.</b> E amava Isaque a Esaú, porque a caça era de seu gosto, mas Rebeca amava a Jacó.</p>
+  <p><b>29.</b> E Jacó cozera um guisado; e veio Esaú do campo, e estava ele cansado:</p>
+  <p><b>30.</b> E disse Esaú a Jacó: Deixa-me, peço-te, sorver d’esse guisado vermelho, porque estou cansado. Por isso se chamou o seu nome Edom.</p>
+  <p><b>31.</b> Então disse Jacó: Vende-me hoje a tua primogenitura.</p>
+  <p><b>32.</b> E disse Esaú: Eis que estou a ponto de morrer, e para que me servirá logo a primogenitura?</p>
+  <p><b>33.</b> Então disse Jacó: Jura-me hoje. E jurou-lhe e vendeu a sua primogenitura a Jacó.</p>
+  <p><b>34.</b> E Jacó deu pão a Esaú e o guisado das lentilhas; e comeu, e bebeu, e levantou-se, e foi-se. Assim desprezou Esaú a sua primogenitura.</p>
+  `
 
 };
