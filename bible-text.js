@@ -5809,6 +5809,241 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> Hoje fizeste dizer ao Senhor que te será por Deus, e que andarás nos seus caminhos, e guardarás os seus estatutos, e os seus mandamentos, e os seus juizos, e darás ouvidos á sua voz.</p>
 <p><b>18.</b> E o Senhor hoje te fez dizer que lhe serás por povo seu proprio, como te tem dito, e que guardarás todos os seus mandamentos.</p>
 <p><b>19.</b> Para assim te exaltar sobre todas as nações que fez, para louvor, e para fama, e para gloria, e para que sejas um povo sancto ao Senhor teu Deus, como tem dito.</p>
+  `,
+  56: `
+<h3>Deuteronômio 27</h3>
+<p><b>1.</b> E deram ordem, Moysés e os anciãos, ao povo de Israel, dizendo: Guardae todos estes mandamentos que hoje vos ordeno:</p>
+<p><b>2.</b> Será pois que, no dia em que passares o Jordão á terra que te dér o Senhor teu Deus, levantar-te-has umas pedras grandes, e as caiarás com cal.</p>
+<p><b>3.</b> E, havendo-o passado, escreverás n’ellas todas as palavras d’esta lei, para entrares na terra que te dér o Senhor teu Deus, terra que mana leite e mel, como te disse o Senhor Deus de teus paes.</p>
+<p><b>4.</b> Será pois que, quando houveres passado o Jordão, levantareis estas pedras, que hoje vos ordeno, no monte Ebal, e as caiarás com cal.</p>
+<p><b>5.</b> E ali edificarás um altar ao Senhor teu Deus, um altar de pedras; não alçarás ferro sobre ellas.</p>
+<p><b>6.</b> De pedras inteiras edificarás o altar do Senhor teu Deus: e sobre elle offerecerás holocaustos ao Senhor teu Deus.</p>
+<p><b>7.</b> Tambem sacrificarás offertas pacificas, e ali comerás perante o Senhor teu Deus, e te alegrarás.</p>
+<p><b>8.</b> E n’estas pedras escreverás todas as palavras d’esta lei, exprimindo-as bem.</p>
+<p><b>9.</b> Fallou mais Moysés, juntamente com os sacerdotes levitas, a todo o Israel, dizendo: Escuta e ouve, ó Israel! n’este dia vieste a ser por povo ao Senhor teu Deus.</p>
+<p><b>10.</b> Portanto obedecerás á voz do Senhor teu Deus, e farás os seus mandamentos e os seus estatutos que hoje te ordeno.</p>
+<p><b>11.</b> E Moysés deu ordem n’aquelle dia ao povo, dizendo:</p>
+<p><b>12.</b> Quando houverdes passado o Jordão, estes estarão sobre o monte Gerizim, para abençoarem o povo: Simeão, e Levi, e Judah, e Issacar, e José, e Benjamin;</p>
+<p><b>13.</b> E estes estarão para amaldiçoar sobre o monte Ebal: Ruben, Gad, e Aser, e Zebulon, Dan e Naphtali.</p>
+<p><b>14.</b> E os levitas protestarão a todo o povo de Israel em alta voz, e dirão:</p>
+<p><b>15.</b> Maldito o homem que fizer imagem de esculptura, ou de fundição, abominação ao Senhor, obra da mão do artifice, e a pozer em um logar escondido. E todo o povo responderá, e dirá: Amen.</p>
+<p><b>16.</b> Maldito aquelle que desprezar a seu pae ou a sua mãe. E todo o povo dirá: Amen.</p>
+<p><b>17.</b> Maldito aquelle que arrancar o termo do seu proximo. E todo o povo dirá: Amen.</p>
+<p><b>18.</b> Maldito aquelle que fizer que o cego erre do caminho. E todo o povo dirá: Amen.</p>
+<p><b>19.</b> Maldito aquelle que perverter o direito do estrangeiro, do orphão e da viuva. E todo o povo dirá: Amen.</p>
+<p><b>20.</b> Maldito aquelle que se deitar com a mulher de seu pae, porquanto descobriu a ourela de seu pae. E todo o povo dirá: Amen.</p>
+<p><b>21.</b> Maldito aquelle que se deitar com algum animal. E todo o povo dirá: Amen.</p>
+<p><b>22.</b> Maldito aquelle que se deitar com sua irmã, filha de seu pae, ou filha de sua mãe. E todo o povo dirá: Amen.</p>
+<p><b>23.</b> Maldito aquelle que se deitar com sua sogra. E todo o povo dirá: Amen.</p>
+<p><b>24.</b> Maldito aquelle que ferir ao seu proximo em occulto. E todo o povo dirá: Amen.</p>
+<p><b>25.</b> Maldito aquelle que tomar peita para ferir a alguma pessoa, o sangue do innocente. E todo o povo dirá: Amen.</p>
+<p><b>26.</b> Maldito aquelle que não confirmar as palavras d’esta lei, não as fazendo. E todo o povo dirá: Amen.</p>
+<h3>Deuteronômio 28</h3>
+<p><b>1.</b> E será que, se ouvires a voz do Senhor teu Deus, tendo cuidado de guardar todos os seus mandamentos que eu te ordeno hoje, o Senhor teu Deus te exaltará sobre todas as nações da terra.</p>
+<p><b>2.</b> E todas estas bençãos virão sobre ti e te alcançarão, quando ouvires a voz do Senhor teu Deus:</p>
+<p><b>3.</b> Bemdito serás tu na cidade, e bemdito serás no campo.</p>
+<p><b>4.</b> Bemdito o fructo do teu ventre, e o fructo da tua terra, e o fructo dos teus animaes; e a criação das tuas vaccas, e os rebanhos das tuas ovelhas.</p>
+<p><b>5.</b> Bemdito o teu cesto e a tua amassadeira;</p>
+<p><b>6.</b> Bemdito serás ao entrares, e bemdito serás ao saires.</p>
+<p><b>7.</b> O Senhor entregará os teus inimigos, que se levantarem contra ti, feridos diante de ti: por um caminho sairão contra ti, mas por sete caminhos fugirão diante de ti.</p>
+<p><b>8.</b> O Senhor mandará a benção, que esteja comtigo nos teus celeiros, e em tudo o que puzeres a tua mão: e te abençoará na terra que te der o Senhor teu Deus.</p>
+<p><b>9.</b> O Senhor te confirmará para si por povo sancto, como te tem jurado, quando guardares os mandamentos do Senhor teu Deus, e andares nos seus caminhos.</p>
+<p><b>10.</b> E todos os povos da terra verão que é chamado sobre ti o nome do Senhor, e terão temor de ti.</p>
+<p><b>11.</b> E o Senhor te fará abundar de bem no fructo do teu ventre, e no fructo dos teus animaes, e no fructo da tua terra, sobre a terra que o Senhor jurou a teus paes te dar.</p>
+<p><b>12.</b> O Senhor te abrirá o seu bom thesouro, o céu, para dar chuva á tua terra no seu tempo, e para abençoar toda a obra das tuas mãos; e emprestarás a muitas gentes, porém tu não tomarás emprestado.</p>
+<p><b>13.</b> E o Senhor te porá por cabeça, e não por cauda; e só estarás em cima, e não debaixo, quando obedeceres aos mandamentos do Senhor teu Deus, que hoje te ordeno, para os guardar e fazer.</p>
+<p><b>14.</b> E não te desviarás de todas as palavras que hoje te ordeno, nem para a direita nem para a esquerda, para andares após outros deuses, para os servires.</p>
+<p><b>15.</b> Será porém que, se não deres ouvidos á voz do Senhor teu Deus, para não cuidares em fazer todos os seus mandamentos e os seus estatutos, que hoje te ordeno, então sobre ti virão todas estas maldições, e te alcançarão:</p>
+<p><b>16.</b> Maldito serás tu na cidade, e maldito serás no campo.</p>
+<p><b>17.</b> Maldito o teu cesto e a tua amassadeira;</p>
+<p><b>18.</b> Maldito o fructo do teu ventre, e o fructo da tua terra, e a criação das tuas vaccas, e os rebanhos das tuas ovelhas.</p>
+<p><b>19.</b> Maldito serás ao entrares, e maldito serás ao saires.</p>
+<p><b>20.</b> O Senhor mandará sobre ti a maldição; a turbação e a perdição em tudo em que puzeres a tua mão para fazer; até que sejas destruido, e até que repentinamente pereças, por causa da maldade das tuas obras, com que me deixaste.</p>
+<p><b>21.</b> O Senhor te fará pegar a pestilencia, até que te consuma da terra a que passas a possuir.</p>
+<p><b>22.</b> O Senhor te ferirá com a tisica e com a febre, e com a quentura, e com o ardor, e com a seccura, e com corrupção de sementeiras e com ferrugem; e te perseguirão até que pereças.</p>
+<p><b>23.</b> E os teus céus que estão sobre a cabeça, serão de bronze; e a terra que está debaixo de ti, será de ferro.</p>
+<p><b>24.</b> O Senhor por chuva da tua terra te dará pó e poeira; dos céus descerá sobre ti, até que pereças.</p>
+<p><b>25.</b> O Senhor te fará cair diante dos teus inimigos; por um caminho sairás contra elles, e por sete caminhos fugirás diante d’elles, e serás espalhado por todos os reinos da terra.</p>
+<p><b>26.</b> E o teu cadaver será por comida a todas as aves dos céus, e aos animaes da terra: e ninguem os espantará.</p>
+<p><b>27.</b> O Senhor te ferirá com as ulceras do Egypto, com hemorrhoidas, e com sarna, e com coceira, de que não possas curar-te;</p>
+<p><b>28.</b> O Senhor te ferirá com loucura, e com cegueira, e com pasmo do coração:</p>
+<p><b>29.</b> E apalparás ao meio dia, como o cego apalpa na escuridade, e não prosperarás nos teus caminhos: porém sómente serás opprimido e roubado todos os dias, e não haverá quem te salve.</p>
+<p><b>30.</b> Desposar-te-has com uma mulher, porém outro homem dormirá com ella; edificarás uma casa, porém não morarás n’ella; plantarás uma vinha, porém não lograrás o seu fructo.</p>
+<p><b>31.</b> O teu boi será morto aos teus olhos, porém d’elle não comerás: o teu jumento será roubado diante de ti, e não voltará a ti: as tuas ovelhas serão dadas aos teus inimigos, e não haverá quem te salve.</p>
+<p><b>32.</b> Teus filhos e tuas filhas serão dados a outro povo, os teus olhos o verão, e após d’elles desfallecerão todo o dia; porém não haverá poder na tua mão.</p>
+<p><b>33.</b> O fructo da tua terra e todo o teu trabalho comerá um povo que nunca conheceste: e tu serás opprimido e quebrantado todos os dias.</p>
+<p><b>34.</b> E serás louco pelo que verás com os teus olhos.</p>
+<p><b>35.</b> O Senhor te ferirá com ulceras malignas nos joelhos e nas pernas, de que não possas sarar, desde a planta do teu pé até ao alto da cabeça.</p>
+<p><b>36.</b> O Senhor te levará a ti e a teu rei, que tiveres posto sobre ti, a uma gente que não conheceste, nem tu nem teus paes; e ali servirás a outros deuses, ao pau e á pedra.</p>
+<p><b>37.</b> E serás por pasmo, por ditado, e por fabula entre todos os povos a que o Senhor te levará.</p>
+<p><b>38.</b> Lançarás muita semente ao campo; porém colherás pouco, porque o gafanhoto a consumirá.</p>
+<p><b>39.</b> Plantarás vinhas, e cultivarás; porém não beberás vinho, nem colherás as uvas; porque o bicho as colherá.</p>
+<p><b>40.</b> Em todos os termos terás oliveiras; porém não te ungirás com azeite; porque a azeitona cairá da tua oliveira.</p>
+<p><b>41.</b> Filhos e filhas gerarás; porém não serão para ti; porque irão em captiveiro.</p>
+<p><b>42.</b> Todo o teu arvoredo e o fructo da tua terra consumirá a lagarta.</p>
+<p><b>43.</b> O estrangeiro, que está no meio de ti, se elevará muito sobre ti, e tu mui baixo descerás;</p>
+<p><b>44.</b> Elle te emprestará a ti, porém tu não lhe emprestarás a elle: elle será por cabeça, e tu serás por cauda.</p>
+<p><b>45.</b> E todas estas maldições virão sobre ti, e te perseguirão, e te alcançarão, até que sejas destruido: porquanto não haverás dado ouvidos á voz do Senhor teu Deus, para guardar os seus mandamentos, e o seus estatutos, que te tem ordenado:</p>
+<p><b>46.</b> E serão entre ti por signal e por maravilha, como tambem entre a tua semente para sempre.</p>
+<p><b>47.</b> Porquanto não haverás servido ao Senhor teu Deus com alegria e bondade de coração, pela abundancia de tudo.</p>
+<p><b>48.</b> Assim servirás aos teus inimigos, que o Senhor enviará contra ti, com fome, e com sede, e com nudez, e com falta de tudo: e sobre o teu pescoço porá um jugo de ferro, até que te tenha destruido.</p>
+<p><b>49.</b> O Senhor levantará contra ti uma nação de longe, da extremidade da terra, que vôa como a aguia, nação cuja lingua não entenderás;</p>
+<p><b>50.</b> Nação feroz de rosto, que não attentará para o rosto do velho, nem se apiedará do moço;</p>
+<p><b>51.</b> E comerá o fructo dos teus animaes, e o fructo da tua terra, até que sejas destruido; e não te deixará grão mosto, nem azeite, creação das tuas vaccas, nem rebanhos das tuas ovelhas, até que te tenha consumido;</p>
+<p><b>52.</b> E te angustiará em todas as tuas portas, até que venham a cair os teus altos e fortes muros, em que confiavas em toda a tua terra; e te angustiará até em todas as tuas portas, em toda a tua terra que te tem dado o Senhor teu Deus:</p>
+<p><b>53.</b> E comerás o fructo do teu ventre, a carne de teus filhos e de tuas filhas, que te der o Senhor teu Deus, no cerco e no aperto com que os teus inimigos te apertarão.</p>
+<p><b>54.</b> Quanto ao homem mais mimoso e mui delicado entre ti, o seu olho será maligno contra o seu irmão, e contra a mulher de seu regaço, e contra os demais de seus filhos que ainda lhe ficarem;</p>
+<p><b>55.</b> De sorte que não dará a nenhum d’elles da carne de seus filhos, que elle comer; porquanto nada lhe ficou de resto no cerco e no aperto com que o teu inimigo te apertará em todas as tuas portas.</p>
+<p><b>56.</b> E quanto á mulher mais mimosa e delicada entre ti, que de mimo e delicadeza nunca tentou pôr a planta de seu pé sobre a terra, será maligno o seu olho contra o homem de seu regaço, e contra seu filho, e contra sua filha;</p>
+<p><b>57.</b> E isto por causa de suas páreas, que sairem d’entre os seus pés, e por causa de seus filhos que parir; porque os comerá ás escondidas pela falta de tudo, no cerco e no aperto com que o teu inimigo te apertará nas tuas portas.</p>
+<p><b>58.</b> Se não tiveres cuidado de guardar todas as palavras d’esta lei, que estão escriptas n’este livro, para temeres este nome glorioso e terrivel, o Senhor teu Deus,</p>
+<p><b>59.</b> Então o Senhor fará maravilhosas as tuas pragas, e as pragas de tua semente, grandes e certas pragas, e enfermidades más e certas;</p>
+<p><b>60.</b> E fará tornar sobre ti todos os males do Egypto, de que tu tiveste temor, e se apegarão a ti.</p>
+<p><b>61.</b> Tambem o Senhor fará vir sobre ti toda a enfermidade e toda a praga, que não está escripta no livro d’esta lei, até que sejas destruido.</p>
+<p><b>62.</b> E ficareis poucos homens, em logar de haverem sido como as estrellas dos céus em multidão: porquanto não déstes ouvidos á voz do Senhor teu Deus.</p>
+<p><b>63.</b> E será que, assim como o Senhor se deleitava em vós, em fazer-vos bem e multiplicar-vos, assim o Senhor se deleitara em vós, em destruir-vos e consumir-vos; e desarreigados sereis da terra a qual tu passas a possuir.</p>
+<p><b>64.</b> E o Senhor vos espalhará entre todos os povos, desde uma extremidade da terra até á outra extremidade da terra: e ali servirás a outros deuses que não conheceste, nem tu nem teus paes: ao pau e á pedra.</p>
+<p><b>65.</b> E nem ainda entre as mesmas gentes descançarás, nem a planta de teu pé terá repouso: porquanto o Senhor ali te dará coração tremente, e desfallecimento dos olhos, e desmaio da alma.</p>
+<p><b>66.</b> E a tua vida como em suspenso estará diante de ti; e estremecerás de noite e de dia, e não crerás na tua propria vida.</p>
+<p><b>67.</b> Pela manhã dirás: Ah! quem me déra ver a noite! E á tarde dirás: Ah! quem me déra ver a manhã! pelo pasmo de teu coração, com que pasmarás, e pelo que verás com os teus olhos.</p>
+<p><b>68.</b> E o Senhor te fará voltar ao Egypto em navios, pelo caminho de que te tenho dito: Nunca jámais o verás: e ali sereis vendidos por servos e por servas aos vossos inimigos; mas não haverá quem vos compre.</p>
+<h3>Deuteronômio 29</h3>
+<p><b>1.</b> Estas são as palavras do concerto que o Senhor ordenou a Moysés na terra de Moab, que fizesse com os filhos de Israel, além do concerto que fizera com elles em Horeb.</p>
+<p><b>2.</b> E chamou Moysés a todo o Israel, e disse-lhes: Tendes visto tudo quanto o Senhor fez na terra do Egypto, perante vossos olhos, a Pharaó, e a todos os seus servos, e a toda a sua terra:</p>
+<p><b>3.</b> As grandes provas que os teus olhos teem visto, aquelles signaes e grandes maravilhas:</p>
+<p><b>4.</b> Porém não vos tem dado o Senhor um coração para entender, nem olhos para ver, nem ouvidos para ouvir, até ao dia de hoje.</p>
+<p><b>5.</b> E quarenta annos vos fiz andar pelo deserto: não se envelheceram sobre vós os vossos vestidos, e nem se envelheceu no teu pé o teu sapato.</p>
+<p><b>6.</b> Pão não comestes, e vinho e bebida forte não bebestes: para que soubesseis que eu sou o Senhor vosso Deus.</p>
+<p><b>7.</b> Vindo vós pois a este logar, Sehon, rei de Hesbon, e Og, rei de Basan, nos sairam ao encontro, á peleja, e nós os ferimos:</p>
+<p><b>8.</b> E tomámos a sua terra, e a démos por herança aos rubenitas, e aos gaditas, e á meia tribu dos manassitas.</p>
+<p><b>9.</b> Guardae pois as palavras d’este concerto, e fazei-as, para que prospereis em tudo quanto fizerdes.</p>
+<p><b>10.</b> Vós todos estaes hoje perante o Senhor vosso Deus: os Cabeças de vossas tribus, vossos anciãos, e os vossos officiaes, todo o homem de Israel;</p>
+<p><b>11.</b> Os vossos meninos, as vossas mulheres, e o estrangeiro que está no meio do teu arraial; desde o rachador da tua lenha até ao tirador da tua agua;</p>
+<p><b>12.</b> Para que entres no concerto do Senhor teu Deus, e no seu juramento que o Senhor teu Deus hoje faz comtigo;</p>
+<p><b>13.</b> Para que hoje te confirme a si por povo, e elle te seja a ti por Deus, como te tem dito, e como jurou a teus paes, Abrahão, Isaac e Jacob.</p>
+<p><b>14.</b> E não sómente comvosco faço este concerto e este juramento,</p>
+<p><b>15.</b> Mas com aquelle que hoje está aqui em pé comnosco perante o Senhor nosso Deus, e com aquelle que hoje não está aqui comnosco.</p>
+<p><b>16.</b> Porque vós sabeis como habitámos na terra do Egypto, e como passámos pelo meio das nações pelas quaes passastes;</p>
+<p><b>17.</b> E vistes as suas abominações, e os seus idolos, o pau e a pedra, a prata e o oiro que havia entre elles.</p>
+<p><b>18.</b> Para que entre vós não haja homem, nem mulher, nem familia, nem tribu, cujo coração hoje se desvie do Senhor nosso Deus, para que vá servir aos deuses d’estas nações; para que entre vós não haja raiz que dê fel e absintho;</p>
+<p><b>19.</b> E aconteça que, ouvindo as palavras d’esta maldição, se abençôe no seu coração, dizendo: Terei paz, ainda que ande conforme ao bom parecer do meu coração; para accrescentar á sêde a bebedice.</p>
+<p><b>20.</b> O Senhor não lhe quererá perdoar; mas então fumegará a ira do Senhor e o seu zelo sobre o tal homem, e toda a maldição escripta n’este livro jazerá sobre elle; e o Senhor apagará o seu nome de debaixo do céu.</p>
+<p><b>21.</b> E o Senhor o separará para mal de todas as tribus de Israel, conforme a todas as maldições do concerto escripto no livro d’esta lei.</p>
+<p><b>22.</b> Então dirá a geração vindoura, os vossos filhos, que se levantarem depois de vós, e o estranho que virá de terras remotas, vendo as pragas d’esta terra, e as suas doenças, com que o Senhor a terá affligido;</p>
+<p><b>23.</b> E toda a sua terra abrazada com enxofre e sal, de sorte que não será semeada, e nada produzirá, nem n’ella crescerá herva alguma: assim como foi a destruição de Sodoma e de Gomorrha, de Adama e de Zeboim, que o Senhor destruiu na sua ira e no seu furor.</p>
+<p><b>24.</b> E todas as nações dirão: Porque fez o Senhor assim com esta terra? qual foi a causa do furor d’esta tão grande ira?</p>
+<p><b>25.</b> Então se dirá: Porquanto deixaram o concerto do Senhor, o Deus de seus paes, que com elles tinha feito, quando os tirou do Egypto.</p>
+<p><b>26.</b> E elles foram-se, e serviram a outros deuses, e se inclinaram diante d’elles; deuses que os não conheceram, e nenhum dos quaes elle lhes tinha dado.</p>
+<p><b>27.</b> Pelo que a ira do Senhor se accendeu contra esta terra, para trazer sobre ella toda a maldição que está escripta n’este livro.</p>
+<p><b>28.</b> E o Senhor os tirou da sua terra com ira, e com indignação, e com grande furor, e os lançou em outra terra, como n’este dia se vê.</p>
+<p><b>29.</b> As coisas encobertas são para o Senhor nosso Deus; porém as reveladas são para nós e para nossos filhos para sempre, para fazer todas as palavras d’esta lei.</p>
+  `,
+  57: `
+<h3>Deuteronômio 30</h3>
+<p><b>1.</b> E será que, sobrevindo-te todas estas coisas, a benção ou a maldição, que tenho posto diante de ti, e te recordares d’ellas entre todas as nações, para onde te lançar o Senhor teu Deus;</p>
+<p><b>2.</b> E te converteres ao Senhor teu Deus, e deres ouvidos á sua voz, conforme a tudo o que eu te ordeno hoje, tu e teus filhos, com todo o teu coração, e com toda a tua alma;</p>
+<p><b>3.</b> Então o Senhor teu Deus te fará voltar do teu captiveiro, e se apiedará de ti; e tornará a ajuntar-te d’entre todas as nações entre as quaes te espalhou o Senhor teu Deus.</p>
+<p><b>4.</b> Ainda que os teus desterrados estejam para a extremidade do céu, desde ali te ajuntará o Senhor teu Deus, e te tomará d’ali;</p>
+<p><b>5.</b> E o Senhor teu Deus te trará á terra que teus paes possuiram, e a possuirás; e te fará bem, e te multiplicará mais do que a teus paes.</p>
+<p><b>6.</b> E o Senhor teu Deus circumcidará o teu coração, e o coração de tua semente; para amares ao Senhor teu Deus com todo o coração, e com toda a tua alma, para que vivas.</p>
+<p><b>7.</b> E o Senhor teu Deus porá todas estas maldições sobre os teus inimigos, e sobre os teus aborrecedores, que te perseguiram.</p>
+<p><b>8.</b> Converter-te-has pois, e darás ouvidos á voz do Senhor; farás todos os seus mandamentos que hoje te ordeno.</p>
+<p><b>9.</b> E o Senhor teu Deus te fará abundar em toda a obra das tuas mãos, no fructo do teu ventre, e no fructo dos teus animaes, e no fructo da tua terra para bem; porquanto o Senhor tornará a alegrar-se em ti para bem, como se alegrou em teus paes;</p>
+<p><b>10.</b> Quando deres ouvidos á voz do Senhor teu Deus, guardando os seus mandamentos e os seus estatutos, escriptos n’este livro da lei, quando te converteres ao Senhor teu Deus com todo o teu coração, e com toda a tua alma.</p>
+<p><b>11.</b> Porque este mandamento, que hoje te ordeno, te não é encoberto, e tão pouco está longe de ti.</p>
+<p><b>12.</b> Não está nos céus, para dizeres: Quem subirá por nós aos céus, que nol-o traga, e nol-o faça ouvir, para que o façamos?</p>
+<p><b>13.</b> Nem tão pouco está d’além do mar, para dizeres: Quem passará por nós d’além do mar, para que nol-o traga, e nol-o faça ouvir, para que o façamos?</p>
+<p><b>14.</b> Porque esta palavra está mui perto de ti, na tua bocca, e no teu coração, para a fazeres.</p>
+<p><b>15.</b> Vês aqui, hoje te tenho proposto a vida e o bem, e a morte e o mal;</p>
+<p><b>16.</b> Porquanto te ordeno hoje que ames ao Senhor teu Deus, que andes nos seus caminhos, e que guardes os seus mandamentos, e os seus estatutos, e os seus juizos, para que vivas, e te multipliques, e o Senhor teu Deus te abençoe na terra a qual entras a possuir.</p>
+<p><b>17.</b> Porém se o teu coração se desviar, e não quizeres dar ouvidos, e fores seduzido para te inclinar a outros deuses, e os servires,</p>
+<p><b>18.</b> Então eu vos denuncio hoje que, certamente, perecereis: não prolongareis os dias na terra a que vaes, passando o Jordão, para que, entrando n’ella, a possuas;</p>
+<p><b>19.</b> Os céus e a terra tomo hoje por testemunhas contra vós, que te tenho proposto a vida e a morte, a benção e a maldição: escolhe pois a vida, para que vivas, tu e a tua semente,</p>
+<p><b>20.</b> Amando ao Senhor teu Deus, dando ouvidos á sua voz, e te achegando a elle: pois elle é a tua vida, e a longura dos teus dias; para que fiques na terra que o Senhor jurou a teus paes, a Abrahão, a Isaac, e a Jacob, que lhes havia de dar.</p>
+<h3>Deuteronômio 31</h3>
+<p><b>1.</b> Depois foi Moysés, e fallou estas palavras a todo o Israel;</p>
+<p><b>2.</b> E disse-lhes: Da edade de cento e vinte annos sou eu hoje: já não poderei mais sair e entrar: além d’isto, o Senhor me disse: Não passarás o Jordão.</p>
+<p><b>3.</b> O Senhor teu Deus passará diante de ti; elle destruirá estas nações diante de ti, para que as possuas: Josué passará diante de ti, como o Senhor tem dito.</p>
+<p><b>4.</b> E o Senhor lhes fará como fez a Sehon e a Og, reis dos amorrheos, e á sua terra, os quaes destruiu.</p>
+<p><b>5.</b> Quando pois o Senhor vol-os der diante de vós, então com elles fareis conforme a todo o mandamento que vos tenho ordenado.</p>
+<p><b>6.</b> Esforçae-vos, e animae-vos; não temaes, nem vos espanteis diante d’elles: porque o Senhor teu Deus é o que vae comtigo: não te deixará nem te desamparará.</p>
+<p><b>7.</b> E chamou Moysés a Josué, e lhe disse aos olhos de todo o Israel: Esforça-te e anima-te; porque com este povo entrarás na terra que o Senhor jurou a teus paes lhes dar; e tu os farás herdal-a.</p>
+<p><b>8.</b> O Senhor pois é aquelle que vae diante de ti; elle será comtigo, não te deixará, nem te desamparará; não temas, nem te espantes.</p>
+<p><b>9.</b> E Moysés escreveu esta lei, e a deu aos sacerdotes, filhos de Levi, que levavam a arca do concerto do Senhor, e a todos os anciãos d’Israel.</p>
+<p><b>10.</b> E deu-lhes ordem Moysés, dizendo: Ao fim de cada sete annos, no tempo determinado do anno da remissão, na festa dos tabernaculos,</p>
+<p><b>11.</b> Quando todo o Israel vier a comparecer perante o Senhor teu Deus, no logar que elle escolher, lerás esta lei diante de todo o Israel aos seus ouvidos.</p>
+<p><b>12.</b> Ajunta o povo, homens, e mulheres, e meninos, e os teus estrangeiros que estão dentro das tuas portas, para que ouçam, e aprendam e temam ao Senhor vosso Deus, e tenham cuidado de fazer todas as palavras d’esta lei;</p>
+<p><b>13.</b> E que seus filhos, que a não souberem, ouçam, e aprendam a temer ao Senhor vosso Deus, todos os dias que viverdes sobre a terra a qual ides, passando o Jordão, a possuir.</p>
+<p><b>14.</b> E disse o Senhor a Moysés: Eis-que os teus dias são chegados, para que morras; chama a Josué, e ponde-vos na tenda da congregação, para que eu lhe dê ordem. Assim foi Moysés e Josué, e se puzeram na tenda da congregação.</p>
+<p><b>15.</b> Então o Senhor appareceu na tenda, na columna de nuvem; e a columna de nuvem estava sobre a porta da tenda.</p>
+<p><b>16.</b> E disse o Senhor a Moysés: Eis que dormirás com teus paes: e este povo se levantará, e fornicará em seguimento dos deuses dos estranhos da terra, para o meio dos quaes vae, e me deixará, e annullará o meu concerto que tenho feito com elle.</p>
+<p><b>17.</b> Assim se accenderá a minha ira n’aquelle dia contra elle, e desamparal-o-hei, e esconderei o meu rosto d’elles, para que sejam devorados: e tantos males e angustias o alcançarão, que dirá n’aquelle dia: Não me alcançaram estes males, porquanto o meu Deus não está no meio de mim?</p>
+<p><b>18.</b> Esconderei pois totalmente o meu rosto n’aquelle dia, por todo o mal que tiver feito, por se haver tornado a outros deuses.</p>
+<p><b>19.</b> Agora pois escrevei-vos este cantico, e ensinae-o aos filhos d’Israel: ponde-o na sua bocca, para que este cantico me seja por testemunha contra os filhos d’Israel.</p>
+<p><b>20.</b> Porque o metterei na terra que jurei a seus paes, que mana leite e mel; e comerá, e se fartará, e se engordará: então se tornará a outros deuses, e os servirá, e me irritarão, e annullarão o meu concerto.</p>
+<p><b>21.</b> E será que, quando o alcançarem muitos males e angustias, então este cantico responderá contra elle por testemunha, pois não será esquecido da bocca de sua semente; porquanto conheço a sua boa imaginação, o que elle faz hoje, antes que o metta na terra que tenho jurado.</p>
+<p><b>22.</b> Assim Moysés escreveu este cantico n’aquelle dia, e o ensinou aos filhos d’Israel.</p>
+<p><b>23.</b> E ordenou a Josué, filho de Nun, e disse: Esforça-te e anima-te; porque tu metterás os filhos d’Israel na terra que lhes jurei; e eu serei comtigo.</p>
+<p><b>24.</b> E aconteceu que, acabando Moysés de escrever as palavras d’esta lei n’um livro, até de todo as acabar,</p>
+<p><b>25.</b> Deu ordem Moysés aos levitas que levavam a arca do concerto do Senhor, dizendo:</p>
+<p><b>26.</b> Tomae este livro da lei, e ponde-o ao lado da arca do concerto do Senhor vosso Deus, para que ali esteja por testemunha contra ti.</p>
+<p><b>27.</b> Porque conheço a tua rebellião e a tua dura cerviz: eis que, vivendo eu ainda hoje comvosco, rebeldes fostes contra o Senhor; e quanto mais depois da minha morte.</p>
+<p><b>28.</b> Ajuntae perante mim todos os anciãos das vossas tribus, e vossos officiaes, e aos vossos ouvidos fallarei estas palavras, e contra elles por testemunhas tomarei os céus e a terra.</p>
+<p><b>29.</b> Porque eu sei que depois da minha morte certamente vos corrompereis, e vos desviareis do caminho que vos ordenei: então este mal vos alcançará nos ultimos dias, quando fizerdes mal aos olhos do Senhor, para o provocar á ira com a obra das vossas mãos.</p>
+<p><b>30.</b> Então Moysés fallou as palavras d’este cantico aos ouvidos de toda a congregação de Israel, até se acabarem.</p>
+<h3>Deuteronômio 32</h3>
+<p><b>1.</b> Inclinae os ouvidos, ó céus, e fallarei: e ouça a terra as palavras da minha bocca.</p>
+<p><b>2.</b> Goteje a minha doutrina como a chuva, distille o meu dito como o orvalho, como chuvisco sobre a herva e como gotas d’agua sobre a relva.</p>
+<p><b>3.</b> Porque apregoarei o nome do Senhor: dae grandeza a nosso Deus.</p>
+<p><b>4.</b> Elle é a Rocha, cuja obra é perfeita, porque todos os seus caminhos juizo são: Deus é a verdade, e não ha n’elle injustiça; justo e recto é.</p>
+<p><b>5.</b> Corromperam-se contra elle, seus filhos elles não são, a sua mancha é d’elles: geração perversa e torcida é.</p>
+<p><b>6.</b> Recompensaes assim ao Senhor, povo louco e ignorante? não é elle teu Pae, que te adquiriu, te fez e te estabeleceu?</p>
+<p><b>7.</b> Lembra-te dos dias da antiguidade, attentae para os annos de muitas gerações: pergunta a teu pae, e elle te informará, aos teus anciãos, e elles t’o dirão.</p>
+<p><b>8.</b> Quando o Altissimo distribuia as heranças ás nações, quando dividia os filhos de Adão uns dos outros, os termos dos povos tem posto, conforme ao numero dos filhos d’Israel.</p>
+<p><b>9.</b> Porque a porção do Senhor é o seu povo; Jacob é a corda da sua herança.</p>
+<p><b>10.</b> Achou-o na terra do deserto, e n’um ermo solitario cheio de uivos; trouxe-o ao redor, instruiu-o, guardou-o como a menina do seu olho.</p>
+<p><b>11.</b> Como a aguia desperta o seu ninho, se move sobre os seus filhos, estende as suas azas, toma-os, e os leva sobre as suas azas,</p>
+<p><b>12.</b> Assim só o Senhor o guiou: e não havia com elle deus estranho.</p>
+<p><b>13.</b> Elle o fez cavalgar sobre as alturas da terra, e comeu as novidades do campo, e o fez chupar mel da rocha e azeite da dura pederneira,</p>
+<p><b>14.</b> Manteiga de vaccas, e leite do rebanho, com a gordura dos cordeiros e dos carneiros que pastam em Basan, e dos bodes, com gordura dos rins do trigo; e bebeste o sangue das uvas, o vinho puro.</p>
+<p><b>15.</b> E, engordando-se Jeshurun, deu coices; engordaste-te, engrossaste-te, e de gordura te cobriste: e deixou a Deus, que o fez, e desprezou a Rocha da sua salvação.</p>
+<p><b>16.</b> Com deuses estranhos o provocaram a zelos; com abominações o irritaram.</p>
+<p><b>17.</b> Sacrificios offereceram aos diabos, não a Deus; aos deuses que não conheceram, novos deuses que vieram ha pouco, dos quaes não se estremeceram vossos paes.</p>
+<p><b>18.</b> Esqueceste-te da Rocha que te gerou; e em esquecimento puzeste o Deus que te formou.</p>
+<p><b>19.</b> O que vendo o Senhor, os desprezou, provocado á ira contra seus filhos e suas filhas;</p>
+<p><b>20.</b> E disse: Esconderei o meu rosto d’elles, verei qual será o seu fim; porque são geração de perversidade, filhos em quem não ha lealdade.</p>
+<p><b>21.</b> A zelos me provocaram com aquillo que não é Deus; com as suas vaidades me provocaram á ira; portanto eu os provocarei a zelos com os que não são povo; com nação louca os despertarei á ira.</p>
+<p><b>22.</b> Porque um fogo se accendeu na minha ira, e arderá até ao mais profundo do inferno, e consummirá a terra com a sua novidade, e abrazará os fundamentos dos montes.</p>
+<p><b>23.</b> Males amontoarei sobre elles; as minhas settas esgotarei contra elles.</p>
+<p><b>24.</b> Exhaustos serão de fome, comidos de carbunculo e de peste amarga: e entre elles enviarei dentes de feras, com ardente peçonha de serpentes do pó.</p>
+<p><b>25.</b> Por fóra devastará a espada, e por dentro o pavor: ao mancebo, juntamente com a virgem, assim á creança de mama, como ao homem de cãs.</p>
+<p><b>26.</b> Eu dizia: Em todos os cantos os espalharia; faria cessar a sua memoria d’entre os homens,</p>
+<p><b>27.</b> Se eu não receiara a ira do inimigo, para que os seus adversarios o não estranhassem, e para que não digam: A nossa mão está alta; o Senhor não fez tudo isto.</p>
+<p><b>28.</b> Porque são gente falta de conselhos, e n’elles não ha entendimento.</p>
+<p><b>29.</b> Oxalá elles fossem sabios! que isto entendessem, e attentassem para o seu fim!</p>
+<p><b>30.</b> Como pode ser que um só perseguisse mil, e dois fizessem fugir dez mil, se a sua Rocha os não vendera, e o Senhor os não entregara?</p>
+<p><b>31.</b> Porque a sua rocha não é como a nossa Rocha; sendo até os nossos inimigos juizes d’isto.</p>
+<p><b>32.</b> Porque a sua vinha é a vinha de Sodoma e dos campos de Gomorrha: as suas uvas são uvas de fel, cachos amargosos teem.</p>
+<p><b>33.</b> O seu vinho é ardente veneno de dragões, e peçonha cruel de viboras.</p>
+<p><b>34.</b> Não está isto encerrado comigo? sellado nos meus thesouros?</p>
+<p><b>35.</b> Minha é a vingança e a recompensa, ao tempo que resvalar o seu pé: porque o dia da sua ruina está proximo, e as coisas que lhes hão de succeder, se apressam a chegar.</p>
+<p><b>36.</b> Porque o Senhor fará justiça ao seu povo, e se arrependerá pelos seus servos: porquanto o poder d’elle foi-se, e não ha fechado nem desamparado.</p>
+<p><b>37.</b> Então dirá: Onde estão os seus deuses? a rocha em quem confiavam,</p>
+<p><b>38.</b> De cujos sacrificios comiam a gordura, e de cujas libações bebiam o vinho? levantem-se, e vos ajudem, para que haja para vós escondedouro.</p>
+<p><b>39.</b> Vêde agora que Eu, Eu O sou, e mais nenhum Deus comigo: Eu mato, e Eu faço viver: Eu firo, e Eu saro: e ninguem ha que escape da minha mão.</p>
+<p><b>40.</b> Porque levantarei a minha mão aos céus, e direi: Eu vivo para sempre.</p>
+<p><b>41.</b> Se eu afiar a minha espada reluzente, e se travar do juizo a minha mão, farei tornar a vingança sobre os meus adversarios, e recompensarei aos meus aborrecedores.</p>
+<p><b>42.</b> Embriagarei as minhas settas de sangue, e a minha espada comerá carne: do sangue dos mortos e dos prisioneiros, desde a cabeça, haverá vinganças do inimigo.</p>
+<p><b>43.</b> Jubilae, ó nações, com o seu povo, porque vingará o sangue dos seus servos, e sobre os seus adversarios fará tornar a vingança, e terá misericordia da sua terra e do seu povo.</p>
+<p><b>44.</b> E veiu Moysés, e fallou todas palavras d’este cantico aos ouvidos do povo, elle e Hosea, filho de Nun.</p>
+<p><b>45.</b> E, acabando Moysés de fallar todas estas palavras a todo o Israel,</p>
+<p><b>46.</b> Disse-lhes: Applicae o vosso coração a todas as palavras que hoje testifico entre vós, para que as recommendeis a vossos filhos, para que tenham cuidado de fazerem todas as palavras d’esta lei.</p>
+<p><b>47.</b> Porque esta palavra não vos é vã, antes é a vossa vida; e por esta mesma palavra prolongareis os dias na terra a que passaes o Jordão a possuil-a.</p>
+<p><b>48.</b> Depois fallou o Senhor a Moysés, n’aquelle mesmo dia, dizendo:</p>
+<p><b>49.</b> Sobe ao monte d’Abarim, ao monte Nebo, que está na terra de Moab, defronte de Jericó, e vê a terra de Canaan, que darei aos filhos de Israel por possessão.</p>
+<p><b>50.</b> E morre no monte, ao qual subirás; e recolhe-te aos teus povos, como Aarão teu irmão morreu no monte de Hor, e se recolheu aos seus povos.</p>
+<p><b>51.</b> Porquanto traspassastes contra mim no meio dos filhos de Israel, ás aguas da contenção em Cades, no deserto de Zin: pois me não sanctificastes no meio doe filhos de Israel.</p>
+<p><b>52.</b> Pelo que verás a terra diante de ti, porém não entrarás n’ella, na terra que darei aos filhos de Israel.</p>
   `
 
 };
