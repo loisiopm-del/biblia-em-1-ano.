@@ -9230,12 +9230,12 @@ window.BIBLE_READINGS = {
 <h3>2 Reis 3</h3>
 <h4>Eliseu salva três reis com os seus exércitos.</h4>
 <p><b>1.</b> E Jorão, filho de Acabe, começou a reinar sobre Israel em Samaria no décimo oitavo ano de Josafá, rei de Judá: e reinou doze anos.</p>
-<p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estàtua de Baal, que seu pai fizera.</p>
-<p><b>3.</b> contudo aderiu aos pecados de Jeroboão, filho de Nebate, que fizera pecar a Israel; não se apartou deles.</p>
+<p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estátua de Baal, que seu pai fizera.</p>
+<p><b>3.</b> Contudo aderiu aos pecados de Jeroboão, filho de Nebate, que fizera pecar a Israel; não se apartou deles.</p>
 <p><b>4.</b> Então Mesa, rei dos moabitas, era criador de gado, e pagava ao rei de Israel cem mil cordeiros, e cem mil carneiros com a sua lã.</p>
 <p><b>5.</b> Sucedeu porém que, morrendo Acabe, se rebelou o rei dos moabitas contra o rei de Israel.</p>
 <p><b>6.</b> Por isso Jorão ao mesmo tempo saiu de Samaria, e fez revista de todo o Israel.</p>
-<p><b>7.</b> E foi, e enviou a Josafá, rei de Judá, dizendo: O rei dos moabitas se rebelou contra mim; iràs tu comigo à guerra contra os moabitas? E disse ele: Subirei; e eu serei como tu, o meu povo como o teu povo, e os meus cavalos como os teus cavalos.</p>
+<p><b>7.</b> E foi, e enviou a Josafá, rei de Judá, dizendo: O rei dos moabitas se rebelou contra mim; irás tu comigo à guerra contra os moabitas? E disse ele: Subirei; e eu serei como tu, o meu povo como o teu povo, e os meus cavalos como os teus cavalos.</p>
 <p><b>8.</b> E ele disse: Por que caminho subiremos? Então disse ele: Pelo caminho do deserto de Edom.</p>
 <p><b>9.</b> E partiu o rei de Israel, e o rei de Judá, e o rei de Edom; e andaram rodeando com uma marcha de sete dias, e o exército, e o gado que os seguia não tinham água.</p>
 <p><b>10.</b> Então disse o rei de Israel: Ah! que o Senhor chamou a estes três reis, para os entregar nas mãos dos moabitas.</p>
