@@ -4936,6 +4936,144 @@ window.BIBLE_READINGS = {
 <p><b>40.</b> Assim Moysés deu Gilead a Machir, filho de Manasseh, o qual habitou n’ella.</p>
 <p><b>41.</b> E foi-se Jair, filho de Manasseh, e tomou as suas aldeias; e chamou-as Havot-jair.</p>
 <p><b>42.</b> E foi-se Nobah, e tomou a Quenath com as suas aldeias; e chamou-a Nobah, segundo o seu nome.</p>
+  `,
+  47: `
+<h3>Números 33</h3>
+<p><b>1.</b> Estas são as jornadas dos filhos d’Israel, que sairam da terra do Egypto, segundo os seus exercitos, pela mão de Moysés e Aarão.</p>
+<p><b>2.</b> E escreveu Moysés as suas saidas, segundo as suas partidas, conforme ao mandado do Senhor: e estas são as suas jornadas segundo as suas saidas.</p>
+<p><b>3.</b> Partiram pois de Rahmeses no mez primeiro, no dia quinze do primeiro mez; o seguinte dia da paschoa sairam os filhos de Israel por alta mão aos olhos de todos os egypcios,</p>
+<p><b>4.</b> Enterrando os egypcios os que o Senhor tinha ferido entre elles, a todo o primogenito, e havendo o Senhor executado os seus juizos nos seus deuses.</p>
+<p><b>5.</b> Partidos pois os filhos de Israel de Rahmeses, acamparam-se em Succoth.</p>
+<p><b>6.</b> E partiram de Succoth, e acamparam-se em Etham, que está no fim do deserto.</p>
+<p><b>7.</b> E partiram d’Etham, e viraram-se a Pi-hahiroth, que está defronte de Baal-zephon, e acamparam-se diante de Migdol.</p>
+<p><b>8.</b> E partiram de Hahiroth, e passaram pelo meio do mar ao deserto, e andaram caminho de tres dias no deserto de Etham, e acamparam-se em Marah.</p>
+<p><b>9.</b> E partiram de Marah, e vieram a Elim, e em Elim havia doze fontes de aguas, e setenta palmeiras, e acamparam-se ali.</p>
+<p><b>10.</b> E partiram d’Elim, e acamparam-se junto ao Mar Vermelho.</p>
+<p><b>11.</b> E partiram do Mar Vermelho, e acamparam-se no deserto de Sin.</p>
+<p><b>12.</b> E partiram do deserto de Sin, e acamparam-se em Dophka.</p>
+<p><b>13.</b> E partiram de Dophka, e acamparam-se em Alus.</p>
+<p><b>14.</b> E partiram d’Alus, e acamparam-se em Raphidim; porém não havia ali agua, para que o povo bebesse.</p>
+<p><b>15.</b> Partiram pois de Raphidim, e acamparam-se no deserto de Sinai.</p>
+<p><b>16.</b> E partiram do deserto de Sinai, e acamparam-se em Quibroth-taava.</p>
+<p><b>17.</b> E partiram de Quibroth-taava, e acamparam-se em Hazeroth.</p>
+<p><b>18.</b> E partiram de Hazeroth, e acamparam-se em Rithma.</p>
+<p><b>19.</b> E partiram de Rithma, e acamparam-se em Rimmon-parez.</p>
+<p><b>20.</b> E partiram de Rimmon-perez, e acamparam-se em Libna.</p>
+<p><b>21.</b> E partiram de Libna, e acamparam-se em Rissa.</p>
+<p><b>22.</b> E partiram de Rissa, e acamparam-se em Kehelatha.</p>
+<p><b>23.</b> E partiram de Kehelatha, e acamparam-se no monte de Sapher.</p>
+<p><b>24.</b> E partiram do monte de Sapher, e acamparam-se em Harada.</p>
+<p><b>25.</b> E partiram de Harada, e acamparam-se em Magheloth.</p>
+<p><b>26.</b> E partiram de Magheloth, e acamparam-se em Tachath.</p>
+<p><b>27.</b> E partiram de Tachath, e acamparam-se em Tarah.</p>
+<p><b>28.</b> E partiram de Tarah, e acamparam-se em Mithka.</p>
+<p><b>29.</b> E partiram de Mithka, e acamparam-se em Hasmona.</p>
+<p><b>30.</b> E partiram de Hasmona, e acamparam-se em Moseroth.</p>
+<p><b>31.</b> E partiram de Moseroth, e acamparam-se em Bene-jaakan.</p>
+<p><b>32.</b> E partiram de Bene-jaakan, e acamparam-se em Hor-hagidgad.</p>
+<p><b>33.</b> E partiram de Hor-hagidgad, e acamparam-se em Jothbatha.</p>
+<p><b>34.</b> E partiram de Jothbatha, e acamparam-se em Abrona.</p>
+<p><b>35.</b> E partiram d’Abrona, e acamparam-se em Ezion-geber.</p>
+<p><b>36.</b> E partiram d’Ezion-geber, e acamparam-se no deserto de Zin, que é Cades.</p>
+<p><b>37.</b> E partiram de Cades, e acamparam-se no monte de Hor, no fim da terra d’Edom.</p>
+<p><b>38.</b> Então Aarão, o sacerdote, subiu ao monte de Hor, conforme ao mandado do Senhor; e morreu ali no quinto mez do anno quadragesimo da saida dos filhos de Israel da terra do Egypto, no primeiro dia do mez.</p>
+<p><b>39.</b> E era Aarão d’edade de cento e vinte e tres annos, quando morreu no monte de Hor.</p>
+<p><b>40.</b> E ouviu o cananeo, rei de Harad, que habitava o sul na terra de Canaan, que chegavam os filhos d’Israel.</p>
+<p><b>41.</b> E partiram do monte de Hor, e acamparam-se em Zalmona.</p>
+<p><b>42.</b> E partiram de Zalmona, e acamparam-se em Phunon.</p>
+<p><b>43.</b> E partiram de Phunon, e acamparam-se em Oboth.</p>
+<p><b>44.</b> E partiram d’Oboth, e acamparam-se nos outeirinhos de Abarim, no termo de Moab.</p>
+<p><b>45.</b> E partiram dos outeirinhos d’Abarim, e acamparam-se em Dibon-gad.</p>
+<p><b>46.</b> E partiram de Dibon-gad, e acamparam-se em Almon-diblathaim.</p>
+<p><b>47.</b> E partiram d’Almon-diblathaim, e acamparam-se nos montes, d’Abarim, defronte de Nebo.</p>
+<p><b>48.</b> E partiram dos montes de Abarim, e acamparam-se nas campinas dos moabitas, junto ao Jordão de Jericó.</p>
+<p><b>49.</b> E acamparam-se junto ao Jordão, desde Beth-jesimoth até Abel-sittim, nas campinas dos moabitas.</p>
+<p><b>50.</b> E fallou o Senhor a Moysés, nas campinas dos moabitas, junto ao Jordão de Jericó, dizendo:</p>
+<p><b>51.</b> Falla aos filhos d’Israel, e dize-lhes: Quando houverdes passado; o Jordão para a terra de Canaan,</p>
+<p><b>52.</b> Lançareis fóra todos os moradores da terra diante de vós, e destruireis todas as suas pinturas: tambem destruireis todas as suas imagens de fundição, e desfareis todos os seus altos;</p>
+<p><b>53.</b> E tomareis a terra em possessão, e n’ella habitareis: porquanto vos tenho dado esta terra, para possuil-a.</p>
+<p><b>54.</b> E por sortes herdareis a terra segundo as vossas familias; aos muitos a herança multiplicareis, e aos poucos a herança diminuireis; onde a sorte sair a alguem, ali a terá: segundo as tribus de vossos paes tomareis as heranças.</p>
+<p><b>55.</b> Mas se não lançardes fóra os moradores da terra de diante de vós, então os que deixardes ficar d’elles vos serão por espinhos nos vossos olhos, e por aguilhões nas vossas ilhargas, e apertar-vos-hão na terra em que habitardes.</p>
+<p><b>56.</b> E será que farei a vós como pensei fazer-lhes a elles.</p>
+<h3>Números 34</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Dá ordem aos filhos d’Israel, e dize-lhes: Quando entrardes na terra de Canaan, esta ha de ser a terra que vos cairá em herança: a terra de Canaan, segundo os seus termos.</p>
+<p><b>3.</b> A banda do sul vos será desde o deserto de Zin até aos termos de Edom; e o termo do sul vos será desde a extremidade do mar salgado para a banda do oriente,</p>
+<p><b>4.</b> E este termo vos irá rodeando do sul para a subida de Acrabbim, e passará até Zin; e as suas saidas serão do sul a Cades-barnea; e sairá a Hazar-addar, e passará a Azmon:</p>
+<p><b>5.</b> Rodeará mais este termo de Azmon até ao rio do Egypto: e as suas saidas serão para a banda do mar.</p>
+<p><b>6.</b> Ácerca do termo do occidente, o mar grande vos será por termo: este vos será o termo do occidente.</p>
+<p><b>7.</b> E este vos será o termo do norte: desde o mar grande marcareis até ao monte de Hor.</p>
+<p><b>8.</b> Desde o monte de Hor marcareis até á entrada de Hamath: e as saidas d’este termo serão até Zedad.</p>
+<p><b>9.</b> E este termo sairá até Ziphron, e as suas saidas serão em Hazar-enan: este vos será o termo do norte.</p>
+<p><b>10.</b> E por termo da banda do oriente vos marcareis de Hazar-enan até Sepham.</p>
+<p><b>11.</b> E este termo descerá desde Sepham até Ribla, para a banda do oriente de Ain: depois descerá este termo, e irá ao longo da borda do mar de Cinnereth para a banda do oriente.</p>
+<p><b>12.</b> Descerá tambem este termo ao longo do Jordão, e as suas saidas serão no mar salgado: esta vos será a terra, segundo os seus termos em roda.</p>
+<p><b>13.</b> E Moysés deu ordem aos filhos de Israel, dizendo: Esta é a terra que tomareis em sorte por herança, a qual o Senhor mandou dar ás nove tribus e á meia tribu.</p>
+<p><b>14.</b> Porque a tribu dos filhos dos rubenitas, segundo a casa de seus paes, e a tribu dos filhos dos gaditas, segundo a casa de seus paes, já receberam; tambem a meia tribu de Manasseh recebeu a sua herança.</p>
+<p><b>15.</b> Já duas tribus e meia tribu receberam a sua herança d’aquem do Jordão de Jericó, da banda do oriente ao nascente.</p>
+<p><b>16.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>17.</b> Estes são os nomes dos homens que vos repartirão a terra por herança: Eleazar, o sacerdote, e Josué, o filho de Nun.</p>
+<p><b>18.</b> Tomareis mais de cada tribu um principe, para repartir a terra em herança.</p>
+<p><b>19.</b> E estes são os nomes dos homens: Da tribu de Judah, Caleb, filho de Jefoné;</p>
+<p><b>20.</b> E, da tribu dos filhos de Simeão, Samuel, filho de Ammihud;</p>
+<p><b>21.</b> Da tribu de Benjamin, Elidad, filho de Chislon;</p>
+<p><b>22.</b> E, da tribu dos filhos de Dan, o principe Buci, filho de Jogli;</p>
+<p><b>23.</b> Dos filhos de José, da tribu dos filhos de Manasseh, o principe Hanniel, filho de Ephod;</p>
+<p><b>24.</b> E, da tribu dos filhos de Ephraim, o principe Quemuel, filho de Siphtan;</p>
+<p><b>25.</b> E, da tribu dos filhos de Zebulon, o principe Elizaphan, filho de Parnah;</p>
+<p><b>26.</b> E, da tribu dos filhos de Issacar, o principe Paltiel, filho de Assan;</p>
+<p><b>27.</b> E, da tribu dos filhos de Aser, o principe Ahihud, filho de Selomi;</p>
+<p><b>28.</b> E, da tribu dos filhos de Naphtali, o principe Pedael, filho de Ammihud.</p>
+<p><b>29.</b> Estes são aquelles a quem o Senhor ordenou, que repartissem as heranças aos filhos de Israel na terra de Canaan.</p>
+<h3>Números 35</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés nas campinas dos moabitas, junto ao Jordão de Jericó, dizendo:</p>
+<p><b>2.</b> Dá ordem aos filhos de Israel que, da herança da sua possessão, dêem cidades aos levitas, em que habitem: e tambem aos levitas dareis arrabaldes ao redor d’ellas.</p>
+<p><b>3.</b> E terão estas cidades para habitalas: porém os seus arrabaldes serão para as suas bestas, e para a sua fazenda, e para todos os seus animaes.</p>
+<p><b>4.</b> E os arrabaldes das cidades que dareis aos levitas, desde o muro da cidade e para fóra, serão de mil covados em redor.</p>
+<p><b>5.</b> E de fóra da cidade, da banda do oriente, medireis dois mil covados, e da banda do sul dois mil covados, e da banda do occidente dois mil covados, e da banda do norte dois mil covados, e a cidade no meio: isto terão por arrabaldes das cidades.</p>
+<p><b>6.</b> Das cidades pois que dareis aos levitas haverá seis cidades de refugio, as quaes dareis para que o homicida ali se acolha: e, além d’estas, lhes dareis quarenta e duas cidades.</p>
+<p><b>7.</b> Todas as cidades que dareis aos levitas serão quarenta e oito cidades, juntamente com os seus arrabaldes.</p>
+<p><b>8.</b> E as cidades que derdes da herança dos filhos de Israel, do que tiver muito tomareis muito, e do que tiver pouco tomareis pouco: cada um dará das suas cidades aos levitas, segundo a sua herança que herdar.</p>
+<p><b>9.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>10.</b> Falla aos filhos de Israel, e dize-lhes: Quando passardes o Jordão á terra de Canaan,</p>
+<p><b>11.</b> Fazei com que vos estejam á mão cidades que vos sirvam de cidades de refugio, para que ali se acolha o homicida que ferir a alguma alma por erro.</p>
+<p><b>12.</b> E estas cidades vos serão por refugio do vingador do sangue: para que o homicida não morra, até que esteja perante a congregação no juizo.</p>
+<p><b>13.</b> E das cidades que derdes haverá seis cidades de refugio para vós.</p>
+<p><b>14.</b> Tres d’estas cidades dareis d’áquem do Jordão, e tres d’estas cidades dareis na terra de Canaan: cidades de refugio serão.</p>
+<p><b>15.</b> Serão por refugio estas seis cidades para os filhos de Israel, e para o estrangeiro, e para o que se hospedar no meio d’elles, para que ali se acolha aquelle que ferir a alguma alma por erro.</p>
+<p><b>16.</b> Porém, se a ferir com instrumento de ferro, e morrer, homicida é: certamente o homicida morrerá.</p>
+<p><b>17.</b> Ou, se lhe atirar uma pedrada, de que possa morrer, e ella morrer, homicida é: certamente o homicida morrerá.</p>
+<p><b>18.</b> Ou, se a ferir com instrumento de pau que tiver na mão, de que possa morrer, e ella morrer, homicida é: certamente morrerá o homicida.</p>
+<p><b>19.</b> O vingador do sangue matará o homicida: encontrando-o, matal-o-ha.</p>
+<p><b>20.</b> Se tambem a empurrar com odio, ou com intento lançar contra ella alguma coisa, e morrer;</p>
+<p><b>21.</b> Ou por inimizade a ferir com a sua mão, e morrer, certamente morrerá o feridor; homicida é: o vingador do sangue, encontrando o homicida, o matará.</p>
+<p><b>22.</b> Porém, se a empurrar de improviso, sem inimizade, ou contra ella lançar algum instrumento sem designio;</p>
+<p><b>23.</b> Ou, sobre ella fizer cair alguma pedra sem o ver, de que possa morrer, e ella morrer, e elle não era seu inimigo nem procurava o seu mal;</p>
+<p><b>24.</b> Então a congregação julgará entre o feridor e entre o vingador do sangue, segundo estas leis.</p>
+<p><b>25.</b> E a congregação livrará o homicida da mão do vingador do sangue, e a congregação o fará voltar á cidade do seu refugio, onde se tinha acolhido: e ali ficará até á morte do summo sacerdote, a quem ungiram com o sancto oleo.</p>
+<p><b>26.</b> Porém, se de alguma maneira o homicida sair dos termos da cidade do seu refugio, onde se tinha acolhido,</p>
+<p><b>27.</b> E o vingador do sangue o achar fóra dos termos da cidade do seu refugio, se o vingador do sangue matar o homicida, não será culpado do sangue.</p>
+<p><b>28.</b> Pois deve ficar na cidade do seu refugio, até á morte do summo sacerdote: mas, depois da morte do summo sacerdote, o homicida voltará á terra da sua possessão.</p>
+<p><b>29.</b> E estas coisas vos serão por estatuto de direito a vossas gerações, em todas as vossas habitações.</p>
+<p><b>30.</b> Todo aquelle que ferir a alguma pessoa, conforme ao dito das testemunhas, matarão o homicida: mas uma só testemunha não testemunhará contra algum, para que morra.</p>
+<p><b>31.</b> E não tomareis expiação pela vida o homicida, que culpado está de morte: antes certamente morrerá.</p>
+<p><b>32.</b> Tambem não tomareis expiação por aquelle que se acolher á cidade do seu refugio, para tornar a habitar na terra, até a morte do summo sacerdote.</p>
+<p><b>33.</b> Assim não profanareis a terra em que estaes; porque o sangue faz profanar a terra: e nenhuma expiação se fará pela terra por causa do sangue que se derramar n’ella, senão com o sangue d’aquelle que o derramou.</p>
+<p><b>34.</b> Não contaminareis pois a terra na qual vós habitareis, no meio da qual eu habitarei: pois eu, o Senhor, habito no meio dos filhos d’Israel.</p>
+<h3>Números 36</h3>
+<p><b>1.</b> E chegaram os cabeças dos paes da geração dos filhos de Gilead, filho de Machir, filho de Manasseh, das familias dos filhos de José, e fallaram diante de Moysés, e diante dos maioraes, cabeças dos paes dos filhos d’Israel,</p>
+<p><b>2.</b> E disseram: O Senhor mandou dar esta terra a meu senhor por sorte, por herança aos filhos d’Israel: e a meu senhor foi ordenado pelo Senhor, que a herança do nosso irmão Selofad se désse a suas filhas.</p>
+<p><b>3.</b> E, casando-se ellas com algum dos filhos das outras tribus dos filhos d’Israel, então a sua herança seria diminuida da herança de nossos paes, e accrescentada á herança da tribu de quem forem: assim se tiraria da sorte da nossa herança.</p>
+<p><b>4.</b> Vindo tambem o anno do jubileo dos filhos d’Israel, a sua herança se accrescentaria á herança da tribu d’aquelles com que se casarem: assim a sua herança será tirada da herança da tribu de nossos paes.</p>
+<p><b>5.</b> Então Moysés deu ordem aos filhos d’Israel, segundo o mandado do Senhor, dizendo: A tribu dos filhos de José falla bem.</p>
+<p><b>6.</b> Esta é a palavra que o Senhor mandou ácerca das filhas de Selofad, dizendo: Sejam por mulheres a quem bem parecer aos seus olhos, comtanto que se casem na familia da tribu de seu pae.</p>
+<p><b>7.</b> Assim a herança dos filhos d’Israel não passará de tribu em tribu: pois os filhos d’Israel se chegarão cada um á herança da tribu de seus paes.</p>
+<p><b>8.</b> E qualquer filha que herdar alguma herança das tribus dos filhos d’Israel se casará com alguem da geração da tribu de seu pae: para que os filhos de Israel possuam cada, um a herança de seus paes.</p>
+<p><b>9.</b> Assim a herança não passará d’uma tribu a outra: pois as tribus dos filhos d’Israel se chegarão cada uma á sua herança.</p>
+<p><b>10.</b> Como o Senhor ordenara a Moysés, assim fizeram as filhas de Selofad.</p>
+<p><b>11.</b> Pois Machla, Thirsa, e Hogla, e Milca, e Noha, filhas de Selofad, se casaram com os filhos de seus tios.</p>
+<p><b>12.</b> Das familias dos de Manasseh, filho de José, ellas foram mulheres: assim a sua herança ficou á tribu da familia de seu pae.</p>
+<p><b>13.</b> Estes são os mandamentos e os juizos que mandou o Senhor pela mão de Moysés aos filhos de Israel nas campinas dos moabitas, junto ao Jordão de Jericó.</p>
   `
 
 };
