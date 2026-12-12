@@ -8625,68 +8625,68 @@ window.BIBLE_READINGS = {
   `
   86: `
 <h3>II Samuel 10</h3>
-<p><b>1.</b> E aconteceu depois d’isto que morreu o rei dos filhos de Ammon, e seu filho Hanun reinou em seu logar.</p>
-<p><b>2.</b> Então disse David: Usarei de beneficencia com Hanun, filho de Nahas, como seu pae usou de beneficencia comigo. E enviou David a consolal-o, pelo ministerio de seus servos, ácerca de seu pae: e vieram os servos de David á terra dos filhos de Ammon.</p>
+<p><b>1.</b> E aconteceu depois d’isto que morreu o rei dos filhos de Ammon, e seu filho Hanun reinou em seu lugar.</p>
+<p><b>2.</b> Então disse David: Usarei de beneficencia com Hanun, filho de Nahas, como seu pae usou de beneficencia comigo. E enviou David a consolal-o, pelo ministerio de seus servos, àcerca de seu pae: e vieram os servos de David á terra dos filhos de Ammon.</p>
 <p><b>3.</b> Então disseram os príncipes dos filhos d’Ammon a seu senhor, Hanun: Porventura honra David a teu pae aos teus olhos, porque te enviou consoladores? porventura não te enviou David os seus servos para reconhecerem esta cidade, e para espial-a, e para transtornal-a?</p>
-<p><b>4.</b> Então tomou Hanun os servos de David, e lhes rapou metade da barba, e lhes cortou metade dos vestidos, até ás nadegas, e os despediu.</p>
+<p><b>4.</b> Então tomou Hanun os servos de David, e lhes rapou metade da barba, e lhes cortou metade dos vestidos, até às nadegas, e os despediu.</p>
 <p><b>5.</b> O que fazendo saber a David, enviou a encontral-os; porque estavam estes homens sobremaneira envergonhados; e disse o rei: Deixae-vos estar em Jericó, até que vos torne a crescer a barba; e então vinde.</p>
 <p><b>6.</b> Vendo pois os filhos de Ammon, que se tinham feito abominaveis para David, enviaram os filhos d’Ammon, e alugaram dos syros de Beth-rechob e dos syros de Zoba vinte mil homens de pé, e do rei de Maaca mil homens e dos homens de Tob doze mil homens.</p>
 <p><b>7.</b> O que ouvindo David, enviou a Joab e a todo o exercito dos valentes.</p>
 <p><b>8.</b> E sairam os filhos d’Ammon, e ordenaram a batalha á entrada da porta: mas os syros de Zoba e Rechob, e os homens de Tob e Maaca estavam á parte no campo.</p>
 <p><b>9.</b> Vendo pois Joab que estava preparada contra ele a frente da batalha, por diante e por detraz, escolheu d’entre todos os escolhidos de Israel, e formou-os em linha contra os syros.</p>
 <p><b>10.</b> E o resto do povo entregou na mão de Abisai seu irmão, o qual formou em linha contra os filhos de Ammon.</p>
-<p><b>11.</b> E disse: Se os syros forem mais fortes do que eu, tu me virás em soccorro; e, se os filhos de Ammon forem mais fortes do que tu, irei a soccorrer-te a ti.</p>
+<p><b>11.</b> E disse: Se os syros forem mais fortes do que eu, tu me viràs em soccorro; e, se os filhos de Ammon forem mais fortes do que tu, irei a soccorrer-te a ti.</p>
 <p><b>12.</b> Esforça-te, pois, e esforcemo-nos pelo nosso povo, e pelas cidades de nosso Deus: e faça o Senhor então o que bem parecer aos seus olhos.</p>
-<p><b>13.</b> Então se achegou Joab, e o povo que estava com ele, á peleja contra os syros; e fugiram de diante d’ele.</p>
-<p><b>14.</b> E, vendo os filhos d’Ammon que os syros fugiam, também eles fugiram de diante de Abisai, e entraram na cidade: e voltou Joab dos filhos d’Ammon, e veio para Jerusalem.</p>
-<p><b>15.</b> Vendo pois os syros que foram feridos diante d’Israel, tornaram a refazer-se.</p>
-<p><b>16.</b> E enviou Hadadezer, e fez sair os syros que estavam da outra banda do rio, e vieram a Helam: e Sobach, chefe do exercito de Hadadezer, marchava diante d’eles.</p>
+<p><b>13.</b> Então se achegou Joab, e o povo que estava com ele, á peleja contra os syros; e fugiram de diante dele.</p>
+<p><b>14.</b> E, vendo os filhos d’Ammon que os syros fugiam, também eles fugiram de diante de Abisai, e entraram na cidade: e voltou Joab dos filhos d’Ammon, e veio para Jerusalém.</p>
+<p><b>15.</b> Vendo pois os syros que foram feridos diante de Israel, tornaram a refazer-se.</p>
+<p><b>16.</b> E enviou Hadadezer, e fez sair os syros que estavam da outra banda do rio, e vieram a Helam: e Sobach, chefe do exercito de Hadadezer, marchava diante deles.</p>
 <p><b>17.</b> Do que informado David, ajuntou a todo o Israel, e passou o Jordão, e veio a Helam: e os syros se pozeram em ordem contra David, e pelejaram com ele.</p>
 <p><b>18.</b> Porém os syros fugiram de diante de Israel, e David feriu d’entre os syros aos homens de setecentos carros, e quarenta mil homens de cavallo: também ao mesmo Sobach, general do exercito, feriu, e morreu ali.</p>
-<p><b>19.</b> Vendo pois todos os reis, servos de Hadadezer, que foram feridos diante de Israel, fizeram paz com Israel, e o serviram: e temeram os syros de soccorrer mais aos filhos de Ammon. : I Chr. 19.1, etc. : Isa. 20.4 e 47.2. : Gen. 24.30. Exo. 5.21. I Sam. 13.4. cap. 8.3, 5. : cap. 23.8. : ver. 6. : Deu. 31.6. I Sam. 4.9. I Cor. 16.13. I Sam. 3.18. : I Chr. 19.18. : cap. 8.6.</p>
+<p><b>19.</b> Vendo pois todos os reis, servos de Hadadezer, que foram feridos diante de Israel, fizeram paz com Israel, e o serviram: e temeram os syros de soccorrer mais aos filhos de Ammon.</p>
 <h3>II Samuel 11</h3>
-<p><b>1.</b> E aconteceu que, tendo decorrido um ano, no tempo em que os reis saem, enviou David a Joab, e a seus servos com ele, e a todo o Israel, para que destruissem os filhos de Ammon, e cercassem a Rabba; porém David ficou em Jerusalem.</p>
+<p><b>1.</b> E aconteceu que, tendo decorrido um ano, no tempo em que os reis saem, enviou David a Joab, e a seus servos com ele, e a todo o Israel, para que destruissem os filhos de Ammon, e cercassem a Rabba; porém David ficou em Jerusalém.</p>
 <p><b>2.</b> E aconteceu á hora da tarde que David se levantou do seu leito, e andava passeando no terraço da casa real, e viu do terraço a uma mulher que se estava lavando: e era esta mulher mui formosa á vista.</p>
-<p><b>3.</b> E enviou David, e perguntou por aquela mulher: e disseram: Porventura não é esta Bathseba, filha d’Eliam, mulher de Urias, o hetheo?</p>
+<p><b>3.</b> E enviou David, e perguntou por aquela mulher: e disseram: Porventura não é esta Bathseba, filha d’Eliam, mulher de Urias, o heteus?</p>
 <p><b>4.</b> Então enviou David mensageiros, e a mandou trazer; e, entrando ela a ele, se deitou com ela (e já ela se tinha purificado da sua immundicia): então voltou ela para sua casa.</p>
 <p><b>5.</b> E a mulher concebeu; e enviou, e fel-o saber a David, e disse: Prenhe estou.</p>
-<p><b>6.</b> Então enviou David a Joab, dizendo: Envia-me Urias o hetheo. E Joab enviou Urias a David.</p>
+<p><b>6.</b> Então enviou David a Joab, dizendo: Envia-me Urias o heteus. E Joab enviou Urias a David.</p>
 <p><b>7.</b> Vindo pois Urias a ele, perguntou David como ficava Joab, e como ficava o povo, e como ia a guerra.</p>
-<p><b>8.</b> Depois disse David a Urias: Desce a tua casa, e lava os teus pés. E, saindo Urias da casa real, logo saiu atraz d’ele iguaria do rei.</p>
+<p><b>8.</b> Depois disse David a Urias: Desce a tua casa, e lava os teus pés. E, saindo Urias da casa real, logo saiu atraz dele iguaria do rei.</p>
 <p><b>9.</b> Porém Urias se deitou á porta da casa real, com todos os servos do seu senhor: e não desceu á sua casa.</p>
-<p><b>10.</b> E o fizeram saber a David, dizendo: Urias não desceu a sua casa. Então disse David a Urias: Não vens tu d’uma jornada? Porque não desceste a tua casa?</p>
+<p><b>10.</b> E o fizeram saber a David, dizendo: Urias não desceu a sua casa. Então disse David a Urias: Não vens tu de uma jornada? Porque não desceste a tua casa?</p>
 <p><b>11.</b> E disse Urias a David: A arca, e Israel, e Judah ficam em tendas; e Joab meu senhor e os servos de meu senhor estão acampados no campo; e hei de eu entrar na minha casa, para comer e beber, e para me deitar com minha mulher? Pela tua vida, e pela vida da tua alma, não farei tal coisa.</p>
-<p><b>12.</b> Então disse David a Urias: Fica cá ainda hoje, e amanhã te despedirei. Urias pois ficou em Jerusalem aquele dia e o seguinte.</p>
-<p><b>13.</b> E David o convidou, e comeu e bebeu diante d’ele, e o embebedou: e á tarde saiu a deitar-se na sua cama como os servos de seu senhor; porém não desceu a sua casa.</p>
+<p><b>12.</b> Então disse David a Urias: Fica cá ainda hoje, e àmanhã te despedirei. Urias pois ficou em Jerusalém aquele dia e o seguinte.</p>
+<p><b>13.</b> E David o convidou, e comeu e bebeu diante dele, e o embebedou: e á tarde saiu a deitar-se na sua cama como os servos de seu senhor; porém não desceu a sua casa.</p>
 <p><b>14.</b> E sucedeu que pela manhã David escreveu uma carta a Joab: e mandou-lh’a por mão de Urias.</p>
-<p><b>15.</b> Escreveu na carta, dizendo: Ponde a Urias na frente da maior força da peleja; e retirae-vos de detraz d’ele, para que seja ferido e morra.</p>
-<p><b>16.</b> Aconteceu, pois, que, tendo Joab observado bem a cidade, poz a Urias no logar onde sabia que havia homens valentes.</p>
-<p><b>17.</b> E, saindo os homens da cidade, e pelejando com Joab, cairam alguns do povo, dos servos de David: e morreu também Urias, o hetheo.</p>
-<p><b>18.</b> Então enviou Joab, e fez saber a David todo o successo d’aquela peleja.</p>
-<p><b>19.</b> E deu ordem ao mensageiro, dizendo: Acabando tu de contar ao rei todo o successo d’esta peleja;</p>
+<p><b>15.</b> Escreveu na carta, dizendo: Ponde a Urias na frente da maior força da peleja; e retirae-vos de detraz dele, para que seja ferido e morra.</p>
+<p><b>16.</b> Aconteceu, pois, que, tendo Joab observado bem a cidade, poz a Urias no lugar onde sabia que havia homens valentes.</p>
+<p><b>17.</b> E, saindo os homens da cidade, e pelejando com Joab, cairam alguns do povo, dos servos de David: e morreu também Urias, o heteus.</p>
+<p><b>18.</b> Então enviou Joab, e fez saber a David todo o successo daquela peleja.</p>
+<p><b>19.</b> E deu ordem ao mensageiro, dizendo: Acabando tu de contar ao rei todo o successo desta peleja;</p>
 <p><b>20.</b> E succedendo que o rei se encolerize, e te diga: Porque vos chegastes tão perto da cidade a pelejar? Não sabieis vós que haviam de atirar do muro?</p>
-<p><b>21.</b> Quem feriu a Abimelech, filho de Jerubbeseth? Não lançou uma mulher sobre ele do muro um pedaço d’uma mó corredora, de que morreu em Thebes? Porque vos chegastes ao muro? Então dirás: Tambem morreu teu servo Urias, o hetheo.</p>
+<p><b>21.</b> Quem feriu a Abimelech, filho de Jerubbeseth? Não lançou uma mulher sobre ele do muro um pedaço de uma mó corredora, de que morreu em Thebes? Porque vos chegastes ao muro? Então diràs: também morreu teu servo Urias, o heteus.</p>
 <p><b>22.</b> E foi o mensageiro, e entrou, e fez saber a David tudo, porque Joab o enviara dizer.</p>
 <p><b>23.</b> E disse o mensageiro a David: Na verdade que mais poderosos foram aqueles homens do que nós, e sairam a nós ao campo; porém nós fomos contra eles, até á entrada da porta.</p>
-<p><b>24.</b> Então os frecheiros atiraram contra os teus servos desde o alto do muro, e morreram alguns dos servos do rei: e também morreu o teu servo Urias, o hetheo.</p>
-<p><b>25.</b> E disse David ao mensageiro: Assim dirás a Joab: Não te pareça isto mal aos teus olhos; pois a espada tanto consome este como aquele: esforça a tua peleja contra a cidade, e a derrota: esforça-o tu assim.</p>
+<p><b>24.</b> Então os frecheiros atiraram contra os teus servos desde o alto do muro, e morreram alguns dos servos do rei: e também morreu o teu servo Urias, o heteus.</p>
+<p><b>25.</b> E disse David ao mensageiro: Assim diràs a Joab: Não te pareça isto mal aos teus olhos; pois a espada tanto consome este como aquele: esforça a tua peleja contra a cidade, e a derrota: esforça-o tu assim.</p>
 <p><b>26.</b> Ouvindo pois a mulher de Urias que Urias seu marido era morto, lamentou a seu senhor.</p>
-<p><b>27.</b> E, passado o nojo, enviou David, e a recolheu em sua casa, e lhe foi por mulher, e pariu-lhe um filho. Porém esta coisa que David fez pareceu mal aos olhos do Senhor. : I Chr. 20.1. : Deu. 22.8. Gen. 34.2. Job 31.1. Mat. 5.28. : cap. 23.39. : Thi. 1.14. Lev. 15.19, 28 e 18.19. : Gen. 18.4 e 19.2. : cap. 7.2, 6 e 20.6. : Gen. 19.33, 35. ver. 9. : I Reis 21.8, 9. : cap. 12.9. : Jui. 9.53 e 6.32. : cap. 12.9.</p>
+<p><b>27.</b> E, passado o nojo, enviou David, e a recolheu em sua casa, e lhe foi por mulher, e pariu-lhe um filho. Porém esta coisa que David fez pareceu mal aos olhos do Senhor.</p>
 <h3>II Samuel 12</h3>
-<p><b>1.</b> E o Senhor enviou Nathan a David: e, entrando ele a David, disse-lhe: Havia n’uma cidade dois homens, um rico e outro pobre.</p>
+<p><b>1.</b> E o Senhor enviou Nathan a David: e, entrando ele a David, disse-lhe: Havia numa cidade dois homens, um rico e outro pobre.</p>
 <p><b>2.</b> O rico tinha muitissimas ovelhas e vacas;</p>
 <p><b>3.</b> Mas o pobre não tinha coisa nenhuma, senão uma pequena cordeira que comprara e creara; e ela tinha crescido com ele e com seus filhos egualmente; do seu bocado comia, e do seu copo bebia, e dormia em seu regaço, e a tinha como filha.</p>
 <p><b>4.</b> E, vindo ao homem rico um viajante, deixou este de tomar das suas ovelhas e das suas vacas para guizar para o viajante que viera a ele: e tomou a cordeira do homem pobre, e a preparou para o homem que viera a ele.</p>
 <p><b>5.</b> Então o furor de David se accendeu em grande maneira contra aquele homem, e disse a Nathan: Vive o Senhor, que digno de morte é o homem que fez isso.</p>
 <p><b>6.</b> E pela cordeira tornará a dar o quadruplicado, porque fez tal coisa, e porque não se compadeceu.</p>
-<p><b>7.</b> Então disse Nathan a David: Tu és este homem. Assim diz o Senhor Deus d’Israel: Eu te ungi rei sobre Israel, e eu te livrei das mãos de Saul,</p>
-<p><b>8.</b> E te dei a casa de teu senhor, e as mulheres de teu senhor em teu seio, e também te dei a casa d’Israel e de Judah, e, se isto é pouco, mais te accrescentaria taes e taes coisas.</p>
-<p><b>9.</b> Porque, pois, desprezaste a palavra do Senhor, fazendo o mal diante de seus olhos? A Urias, o hetheo, feriste á espada, e a sua mulher tomaste por tua mulher; e a ele mataste com a espada dos filhos d’Ammon:</p>
-<p><b>10.</b> Agora, pois, não se apartará a espada jámais da tua casa, porquanto me desprezaste, e tomaste a mulher de Urias, o hetheo, para que te seja por mulher.</p>
+<p><b>7.</b> Então disse Nathan a David: Tu és este homem. Assim diz o Senhor Deus de Israel: Eu te ungi rei sobre Israel, e eu te livrei das mãos de Saul,</p>
+<p><b>8.</b> E te dei a casa de teu senhor, e as mulheres de teu senhor em teu seio, e também te dei a casa de Israel e de Judah, e, se isto é pouco, mais te accrescentaria taes e taes coisas.</p>
+<p><b>9.</b> Porque, pois, desprezaste a palavra do Senhor, fazendo o mal diante de seus olhos? A Urias, o heteus, feriste á espada, e a sua mulher tomaste por tua mulher; e a ele mataste com a espada dos filhos d’Ammon:</p>
+<p><b>10.</b> Agora, pois, não se apartará a espada jàmais da tua casa, porquanto me desprezaste, e tomaste a mulher de Urias, o heteus, para que te seja por mulher.</p>
 <p><b>11.</b> Assim diz o Senhor: Eis que suscitarei da tua mesma casa o mal sobre ti, e tomarei tuas mulheres perante os teus olhos, e as darei a teu proximo, o qual se deitará com tuas mulheres perante este sol.</p>
 <p><b>12.</b> Porque tu o fizeste em occulto, mas eu farei este negocio perante todo o Israel e perante o sol.</p>
-<p><b>13.</b> Então disse David a Nathan: Pequei contra o Senhor. E disse Nathan a David: Tambem o Senhor traspassou o teu pecados; não morrerás.</p>
-<p><b>14.</b> Todavia, porquanto com este feito déste logar sobremaneira a que os inimigos do Senhor blasphemem, também o filho que te nasceu certamente morrerá.</p>
+<p><b>13.</b> Então disse David a Nathan: Pequei contra o Senhor. E disse Nathan a David: também o Senhor traspassou o teu pecados; não morreràs.</p>
+<p><b>14.</b> Todavia, porquanto com este feito déste lugar sobremaneira a que os inimigos do Senhor blasphemem, também o filho que te nasceu certamente morrerá.</p>
 <p><b>15.</b> Então Nathan se foi para sua casa; e o Senhor feriu a creança que a mulher de Urias parira a David, e adoeceu gravemente.</p>
 <p><b>16.</b> E buscou David a Deus pela creança; e jejuou David, e entrou, e passou a noite prostrado sobre a terra:</p>
 <p><b>17.</b> Então os anciãos da sua casa se levantaram a ele, para o levantar da terra; porém ele não quiz, e não comeu pão com eles.</p>
@@ -8699,30 +8699,30 @@ window.BIBLE_READINGS = {
 <p><b>24.</b> Então consolou David a Bath-seba, sua mulher, e entrou a ela, e se deitou com ela: e pariu ela um filho, e chamou o seu nome Salomão: e o Senhor o amou.</p>
 <p><b>25.</b> E enviou pela mão do propheta Nathan, e chamou o seu nome Jedid-jah, por amor do Senhor.</p>
 <p><b>26.</b> Entretanto pelejou Joab contra Rabba, dos filhos de Ammon, e tomou a cidade real.</p>
-<p><b>27.</b> Então mandou Joab mensageiros a David, e disse: Pelejei contra Rabba, e também tomei a cidade das aguas.</p>
+<p><b>27.</b> Então mandou Joab mensageiros a David, e disse: Pelejei contra Rabba, e também tomei a cidade das àguas.</p>
 <p><b>28.</b> Ajunta, pois, agora o resto do povo, e cerca a cidade, e toma-a, para que, tomando eu a cidade, não se acclame sobre ela o meu nome.</p>
 <p><b>29.</b> Então ajuntou David a todo o povo, e marchou para Rabba, e pelejou contra ela, e a tomou.</p>
-<p><b>30.</b> E tirou a corôa da cabeça do seu rei, cujo peso era d’um talento de oiro, e havia n’ela pedras preciosas, e foi posta sobre a cabeça de David: e da cidade levou mui grande despojo.</p>
-<p><b>31.</b> E, trazendo o povo que havia n’ela, o poz ás serras, e ás talhadeiras de ferro, e aos machados de ferro, e os fez passar por forno de tijolos; e assim fez a todas as cidades dos filhos de Ammon: e voltou David e todo o povo para Jerusalem. : cap. 14.5, etc. I Reis 20.35-41. Isa. 5.3. : Exo. 22.1. Luc. 19.8. : I Sam. 16.13. : I Sam. 15.19. Num. 15.31. cap. 11.15, 16, 17, 27. : Amós 7.9. : Deu. 28.30. cap. 16.22. : cap. 16.22. : I Sam. 15.24. cap. 24.10. Job 7.20. Pro. 28.13. : cap. 24.10. Job 7.21. Miq. 7.18. Zac. 3.4. : Isa. 52.5. Eze. 36.20, 23. Rom. 2.24. : cap. 13.31. : Ruth 3.3. Job 1.20. : Isa. 38.1, 5. Jon. 3.9. : Job 7.8, 9, 10. : Mat. 1.6. I Chr. 22.9. : I Chr. 20.1. Deu. 3.11. : I Chr. 20.2.</p>
+<p><b>30.</b> E tirou a corôa da cabeça do seu rei, cujo peso era de um talento de oiro, e havia n’ela pedras preciosas, e foi posta sobre a cabeça de David: e da cidade levou mui grande despojo.</p>
+<p><b>31.</b> E, trazendo o povo que havia n’ela, o poz às serras, e às talhadeiras de ferro, e aos machados de ferro, e os fez passar por forno de tijolos; e assim fez a todas as cidades dos filhos de Ammon: e voltou David e todo o povo para Jerusalém.</p>
 <h3>II Samuel 13</h3>
 <p><b>1.</b> E aconteceu depois d’isto que, tendo Absalão, filho de David, uma irmã formosa, cujo nome era Tamar, Amnon, filho de David, amou-a.</p>
 <p><b>2.</b> E angustiou-se Amnon, até adoecer, por Tamar, sua irmã, porque era virgem: e parecia aos olhos de Amnon difficultoso fazer-lhe coisa alguma.</p>
 <p><b>3.</b> Tinha porém Amnon um amigo, cujo nome era Jonadab, filho de Simea, irmão de David: e era Jonadab homem mui sagaz.</p>
-<p><b>4.</b> O qual lhe disse: Porque tu de manhã em manhã tanto emmagreces, sendo filho do rei? não m’o farás saber a mim? Então lhe disse Amnon: Amo a Tamar, irmã de Absalão, meu irmão,</p>
+<p><b>4.</b> O qual lhe disse: Porque tu de manhã em manhã tanto emmagreces, sendo filho do rei? não m’o faràs saber a mim? Então lhe disse Amnon: Amo a Tamar, irmã de Absalão, meu irmão,</p>
 <p><b>5.</b> E Jonadab lhe disse: Deita-te na tua cama, e finge-te doente; e, quando teu pae te vier visitar, dize-lhe: Peço-te que minha irmã Tamar venha, e me dê de comer pão, e apreste a comida diante dos meus olhos, para que eu a veja e coma da sua mão.</p>
 <p><b>6.</b> Deitou-se pois Amnon, e fingiu-se doente; e, vindo o rei visital-o, disse Amnon ao rei: Peço-te que minha irmã Tamar venha, e apreste dois bolos diante dos meus olhos, que eu coma de sua mão.</p>
 <p><b>7.</b> Mandou então David a casa, a Tamar, dizendo: Vae a casa de Amnon, teu irmão, e faze-lhe alguma comida.</p>
 <p><b>8.</b> E foi Tamar a casa de Amnon, seu irmão (ele porém estava deitado), e tomou massa, e a amassou, e fez bolos diante dos seus olhos, e cozeu os bolos.</p>
-<p><b>9.</b> E tomou a sertã, e os tirou diante d’ele; porém ele recusou comer. E disse Amnon: Fazei retirar a todos da minha presença. E todos se retiraram d’ele.</p>
+<p><b>9.</b> E tomou a sertã, e os tirou diante dele; porém ele recusou comer. E disse Amnon: Fazei retirar a todos da minha presença. E todos se retiraram dele.</p>
 <p><b>10.</b> Então disse Amnon a Tamar: Traze a comida á camara, e comerei da tua mão. E tomou Tamar os bolos que fizera, e os trouxe a Amnon, seu irmão, á camara.</p>
-<p><b>11.</b> E chegando-lh’os, para que comesse, pegou d’ela, e disse-lhe: Vem, deita-te comigo, irmã minha.</p>
+<p><b>11.</b> E chegando-lh’os, para que comesse, pegou dela, e disse-lhe: Vem, deita-te comigo, irmã minha.</p>
 <p><b>12.</b> Porém ela lhe disse: Não, irmão meu, não me forces, porque não se faz assim em Israel; não faças tal loucura.</p>
-<p><b>13.</b> Porque, aonde iria eu com a minha vergonha? E tu serias como um dos loucos d’Israel. Agora, pois, peço-te que falles ao rei, porque não me negará a ti.</p>
+<p><b>13.</b> Porque, aonde iria eu com a minha vergonha? E tu serias como um dos loucos de Israel. Agora, pois, peço-te que falles ao rei, porque não me negará a ti.</p>
 <p><b>14.</b> Porém ele não quiz dar ouvidos á sua voz; antes, sendo mais forte do que ela, a forçou, e se deitou com ela.</p>
 <p><b>15.</b> Depois Amnon a aborreceu com grandissimo aborrecimento, porque maior era o aborrecimento com que a aborrecia do que o amor com que a amara, E disse-lhe Amnon: Levanta-te, e vae-te.</p>
 <p><b>16.</b> Então ela lhe disse: Não ha razão de me despedires assim; maior seria este mal do que o outro que já me tens feito. Porém não lhe quiz dar ouvidos.</p>
-<p><b>17.</b> E chamou a seu moço que o servia, e disse: Deita a esta fóra, e fecha a porta após ela.</p>
-<p><b>18.</b> E trazia ela uma roupa de muitas côres (porque assim se vestiam as filhas virgens dos reis, com capas), e seu creado a deitou fóra, e fechou a porta após ela.</p>
+<p><b>17.</b> E chamou a seu moço que o servia, e disse: Deita a esta fora, e fecha a porta após ela.</p>
+<p><b>18.</b> E trazia ela uma roupa de muitas côres (porque assim se vestiam as filhas virgens dos reis, com capas), e seu creado a deitou fora, e fechou a porta após ela.</p>
 <p><b>19.</b> Então Tamar tomou cinza sobre a sua cabeça, e a roupa de muitas côres que trazia rasgou: e poz as mãos sobre a cabeça, e foi-se andando e clamando.</p>
 <p><b>20.</b> E Absalão, seu irmão, lhe disse: Esteve Amnon, teu irmão, contigo? Ora pois, irmã minha, cala-te; é teu irmão. Não se angustie o teu coração por isto. Assim ficou Tamar, e esteve solitaria em casa d’Absalão seu irmão.</p>
 <p><b>21.</b> E, ouvindo o rei David todas estas coisas, muito se accendeu em ira.</p>
@@ -8734,74 +8734,74 @@ window.BIBLE_READINGS = {
 <p><b>27.</b> E, instando Absalão com ele, deixou ir com ele a Amnon, e a todos os filhos do rei.</p>
 <p><b>28.</b> E Absalão deu ordem aos seus moços, dizendo: Tomae sentido; quando o coração d’Amnon estiver alegre do vinho, e eu vos disser: Feri a Amnon, então o matareis; não temaes; porque porventura não sou eu quem vol-o ordenei? Esforçae-vos, e sede valentes.</p>
 <p><b>29.</b> E os moços d’Absalão fizeram a Amnon como Absalão lh’o havia ordenado. Então todos os filhos do rei se levantaram, e montaram cada um no seu mulo, e fugiram.</p>
-<p><b>30.</b> E aconteceu que, estando eles ainda no caminho, veio a nova a David, dizendo-se: Absalão feriu a todos os filhos do rei, e nenhum d’eles ficou.</p>
+<p><b>30.</b> E aconteceu que, estando eles ainda no caminho, veio a nova a David, dizendo-se: Absalão feriu a todos os filhos do rei, e nenhum deles ficou.</p>
 <p><b>31.</b> Então o rei se levantou, e rasgou os seus vestidos, e se lançou por terra: da mesma maneira todos os seus servos estavam com vestidos rotos.</p>
 <p><b>32.</b> Mas Jonadab, filho de Simea, irmão de David, respondeu, e disse: Não diga o meu senhor que mataram a todos os mancebos filhos do rei, porque só morreu Amnon: porque assim o tinha resolvido fazer Absalão, desde o dia em que forçou a Tamar sua irmã.</p>
 <p><b>33.</b> Não se lhe metta pois agora no coração do rei meu senhor tal coisa, dizendo: Morreram todos os filhos do rei: porque só morreu Amnon.</p>
-<p><b>34.</b> E Absalão fugiu: e o mancebo que estava de guarda, levantou os seus olhos, e olhou; e eis que muito povo vinha pelo caminho por detraz d’ele, pela banda do monte.</p>
+<p><b>34.</b> E Absalão fugiu: e o mancebo que estava de guarda, levantou os seus olhos, e olhou; e eis que muito povo vinha pelo caminho por detraz dele, pela banda do monte.</p>
 <p><b>35.</b> Então disse Jonadab ao rei: Eis aqui veem os filhos do rei: conforme á palavra de teu servo, assim sucedeu.</p>
 <p><b>36.</b> E aconteceu que, como acabou de falar, os filhos do rei vieram, e levantaram a sua voz, e choraram: e também o rei e todos os seus servos choraram com mui grande choro.</p>
 <p><b>37.</b> Assim Absalão fugiu, e se foi a Talmai, filho d’Ammihur, rei de Gesur. E David trouxe dó por seu filho todos aqueles dias.</p>
 <p><b>38.</b> Assim Absalão fugiu, e foi para Gesur: esteve ali três anos.</p>
-<p><b>39.</b> Então tinha o rei David saudades de Absalão: porque já se tinha consolado ácerca de Amnon, que era morto. : cap. 3.2, 3. I Chr. 3.9. : I Sam. 16.9. : Gen. 18.6. : Gen. 45.1. : Gen. 39.12. : Lev. 18.9, 11 e 20.17. Gen. 34.7. Jui. 19.23 e 20.6. : Lev. 18.9, 11. : Deu. 22.25. cap. 12.11. : Gen. 37.2. Jui. 5.30. : Jos. 7.6. cap. 1.2. Job 2.12. : Jer. 2.37. : Gen. 24.50 e 31.21. Lev. 19.17, 18. : Gen. 38.12, 13. I Sam. 25.4, 36. : Jui. 19.6, 9, 22. Ruth 3.7. I Sam. 25.36. Est. 1.10. : cap. 1.11 e 12.16. : ver. 3. : cap. 19.19. : ver. 38. : cap. 3.3. : cap. 14.23, 32 e 15.8. : Gen. 38.12.</p>
-  `,
+<p><b>39.</b> Então tinha o rei David saudades de Absalão: porque já se tinha consolado àcerca de Amnon, que era morto.</p>
+  `
   87: `
 <h3>II Samuel 14</h3>
-<p><b>1.</b> Conhecendo pois Joab, filho de Zeruia, que o coração do rei era inclinado para Absalão,</p>
-<p><b>2.</b> Enviou Joab a Tecoa, e tomou de lá uma mulher sabia, e disse-lhe: Ora finge que estás de nojo; veste vestidos de nojo, e não te unjas com oleo, e sejas como uma mulher que ha já muitos dias está de nojo por algum morto.</p>
+<p><b>1.</b> Conhecendo pois Joab, filho de Zeruia, que o coração do rei era inclinado para Absalão, [Antes de Cristo 1030]</p>
+<p><b>2.</b> Enviou Joab a Tecoa, e tomou de lá uma mulher sabia, e disse-lhe: Ora finge que estàs de nojo; veste vestidos de nojo, e não te unjas com oleo, e sejas como uma mulher que ha já muitos dias está de nojo por algum morto.</p>
 <p><b>3.</b> E entra ao rei, e falla-lhe conforme a esta palavra. E Joab lhe poz as palavras na boca.</p>
 <p><b>4.</b> E a mulher tecoita falou ao rei, e, deitando-se com o rosto em terra, se prostrou e disse: Salva-me, ó rei.</p>
 <p><b>5.</b> E disse-lhe o rei: Que tens? E disse ela: Na verdade que sou uma mulher viuva, e morreu meu marido.</p>
 <p><b>6.</b> Tinha pois a tua serva dois filhos, e ambos estes brigaram no campo, e não houve quem os apartasse: assim um feriu ao outro, e o matou.</p>
 <p><b>7.</b> E eis que toda a linhagem se levantou contra a tua serva, e disseram: Dá-nos aquele que feriu a seu irmão, para que o matemos, por causa da vida de seu irmão, a quem matou, e para que destruamos também ao herdeiro. Assim apagarão a braza que me ficou, de sorte que não deixam a meu marido nome, nem resto sobre a terra.</p>
-<p><b>8.</b> E disse o rei á mulher: Vae para tua casa: e eu mandarei ordem ácerca de ti.</p>
+<p><b>8.</b> E disse o rei á mulher: Vae para tua casa: e eu mandarei ordem àcerca de ti.</p>
 <p><b>9.</b> E disse a mulher tecoita ao rei: A injustiça, rei meu senhor, venha sobre mim e sobre a casa de meu pae: e o rei e o seu throno fique inculpavel.</p>
 <p><b>10.</b> E disse o rei: Quem falar contra ti, traze-m’o a mim: e nunca mais te tocará.</p>
 <p><b>11.</b> E disse ela: Ora lembre-se o rei do Senhor seu Deus, para que os vingadores do sangue se não multipliquem a deitar-nos a perder, e não destruam a meu filho. Então disse ele: Vive o Senhor, que não ha de cair no chão nem um dos cabellos de teu filho.</p>
 <p><b>12.</b> Então disse a mulher: Peço-te que a tua serva falle uma palavra ao rei meu senhor. E disse ele: Falla.</p>
 <p><b>13.</b> E disse a mulher: Porque pois pensaste tu uma tal coisa contra o povo de Deus? Porque, falando o rei tal palavra, fica como culpado; visto que o rei não torna a trazer o seu desterrado.</p>
-<p><b>14.</b> Porque certamente morreremos, e seremos como aguas derramadas na terra, que não se ajuntam mais: Deus pois lhe não tirará a vida, mas ideiará pensamentos, para que se não desterre d’ele o seu desterrado.</p>
-<p><b>15.</b> E que eu agora vim falar esta palavra ao rei, meu senhor, é porque o povo me atemorisou: dizia pois a tua serva: Fallarei pois ao rei; porventura fará o rei segundo a palavra da sua serva.</p>
+<p><b>14.</b> Porque certamente morreremos, e seremos como àguas derramadas na terra, que não se ajuntam mais: Deus pois lhe não tirará a vida, mas ideiará pensamentos, para que se não desterre dele o seu desterrado.</p>
+<p><b>15.</b> E que eu agora vim falar esta palavra ao rei, meu senhor, é porque o povo me atemorisou: dizia pois a tua serva: falarei pois ao rei; porventura fará o rei segundo a palavra da sua serva.</p>
 <p><b>16.</b> Porque o rei ouvirá, para livrar a sua serva da mão do homem que intenta destruir juntamente a mim e a meu filho da herança de Deus.</p>
 <p><b>17.</b> Dizia mais a tua serva: Seja agora a palavra do rei meu senhor para descanço: porque como um anjo de Deus, assim é o rei, meu senhor, para ouvir o bem e o mal; e o Senhor teu Deus será contigo.</p>
 <p><b>18.</b> Então respondeu o rei, e disse á mulher: Peço-te que não me encubras o que eu te perguntar. E disse a mulher: Ora falle o rei, meu senhor.</p>
-<p><b>19.</b> E disse o rei: Não é verdade que a mão de Joab anda contigo em tudo isto? E respondeu a mulher, e disse: Vive a tua alma, ó rei meu senhor, que ninguem se poderá desviar, nem para a direita nem para a esquerda, de tudo quanto o rei, meu senhor, tem dito; porque Joab, teu servo, é quem me deu ordem, e foi ele que poz na boca da tua serva todas estas palavras:</p>
-<p><b>20.</b> Que eu virasse a fórma d’este negocio, Joab, teu servo, fez isto: porém sabio é meu senhor, conforme á sabedoria d’um anjo de Deus, para entender tudo o que ha na terra.</p>
+<p><b>19.</b> E disse o rei: Não é verdade que a mão de Joab anda contigo em tudo isto? E respondeu a mulher, e disse: Vive a tua alma, ó rei meu senhor, que ninguém se poderá desviar, nem para a direita nem para a esquerda, de tudo quanto o rei, meu senhor, tem dito; porque Joab, teu servo, é quem me deu ordem, e foi ele que poz na boca da tua serva todas estas palavras:</p>
+<p><b>20.</b> Que eu virasse a fórma deste negocio, Joab, teu servo, fez isto: porém sabio é meu senhor, conforme á sabedoria de um anjo de Deus, para entender tudo o que ha na terra.</p>
 <p><b>21.</b> Então o rei disse a Joab: Eis que fiz isto: vae pois, e torna a trazer o mancebo Absalão.</p>
 <p><b>22.</b> Então Joab se prostrou sobre o seu rosto em terra, e se inclinou, e o agradeceu ao rei; e disse Joab: Hoje conheceu o teu servo que achei graça aos teus olhos, ó rei meu senhor, porque o rei fez segundo a palavra do teu servo.</p>
-<p><b>23.</b> Levantou-se pois Joab, e foi a Gesur, e trouxe Absalão a Jerusalem.</p>
+<p><b>23.</b> Levantou-se pois Joab, e foi a Gesur, e trouxe Absalão a Jerusalém.</p>
 <p><b>24.</b> E disse o rei: Torne para a sua casa, e não veja a minha face. Tornou pois Absalão para sua casa, e não viu a face do rei.</p>
 <p><b>25.</b> Não havia porém em todo o Israel homem tão bello e tão aprazivel como Absalão, desde a planta do pé até á cabeça não havia n’ele defeito algum.</p>
 <p><b>26.</b> E, quando tosquiava a sua cabeça (e succedia que no fim de cada ano a tosquiava, porquanto muito lhe pesava, e por isso a tosquiava), pesava o cabello da sua cabeça duzentos siclos, segundo o peso real.</p>
-<p><b>27.</b> Tambem nasceram a Absalão três filhos e uma filha, cujo nome era Tamar; e esta era mulher formosa á vista.</p>
-<p><b>28.</b> Assim ficou Absalão dois anos inteiros em Jerusalem, e não viu a face do rei.</p>
+<p><b>27.</b> também nasceram a Absalão três filhos e uma filha, cujo nome era Tamar; e esta era mulher formosa á vista. [Antes de Cristo 1027]</p>
+<p><b>28.</b> Assim ficou Absalão dois anos inteiros em Jerusalém, e não viu a face do rei.</p>
 <p><b>29.</b> Mandou pois Absalão chamar a Joab, para o enviar ao rei; porém não quiz vir a ele: e enviou ainda segunda vez, e, comtudo, não quiz vir.</p>
 <p><b>30.</b> Então disse aos seus servos: Vêdes ali o pedaço de campo de Joab pegado ao meu, e tem cevada n’ele; ide, e ponde-lhe fogo. E os servos de Absalão pozeram fogo ao pedaço de campo.</p>
 <p><b>31.</b> Então Joab se levantou, e veio a Absalão, em casa, e disse-lhe: Porque pozeram os teus servos fogo ao pedaço de campo que é meu?</p>
 <p><b>32.</b> E disse Absalão a Joab: Eis que enviei a ti, dizendo: Vem cá, para que te envie ao rei, a dizer-lhe: Para que vim de Gesur? Melhor me fôra estar ainda lá. Agora, pois, veja eu a face do rei; e, se ha ainda em mim alguma culpa, que me mate.</p>
-<p><b>33.</b> Então entrou Joab ao rei, e assim lh’o disse. Então chamou a Absalão, e ele entrou ao rei, e se inclinou sobre o seu rosto em terra diante do rei: e o rei beijou a Absalão. : cap. 13.39. : II Chr. 11.6. : Ruth 3.3. : ver. 19. Exo. 4.15. : I Sam. 20.41. cap. 1.2. II Reis 6.26, 28. : cap. 12.1. : Num. 35.19. Deu. 19.12. : Gen. 27.13. I Sam. 25.24. Mat. 27.25. cap. 3.28, 29. I Reis 2.33. : Num. 35.19. I Sam. 14.45. Act. 27.34. : Jui. 20.2. : cap. 13.37, 38. : Job 34.15. Heb. 9.27. : Num. 35.15, 25, 28. : ver. 20. cap. 19.27. : ver. 3. : ver. 17. cap. 19.27. : cap. 13.37. : Gen. 43.3. cap. 3.13. : Isa. 1.6. : cap. 18.18. : ver. 24. : Gen. 33.4 e 45.15. Luc. 15.20.</p>
+<p><b>33.</b> Então entrou Joab ao rei, e assim lh’o disse. Então chamou a Absalão, e ele entrou ao rei, e se inclinou sobre o seu rosto em terra diante do rei: e o rei beijou a Absalão.</p>
 <h3>II Samuel 15</h3>
-<p><b>1.</b> E aconteceu depois d’isto que Absalão fez apparelhar carros e cavallos, e cinquenta homens que corressem adiante d’ele.</p>
-<p><b>2.</b> Tambem Absalão se levantou pela manhã, e parava a uma banda do caminho da porta. E succedia que a todo o homem que tinha alguma demanda para vir ao rei a juizo, o chamava Absalão a si, e lhe dizia: De que cidade és tu? E, dizendo ele: D’uma das tribus d’Israel é teu servo;</p>
-<p><b>3.</b> Então Absalão lhe dizia: Olha, os teus negocios são bons e rectos, porém não tens quem te ouça da parte do rei.</p>
+<p><b>1.</b> E aconteceu depois d’isto que Absalão fez apparelhar carros e cavallos, e cinquenta homens que corressem adiante dele.</p>
+<p><b>2.</b> também Absalão se levantou pela manhã, e parava a uma banda do caminho da porta. E succedia que a todo o homem que tinha alguma demanda para vir ao rei a juizo, o chamava Absalão a si, e lhe dizia: De que cidade és tu? E, dizendo ele: de uma das tribus de Israel é teu servo;</p>
+<p><b>3.</b> Então Absalão lhe dizia: Olha, os teus negocios são bons e retos, porém não tens quem te ouça da parte do rei.</p>
 <p><b>4.</b> Dizia mais Absalão: Ah, quem me dera ser juiz na terra! para que viesse a mim todo o homem que tivesse demanda ou questão, para que lhe fizesse justiça.</p>
-<p><b>5.</b> Succedia também que, quando alguem se chegava a ele para se inclinar diante d’ele, ele estendia a sua mão, e pegava d’ele, e o beijava.</p>
-<p><b>6.</b> E d’esta maneira fazia Absalão a todo o Israel que vinha ao rei para juizo: assim furtava Absalão o coração dos homens de Israel.</p>
+<p><b>5.</b> Succedia também que, quando alguem se chegava a ele para se inclinar diante dele, ele estendia a sua mão, e pegava dele, e o beijava.</p>
+<p><b>6.</b> E desta maneira fazia Absalão a todo o Israel que vinha ao rei para juizo: assim furtava Absalão o coração dos homens de Israel. [Antes de Cristo 1023]</p>
 <p><b>7.</b> Aconteceu, pois, ao cabo de quarenta anos, que Absalão disse ao rei: Deixa-me ir pagar em Hebron o meu voto que votei ao Senhor.</p>
-<p><b>8.</b> Porque, morando eu em Gesur, em Syria, votou o teu servo um voto, dizendo: Se o Senhor outra vez me fizer tornar a Jerusalem, servirei ao Senhor.</p>
+<p><b>8.</b> Porque, morando eu em Gesur, em Syria, votou o teu servo um voto, dizendo: Se o Senhor outra vez me fizer tornar a Jerusalém, servirei ao Senhor.</p>
 <p><b>9.</b> Então lhe disse o rei: Vae em paz, Levantou-se, pois, e foi para Hebron.</p>
-<p><b>10.</b> E enviou Absalão espias por todas as tribus d’Israel, dizendo: Quando ouvirdes o som das trombetas, direis: Absalão reina em Hebron.</p>
-<p><b>11.</b> E de Jerusalem foram com Absalão duzentos homens convidados, porém iam na sua simplicidade, porque nada sabiam d’aquele negocio.</p>
-<p><b>12.</b> Tambem Absalão enviou por Achitophel, o gilonita, do conselho de David, á sua cidade de Gilo, estando ele sacrificando os seus sacrificios: e a conjuração se fortificava, e vinha o povo, e se augmentava com Absalão.</p>
+<p><b>10.</b> E enviou Absalão espias por todas as tribus de Israel, dizendo: Quando ouvirdes o som das trombetas, direis: Absalão reina em Hebron.</p>
+<p><b>11.</b> E de Jerusalém foram com Absalão duzentos homens convidados, porém iam na sua simplicidade, porque nada sabiam daquele negocio.</p>
+<p><b>12.</b> também Absalão enviou por Achitophel, o gilonita, do conselho de David, á sua cidade de Gilo, estando ele sacrificando os seus sacrificios: e a conjuração se fortificava, e vinha o povo, e se augmentava com Absalão.</p>
 <p><b>13.</b> Então veio um mensageiro a David, dizendo: O coração de cada um em Israel segue a Absalão.</p>
-<p><b>14.</b> Disse pois David a todos os seus servos que estavam com ele em Jerusalem: Levantae-vos, e fujamos, porque não poderiamos escapar diante de Absalão. Dae-vos pressa a caminhar, para que porventura não se apresse ele, e nos alcance, e lance sobre nós algum mal, e fira a cidade a fio de espada.</p>
+<p><b>14.</b> Disse pois David a todos os seus servos que estavam com ele em Jerusalém: Levantae-vos, e fujamos, porque não poderiamos escapar diante de Absalão. Dae-vos pressa a caminhar, para que porventura não se apresse ele, e nos alcance, e lance sobre nós algum mal, e fira a cidade a fio de espada.</p>
 <p><b>15.</b> Então os servos do rei disseram ao rei: Eis aqui os teus servos, para tudo quanto determinar o rei, nosso senhor.</p>
 <p><b>16.</b> E saiu o rei, com toda a sua casa, a pé: deixou porém o rei dez mulheres concubinas, para guardarem a casa.</p>
-<p><b>17.</b> Tendo pois saido o rei com todo o povo a pé, pararam n’um logar distante.</p>
+<p><b>17.</b> Tendo pois saido o rei com todo o povo a pé, pararam num lugar distante.</p>
 <p><b>18.</b> E todos os seus servos iam a seu lado, como também todos os cheretheos e todos os peletheos: e todos os getheos, seiscentos homens que vieram de Gath a pé, caminhavam diante do rei.</p>
-<p><b>19.</b> Disse pois o rei a Ittai, o getheo: Porque irias tu também comnosco? Volta, e fica-te com o rei, porque estranho és, e também te tornarás a teu logar.</p>
+<p><b>19.</b> Disse pois o rei a Ittai, o getheo: Porque irias tu também comnosco? Volta, e fica-te com o rei, porque estranho és, e também te tornaràs a teu lugar.</p>
 <p><b>20.</b> Hontem vieste, e te levaria eu hoje comnosco a caminhar? Pois força me é ir aonde quer que podér ir: volta, pois, e torna a levar teus irmãos contigo, com beneficencia e fidelidade.</p>
-<p><b>21.</b> Respondeu porém Ittai ao rei, e disse: Vive o Senhor, e vive o rei meu senhor, que no logar em que estiver o rei meu senhor, seja para morte seja para vida, ahi certamente estará também o teu servidor.</p>
+<p><b>21.</b> Respondeu porém Ittai ao rei, e disse: Vive o Senhor, e vive o rei meu senhor, que no lugar em que estiver o rei meu senhor, seja para morte seja para vida, ahi certamente estará também o teu servidor.</p>
 <p><b>22.</b> Então David disse a Ittai: Vem pois, e passa adiante. Assim passou Ittai, o getheo, e todos os seus homens, e todas as creanças que havia com ele.</p>
 <p><b>23.</b> E toda a terra chorava a grandes vozes, passando todo o povo: também o rei passou o ribeiro de Cedron, e passou todo o povo na direcção do caminho do deserto.</p>
 <p><b>24.</b> Eis que também Zadok ali estava, e com ele todos os levitas que levavam a arca do concerto de Deus; e pozeram ali a arca de Deus, e subiu Abiathar, até que todo o povo acabou de passar da cidade.</p>
@@ -8809,40 +8809,40 @@ window.BIBLE_READINGS = {
 <p><b>26.</b> Se porém disser assim: Não tenho prazer em ti; eis-me aqui, faça de mim como parecer bem aos seus olhos.</p>
 <p><b>27.</b> Disse mais o rei a Zadok, o sacerdote: Não és tu porventura o vidente? torna pois em paz para a cidade, e comvosco também vossos dois filhos, Ahimaas, teu filho, e Jonathan, filho d’Abiathar.</p>
 <p><b>28.</b> Olhae que me demorarei nas campinas do deserto até que tenha novas vossas.</p>
-<p><b>29.</b> Zadok pois e Abiathar tornaram a levar para Jerusalem a arca de Deus: e ficaram ali.</p>
+<p><b>29.</b> Zadok pois e Abiathar tornaram a levar para Jerusalém a arca de Deus: e ficaram ali.</p>
 <p><b>30.</b> E subiu David pela subida das oliveiras, subindo e chorando, e com a cabeça coberta; e caminhava com os pés descalços: e todo o povo que ia com ele cobria cada um a sua cabeça, e subiam chorando sem cessar.</p>
-<p><b>31.</b> Então fizeram saber a David, dizendo: Tambem Achitophel está entre os que se conjuraram com Absalão. Pelo que disse David: Ó Senhor, enlouquece o conselho de Achitophel.</p>
+<p><b>31.</b> Então fizeram saber a David, dizendo: também Achitophel está entre os que se conjuraram com Absalão. Pelo que disse David: Ó Senhor, enlouquece o conselho de Achitophel.</p>
 <p><b>32.</b> E aconteceu, que chegando David ao cume, para adorar ali a Deus, eis que Husai, o archita, veio encontrar-se com ele com o vestido rasgado e terra sobre a cabeça.</p>
 <p><b>33.</b> E disse-lhe David: Se passares comigo, ser-me-has pesado.</p>
-<p><b>34.</b> Porém se voltares para a cidade, e disseres a Absalão: Eu serei, ó rei, teu servo; bem fui d’antes servo de teu pae, mas agora serei teu servo: dissipar-me-has então o conselho de Achitophel.</p>
-<p><b>35.</b> E não estão ali contigo Zadok e Abiathar, sacerdotes? E será que todas as coisas que ouvires da casa do rei, farás saber a Zadok e a Abiathar, sacerdotes.</p>
-<p><b>36.</b> Eis que estão também ali com eles seus dois filhos, Ahimaas filho de Zadok, e Jonathan filho de Abiathar: pela mão d’eles aviso me mandareis pois de todas as coisas que ouvirdes.</p>
-<p><b>37.</b> Husai pois, amigo de David, veio para a cidade: e Absalão entrou em Jerusalem. : cap. 12.11. I Reis 1.5. : Jui. 9.29. : Rom. 16.18. : I Sam. 16.2. Gen. 28.20, 21. cap. 13.38. : I Sam. 9.13 e 16.3, 5. : Gen. 20.5. Jos. 15.51. Psa. 3.2. : ver. 6. Jui. 9.3. : cap. 19.9 e 16.21, 22. : cap. 8.18. : cap. 18.2. : I Sam. 23.13. : Ruth 1.16, 17. Pro. 17.17 e 18.24. : cap. 16.2. : Num. 4.15. : Num. 14.8. cap. 22.20. I Reis 10.9. II Chr. 9.8. Isa. 62.4. : I Sam. 3.18. : I Sam. 9.9. cap. 17.17. : cap. 17.16. : cap. 19.4. Est. 6.12. Isa. 20.2, 4. Jer. 14.3, 4. : Psa. 3.2, 3. cap. 16.23 e 17.14, 23. : Jos. 16.2. cap. 1.2. : cap. 19.35. : cap. 16.19. : cap. 17.15, 16. : ver. 27. : cap. 16.16. I Chr. 27.33. cap. 16.15.</p>
+<p><b>34.</b> Porém se voltares para a cidade, e disseres a Absalão: Eu serei, ó rei, teu servo; bem fui antes servo de teu pae, mas agora serei teu servo: dissipar-me-has então o conselho de Achitophel.</p>
+<p><b>35.</b> E não estão ali contigo Zadok e Abiathar, sacerdotes? E será que todas as coisas que ouvires da casa do rei, faràs saber a Zadok e a Abiathar, sacerdotes.</p>
+<p><b>36.</b> Eis que estão também ali com eles seus dois filhos, Ahimaas filho de Zadok, e Jonathan filho de Abiathar: pela mão deles aviso me mandareis pois de todas as coisas que ouvirdes.</p>
+<p><b>37.</b> Husai pois, amigo de David, veio para a cidade: e Absalão entrou em Jerusalém.</p>
 <h3>II Samuel 16</h3>
 <p><b>1.</b> E passando David um pouco mais adiante do cume, eis que Ziba, o moço de Mephiboseth, veio encontrar-se com ele, com um par de jumentos albardados, e sobre eles duzentos pães, com cem cachos de passas, e cem de fructas de verão e um odre de vinho.</p>
 <p><b>2.</b> E disse o rei a Ziba: Que pretendes com isto? E disse Ziba: Os jumentos são para a casa do rei, para se montarem n’eles; e o pão e as fructas de verão para comerem os moços; e o vinho para beberem os cançados no deserto.</p>
-<p><b>3.</b> Então disse o rei: Ora, onde está o filho de teu senhor? E disse Ziba ao rei: Eis que ficou em Jerusalem; porque disse: Hoje me restaurará a casa de Israel o reino de meu pae.</p>
+<p><b>3.</b> Então disse o rei: Ora, onde está o filho de teu senhor? E disse Ziba ao rei: Eis que ficou em Jerusalém; porque disse: Hoje me restaurará a casa de Israel o reino de meu pae.</p>
 <p><b>4.</b> Então disse o rei a Ziba: Eis que teu é tudo quanto tem Mephiboseth. E disse Ziba: Eu me inclino, que eu ache graça em teus olhos, ó rei meu senhor.</p>
 <p><b>5.</b> E, chegando o rei David a Bahurim, eis que d’ali saiu um homem da linhagem da casa de Saul, cujo nome era Simei, filho de Gera, e, saindo, ia amaldiçoando.</p>
 <p><b>6.</b> E apedrejava com pedras a David, e a todos os servos do rei David: ainda que todo o povo e todos os valentes iam á sua direita e á sua esquerda.</p>
-<p><b>7.</b> E, amaldiçoando-o Simei, assim dizia: Sae, sai, homem de sangue, e homem de Belial:</p>
-<p><b>8.</b> O Senhor te deu agora a paga de todo o sangue da casa de Saul, em cujo logar tens reinado; já deu o Senhor o reino na mão de Absalão teu filho; e eis-te agora na tua desgraça, porque és um homem de sangue.</p>
+<p><b>7.</b> E, amaldiçoando-o Simei, assim dizia: Sae, sae, homem de sangue, e homem de Belial:</p>
+<p><b>8.</b> O Senhor te deu agora a paga de todo o sangue da casa de Saul, em cujo lugar tens reinado; já deu o Senhor o reino na mão de Absalão teu filho; e eis-te agora na tua desgraça, porque és um homem de sangue.</p>
 <p><b>9.</b> Então disse Abisai, filho de Zeruia, ao rei: Porque amaldiçoaria este cão morto ao rei meu senhor? Deixa-me passar, e lhe tirarei a cabeça.</p>
 <p><b>10.</b> Disse porém o rei: Que tenho eu comvosco, filhos de Zeruia? Ora deixae-o amaldiçoar; pois o Senhor lhe disse: Amaldiçôa a David; quem pois diria: Porque assim fizeste?</p>
 <p><b>11.</b> Disse mais David a Abisai, e a todos os seus servos: Eis que meu filho, que saiu das minhas entranhas, procura a minha morte: quanto mais ainda este filho de Jemini? Deixae-o, que amaldiçoe; porque o Senhor lh’o disse.</p>
-<p><b>12.</b> Porventura o Senhor olhará para a minha miseria: e o Senhor me pagará com bem sua maldição d’este dia.</p>
-<p><b>13.</b> Proseguiam pois o seu caminho, David e os seus homens: e também Simei ia ao longo do monte, defronte d’ele, caminhando e amaldiçoando, e atirava pedras contra ele, e levantava poeira.</p>
+<p><b>12.</b> Porventura o Senhor olhará para a minha miseria: e o Senhor me pagará com bem sua maldição deste dia.</p>
+<p><b>13.</b> Proseguiam pois o seu caminho, David e os seus homens: e também Simei ia ao longo do monte, defronte dele, caminhando e amaldiçoando, e atirava pedras contra ele, e levantava poeira.</p>
 <p><b>14.</b> E o rei e todo o povo que ia com ele chegaram cansados, e refrescaram-se ali.</p>
-<p><b>15.</b> Absalão pois, e todo o povo, os homens de Israel, vieram a Jerusalem: e Achitophel com ele.</p>
+<p><b>15.</b> Absalão pois, e todo o povo, os homens de Israel, vieram a Jerusalém: e Achitophel com ele.</p>
 <p><b>16.</b> E sucedeu que, chegando Husai, o archita, amigo de David, a Absalão, disse Husai a Absalão: Viva o rei, viva o rei!</p>
 <p><b>17.</b> Porém Absalão disse a Husai: É esta a tua beneficencia para com o teu amigo? Porque não foste com o teu amigo?</p>
-<p><b>18.</b> E disse Husai a Absalão: Não, porém d’aquele que eleger o Senhor, e todo este povo, e todos os homens de Israel, d’ele serei e com ele ficarei.</p>
+<p><b>18.</b> E disse Husai a Absalão: Não, porém daquele que eleger o Senhor, e todo este povo, e todos os homens de Israel, dele serei e com ele ficarei.</p>
 <p><b>19.</b> E, demais d’isto, a quem serviria eu? Porventura não seria diante de seu filho? Como servi diante de teu pae, assim serei diante de ti.</p>
 <p><b>20.</b> Então disse Absalão a Achitophel: Dae conselho entre vós sobre o que devemos fazer.</p>
-<p><b>21.</b> E disse Achitophel a Absalão: Entra ás concubinas de teu pae, que deixou para guardarem a casa; e assim todo o Israel ouvirá que te fizeste aborrecivel para com teu pae; e se esforçarão as mãos de todos os que estão contigo.</p>
-<p><b>22.</b> Estenderam pois para Absalão uma tenda no terrado: e entrou Absalão ás concubinas de seu pae, perante os olhos de todo o Israel.</p>
-<p><b>23.</b> E era o conselho de Achitophel, que aconselhava n’aqueles dias, como se a palavra de Deus se consultara: tal era todo o conselho de Achitophel, assim para com David como para com Absalão. : cap. 15.30, 32. : cap. 9.2. : cap. 15.23 e 17.29. : cap. 19.27. : Pro. 18.13. : cap. 19.16. I Reis 2.8, 44. : Deu. 13.13. : Jui. 9.24, 56, 57. I Reis 2.32, 33. cap. 1.16 e 3.28, 29 e 4.11, 12. : I Sam. 24.14. cap. 9.8. Exo. 23.28. : cap. 19.22. I Ped. 2.23. II Reis 18.25. Lam. 3.38. : Rom. 9.20. : cap. 12.11. : Rom. 8.28. : cap. 15.37. : cap. 15.37. : cap. 19.25. Pro. 17.17. : cap. 15.34. : cap. 15.16 e 20.3. : Gen. 13.4. I Sam. 13.4. cap. 2.7. Zac. 8.13. : cap. 12.11, 12. : cap. 15.12.</p>
-  `,
+<p><b>21.</b> E disse Achitophel a Absalão: Entra às concubinas de teu pae, que deixou para guardarem a casa; e assim todo o Israel ouvirá que te fizeste aborrecivel para com teu pae; e se esforçarão as mãos de todos os que estão contigo.</p>
+<p><b>22.</b> Estenderam pois para Absalão uma tenda no terrado: e entrou Absalão às concubinas de seu pae, perante os olhos de todo o Israel.</p>
+<p><b>23.</b> E era o conselho de Achitophel, que aconselhava naqueles dias, como se a palavra de Deus se consultara: tal era todo o conselho de Achitophel, assim para com David como para com Absalão.</p>
+  `
   88: `
 <h3>II Samuel 17</h3>
 <p><b>1.</b> Disse mais Achitophel a Absalão: Deixa-me escolher doze mil homens, e me levantarei, e seguirei após David esta noite.</p>
@@ -8850,125 +8850,125 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> E farei tornar a ti todo o povo; pois o homem a quem tu buscas é como se tornassem todos; assim todo o povo estará em paz.</p>
 <p><b>4.</b> E esta palavra pareceu boa aos olhos de Absalão, e aos olhos de todos os anciãos de Israel.</p>
 <p><b>5.</b> Disse porém Absalão: Chamae agora também a Husai o archita: e ouçamos também o que ele dirá.</p>
-<p><b>6.</b> E, chegando Husai a Absalão, lhe falou Absalão, dizendo: D’esta maneira falou Achitophel: faremos conforme á sua palavra? Se não, falla tu.</p>
+<p><b>6.</b> E, chegando Husai a Absalão, lhe falou Absalão, dizendo: desta maneira falou Achitophel: faremos conforme á sua palavra? Se não, falla tu.</p>
 <p><b>7.</b> Então disse Husai a Absalão: O conselho que Achitophel esta vez aconselhou não é bom.</p>
 <p><b>8.</b> Disse mais Husai: Bem conheces tu a teu pae, e a seus homens, que são valorosos, e que estão com o espirito amargurado, como a ursa no campo, roubada dos cachorros: e também teu pae é homem de guerra, e não passará a noite com o povo.</p>
-<p><b>9.</b> Eis que agora estará escondido n’alguma cova, ou em qualquer outro logar: e será que, caindo no principio alguns d’entre eles, cada um que o ouvir então dirá: Houve derrota no povo que segue a Absalão.</p>
+<p><b>9.</b> Eis que agora estará escondido n’alguma cova, ou em qualquer outro lugar: e será que, caindo no principio alguns d’entre eles, cada um que o ouvir então dirá: Houve derrota no povo que segue a Absalão.</p>
 <p><b>10.</b> Então até o homem valente, cujo coração é como coração de leão, sem duvida desmaiará; porque todo o Israel sabe que teu pae é valoroso, e homens valentes os que estão com ele.</p>
-<p><b>11.</b> Eu porém aconselho que com toda a pressa se ajunte a ti todo o Israel desde Dan até Ber-seba, em multidão como a areia do mar: e tu em pessoa vás com ele á peleja.</p>
-<p><b>12.</b> Então viremos a ele, em qualquer logar que se achar, e facilmente viremos sobre ele, como o orvalho cae sobre a terra: e não ficará d’ele e de todos os homens que estão com ele nem ainda um só.</p>
-<p><b>13.</b> E, se ele se retirar para alguma cidade, todo o Israel trará cordas áquela cidade: e arrastal-a-hemos até ao ribeiro, até que não se ache ali nem uma só pedrinha.</p>
-<p><b>14.</b> Então disse Absalão e todos os homens d’Israel: Melhor é o conselho de Husai, o archita, do que o conselho d’Achitophel (porém assim o Senhor o ordenara, para aniquilar o bom conselho d’Achitophel, para que o Senhor trouxesse o mal sobre Absalão).</p>
-<p><b>15.</b> E disse Husai a Zadok e a Abiathar, sacerdotes: Assim e assim aconselhou Achitophel a Absalão e aos anciãos d’Israel; porém assim e assim aconselhei eu.</p>
-<p><b>16.</b> Agora, pois, enviae apressadamente, e avisai a David, dizendo: Não passes esta noite nas campinas do deserto, e logo também passa á outra banda, para que o rei e todo o povo que com ele está não seja devorado.</p>
+<p><b>11.</b> Eu porém aconselho que com toda a pressa se ajunte a ti todo o Israel desde Dan até Ber-seba, em multidão como a areia do mar: e tu em pessoa vàs com ele á peleja.</p>
+<p><b>12.</b> Então viremos a ele, em qualquer lugar que se achar, e facilmente viremos sobre ele, como o orvalho cae sobre a terra: e não ficará dele e de todos os homens que estão com ele nem ainda um só.</p>
+<p><b>13.</b> E, se ele se retirar para alguma cidade, todo o Israel trará cordas àquela cidade: e arrastal-a-hemos até ao ribeiro, até que não se ache ali nem uma só pedrinha.</p>
+<p><b>14.</b> Então disse Absalão e todos os homens de Israel: Melhor é o conselho de Husai, o archita, do que o conselho d’Achitophel (porém assim o Senhor o ordenara, para aniquilar o bom conselho d’Achitophel, para que o Senhor trouxesse o mal sobre Absalão).</p>
+<p><b>15.</b> E disse Husai a Zadok e a Abiathar, sacerdotes: Assim e assim aconselhou Achitophel a Absalão e aos anciãos de Israel; porém assim e assim aconselhei eu.</p>
+<p><b>16.</b> Agora, pois, enviae apressadamente, e avisae a David, dizendo: Não passes esta noite nas campinas do deserto, e logo também passa á outra banda, para que o rei e todo o povo que com ele está não seja devorado.</p>
 <p><b>17.</b> Estavam pois Jonathan e Ahimaas junto á fonte de Rogel: e foi uma creada, e lh’o disse, e eles foram, e o disseram ao rei David, porque não podiam ser vistos entrar na cidade,</p>
 <p><b>18.</b> Mas viu-os todavia um moço, e avisou a Absalão; porém ambos logo partiram apressadamente, e entraram em casa de um homem, em Bahurim, o qual tinha um poço no seu pateo, e ali dentro desceram.</p>
 <p><b>19.</b> E tomou a mulher a tampa, e a estendeu sobre a boca do poço, e espalhou grão descascado sobre ela: assim nada se soube.</p>
-<p><b>20.</b> Chegando pois os servos de Absalão á mulher, áquela casa, disseram: Onde estão Ahimaas e Jonathan? E a mulher lhes disse: Já passaram o vão das aguas. E, havendo-os buscado, e não os achando, voltaram para Jerusalem.</p>
-<p><b>21.</b> E sucedeu que, depois que se foram, sairam do poço, e foram, e annunciaram a David; e disseram a David: Levantae-vos, e passai depressa as aguas, porque assim aconselhou contra vós Achitophel.</p>
+<p><b>20.</b> Chegando pois os servos de Absalão á mulher, àquela casa, disseram: Onde estão Ahimaas e Jonathan? E a mulher lhes disse: Já passaram o vão das àguas. E, havendo-os buscado, e não os achando, voltaram para Jerusalém.</p>
+<p><b>21.</b> E sucedeu que, depois que se foram, sairam do poço, e foram, e annunciaram a David; e disseram a David: Levantae-vos, e passae depressa as àguas, porque assim aconselhou contra vós Achitophel.</p>
 <p><b>22.</b> Então David e todo o povo que com ele estava se levantou, e passaram o Jordão: e já pela luz da manhã nem ainda faltava um só que não passasse o Jordão.</p>
 <p><b>23.</b> Vendo pois Achitophel que se não tinha seguido o seu conselho, albardou o jumento, e levantou-se, e foi para sua casa e para a sua cidade, e deu ordem a sua casa, e se enforcou: e morreu, e foi sepultado na sepultura de seu pae.</p>
-<p><b>24.</b> E David veio a Mahanaim; e Absalão passou o Jordão, ele e todo o homem d’Israel com ele,</p>
-<p><b>25.</b> E Absalão constituiu a Amasa em logar de Joab sobre o arraial: e era Amasa filho de um homem cujo nome era Jethra, o israelita, o qual entrara a Abigal, filha de Nahas, irmã de Zeruia, mãe de Joab.</p>
+<p><b>24.</b> E David veio a Mahanaim; e Absalão passou o Jordão, ele e todo o homem de Israel com ele,</p>
+<p><b>25.</b> E Absalão constituiu a Amasa em lugar de Joab sobre o arraial: e era Amasa filho de um homem cujo nome era Jethra, o israelita, o qual entrara a Abigal, filha de Nahas, irmã de Zeruia, mãe de Joab.</p>
 <p><b>26.</b> Israel, pois, e Absalão acamparam na terra de Gilead.</p>
 <p><b>27.</b> E sucedeu que, chegando David a Mahanaim, Sobi, filho de Nahas, de Rabba, dos filhos de Ammon, e Machir, filho de Ammiel, de Lo-debar, e Barzillai, o gileadita, de Rogelim,</p>
 <p><b>28.</b> Tomaram camas e bacias, e vasilhas de barro, e trigo, e cevada, e farinha, e grão torrado, e favas, e lentilhas, também torradas,</p>
-<p><b>29.</b> E mel, e manteiga, e ovelhas, e queijos de vacas, e os trouxeram a David e ao povo que com ele estava, para comerem, porque disseram: Este povo no deserto está faminto, e cançado, e sedento. : Deu. 25.18. cap. 16.14. Zac. 13.7. : Ose. 13.8. : Ose. 2.11. : Jui. 20.1. Gen. 22.17. : cap. 15.31, 34. : cap. 15.31, 34. : cap. 15.28. : cap. 15.27, 36. Jos. 2.4, etc. e 15.7 e 13.16. : cap. 16.5. : Jos. 2.6. : Exo. 1.19. Jos. 2.4, 5. : ver. 15, 16. : cap. 15.12. : Mat. 27.5. : Gen. 32.2. Jos. 13.26. cap. 2.8. : I Chr. 2.1, 17. : cap. 10.1 e 12.29 e 9.4 e 19.31, 32. I Reis 2.7. : cap. 16.2.</p>
+<p><b>29.</b> E mel, e manteiga, e ovelhas, e queijos de vacas, e os trouxeram a David e ao povo que com ele estava, para comerem, porque disseram: Este povo no deserto está faminto, e cançado, e sedento.</p>
 <h3>II Samuel 18</h3>
 <p><b>1.</b> E David contou o povo que tinha comsigo, e poz sobre eles capitães de cento.</p>
 <p><b>2.</b> E David enviou o povo, um terço debaixo da mão de Joab, e outro terço debaixo da mão de Abisai, filho de Zeruia, irmão de Joab, e outro terço debaixo da mão de Ittai, o getheo; e disse o rei ao povo: Eu também juntamente sairei comvosco.</p>
-<p><b>3.</b> Porém o povo disse: Não sairás, porque, se formos obrigados a fugir, não porão o coração em nós; e, ainda que metade de nós morra, não porão o coração em nós, porque ainda, taes como nós somos, ajuntarás dez mil: melhor será pois que da cidade nos sirvas de soccorro.</p>
+<p><b>3.</b> Porém o povo disse: Não sairàs, porque, se formos obrigados a fugir, não porão o coração em nós; e, ainda que metade de nós morra, não porão o coração em nós, porque ainda, taes como nós somos, ajuntaràs dez mil: melhor será pois que da cidade nos sirvas de soccorro.</p>
 <p><b>4.</b> Então David lhes disse: O que bem parecer aos vossos olhos, farei. E o rei se poz da banda da porta, e todo o povo saiu em centenas e em milhares.</p>
-<p><b>5.</b> E o rei deu ordem a Joab, e a Abisai, e a Ittai, dizendo: Brandamente tratae por amor de mim ao mancebo, a Absalão. E todo o povo ouviu quando o rei deu ordem a todos os capitães ácerca de Absalão.</p>
+<p><b>5.</b> E o rei deu ordem a Joab, e a Abisai, e a Ittai, dizendo: Brandamente tratae por amor de mim ao mancebo, a Absalão. E todo o povo ouviu quando o rei deu ordem a todos os capitães àcerca de Absalão.</p>
 <p><b>6.</b> Saiu pois o povo ao campo, a encontrar-se com Israel, e deu-se a batalha no bosque d’Ephraim.</p>
-<p><b>7.</b> E ali foi ferido o povo d’Israel, diante dos servos de David: e n’aquele mesmo dia houve ali uma grande derrota de vinte mil.</p>
-<p><b>8.</b> Porque ali se derramou a batalha sobre a face de toda aquela terra; e foram mais os do povo que consumiu o bosque do que os que a espada consumiu n’aquele dia.</p>
-<p><b>9.</b> E Absalão se encontrou com os servos de David; e Absalão ia montado n’um mulo; e, entrando o mulo debaixo da espessura doe ramos d’um grande carvalho, pegou-se-lhe a cabeça no carvalho, e ficou pendurado entre o céu e a terra: e o mulo, que estava debaixo d’ele, passou adiante.</p>
-<p><b>10.</b> O que vendo um homem, o fez saber a Joab, e disse: Eis que vi a Absalão pendurado d’um carvalho.</p>
+<p><b>7.</b> E ali foi ferido o povo de Israel, diante dos servos de David: e naquele mesmo dia houve ali uma grande derrota de vinte mil.</p>
+<p><b>8.</b> Porque ali se derramou a batalha sobre a face de toda aquela terra; e foram mais os do povo que consumiu o bosque do que os que a espada consumiu naquele dia.</p>
+<p><b>9.</b> E Absalão se encontrou com os servos de David; e Absalão ia montado num mulo; e, entrando o mulo debaixo da espessura doe ramos de um grande carvalho, pegou-se-lhe a cabeça no carvalho, e ficou pendurado entre o céu e a terra: e o mulo, que estava debaixo dele, passou adiante.</p>
+<p><b>10.</b> O que vendo um homem, o fez saber a Joab, e disse: Eis que vi a Absalão pendurado de um carvalho.</p>
 <p><b>11.</b> Então disse Joab ao homem que lh’o fizera saber: Pois que o viste, porque o não feriste logo ali em terra? E forçoso seria o eu dar-te dez moedas de prata e um cinto.</p>
 <p><b>12.</b> Disse porém aquele homem a Joab: Ainda que eu podesse pesar nas minhas mãos mil moedas de prata, não estenderia a minha mão contra o filho do rei, pois bem ouvimos que o rei te deu ordem a ti, e a Abisai, e a Ittai, dizendo: Guardae, cada um de vós, de tocar ao mancebo, a Absalão.</p>
 <p><b>13.</b> Ainda que commettesse mentira a risco da minha vida, nem por isso coisa nenhuma se esconderia ao rei; e tu mesmo te opporias.</p>
 <p><b>14.</b> Então disse Joab: Não me demorarei assim contigo aqui. E tomou três dardos, e traspassou com eles o coração de Absalão, estando ele ainda vivo no meio do carvalho.</p>
 <p><b>15.</b> E o cercaram dez mancebos, que levavam as armas de Joab. E feriram a Absalão, e o mataram.</p>
 <p><b>16.</b> Então tocou Joab a buzina, e voltou o povo de perseguir a Israel, porque Joab deteve o povo.</p>
-<p><b>17.</b> E tomaram a Absalão, e o lançaram no bosque, n’uma grande cova, e levantaram sobre ele um mui grande montão de pedras: e todo o Israel fugiu, cada um para a sua tenda.</p>
+<p><b>17.</b> E tomaram a Absalão, e o lançaram no bosque, numa grande cova, e levantaram sobre ele um mui grande montão de pedras: e todo o Israel fugiu, cada um para a sua tenda.</p>
 <p><b>18.</b> Ora Absalão, quando ainda vivia, tinha tomado e levantado para si uma columna, que está no vale do rei, porque dizia: Filho nenhum tenho para conservar a memoria do meu nome. E chamou aquela columna pelo seu proprio nome; pelo que até ao dia d’hoje se chama o Pilar d’Absalão.</p>
 <p><b>19.</b> Então disse Ahimaas, filho de Zadok: Deixa-me correr, e denunciarei ao rei que já o Senhor o vingou da mão de seus inimigos.</p>
-<p><b>20.</b> Mas Joab lhe disse: Tu não serás hoje o portador de novas, porém outro dia as levarás; mas hoje não darás a nova, porque é morto o filho do rei.</p>
+<p><b>20.</b> Mas Joab lhe disse: Tu não seràs hoje o portador de novas, porém outro dia as levaràs; mas hoje não daràs a nova, porque é morto o filho do rei.</p>
 <p><b>21.</b> E disse Joab a Cusi: Vae tu, e dize ao rei o que viste. E Cusi se inclinou a Joab, e correu.</p>
 <p><b>22.</b> E proseguiu Ahimaas, filho de Zadok, e disse a Joab: Seja o que fôr, deixa-me também correr após Cusi. E disse Joab: Para que agora correrias tu, meu filho, pois não tens mensagem conveniente?</p>
 <p><b>23.</b> Seja o que fôr, disse Ahimaas, correrei. E Joab lhe disse: Corre. E Ahimaas correu pelo caminho da planicie, e passou a Cusi.</p>
 <p><b>24.</b> E David estava assentado entre as duas portas; e a sentinela subiu ao terraço da porta junto ao muro: e levantou os olhos, e olhou, e eis que um homem corria só.</p>
 <p><b>25.</b> Gritou pois a sentinela, e o disse ao rei: Se vem só, ha novas em sua boca. E vinha andando e chegando.</p>
-<p><b>26.</b> Então viu a sentinela outro homem que corria, e a sentinela gritou ao porteiro, e disse: Eis que lá vem outro homem correndo só. Então disse o rei: Tambem traz este novas.</p>
+<p><b>26.</b> Então viu a sentinela outro homem que corria, e a sentinela gritou ao porteiro, e disse: Eis que lá vem outro homem correndo só. Então disse o rei: também traz este novas.</p>
 <p><b>27.</b> Disse mais a sentinela: Vejo o correr do primeiro, que parece ser o correr de Ahimaas, filho de Zadok. Então disse o rei: Este é homem de bem, e virá com boas novas.</p>
 <p><b>28.</b> Gritou pois Ahimaas, e disse ao rei: Paz. E inclinou-se ao rei com o rosto em terra, e disse: Bemdito seja o Senhor, que entregou os homens que levantaram a mão contra o rei meu senhor.</p>
 <p><b>29.</b> Então disse o rei: Vae bem com o mancebo, com Absalão? E disse Ahimaas: Vi um grande alvoroço, quando Joab mandou o servo do rei, e a mim teu servo; porém não sei o que era.</p>
 <p><b>30.</b> E disse o rei: Vira-te, e põe-te aqui. E virou-se, e parou.</p>
 <p><b>31.</b> E eis que vinha Cusi: e disse Cusi: Annunciar-se-ha ao rei meu senhor que hoje o Senhor te julgou da mão de todos os que se levantaram contra ti.</p>
 <p><b>32.</b> Então disse o rei a Cusi: Vae bem com o mancebo, com Absalão? E disse Cusi: Sejam como aquele mancebo os inimigos do rei meu senhor, e todos os que se levantam contra ti para mal.</p>
-<p><b>33.</b> Então o rei se perturbou, e subiu á sala que estava por cima da porta, e chorou: e andando, dizia assim: Meu filho Absalão, meu filho, meu filho, Absalão! quem me dera que eu morrera por ti, Absalão, meu filho, meu filho! : cap. 15.19. : cap. 21.17. : ver. 12. : Jos. 17.15, 18. : ver. 5. : Jos. 7.26. : Gen. 14.17. : II Reis 9.17. : I Sam. 25.26. : cap. 19.4.</p>
+<p><b>33.</b> Então o rei se perturbou, e subiu á sala que estava por cima da porta, e chorou: e andando, dizia assim: Meu filho Absalão, meu filho, meu filho, Absalão! quem me dera que eu morrera por ti, Absalão, meu filho, meu filho!</p>
 <h3>II Samuel 19</h3>
 <p><b>1.</b> E disseram a Joab: Eis que o rei anda chorando, e lastima-se por Absalão.</p>
-<p><b>2.</b> Então a victoria se tornou n’aquele mesmo dia em tristeza para todo o povo: porque aquele mesmo dia o povo ouvira dizer: Mui triste está o rei por causa de seu filho.</p>
-<p><b>3.</b> E aquele mesmo dia o povo se escoou ás furtadelas na cidade, como o povo de vergonhoso se escoa escondidamente quando fogem da peleja.</p>
+<p><b>2.</b> Então a victoria se tornou naquele mesmo dia em tristeza para todo o povo: porque aquele mesmo dia o povo ouvira dizer: Mui triste está o rei por causa de seu filho.</p>
+<p><b>3.</b> E aquele mesmo dia o povo se escoou às furtadelas na cidade, como o povo de vergonhoso se escoa escondidamente quando fogem da peleja.</p>
 <p><b>4.</b> Estava pois o rei com o rosto coberto; e o rei gritava a alta voz: Meu filho Absalão, Absalão meu filho, meu filho!</p>
 <p><b>5.</b> Então entrou Joab ao rei em casa, e disse: Hoje envergonhaste as caras de todos os teus servos, que livraram hoje a tua vida, e a vida de teus filhos, e de tuas filhas, e a vida de tuas mulheres, e a vida de tuas concubinas.</p>
-<p><b>6.</b> Amando tu aos que te aborrecem, e aborrecendo aos que te amam: porque hoje dás a entender que nada valem para contigo capitães e servos; porque entendo hoje que se Absalão vivesse, e todos nós hoje fossemos mortos, então bem te parecera aos teus olhos.</p>
-<p><b>7.</b> Levanta-te pois agora; sai, e falla conforme ao coração de teus servos: porque pelo Senhor te juro que, se não saires, nem um só homem ficará contigo esta noite; e mais mal te será isto do que todo o mal que tem vindo sobre ti desde a tua mocidade até agora.</p>
+<p><b>6.</b> Amando tu aos que te aborrecem, e aborrecendo aos que te amam: porque hoje dàs a entender que nada valem para contigo capitães e servos; porque entendo hoje que se Absalão vivesse, e todos nós hoje fossemos mortos, então bem te parecera aos teus olhos.</p>
+<p><b>7.</b> Levanta-te pois agora; sae, e falla conforme ao coração de teus servos: porque pelo Senhor te juro que, se não saires, nem um só homem ficará contigo esta noite; e mais mal te será isto do que todo o mal que tem vindo sobre ti desde a tua mocidade até agora.</p>
 <p><b>8.</b> Então o rei se levantou, e se assentou á porta: e fizeram saber a todo o povo, dizendo: Eis que o rei está assentado á porta. Então todo o povo veio apresentar-se diante do rei; porém Israel fugiu cada um para as suas tendas.</p>
 <p><b>9.</b> E todo o povo, em todas as tribus de Israel, andava porfiando entre si, dizendo: O rei nos tirou das mãos de nossos inimigos, e ele nos livrou das mãos dos philisteos; e agora fugiu da terra por causa de Absalão.</p>
 <p><b>10.</b> E Absalão, a quem ungimos sobre nós, já morreu na peleja: agora, pois, porque vos calaes, e não fazeis voltar o rei?</p>
 <p><b>11.</b> Então o rei David enviou a Zadok e a Abiathar, sacerdotes, dizendo: Fallae aos anciãos de Judah, dizendo: Porque serieis vós os ultimos em tornar a trazer o rei para a sua casa? (porque as palavras de todo o Israel chegaram ao rei, até á sua casa.)</p>
 <p><b>12.</b> Vós sois meus irmãos, meus ossos e minha carne sois vós: porque pois serieis os ultimos em tornar a trazer o rei?</p>
-<p><b>13.</b> E a Amasa direis: Porventura não és tu meu osso e minha carne? assim me faça Deus, e outro tanto, se não fores chefe do arraial diante de mim para sempre, em logar de Joab.</p>
-<p><b>14.</b> Assim moveu o coração de todos os homens de Judah, como o d’um só homem: e enviaram ao rei, dizendo: Volta tu com todos os teus servos.</p>
+<p><b>13.</b> E a Amasa direis: Porventura não és tu meu osso e minha carne? assim me faça Deus, e outro tanto, se não fores chefe do arraial diante de mim para sempre, em lugar de Joab.</p>
+<p><b>14.</b> Assim moveu o coração de todos os homens de Judah, como o de um só homem: e enviaram ao rei, dizendo: Volta tu com todos os teus servos.</p>
 <p><b>15.</b> Então o rei voltou, e chegou até ao Jordão; e Judah veio a Gilgal, para ir encontrar-se com o rei, á outra banda do Jordão.</p>
 <p><b>16.</b> E apressou-se Simei, filho de Gera, filho de Jemini, que era de Bahurim: e desceu com os homens de Judah a encontrar-se com o rei David,</p>
 <p><b>17.</b> E com ele mil varões de Benjamin, como também Ziba, servo da casa de Saul, e seus quinze filhos, e seus vinte servos com ele: e promptamente passaram o Jordão adiante do rei.</p>
 <p><b>18.</b> E, passando a barca, para fazer passar a casa do rei e para trazer o que bem parecesse aos seus olhos, então Simei, filho de Gera, se prostrou diante do rei, passando ele o Jordão.</p>
-<p><b>19.</b> E disse ao rei: Não me impute meu senhor a minha culpa, e não te lembres do que tão perversamente fez teu servo, no dia em que o rei meu senhor saiu de Jerusalem, para o rei conserval-o no coração.</p>
+<p><b>19.</b> E disse ao rei: Não me impute meu senhor a minha culpa, e não te lembres do que tão perversamente fez teu servo, no dia em que o rei meu senhor saiu de Jerusalém, para o rei conserval-o no coração.</p>
 <p><b>20.</b> Porque teu servo devéras confessa que eu pequei: porém eis que eu sou o primeiro que de toda a casa de José desci a encontrar-me com o rei meu senhor.</p>
 <p><b>21.</b> Então respondeu Abisai, filho de Zeruia, e disse: Não morreria pois Simei por isto, havendo amaldiçoado ao ungido do Senhor?</p>
 <p><b>22.</b> Porém David disse: Que tenho eu comvosco, filhos de Zeruia, para que hoje me sejaes adversarios? morreria alguem hoje em Israel? porque porventura não sei que hoje fui feito rei sobre Israel?</p>
-<p><b>23.</b> E disse o rei a Simei: Não morrerás. E o rei lh’o jurou.</p>
-<p><b>24.</b> Tambem Mephiboseth, filho de Saul, desceu a encontrar-se com o rei, e não tinha lavado os pés, nem tinha feito a barba, nem tinha lavado os seus vestidos desde o dia em que o rei tinha saido até ao dia em que voltou em paz.</p>
-<p><b>25.</b> E sucedeu que, vindo ele a Jerusalem a encontrar-se com o rei, disse-lhe o rei: Porque não foste comigo, Mephiboseth?</p>
+<p><b>23.</b> E disse o rei a Simei: Não morreràs. E o rei lh’o jurou.</p>
+<p><b>24.</b> também Mephiboseth, filho de Saul, desceu a encontrar-se com o rei, e não tinha lavado os pés, nem tinha feito a barba, nem tinha lavado os seus vestidos desde o dia em que o rei tinha saido até ao dia em que voltou em paz.</p>
+<p><b>25.</b> E sucedeu que, vindo ele a Jerusalém a encontrar-se com o rei, disse-lhe o rei: Porque não foste comigo, Mephiboseth?</p>
 <p><b>26.</b> E disse ele: Ó rei meu senhor, o meu servo me enganou; porque o teu servo dizia: Albardarei um jumento, e n’ele montarei, e irei com o rei; pois o teu servo é côxo.</p>
 <p><b>27.</b> De mais d’isto, falsamente accusou a teu servo diante do rei meu senhor; porém o rei meu senhor é como um anjo de Deus; faze pois o que parecer bem aos teus olhos.</p>
 <p><b>28.</b> Porque toda a casa de meu pae não era senão de homens dignos de morte diante do rei meu senhor; e comtudo puzeste a teu servo entre os que comem á tua mesa: e que mais direito tenho eu de clamar ao rei?</p>
 <p><b>29.</b> E disse-lhe o rei: Porque ainda mais fallas de teus negocios? já disse eu: Tu e Ziba reparti as terras.</p>
 <p><b>30.</b> E disse Mephiboseth ao rei: Tome ele também tudo; pois já veio o rei meu senhor em paz á sua casa.</p>
-<p><b>31.</b> Tambem Barzillai, o gileadita, desceu de Rogelim, e passou com o rei o Jordão, para o acompanhar á outra banda do Jordão.</p>
-<p><b>32.</b> E era Barzillai mui velho, da idade de oitenta anos; e ele tinha sustentado o rei, quando tinha a sua morada em Mahanaim, porque era homem mui grande.</p>
-<p><b>33.</b> E disse o rei a Barzillai: Passa tu comigo, e sustentar-te-hei comigo em Jerusalem.</p>
-<p><b>34.</b> Porém Barzillai disse ao rei: Quantos serão os dias dos anos da minha vida, para que suba com o rei a Jerusalem?</p>
-<p><b>35.</b> Da idade de oitenta anos sou eu hoje; poderia eu discernir entre bom e mau? poderia o teu servo ter gosto no que comer e beber? Poderia eu mais ouvir a voz dos cantores e cantoras? E porque será o teu servo ainda pesado ao rei meu senhor?</p>
+<p><b>31.</b> também Barzillai, o gileadita, desceu de Rogelim, e passou com o rei o Jordão, para o acompanhar á outra banda do Jordão.</p>
+<p><b>32.</b> E era Barzillai mui velho, da edade de oitenta anos; e ele tinha sustentado o rei, quando tinha a sua morada em Mahanaim, porque era homem mui grande.</p>
+<p><b>33.</b> E disse o rei a Barzillai: Passa tu comigo, e sustentar-te-hei comigo em Jerusalém.</p>
+<p><b>34.</b> Porém Barzillai disse ao rei: Quantos serão os dias dos anos da minha vida, para que suba com o rei a Jerusalém?</p>
+<p><b>35.</b> Da edade de oitenta anos sou eu hoje; poderia eu discernir entre bom e mau? poderia o teu servo ter gosto no que comer e beber? Poderia eu mais ouvir a voz dos cantores e cantoras? E porque será o teu servo ainda pesado ao rei meu senhor?</p>
 <p><b>36.</b> Com o rei passará teu servo ainda um pouco mais além do Jordão: e porque me recompensará o rei com tal recompensa?</p>
 <p><b>37.</b> Deixa voltar o teu servo, e morrerei na minha cidade, junto á sepultura de meu pae e de minha mãe: mas eis ahi está o teu servo Chimham, o qual passe com o rei meu senhor, e faze-lhe o que bem parecer aos teus olhos.</p>
 <p><b>38.</b> Então disse o rei: Chimham passará comigo, e eu lhe farei como bem parecer aos teus olhos, e tudo quanto me pedires te farei.</p>
-<p><b>39.</b> Havendo pois todo o povo passado o Jordão, e passando também o rei, beijou o rei a Barzillai, e o abençoou: e ele voltou para o seu logar.</p>
-<p><b>40.</b> E d’ali passou o rei a Gilgal, e Chimham passou com ele: e todo o povo de Judah conduziu o rei, como também a metade do povo d’Israel.</p>
-<p><b>41.</b> E eis que todos os homens d’Israel vieram ao rei, e disseram ao rei: Porque te furtaram nossos irmãos, os homens de Judah, e conduziram o rei e a sua casa d’além do Jordão, e todos os homens de David com eles?</p>
-<p><b>42.</b> Então responderam todos os homens de Judah aos homens de Israel: Porquanto o rei é nosso parente; e porque vos iraes por isso? Porventura comemos ás costas do rei, ou nos apresentou algum presente?</p>
-<p><b>43.</b> E responderam os homens d’Israel aos homens de Judah, e disseram: Dez partes temos no rei, e até em David mais temos nós do que vós; porque pois não fizestes conta de nós, para que a nossa palavra não fosse a primeira, para tornar a trazer o nosso rei? Porém a palavra dos homens de Judah foi mais forte do que a palavra dos homens d’Israel. : ver. 32. : cap. 15.30. : cap. 18.33. : cap. 18.17. : cap. 5.1. : cap. 17.25. Ruth 1.17. : Jui. 20.1. : Jos. 5.9. : cap. 16.5. I Reis 2.8. : cap. 9.2, 10 e 16.1, 2. : I Sam. 22.15. cap. 33. : cap. 16.5. : Exo. 22.28. : cap. 16.10. : I Sam. 11.13. : I Reis 2.8, 9, 37, 46. : cap. 9.6. : cap. 16.17. : cap. 16.3 e 14.17, 20. : cap. 9.7, 10, 13. : I Reis 2.7. : cap. 17.27. : I Reis 2.6. Jer. 41.17. : Gen. 31.55. : ver. 15. : ver. 12. : Jui. 8.1 e 12.1.</p>
-  `,
+<p><b>39.</b> Havendo pois todo o povo passado o Jordão, e passando também o rei, beijou o rei a Barzillai, e o abençoou: e ele voltou para o seu lugar.</p>
+<p><b>40.</b> E d’ali passou o rei a Gilgal, e Chimham passou com ele: e todo o povo de Judah conduziu o rei, como também a metade do povo de Israel.</p>
+<p><b>41.</b> E eis que todos os homens de Israel vieram ao rei, e disseram ao rei: Porque te furtaram nossos irmãos, os homens de Judah, e conduziram o rei e a sua casa além do Jordão, e todos os homens de David com eles?</p>
+<p><b>42.</b> Então responderam todos os homens de Judah aos homens de Israel: Porquanto o rei é nosso parente; e porque vos iraes por isso? Porventura comemos às costas do rei, ou nos apresentou algum presente?</p>
+<p><b>43.</b> E responderam os homens de Israel aos homens de Judah, e disseram: Dez partes temos no rei, e até em David mais temos nós do que vós; porque pois não fizestes conta de nós, para que a nossa palavra não fosse a primeira, para tornar a trazer o nosso rei? Porém a palavra dos homens de Judah foi mais forte do que a palavra dos homens de Israel.</p>
+  `
   89: `
 <h3>II Samuel 20</h3>
-<p><b>1.</b> Então se achou ali por acaso um homem de Belial, cujo nome era Seba, filho de Bichri, homem de Benjamin, o qual tocou a buzina, e disse: Não temos parte em David, nem herança no filho de Jessé; cada um ás suas tendas, ó Israel.</p>
-<p><b>2.</b> Então todos os homens d’Israel subiram de detraz de David, e seguiram Seba, filho de Bichri; porém os homens de Judah se uniram ao seu rei desde o Jordão até Jerusalem.</p>
-<p><b>3.</b> Vindo pois David para sua casa, a Jerusalem, tomou o rei as dez mulheres, suas concubinas, que deixara para guardarem a casa, e as poz n’uma casa em guarda, e as sustentava; porém não entrou a elas: e estiveram encerradas até ao dia da sua morte, vivendo como viuvas.</p>
+<p><b>1.</b> Então se achou ali por acaso um homem de Belial, cujo nome era Seba, filho de Bichri, homem de Benjamin, o qual tocou a buzina, e disse: Não temos parte em David, nem herança no filho de Jessé; cada um às suas tendas, ó Israel.</p>
+<p><b>2.</b> Então todos os homens de Israel subiram de detraz de David, e seguiram Seba, filho de Bichri; porém os homens de Judah se uniram ao seu rei desde o Jordão até Jerusalém.</p>
+<p><b>3.</b> Vindo pois David para sua casa, a Jerusalém, tomou o rei as dez mulheres, suas concubinas, que deixara para guardarem a casa, e as poz numa casa em guarda, e as sustentava; porém não entrou a elas: e estiveram encerradas até ao dia da sua morte, vivendo como viuvas.</p>
 <p><b>4.</b> Disse mais o rei a Amasa: Convoca-me os homens de Judah para o terceiro dia: e tu então apresenta-te aqui.</p>
 <p><b>5.</b> E foi Amasa para convocar a Judah: porém demorou-se além do tempo que lhe tinha designado.</p>
 <p><b>6.</b> Então disse David a Abisai: Mais mal agora nos fará Seba, o filho de Bichri, do que Absalão: pelo que toma tu os servos de teu senhor, e persegue-o, para que porventura não ache para si cidades fortes, e escape dos nossos olhos.</p>
-<p><b>7.</b> Então sairam atraz d’ele os homens de Joab, e os cheretheos, e os peletheos, e todos os valentes: estes sairam de Jerusalem para irem atraz de Seba, filho de Bichri.</p>
+<p><b>7.</b> Então sairam atraz dele os homens de Joab, e os cheretheos, e os peletheos, e todos os valentes: estes sairam de Jerusalém para irem atraz de Seba, filho de Bichri.</p>
 <p><b>8.</b> Chegando eles pois á pedra grande que está junto a Gibeon, Amasa veio: e estava Joab cingido da sua roupa que vestiu, e sobre ela um cinto, ao qual estava pegada a espada a seus lombos na sua bainha; e, adiantando-se ele, lhe caiu.</p>
 <p><b>9.</b> E disse Joab a Amasa: Vae contigo bem, meu irmão? E Joab, com a mão direita, pegou da barba de Amasa, para o beijar.</p>
 <p><b>10.</b> E Amasa não se resguardou da espada que estava na mão de Joab, de sorte que este o feriu com ela na quinta costela, e lhe derramou por terra as entranhas, e não o feriu segunda vez, e morreu: então Joab e Abisai, seu irmão, foram atraz de Seba, filho de Bichri.</p>
 <p><b>11.</b> Mas algum d’entre os moços de Joab parou junto a ele, e disse: Quem ha que bem queira a Joab? e quem seja por David siga a Joab.</p>
 <p><b>12.</b> E Amasa estava envolto no seu sangue no meio do caminho: e, vendo aquele homem que todo o povo parava, desviou a Amasa do caminho para o campo, e lançou sobre ele um manto; porque via que todo aquele que chegava a ele parava.</p>
 <p><b>13.</b> E, como estava apartado do caminho, todos os homens seguiram a Joab, para perseguirem a Seba, filho de Bichri.</p>
-<p><b>14.</b> E passou por todas as tribus d’Israel até Abel, a saber, a Beth-maaca e a todos os beritas: e ajuntaram-se, e também o seguiram.</p>
+<p><b>14.</b> E passou por todas as tribus de Israel até Abel, a saber, a Beth-maaca e a todos os beritas: e ajuntaram-se, e também o seguiram.</p>
 <p><b>15.</b> E vieram, e o cercaram em Abel de Beth-maaca, e levantaram uma tranqueira contra a cidade, assim que já estava em frente do antemuro: e todo o povo que estava com Joab batia o muro, para o derribar.</p>
 <p><b>16.</b> Então uma mulher sabia gritou de dentro da cidade: Ouvi, ouvi, peço-vos que digaes a Joab: Chega-te cá, para que eu te falle.</p>
 <p><b>17.</b> Chegou-se a ela, e disse a mulher: Tu és Joab? E disse ele: Eu sou. E ela lhe disse: Ouve as palavras de tua serva. E disse ele: Ouço.</p>
@@ -8976,14 +8976,14 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> Sou eu uma das pacificas e das fieis em Israel: e tu procuras matar uma cidade que é madre em Israel: porque pois devorarias a herança do Senhor?</p>
 <p><b>20.</b> Então respondeu Joab, e disse: Longe, longe de mim que eu tal faça, que eu devore ou arruine!</p>
 <p><b>21.</b> A coisa não é assim; porém um só homem do monte d’Ephraim, cujo nome é Seba, filho de Bichri, levantou a mão contra o rei, contra David; entregae-me só este, e retirar-me-hei da cidade. Então disse a mulher a Joab; Eis que te será lançada a sua cabeça pelo muro.</p>
-<p><b>22.</b> E a mulher, na sua sabedoria, entrou a todo o povo, e cortaram a cabeça de Seba, filho de Bichri, e a lançaram a Joab; então tocou a buzina, e se retiraram da cidade, cada um para as suas tendas, e Joab voltou a Jerusalem, ao rei.</p>
-<p><b>23.</b> E Joab estava sobre todo o exercito d’Israel; e Benaia, filho de Joiada, sobre os cheretheos e sobre os peletheos;</p>
+<p><b>22.</b> E a mulher, na sua sabedoria, entrou a todo o povo, e cortaram a cabeça de Seba, filho de Bichri, e a lançaram a Joab; então tocou a buzina, e se retiraram da cidade, cada um para as suas tendas, e Joab voltou a Jerusalém, ao rei.</p>
+<p><b>23.</b> E Joab estava sobre todo o exercito de Israel; e Benaia, filho de Joiada, sobre os cheretheos e sobre os peletheos;</p>
 <p><b>24.</b> E Adoram sobre os tributos; e Josaphat, filho de Ahilud, era o chanceller;</p>
 <p><b>25.</b> E Seva o escrivão; e Zadok e Abiathar os sacerdotes;</p>
-<p><b>26.</b> E também Ira, o jairita, era o official-mór de David. : cap. 19.43. I Reis 12.16. II Chr. 10.16. : cap. 15.16 e 16.21, 22. : cap. 19.13. : cap. 11.11. I Reis 1.33. : cap. 8.18. I Reis 1.38. : Mat. 26.49. Luc. 22.47. : I Reis 2.5. cap. 2.23. : II Reis 15.29. II Chr. 16.4. II Reis 19.32. : I Sam. 26.19. cap. 21.3. : Ecc. 9.14, 15. : cap. 8.16, 18. : I Reis 4.6. cap. 8.16. I Reis 4.3. : cap. 8.17. I Reis 4.4. : cap. 23.28. : ou, sacerdote.</p>
+<p><b>26.</b> E também Ira, o jairita, era o official-mór de David.</p>
 <h3>II Samuel 21</h3>
 <p><b>1.</b> E houve em dias de David uma fome de três anos, de ano em ano; e David consultou ao Senhor, e o Senhor lhe disse: É por causa de Saul e da sua casa sanguinaria, porque matou os gibeonitas.</p>
-<p><b>2.</b> Então chamou o rei aos gibeonitas, e lhes falou (ora os gibeonitas não eram dos filhos de Israel, mas do resto dos amorrheos, e os filhos de Israel lhes tinham jurado, porém Saul procurou feril-os no seu zelo á causa dos filhos de Israel e de Judah).</p>
+<p><b>2.</b> Então chamou o rei aos gibeonitas, e lhes falou (ora os gibeonitas não eram dos filhos de Israel, mas do resto dos amorreus, e os filhos de Israel lhes tinham jurado, porém Saul procurou feril-os no seu zelo á causa dos filhos de Israel e de Judah).</p>
 <p><b>3.</b> Disse pois David aos gibeonitas: Que quereis que eu vos faça? e que satisfação vos darei, para que abençoeis a herança do Senhor?</p>
 <p><b>4.</b> Então os gibeonitas lhe disseram: Não é por prata nem oiro que temos questão com Saul e com sua casa; nem tão pouco pretendemos matar pessoa alguma em Israel. E disse ele: Que é pois que quereis que vos faça?</p>
 <p><b>5.</b> E disseram ao rei: O homem que nos destruiu, e intentou contra nós que fossemos assollados, sem que podessemos subsistir em termo algum de Israel,</p>
@@ -8991,38 +8991,38 @@ window.BIBLE_READINGS = {
 <p><b>7.</b> Porém o rei poupou a Mephiboseth, filho de Jonathan, filho de Saul, por causa do juramento do Senhor, que entre eles houvera, entre David e Jonathan, filho de Saul.</p>
 <p><b>8.</b> Porém tomou o rei os dois filhos de Rispa, filha d’Aia, que tinha parido a Saul, a saber a Armoni e a Mephiboseth; como também os cinco filhos da irmã de Michal, filha de Saul, que parira a Adriel, filho de Barzillai, meholathita.</p>
 <p><b>9.</b> E os entregou na mão dos gibeonitas, os quaes os enforcaram no monte, perante o Senhor; e cairam estes sete juntamente: e foram mortos nos dias da sega, nos dias primeiros, no principio da sega das cevadas.</p>
-<p><b>10.</b> Então Rispa, filha d’Aia, tomou um pano de cilicio, e estendeu-lh’o sobre uma penha, desde o principio da sega, até que distillou a agua sobre eles do céu: e não deixou as aves do céu pousar sobre eles de dia, nem os animaes do campo de noite.</p>
+<p><b>10.</b> Então Rispa, filha d’Aia, tomou um pano de cilicio, e estendeu-lh’o sobre uma penha, desde o principio da sega, até que distillou a àgua sobre eles do céu: e não deixou as aves do céu pousar sobre eles de dia, nem os animaes do campo de noite.</p>
 <p><b>11.</b> E foi dito a David o que fizera Rispa, filha d’Aia, concubina de Saul.</p>
 <p><b>12.</b> Então foi David, e tomou os ossos de Saul, e os ossos de Jonathan seu filho, dos moradores de Jabéz-gilead, os quaes os furtaram da rua de Beth-san, onde os philisteos os tinham pendurado, quando os philisteos feriram a Saul em Gilboa.</p>
 <p><b>13.</b> E fez subir d’ali os ossos de Saul, e os ossos de Jonathan seu filho: e ajuntaram também os ossos dos enforcados.</p>
-<p><b>14.</b> Enterraram os ossos de Saul, e de Jonathan seu filho na terra de Benjamin, em Zela, na sepultura de seu pae Kis, e fizeram tudo o que o rei ordenara; e depois d’isto Deus se aplacou com a terra.</p>
+<p><b>14.</b> Enterraram os ossos de Saul, e de Jonathan seu filho na terra de Benjamin, em Zela, na sepultura de seu pae Kis, e fizeram tudo o que o rei ordenara; e depois d’isto Deus se aplacou com a terra. [Antes de Cristo 1019]</p>
 <p><b>15.</b> Tiveram mais os philisteos uma peleja contra Israel: e desceu David, e com ele os seus servos: e tanto pelejaram contra os philisteos, que David se cançou.</p>
 <p><b>16.</b> E Isbi-benob, que era dos filhos do gigante, e o peso de cuja lança tinha trezentos siclos de peso de cobre, e que cingia uma espada nova, este intentou ferir a David.</p>
-<p><b>17.</b> Porém Abisai, filho de Zeruia, o soccorreu, e feriu o philisteo, e o matou: então os homens de David lhe juraram, dizendo: Nunca mais sairás comnosco á peleja, para que não apagues a lampada de Israel.</p>
+<p><b>17.</b> Porém Abisai, filho de Zeruia, o soccorreu, e feriu o philisteo, e o matou: então os homens de David lhe juraram, dizendo: Nunca mais sairàs comnosco á peleja, para que não apagues a lampada de Israel.</p>
 <p><b>18.</b> E aconteceu depois d’isto que houve em Gob ainda outra peleja contra os philisteos: então Sibbechai, o husatita, feriu a Saph, que era dos filhos do gigante.</p>
 <p><b>19.</b> Houve mais outra peleja contra os philisteos em Gob: e El-hanan, filho de Jaaré-oregim, o beth-lehemita feriu Goliath, o getheo, de cuja lança era a haste como orgão de tecelão.</p>
 <p><b>20.</b> Houve ainda também outra peleja em Gath, onde estava um homem d’alta estatura, que tinha em cada mão seis dedos, e em cada pé outros seis, vinte e quatro por todos, e também este nascera do gigante.</p>
 <p><b>21.</b> E injuriava a Israel: porém Jonathan, filho de Simea, irmão de David, o feriu.</p>
-<p><b>22.</b> Estes quatro nasceram ao gigante em Gath: e cairam pela mão de David e pela mão de seus servos. : Jos. 9.3, 15, 16, 17. : cap. 20.19. : I Sam. 10.26 e 11.4 e 10.24. : I Sam. 18.3 e 20.8, 15, 42 e 23.18. : cap. 3.7. : cap. 6.17. : ver. 8. cap. 3.7. Deu. 21.23. : I Sam. 31.11, 12, 13. : I Sam. 1.10. : Jos. 18.28 e 7.26. cap. 24.25. : cap. 18.3. I Reis 11.36 e 15.4. Psa. 132.17. : I Chr. 20.4 e 11.29. : I Chr. 20.5. : I Chr. 20.6. : I Sam. 16.9. : I Chr. 20.8.</p>
+<p><b>22.</b> Estes quatro nasceram ao gigante em Gath: e cairam pela mão de David e pela mão de seus servos.</p>
 <h3>II Samuel 22</h3>
-<p><b>1.</b> E falou David ao Senhor as palavras d’este cantico, no dia em que o Senhor o livrou das mãos de todos os seus inimigos e das mãos de Saul.</p>
-<p><b>2.</b> Disse pois: O Senhor é o meu rochedo, e o meu logar forte, e o meu libertador.</p>
+<p><b>1.</b> E falou David ao Senhor as palavras deste cantico, no dia em que o Senhor o livrou das mãos de todos os seus inimigos e das mãos de Saul.</p>
+<p><b>2.</b> Disse pois: O Senhor é o meu rochedo, e o meu lugar forte, e o meu libertador.</p>
 <p><b>3.</b> Deus é o meu rochedo, n’ele confiarei: o meu escudo, e a força da minha salvação, o meu alto retiro, e o meu refugio. O meu Salvador, de violencia me salvaste.</p>
 <p><b>4.</b> O Senhor, digno de louvor, invoquei, e de meus inimigos fiquei livre.</p>
 <p><b>5.</b> Porque me cercaram as ondas de morte: as torrentes de Belial me assombraram.</p>
 <p><b>6.</b> Cordas do inferno me cingiram; encontraram-me laços de morte.</p>
 <p><b>7.</b> Estando em angustia, invoquei ao Senhor, e a meu Deus clamei: do seu templo ouviu ele a minha voz, e o meu clamor chegou aos seus ouvidos.</p>
 <p><b>8.</b> Então se abalou e tremeu a terra, os fundamentos dos céus se moveram e abalaram, porque ele se irou.</p>
-<p><b>9.</b> Subiu o fumo de seus narizes, e da sua boca um fogo devorador: carvões se incenderam d’ele.</p>
+<p><b>9.</b> Subiu o fumo de seus narizes, e da sua boca um fogo devorador: carvões se incenderam dele.</p>
 <p><b>10.</b> E abaixou os céus, e desceu: e uma escuridão havia debaixo de seus pés.</p>
 <p><b>11.</b> E subiu sobre um cherubim, e voou: e foi visto sobre as azas do vento.</p>
-<p><b>12.</b> E por tendas poz as trevas ao redor de si: ajuntamento d’aguas, nuvens dos céus.</p>
+<p><b>12.</b> E por tendas poz as trevas ao redor de si: ajuntamento d’àguas, nuvens dos céus.</p>
 <p><b>13.</b> Pelo resplendor da sua presença brasas de fogo se accendem.</p>
 <p><b>14.</b> Trovejou desde os céus o Senhor: e o Altissimo fez soar a sua voz.</p>
 <p><b>15.</b> E disparou frechas, e os dissipou: raios e os perturbou.</p>
 <p><b>16.</b> E appareceram as profundezas do mar, os fundamentos do mundo se descobriram: pela reprehensão do Senhor, pelo sopro do vento dos seus narizes.</p>
-<p><b>17.</b> Desde o alto enviou, e me tomou: tirou-me das muitas aguas.</p>
-<p><b>18.</b> Livrou-me do meu possante inimigo, e d’aqueles que me tinham odio, porque eram mais fortes do que eu.</p>
+<p><b>17.</b> Desde o alto enviou, e me tomou: tirou-me das muitas àguas.</p>
+<p><b>18.</b> Livrou-me do meu possante inimigo, e daqueles que me tinham odio, porque eram mais fortes do que eu.</p>
 <p><b>19.</b> Encontraram-me no dia da minha calamidade: porém o Senhor se fez o meu esteio.</p>
 <p><b>20.</b> E tirou-me á largura, e arrebatou-me d’ali; porque tinha prazer em mim.</p>
 <p><b>21.</b> Recompensou-me o Senhor conforme á minha justiça: conforme á pureza de minhas mãos me retribuiu.</p>
@@ -9032,54 +9032,54 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> E me retribuiu o Senhor conforme á minha justiça, conforme á minha pureza diante dos seus olhos.</p>
 <p><b>26.</b> Com o benigno te mostras benigno: com o varão sincero te mostras sincero.</p>
 <p><b>27.</b> Com o puro te mostras puro: mas com o perverso te mostras avesso.</p>
-<p><b>28.</b> E o povo afflicto livras: mas teus olhos são contra os altivos, e tu os abaterás.</p>
+<p><b>28.</b> E o povo afflicto livras: mas teus olhos são contra os altivos, e tu os abateràs.</p>
 <p><b>29.</b> Porque tu, Senhor, és a minha candeia: e o Senhor esclarece as minhas trevas.</p>
-<p><b>30.</b> Porque contigo passo pelo meio d’um esquadrão: pelo meu Deus salto um muro.</p>
+<p><b>30.</b> Porque contigo passo pelo meio de um esquadrão: pelo meu Deus salto um muro.</p>
 <p><b>31.</b> O caminho de Deus é perfeito, e a palavra do Senhor refinada; e é o escudo de todos os que n’ele confiam.</p>
 <p><b>32.</b> Porque, quem é Deus, senão o Senhor? e quem é rochedo, senão o nosso Deus?</p>
 <p><b>33.</b> Deus é a minha fortaleza e a minha força, e ele perfeitamente desembaraça o meu caminho.</p>
 <p><b>34.</b> Faz ele os meus pés como os das cervas, e me põe sobre as minhas alturas.</p>
 <p><b>35.</b> Instrue as minhas mãos para a peleja, de maneira que um arco de cobre se quebra pelos meus braços.</p>
-<p><b>36.</b> Tambem me déste o escudo da tua salvação, e pela tua brandura me vieste a engrandecer.</p>
+<p><b>36.</b> também me déste o escudo da tua salvação, e pela tua brandura me vieste a engrandecer.</p>
 <p><b>37.</b> Alargaste os meus passos debaixo de mim, e não vacillaram os meus artelhos.</p>
 <p><b>38.</b> Persegui os meus inimigos, e os derrotei, e nunca me tornei até que os consumisse.</p>
 <p><b>39.</b> E os consumi, e os atravessei, de modo que nunca mais se levantaram, mas cairam debaixo dos meus pés.</p>
 <p><b>40.</b> Porque me cingiste de força para a peleja, fizeste abater-se debaixo de mim os que se levantaram contra mim.</p>
-<p><b>41.</b> E deste-me o pescoço de meus inimigos, d’aqueles que me tinham odio, e os destrui.</p>
+<p><b>41.</b> E deste-me o pescoço de meus inimigos, daqueles que me tinham odio, e os destrui.</p>
 <p><b>42.</b> Olharam, porém não houve libertador: sim, para o Senhor, porém não lhes respondeu.</p>
 <p><b>43.</b> Então os moí como o pó da terra; como a lama das ruas os trilhei e dissipei.</p>
-<p><b>44.</b> Tambem me livraste das contendas do meu povo; guardaste-me para cabeça das nações; o povo que não conhecia me servirá.</p>
+<p><b>44.</b> também me livraste das contendas do meu povo; guardaste-me para cabeça das nações; o povo que não conhecia me servirá.</p>
 <p><b>45.</b> Os filhos de estranhos se me sujeitaram; ouvindo a minha voz, me obedeceram.</p>
 <p><b>46.</b> Os filhos de estranhos descairam; e, cingindo-se, sairam dos seus encerramentos.</p>
 <p><b>47.</b> Vive o Senhor, e bemdito seja o meu rochedo; e exaltado seja Deus, a rocha da minha salvação:</p>
 <p><b>48.</b> O Deus que me dá inteira vingança, e sujeita os povos debaixo de mim.</p>
 <p><b>49.</b> E o que me tira d’entre os meus inimigos: e tu me exaltas sobre os que contra mim se levantam; do homem violento me livras.</p>
 <p><b>50.</b> Por isso, ó Senhor, te louvarei entre as gentes, e entoarei louvores ao teu nome.</p>
-<p><b>51.</b> Elle é a torre das salvações do seu rei, e usa de benignidade com o seu ungido, com David, e com a sua semente para sempre. : Exo. 15.1. Jui. 5.1. : Deu. 32.4. : Heb. 2.13. Gen. 15.1. Luc. 1.69. Pro. 18.10. Jer. 16.19. : Heb. o corno. : Psa. 116.3. : Psa. 116.4. Jon. 2.2. Exo. 3.7. : Jui. 5.4. Job 26.11. : Psa. 97.3. Hab. 3.5. Heb. 12.29. : Isa. 64.1. Exo. 20.21. I Reis 8.12. Psa. 97.2. : ver. 10. Psa. 97.2. : ver. 9. : Jui. 5.20. I Sam. 2.10 e 7.10. Isa. 30.30. : Deu. 32.23. Hab. 3.11. : Exo. 15.8. Psa. 106.9. Nah. 1.4. Mat. 8.26. : ver. 1. : Psa. 31.9. cap. 15.26. : ver. 25. I Sam. 25.23. I Reis 8.32. : Gen. 18.19. Pro. 8.32. : Deu. 7.12. : Gen. 6.9 e 17.1. Job 1.1. : ver. 21. : Mat. 5.7. Lev. 26.23, 24, 27, 28. : Exo. 3.7, 8. Job 40.11, 12. Isa. 2.11, 12, 17 e 5.15. Dan. 4.37. : Deu. 32.4. Dan. 4.37. Apo. 15.3. Pro. 30.5. : I Sam. 2.2. Isa. 45.5, 6. : Exo. 15.2. Isa. 12.2. Heb. 13.21. Deu. 18.13. Job 22.3. : cap. 2.18. Hab. 3.19. Deu. 32.13. Isa. 33.16 e 58.14. : Pro. 4.12. : Mal. 4.3. : Psa. 18.33, 40. : Gen. 49.8. Exo. 23.27. Jos. 10.24. : Jos. 27.9. Pro. 1.28. Isa. 1.15. Miq. 3.4. : II Reis 13.7. Dan. 2.35. Isa. 10.6. Miq. 7.10. Zac. 10.5. : cap. 3.1 e 5.1 e 19.9, 14 e 20.1, 2, 22. : Deu. 28.13. cap. 8.1-14. Isa. 55.5. : Miq. 7.17. Psa. 89.27. : Rom. 15.9. : Psa. 144.10. cap. 7.12, 13.</p>
-  `,
+<p><b>51.</b> ele é a torre das salvações do seu rei, e usa de benignidade com o seu ungido, com David, e com a sua semente para sempre.</p>
+  `
   90: `
 <h3>II Samuel 23</h3>
-<p><b>1.</b> E estas são as ultimas palavras de David: Diz David, filho de Jessé, e diz o homem que foi levantado em altura, o ungido do Deus de Jacob, e o suave em psalmos d’Israel:</p>
+<p><b>1.</b> E estas são as ultimas palavras de David: Diz David, filho de Jessé, e diz o homem que foi levantado em altura, o ungido do Deus de Jacob, e o suave em psalmos de Israel:</p>
 <p><b>2.</b> O espirito do Senhor falou por mim, e a sua palavra esteve em minha boca.</p>
-<p><b>3.</b> Disse o Deus d’Israel, a Rocha d’Israel a mim me falou: Haverá um justo que domine sobre os homens, que domine no temor de Deus.</p>
-<p><b>4.</b> E será como a luz da manhã, quando sai o sol, da manhã sem nuvens, quando pelo seu resplandor e pela chuva a herva brota da terra.</p>
+<p><b>3.</b> Disse o Deus de Israel, a Rocha de Israel a mim me falou: Haverá um justo que domine sobre os homens, que domine no temor de Deus.</p>
+<p><b>4.</b> E será como a luz da manhã, quando sae o sol, da manhã sem nuvens, quando pelo seu resplandor e pela chuva a herva brota da terra.</p>
 <p><b>5.</b> Ainda que a minha casa não seja tal para com Deus, comtudo estabeleceu comigo um concerto eterno, que em tudo será bem ordenado e guardado, pois toda a minha salvação e todo o meu prazer está n’ele, apezar de que ainda não o faz brotar.</p>
-<p><b>6.</b> Porém os filhos de Belial todos serão como os espinhos que se lançam fóra, porque se lhes não pode pegar com a mão.</p>
-<p><b>7.</b> Mas qualquer que os tocar se armará de ferro e da haste de uma lança; e a fogo serão totalmente queimados no mesmo logar.</p>
-<p><b>8.</b> Estes são os nomes dos valentes que David teve: Joseb-bashebeth, filho de Tachemoni, o principal dos capitães: este era Adino, o esnita, que se oppozera a oitocentos, e os feriu d’uma vez.</p>
-<p><b>9.</b> E depois d’ele Eleazar, filho de Dodó, filho de Ahohi, entre os três valentes que estavam com David quando provocaram os philisteos que ali se ajuntaram á peleja, e quando d’Israel os homens subiram.</p>
-<p><b>10.</b> Este se levantou, e feriu os philisteos, até lhe cançar a mão e ficar a mão pegada á espada: e n’aquele dia o Senhor obrou um grande livramento; e o povo voltou atraz d’ele, sómente a tomar o despojo.</p>
-<p><b>11.</b> E depois d’ele Samma, filho de Agé, o hararita, quando os philisteos se ajuntaram n’uma multidão, onde havia um pedaço de terra cheio de lentilhas, e o povo fugira de diante dos philisteos.</p>
-<p><b>12.</b> Este pois se poz no meio d’aquele pedaço de terra, e o defendeu, e feriu os philisteos: e o Senhor obrou um grande livramento.</p>
-<p><b>13.</b> Tambem três dos trinta cabeças desceram, e vieram no tempo da sega a David, á caverna de Adullam: e a multidão dos philisteos acampara no vale de Rephaim.</p>
-<p><b>14.</b> David estava então n’um logar forte, e a guarnição dos philisteos estava então em Beth-lehem.</p>
-<p><b>15.</b> E teve David desejo, e disse: Quem me déra beber da agua da cisterna de Beth-lehem, que está junto á porta!</p>
-<p><b>16.</b> Então aqueles três valentes romperam pelo arraial dos philisteos, e tiraram agua da cisterna de Beth-lehem, que está junto á porta, e a tomaram, e a trouxeram a David; porém ele não a quiz beber, mas derramou-a perante o Senhor,</p>
+<p><b>6.</b> Porém os filhos de Belial todos serão como os espinhos que se lançam fora, porque se lhes não pode pegar com a mão.</p>
+<p><b>7.</b> Mas qualquer que os tocar se armará de ferro e da haste de uma lança; e a fogo serão totalmente queimados no mesmo lugar.</p>
+<p><b>8.</b> Estes são os nomes dos valentes que David teve: Joseb-bashebeth, filho de Tachemoni, o principal dos capitães: este era Adino, o esnita, que se oppozera a oitocentos, e os feriu de uma vez.</p>
+<p><b>9.</b> E depois dele Eleazar, filho de Dodó, filho de Ahohi, entre os três valentes que estavam com David quando provocaram os philisteos que ali se ajuntaram á peleja, e quando de Israel os homens subiram.</p>
+<p><b>10.</b> Este se levantou, e feriu os philisteos, até lhe cançar a mão e ficar a mão pegada á espada: e naquele dia o Senhor obrou um grande livramento; e o povo voltou atraz dele, sómente a tomar o despojo.</p>
+<p><b>11.</b> E depois dele Samma, filho de Agé, o hararita, quando os philisteos se ajuntaram numa multidão, onde havia um pedaço de terra cheio de lentilhas, e o povo fugira de diante dos philisteos.</p>
+<p><b>12.</b> Este pois se poz no meio daquele pedaço de terra, e o defendeu, e feriu os philisteos: e o Senhor obrou um grande livramento.</p>
+<p><b>13.</b> também três dos trinta cabeças desceram, e vieram no tempo da sega a David, á caverna de Adullam: e a multidão dos philisteos acampara no vale de Rephaim.</p>
+<p><b>14.</b> David estava então num lugar forte, e a guarnição dos philisteos estava então em Beth-lehem.</p>
+<p><b>15.</b> E teve David desejo, e disse: Quem me déra beber da àgua da cisterna de Beth-lehem, que está junto á porta!</p>
+<p><b>16.</b> Então aqueles três valentes romperam pelo arraial dos philisteos, e tiraram àgua da cisterna de Beth-lehem, que está junto á porta, e a tomaram, e a trouxeram a David; porém ele não a quiz beber, mas derramou-a perante o Senhor,</p>
 <p><b>17.</b> E disse: Guarda-me, ó Senhor, de que tal faça; beberia eu o sangue dos homens que foram a risco da sua vida? De maneira que não a quiz beber: isto fizeram aqueles três valentes.</p>
-<p><b>18.</b> Tambem Abisai, irmão de Joab, filho de Zeruia, era cabeça de três; e este alçou a sua lança contra trezentos feridos: e tinha nome entre os três.</p>
-<p><b>19.</b> Porventura este não era o mais nobre d’entre estes três? pois era o primeiro d’eles; porém aos primeiros três não chegou.</p>
-<p><b>20.</b> Tambem Benaia, filho de Joiada, filho d’um homem valoroso de Cabseel, grande em obras, este feriu dois fortes leões de Moab; e desceu ele, e feriu um leão no meio d’uma cova, no tempo da neve.</p>
-<p><b>21.</b> Tambem este feriu um homem egypcio, homem de respeito; e na mão do egypcio havia uma lança, porém ele desceu a ele com um cajado, e arrancou a lança da mão do egypcio, e o matou com a sua propria lança.</p>
+<p><b>18.</b> também Abisai, irmão de Joab, filho de Zeruia, era cabeça de três; e este alçou a sua lança contra trezentos feridos: e tinha nome entre os três.</p>
+<p><b>19.</b> Porventura este não era o mais nobre d’entre estes três? pois era o primeiro deles; porém aos primeiros três não chegou.</p>
+<p><b>20.</b> também Benaia, filho de Joiada, filho de um homem valoroso de Cabseel, grande em obras, este feriu dois fortes leões de Moab; e desceu ele, e feriu um leão no meio de uma cova, no tempo da neve.</p>
+<p><b>21.</b> também este feriu um homem egypcio, homem de respeito; e na mão do egypcio havia uma lança, porém ele desceu a ele com um cajado, e arrancou a lança da mão do egypcio, e o matou com a sua propria lança.</p>
 <p><b>22.</b> Estas coisas fez Benaia, filho de Joiada, pelo que teve nome entre três valentes.</p>
 <p><b>23.</b> D’entre os trinta ele era o mais nobre, porém aos três primeiros não chegou: e David o poz sobre os seus guardas.</p>
 <p><b>24.</b> Asael, irmão de Joab, estava entre os trinta, que eram: El-hanan, filho de Dodó, de Beth-lehem,</p>
@@ -9088,22 +9088,48 @@ window.BIBLE_READINGS = {
 <p><b>27.</b> Abiezer, anathothita, Mebunnai, husathita,</p>
 <p><b>28.</b> Zalmon, ahohita, Maharai, netophathita,</p>
 <p><b>29.</b> Heleb, filho de Baena, netophathita, Ittai, filho de Ribai, de Gibeah dos filhos de Benjamin,</p>
-<p><b>30.</b> Benaia, pirhathonita, Hiddai, do ribeiro de Gaás,</p>
+<p><b>30.</b> Benaia, pirhathonita, Hiddai, do ribeiro de Gaàs,</p>
 <p><b>31.</b> Abi-albon, arbathita, Azmaveth, barhumita,</p>
 <p><b>32.</b> Eliaba, saalbonita, os filhos de Jasen e Jonathan,</p>
 <p><b>33.</b> Samma, hararita, Ahiam, filho de Sarar, ararita,</p>
-<p><b>34.</b> Eliphelet, filho de Ahasbai, filho d’um maacathita, Eliam, filho de Achitophel, gilonita,</p>
+<p><b>34.</b> Eliphelet, filho de Ahasbai, filho de um maacathita, Eliam, filho de Achitophel, gilonita,</p>
 <p><b>35.</b> Hesrai, carmelita, Paarai, arbita,</p>
 <p><b>36.</b> Ighal, filho de Nathan, de Zoba, Bani, gadita,</p>
 <p><b>37.</b> Zelek, ammonita, Naharai, beerothita, o que trazia as armas de Joab, filho de Zeruia,</p>
 <p><b>38.</b> Ira, jethrita, Gareb, jethrita,</p>
-<p><b>39.</b> Urias, hetheo: trinta e sete por todos. : cap. 7.8, 9. I Sam. 16.12, 13. : II Ped. 1.21. : Deu. 32.4, 31. : Exo. 18.21. II Chr. 19.7, 9. : Jui. 5.31. Pro. 4.18. Ose. 6.5. : cap. 7.15, 16. Isa. 55.3. : I Chr. 11.12 e 27.4. : I Chr. 11.27 e 11.13, 14. : I Chr. 11.15. I Sam. 22.1. cap. 5.18. : I Sam. 22.4, 5. : Lev. 17.10. : I Chr. 11.20. : Jos. 15.21. Exo. 15.15. I Chr. 11.22. : cap. 8.18 e 20.23. : cap. 2.18. : I Chr. 11.27. : Jui. 2.9. : cap. 20.26.</p>
+<p><b>39.</b> Urias, heteus: trinta e sete por todos.</p>
+<h3>II Samuel 24</h3>
+<p><b>1.</b> E a ira do Senhor se tornou a accender contra Israel: e incitou a David contra eles, dizendo: Vae, numera a Israel e a Judah.</p>
+<p><b>2.</b> Disse pois o rei a Joab, chefe do exercito, o qual tinha comsigo: Agora rodeia por todas as tribus de Israel, desde Dan até Berseba, e numera o povo: para que eu saiba o numero do povo.</p>
+<p><b>3.</b> Então disse Joab ao rei: Ora, multiplique o Senhor teu Deus a este povo cem vezes tanto quanto agora é, e os olhos do rei meu senhor o vejam: mas porque deseja o rei meu senhor este negocio?</p>
+<p><b>4.</b> Porém a palavra do rei prevaleceu contra Joab, e contra os chefes do exercito: Joab pois saiu com os chefes do exercito diante da face do rei, a numerar o povo de Israel.</p>
+<p><b>5.</b> E passaram o Jordão: e pozeram-se em campo junto a Aroer, á direita da cidade que está no meio do ribeiro de Gad, e junto a Jazer.</p>
+<p><b>6.</b> E vieram a Gilead, e á terra baixa de Hodsi: também vieram até Dan-jaan, e ao redor de Zidon.</p>
+<p><b>7.</b> E vieram á fortaleza de Tyro, e a todas as cidades dos heveus e dos cananeus; e sairam para a banda do sul de Judah, a Berseba.</p>
+<p><b>8.</b> Assim rodeiaram por toda a terra: e ao cabo de nove mezes e vinte dias voltaram a Jerusalém. [Antes de Cristo 1017]</p>
+<p><b>9.</b> E Joab deu ao rei a somma do numero do povo contado: e havia em Israel oitocentos mil homens de guerra, que arrancavam espada; e os homens de Judah eram quinhentos mil homens.</p>
+<p><b>10.</b> E o coração feriu a David, depois de haver numerado o povo: e disse David ao Senhor: Muito pequei no que fiz: porém agora, ó Senhor, peço-te que traspasses a iniquidade do teu servo; porque tenho feito mui loucamente.</p>
+<p><b>11.</b> Levantando-se pois David pela manhã, veio a palavra do Senhor ao propheta Gad, vidente de David, dizendo:</p>
+<p><b>12.</b> Vae, e dize a David: Assim diz o Senhor: três coisas te offereço; escolhe uma delas, para que t’a faça.</p>
+<p><b>13.</b> veio pois Gad a David, e fez-lh’o saber; e disse-lhe: Queres que sete anos de fome te venham á tua terra; ou que por três mezes fujas diante de teus inimigos, e eles te persigam; ou que por três dias haja peste na tua terra? Delibera agora, e vê que resposta hei de tornar ao que me enviou.</p>
+<p><b>14.</b> Então disse David a Gad: Estou em grande angustia: porém caiamos nas mãos do Senhor, porque muitas são as suas misericordias; mas nas mãos dos homens não caia eu.</p>
+<p><b>15.</b> Então enviou o Senhor a peste a Israel, desde pela manhã até ao tempo determinado: e desde Dan até Berseba, morreram setenta mil homens do povo.</p>
+<p><b>16.</b> Estendendo pois o anjo a sua mão sobre Jerusalém, para a destruir, o Senhor se arrependeu daquele mal; e disse ao anjo que fazia a destruição entre o povo: Basta, agora retira a tua mão. E o anjo do Senhor estava junto á eira d’Arauna, o jebuseus.</p>
+<p><b>17.</b> E, vendo David ao anjo que feria o povo, falou ao Senhor, e disse: Eis que eu sou o que pequei, e eu o que iniquamente obrei; porém estas ovelhas que fizeram? seja pois a tua mão contra mim, e contra a casa de meu pae.</p>
+<p><b>18.</b> E Gad veio naquele mesmo dia a David; e disse-lhe: Sobe, levanta ao Senhor um altar na eira de Arauna, o jebuseus.</p>
+<p><b>19.</b> David subiu conforme á palavra de Gad, como o Senhor lhe tinha ordenado.</p>
+<p><b>20.</b> E olhou Arauna, e viu que vinham para ele o rei e os seus servos: saiu pois Arauna, e inclinou-se diante do rei com o rosto em terra.</p>
+<p><b>21.</b> E disse Arauna: Porque vem o rei meu Senhor ao seu servo? E disse David: Para comprar de ti esta eira, afim de edificar n’ela um altar ao Senhor, para que este castigo cesse de sobre o povo.</p>
+<p><b>22.</b> Então disse Arauna a David: Tome, e offereça o rei meu senhor o que bem parecer aos seus olhos: eis ahi bois para o holocausto, e os trilhos, e o apparelho dos bois para a lenha.</p>
+<p><b>23.</b> Tudo isto deu Arauna ao rei; disse mais Arauna ao rei; O Senhor teu Deus tome prazer em ti.</p>
+<p><b>24.</b> Porém o rei disse a Arauna: Não, porém por certo preço t’o comprarei, porque não oferecerei ao Senhor meu Deus holocaustos que me não custem nada. Assim David comprou a eira e os bois por cinquenta siclos de prata.</p>
+<p><b>25.</b> E edificou ali David ao Senhor um altar, e offereceu holocaustos, e ofertas pacificas. Assim o Senhor se aplacou com a terra, e cessou aquele castigo de sobre Israel.</p>
 <h3>I Reis 1</h3>
 <p><b>1.</b> Sendo pois o rei David já velho, e entrado em dias, cobriam-n’o de vestes, porém não aquecia.</p>
-<p><b>2.</b> Então disseram-lhe os seus servos: Busquem para o rei meu senhor uma moça virgem, que esteja perante o rei, e tenha cuidado d’ele: e durma no seu seio, para que o rei meu senhor aqueça.</p>
+<p><b>2.</b> Então disseram-lhe os seus servos: Busquem para o rei meu senhor uma moça virgem, que esteja perante o rei, e tenha cuidado dele: e durma no seu seio, para que o rei meu senhor aqueça.</p>
 <p><b>3.</b> E buscaram por todos os termos de Israel uma moça formosa: e acharam a Abisag, sunamita; e a trouxeram ao rei.</p>
 <p><b>4.</b> E era a moça sobre maneira formosa: e tinha cuidado do rei, e o servia; porém o rei não a conheceu.</p>
-<p><b>5.</b> Então Adonias, filho d’Haggith, se levantou, dizendo: Eu reinarei. E preparou carros, e cavalleiros, e cinquenta homens, que corressem diante d’ele.</p>
+<p><b>5.</b> Então Adonias, filho d’Haggith, se levantou, dizendo: Eu reinarei. E preparou carros, e cavalleiros, e cinquenta homens, que corressem diante dele.</p>
 <p><b>6.</b> E nunca seu pae o tinha contrariado, dizendo: Porque fizeste assim? E era ele também mui formoso de parecer; e Haggith o parira depois de Absalão.</p>
 <p><b>7.</b> E tinha intelligencia com Joab, filho de Zeruia, e com Abiathar o sacerdote; os quaes o ajudavam, seguindo a Adonias.</p>
 <p><b>8.</b> Porém Zadok o sacerdote, e Benaia, filho de Joiada, e Nathan, o propheta, e Simei, e Rei, e os valentes que David tinha, não estavam com Adonias,</p>
@@ -9118,29 +9144,29 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> E ela lhe disse: Senhor meu, tu juraste á tua serva pelo Senhor teu Deus, dizendo: Salomão, teu filho, reinará depois de mim, e ele se assentará no meu throno.</p>
 <p><b>18.</b> E agora eis que Adonias reina: e agora, ó rei meu senhor, tu não o sabes.</p>
 <p><b>19.</b> E matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e a Abiathar, o sacerdote, e a Joab, general do exercito, mas a teu servo Salomão não convidou.</p>
-<p><b>20.</b> Porém tu, ó rei meu senhor, os olhos de todo o Israel estão sobre ti, para que lhes declares quem se assentará sobre o throno do rei meu senhor, depois d’ele.</p>
+<p><b>20.</b> Porém tu, ó rei meu senhor, os olhos de todo o Israel estão sobre ti, para que lhes declares quem se assentará sobre o throno do rei meu senhor, depois dele.</p>
 <p><b>21.</b> D’outro modo sucederá que, quando o rei meu senhor dormir com seus paes, eu e Salomão meu filho seremos os peccantes.</p>
 <p><b>22.</b> E, estando ela ainda falando com o rei, eis que entra o propheta Nathan.</p>
 <p><b>23.</b> E o fizeram saber ao rei, dizendo: Eis ali está o propheta Nathan. E entrou á presença do rei, e prostrou-se diante do rei com o rosto em terra.</p>
 <p><b>24.</b> E disse Nathan: Ó rei meu senhor, disseste tu: Adonias reinará depois de mim, e ele se assentará sobre o meu throno?</p>
 <p><b>25.</b> Porque hoje desceu, e matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e aos capitães do exercito, e a Abiathar, o sacerdote, e eis que estão comendo e bebendo perante ele: e dizem: Viva o rei Adonias!</p>
 <p><b>26.</b> Porém a mim, sendo eu teu servo, e a Zadok, o sacerdote, e a Benaia, filho de Joiada, e a Salomão, teu servo, não convidou.</p>
-<p><b>27.</b> Foi feito isto da parte do rei meu senhor? e não fizeste saber a teu servo quem se assentaria no throno do rei meu senhor depois d’ele?</p>
+<p><b>27.</b> Foi feito isto da parte do rei meu senhor? e não fizeste saber a teu servo quem se assentaria no throno do rei meu senhor depois dele?</p>
 <p><b>28.</b> E respondeu o rei David, e disse: Chamae-me a Bath-seba. E ela entrou á presença do rei; e estava em pé diante do rei.</p>
 <p><b>29.</b> Então jurou o rei e disse: Vive o Senhor, o qual remiu a minha alma de toda a angustia,</p>
-<p><b>30.</b> Que, como te jurei pelo Senhor Deus de Israel, dizendo: Certamente teu filho Salomão reinará depois de mim, e ele se assentará no meu throno, em meu logar, assim o farei no dia d’hoje.</p>
+<p><b>30.</b> Que, como te jurei pelo Senhor Deus de Israel, dizendo: Certamente teu filho Salomão reinará depois de mim, e ele se assentará no meu throno, em meu lugar, assim o farei no dia d’hoje.</p>
 <p><b>31.</b> Então Bath-seba se inclinou com o rosto em terra, e se prostrou diante do rei, e disse: Viva o rei David meu senhor para sempre!</p>
 <p><b>32.</b> E disse o rei David: Chamae-me a Zadok, o sacerdote, e a Nathan, o propheta, e a Benaia, filho de Joiada. E entraram á presença do rei.</p>
 <p><b>33.</b> E o rei lhes disse: Tomae comvosco os servos de vosso senhor, e fazei subir a meu filho Salomão na mula que é minha; e fazei-o descer a Gihon.</p>
 <p><b>34.</b> E Zadok, o sacerdote, com Nathan, o propheta, ali o ungirão rei sobre Israel: então tocareis a trombeta, e direis: Viva o rei Salomão!</p>
-<p><b>35.</b> Então subireis apoz ele, e virá e se assentará no meu throno, e ele reinará em meu logar: porque tenho ordenado que ele seja guia sobre Israel e sobre Judah.</p>
+<p><b>35.</b> Então subireis apoz ele, e virá e se assentará no meu throno, e ele reinará em meu lugar: porque tenho ordenado que ele seja guia sobre Israel e sobre Judah.</p>
 <p><b>36.</b> Então Benaia, filho de Joiada, respondeu ao rei, e disse: Amen: assim o diga o Senhor Deus do rei meu senhor.</p>
 <p><b>37.</b> Como o Senhor foi com o rei meu senhor, assim o seja com Salomão, e faça que o seu throno seja maior do que o throno do rei David meu senhor.</p>
 <p><b>38.</b> Então desceu Zadok, o sacerdote, e Nathan, o propheta, e Benaia, filho de Joiada, e os cheretheos, e os peletheos, e fizeram montar a Salomão na mula do rei David, e o levaram a Gihon.</p>
 <p><b>39.</b> E Zadok, o sacerdote tomou o vaso do azeite do tabernaculo, e ungiu a Salomão: e tocaram a, trombeta, e todo o povo disse: Viva o rei Salomão!</p>
 <p><b>40.</b> E todo o povo subiu apoz ele, e o povo tangia com gaitas, e alegrava-se com grande alegria: de maneira que com o seu clamor a terra retiniu.</p>
 <p><b>41.</b> E o ouviu Adonias, e todos os convidados que estavam com ele, que tinham acabado de comer: também Joab ouviu o sonido das trombetas, e disse: Porque ha tal ruido na cidade alvoroçada?</p>
-<p><b>42.</b> Estando ele ainda falando, eis que vem Jonathan, filho de Abiathar, o sacerdote, e disse Adonias: Entra, porque és homem valente, e trarás boas novas.</p>
+<p><b>42.</b> Estando ele ainda falando, eis que vem Jonathan, filho de Abiathar, o sacerdote, e disse Adonias: Entra, porque és homem valente, e traràs boas novas.</p>
 <p><b>43.</b> E respondeu Jonathan, e disse a Adonias: Certamente nosso senhor rei David constituiu rei a Salomão.</p>
 <p><b>44.</b> E o rei enviou com ele a Zadok, o sacerdote, e a Nathan, o propheta, e a Benaia, filho de Joiada, e aos cheretheos e aos peletheos: e o fizeram montar na mula do rei.</p>
 <p><b>45.</b> E Zadok, o sacerdote, e Nathan, o propheta, o ungiram rei em Gihon, e d’ali subiram alegres, e a cidade está alvoroçada: este é o clamor que ouviste.</p>
@@ -9151,7 +9177,7 @@ window.BIBLE_READINGS = {
 <p><b>50.</b> Porém Adonias temeu a Salomão: e levantou-se, e foi, e pegou dos cornos do altar.</p>
 <p><b>51.</b> E fez-se saber a Salomão, dizendo: Eis que Adonias teme ao rei Salomão: porque eis que pegou dos cornos do altar, dizendo: Jure-me hoje o rei Salomão que não matará a seu servo á espada.</p>
 <p><b>52.</b> E disse Salomão: Se fôr homem de bem, nem um de seus cabellos cairá em terra: porém, se se achar n’ele maldade, morrerá.</p>
-<p><b>53.</b> E enviou o rei Salomão, e o fizeram descer do altar; e veio, e prostrou-se perante o rei Salomão, e Salomão lhe disse: Vae para tua casa. : Jos. 19.18. : II Sam. 3.4. : II Sam. 15.1. : II Sam. 3.3, 4. I Chr. 3.2. : II Sam. 20.25. cap. 2.22, 28. : cap. 4.18. II Sam. 23.8. : II Sam. 3.4. : I Chr. 22.9. : ver. 13, 30. : ver. 7, 8, 9, 25. : Deu. 31.16. cap. 2.10. : ver. 19. : I Sam. 10.24. : II Sam. 4.9. : ver. 17. : Neh. 2.3. Dan. 2.4. : II Sam. 20.6. : I Sam. 10.1 e 16.3, 12. II Sam. 2.4 e 5.3. cap. 19.16. II Reis 9.3 e 11.12. : Jos. 1.5, 17. I Sam. 20.13. ver. 47. : II Sam. 8.18 e 23.20-23. : Heb. corno. : Exo. 30.23, 25, 32. I Chr. 29.22. : I Sam. 10.24. : II Sam. 18.27. : I Chr. 29.23. : ver. 37. : Gen. 47.31. : cap. 3.6. : cap. 2.28. : I Sam. 14.45. II Sam. 14.11. Act. 27.34.</p>
+<p><b>53.</b> E enviou o rei Salomão, e o fizeram descer do altar; e veio, e prostrou-se perante o rei Salomão, e Salomão lhe disse: Vae para tua casa.</p>
 <h3>I Reis 2</h3>
 <p><b>1.</b> E approximaram-se os dias da morte de David: e deu ele ordem a Salomão, seu filho, dizendo:</p>
 <p><b>2.</b> Eu vou pelo caminho de toda a terra: esforça-te pois e sê homem.</p>
@@ -9159,11 +9185,11 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Para que o Senhor confirme a palavra, que falou de mim, dizendo: Se teus filhos guardarem o seu caminho, para andarem perante a minha face fielmente, com todo o seu coração e com toda a sua alma, nunca, disse, te faltará successor ao throno de Israel.</p>
 <p><b>5.</b> E também tu sabes o que me fez Joab, filho de Zeruia, e o que fez aos dois chefes do exercito de Israel, a Abner, filho de Ner, e a Amasa, filho de Jether, os quaes matou, e em paz derramou o sangue de guerra, e poz o sangue de guerra no seu cinto que tinha nos lombos, e nos seus sapatos que trazia nos pés.</p>
 <p><b>6.</b> Faze pois segundo a tua sabedoria, e não permittas que suas cãs desçam á sepultura em paz.</p>
-<p><b>7.</b> Porém com os filhos de Barzillai, o gileadita, usarás de beneficencia, e estarão entre os que comem á tua mesa, porque assim se chegaram eles a mim, quando eu fugia por causa de teu irmão Absalão.</p>
+<p><b>7.</b> Porém com os filhos de Barzillai, o gileadita, usaràs de beneficencia, e estarão entre os que comem á tua mesa, porque assim se chegaram eles a mim, quando eu fugia por causa de teu irmão Absalão.</p>
 <p><b>8.</b> E eis que também contigo está Simei, filho de Gera, filho de Benjamin, de Bahurim, que me maldisse com maldição atroz, no dia em que ia a Mahanaim; porém ele saiu a encontrar-se comigo junto ao Jordão, e eu pelo Senhor lhe jurei, dizendo que o não mataria á espada.</p>
-<p><b>9.</b> Mas agora o não tenhas por inculpavel, pois és homem sabio, e bem saberás o que lhe has de fazer para que faças com que as suas cãs desçam á sepultura com sangue.</p>
+<p><b>9.</b> Mas agora o não tenhas por inculpavel, pois és homem sabio, e bem saberàs o que lhe has de fazer para que faças com que as suas cãs desçam á sepultura com sangue.</p>
 <p><b>10.</b> E David dormiu com seus paes, e foi sepultado na cidade de David.</p>
-<p><b>11.</b> E foram os dias que David reinou sobre Israel quarenta anos: sete anos reinou em Hebron, e em Jerusalem reinou trinta e três anos.</p>
+<p><b>11.</b> E foram os dias que David reinou sobre Israel quarenta anos: sete anos reinou em Hebron, e em Jerusalém reinou trinta e três anos. [Antes de Cristo 1014]</p>
 <p><b>12.</b> E Salomão se assentou no throno de David, seu pae, e o seu reino se fortificou sobremaneira.</p>
 <p><b>13.</b> Então veio Adonias, filho de Haggith, a Bath-seba, mãe de Salomão; e disse ela: De paz é a tua vinda? E ele disse: É de paz.</p>
 <p><b>14.</b> Então disse ele: Uma palavra tenho que dizer-te. E ela disse: Falla.</p>
@@ -9171,7 +9197,7 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Assim que agora uma só petição te faço; não m’a rejeites. E ela lhe disse: Falla.</p>
 <p><b>17.</b> E ele disse: Peço-te que falles ao rei Salomão (porque ele t’o não rejeitará) que me dê por mulher a Abisag, a sunamita.</p>
 <p><b>18.</b> E disse Bath-seba: Bem, eu falarei por ti ao rei.</p>
-<p><b>19.</b> Assim veio Bath-seba ao rei Salomão, a falar-lhe por Adonias: e o rei se levantou a encontrar-se com ela, e se inclinou diante d’ela; então se assentou no seu throno, e fez pôr uma cadeira para a mãe do rei, e ela se assentou á sua mão direita.</p>
+<p><b>19.</b> Assim veio Bath-seba ao rei Salomão, a falar-lhe por Adonias: e o rei se levantou a encontrar-se com ela, e se inclinou diante dela; então se assentou no seu throno, e fez pôr uma cadeira para a mãe do rei, e ela se assentou á sua mão direita.</p>
 <p><b>20.</b> Então disse ela: Só uma pequena petição te faço; não m’a rejeites. E o rei lhe disse: Pede, minha mãe, porque te não farei virar o rosto.</p>
 <p><b>21.</b> E ela disse: Dê-se Abisag, a sunamita, a Adonias, teu irmão, por mulher.</p>
 <p><b>22.</b> Então respondeu o rei Salomão, e disse a sua mãe: E porque pedes a Abisag, a sunamita, para Adonias? pede também para ele o reino (porque é meu irmão maior), para ele, digo, e também para Abiathar, sacerdote, e para Joab, filho de Zeruia.</p>
@@ -9179,25 +9205,25 @@ window.BIBLE_READINGS = {
 <p><b>24.</b> Agora, pois, vive o Senhor, que me confirmou, e me fez assentar no throno de David, meu pae, e que me tem feito casa, como tinha dito, que hoje morrerá Adonias.</p>
 <p><b>25.</b> E enviou o rei Salomão pela mão de Benaia, filho de Joiada, o qual deu sobre ele, e morreu.</p>
 <p><b>26.</b> E a Abiathar, o sacerdote, disse o rei; Para Anathoth vae, para os teus campos, porque és homem digno de morte: porém hoje te não matarei, porquanto levaste a arca do Senhor Deus diante de David, meu pae, e porquanto foste afflicto em tudo quanto meu pae foi afflicto.</p>
-<p><b>27.</b> Lançou pois Salomão fóra a Abiathar, para que não fosse sacerdote do Senhor, para cumprir a palavra do Senhor, que tinha dito sobre a casa d’Eli em Silo.</p>
+<p><b>27.</b> Lançou pois Salomão fora a Abiathar, para que não fosse sacerdote do Senhor, para cumprir a palavra do Senhor, que tinha dito sobre a casa d’Eli em Silo.</p>
 <p><b>28.</b> E veio a fama até Joab (porque Joab se tinha desviado seguindo a Adonias, ainda que se não tinha desviado seguindo a Absalão), e Joab fugiu para o tabernaculo do Senhor, e pegou dos cornos do altar.</p>
 <p><b>29.</b> E disseram ao rei Salomão que Joab tinha fugido para o tabernaculo do Senhor; e eis que está junto ao altar: então enviou Salomão Benaia, filho de Joiada, dizendo: Vae, dá sobre ele.</p>
 <p><b>30.</b> E veio Benaia ao tabernaculo do Senhor, e lhe disse: Assim diz o rei: Sae d’ahi. E disse ele: Não, porém aqui morrerei. E Benaia tornou com a resposta ao rei, dizendo: Assim falou Joab, e assim me respondeu.</p>
 <p><b>31.</b> E disse-lhe o rei: Faze como ele disse, e dá sobre ele, e sepulta-o, para que tires de mim e da casa de meu pae o sangue que Joab sem causa derramou.</p>
-<p><b>32.</b> Assim o Senhor fará recair o sangue d’ele sobre a sua cabeça, porque deu sobre dois homens mais justos e melhores do que ele, e os matou á espada, sem que meu pae David o soubesse, a saber: a Abner, filho de Ner, chefe do exercito de Israel, e a Amasa, filho de Jether, chefe do exercito de Judah.</p>
-<p><b>33.</b> Assim recairá o sangue d’estes sobre a cabeça de Joab e sobre a cabeça da sua semente para sempre; mas a David, e á sua semente, e á sua casa, e ao seu throno, dará o Senhor paz para todo o sempre.</p>
+<p><b>32.</b> Assim o Senhor fará recair o sangue dele sobre a sua cabeça, porque deu sobre dois homens mais justos e melhores do que ele, e os matou á espada, sem que meu pae David o soubesse, a saber: a Abner, filho de Ner, chefe do exercito de Israel, e a Amasa, filho de Jether, chefe do exercito de Judah.</p>
+<p><b>33.</b> Assim recairá o sangue destes sobre a cabeça de Joab e sobre a cabeça da sua semente para sempre; mas a David, e á sua semente, e á sua casa, e ao seu throno, dará o Senhor paz para todo o sempre.</p>
 <p><b>34.</b> E subiu Benaia, filho de Joiada, e deu sobre ele, e o matou: e foi sepultado em sua casa, no deserto.</p>
-<p><b>35.</b> E o rei poz a Benaia, filho de Joiada, em seu logar sobre o exercito, e a Zadok, o sacerdote, poz o rei em logar d’Abiathar.</p>
-<p><b>36.</b> Depois enviou o rei, e chamou a Simei, e disse-lhe: Edifica-te uma casa em Jerusalem, e habita ahi, e d’ahi não saias, nem para uma nem para outra parte.</p>
-<p><b>37.</b> Porque ha de ser que no dia em que saires e passares o ribeiro de Cedron, saibas de certo que certamente morrerás: o teu sangue será sobre a tua cabeça.</p>
-<p><b>38.</b> E Simei disse ao rei: Boa é essa palavra; como tem dito o rei meu senhor, assim fará o teu servo. E Simei habitou em Jerusalem muitos dias.</p>
-<p><b>39.</b> Succedeu porém que, ao cabo de três anos, dois servos de Simei fugiram para Achis, filho de Maaca, rei de Gath: e deram parte a Simei, dizendo: Eis que teus servos estão em Gath.</p>
+<p><b>35.</b> E o rei poz a Benaia, filho de Joiada, em seu lugar sobre o exercito, e a Zadok, o sacerdote, poz o rei em lugar d’Abiathar.</p>
+<p><b>36.</b> Depois enviou o rei, e chamou a Simei, e disse-lhe: Edifica-te uma casa em Jerusalém, e habita ahi, e d’ahi não saias, nem para uma nem para outra parte.</p>
+<p><b>37.</b> Porque ha de ser que no dia em que saires e passares o ribeiro de Cedron, saibas de certo que certamente morreràs: o teu sangue será sobre a tua cabeça.</p>
+<p><b>38.</b> E Simei disse ao rei: Boa é essa palavra; como tem dito o rei meu senhor, assim fará o teu servo. E Simei habitou em Jerusalém muitos dias.</p>
+<p><b>39.</b> sucedeu porém que, ao cabo de três anos, dois servos de Simei fugiram para Achis, filho de Maaca, rei de Gath: e deram parte a Simei, dizendo: Eis que teus servos estão em Gath.</p>
 <p><b>40.</b> Então Simei se levantou, e albardou o seu jumento, e foi a Gath, para Achis, a buscar a seus servos: assim foi Simei, e trouxe os seus servos de Gath.</p>
-<p><b>41.</b> E disseram a Salomão como Simei de Jerusalem fôra a Gath, e tinha já voltado.</p>
-<p><b>42.</b> Então enviou o rei, e chamou a Simei, e disse-lhe: Não te conjurei eu pelo Senhor, e protestei contra ti, dizendo: No dia em que saires para uma ou outra parte, sabe de certo que certamente morrerás? E tu me disseste: Boa é essa palavra que ouvi.</p>
+<p><b>41.</b> E disseram a Salomão como Simei de Jerusalém fôra a Gath, e tinha já voltado.</p>
+<p><b>42.</b> Então enviou o rei, e chamou a Simei, e disse-lhe: Não te conjurei eu pelo Senhor, e protestei contra ti, dizendo: No dia em que saires para uma ou outra parte, sabe de certo que certamente morreràs? E tu me disseste: Boa é essa palavra que ouvi.</p>
 <p><b>43.</b> Porque pois não guardaste o juramento do Senhor, nem o mandado que te mandei?</p>
 <p><b>44.</b> Disse mais o rei a Simei: Bem sabes tu toda a maldade que o teu coração reconhece, que fizeste a David, meu pae; pelo que o Senhor fez recair a tua maldade sobre a tua cabeça.</p>
 <p><b>45.</b> Mas o rei Salomão será abençoado, e o throno de David será confirmado perante o Senhor para sempre.</p>
-<p><b>46.</b> E o rei mandou a Benaia, filho de Joiada, o qual saiu, e deu sobre ele, e morreu: assim foi confirmado o reino na mão de Salomão. : Gen. 47.29. Deu. 31.14. : Jos. 23.14. Deu. 17.19, 20. : Deu. 29.9. Jos. 1.7. I Chr. 22.12, 13. : II Sam. 7.25. II Reis 20.3. II Sam. 7.12, 13. cap. 8.25. : II Sam. 3.39 e 18.5, 12, 14 e 19.5, 6, 7. : II Sam. 3.27 e 20.10. : ver. 9. Pro. 20.26. : II Sam. 19.31, 38 e 9.7, 10 e 17.27. : II Sam. 16.5 e 19.18. : II Sam. 19.33. : Exo. 20.7. Job 9.28. Gen. 42.38 e 44.31. : cap. 1.21. Act. 2.29 e 13.36. : II Sam. 5.7. : II Sam. 5.4. I Chr. 29.26, 27. : I Chr. 29.23. II Chr. 1.1. : I Sam. 16.4, 5. : cap. 1.5. : I Chr. 22.9, 10 e 28.5, 6, 7. Pro. 21.30. Dan. 2.21. : cap. 1.3, 4. : Exo. 20.12. : cap. 1.7. : Ruth 1.17. : II Sam. 7.11, 13. I Chr. 22.10. : Jos. 21.18. : I Sam. 23.6. II Sam. 15.24, 29. I Sam. 22.20, 23. II Sam. 15.24. : I Sam. 2.31-35. : cap. 1.7, 50. : Exo. 21.14. Num. 35.33. Deu. 19.13 e 21.8, 9. : Jui. 9.24, 57. II Chr. 21.13. II Sam. 3.27 e 20.10. : II Sam. 3.29. Pro. 25.5. : Num. 25.11, 12, 13. ver. 27. : ver. 8. II Sam. 16.5. : II Sam. 15.23. : Lev. 20.9. Jos. 2.19. II Sam. 1.16. : I Sam. 27.2. : II Sam. 16.5. Eze. 17.19.</p>
+<p><b>46.</b> E o rei mandou a Benaia, filho de Joiada, o qual saiu, e deu sobre ele, e morreu: assim foi confirmado o reino na mão de Salomão.</p>
   `
 };
