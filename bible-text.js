@@ -2587,6 +2587,428 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Guardarão pois o sabbado os filhos de Israel, celebrando o sabbado nas suas gerações por concerto perpetuo.</p>
 <p><b>17.</b> Entre mim e os filhos de Israel será um signal para sempre: porque em seis dias fez o Senhor os céus e a terra, e ao setimo dia descançou, e restaurou-se.</p>
 <p><b>18.</b> E deu a Moysés (quando acabou de fallar com ele no monte de Sinai) as duas taboas do testemunho, taboas de pedra, escriptas pelo dedo de Deus.</p>
+  `,
+  26: `
+<h3>Êxodo 32</h3>
+<p><b>1.</b> Mas vendo o povo que Moysés tardava em descer do monte, ajuntou-se o povo a Aarão, e disseram-lhe; Levanta-te, faze-nos deuses, que vão adiante de nós: porque emquanto a este Moysés, a este homem que nos tirou da terra do Egypto, não sabemos o que lhe succedeu.</p>
+<p><b>2.</b> E Aarão lhes disse: Arrancae os pendentes de oiro, que estão nas orelhas de vossas mulheres, e de vossos filhos, e de vossas filhas, e trazeim'os.</p>
+<p><b>3.</b> Então todo o povo arrancou os pendentes de oiro, que estavam nas suas orelhas, e os trouxeram a Aarão,</p>
+<p><b>4.</b> E ele os tomou das suas mãos, e formou o oiro com um buril, e fez d'ele um bezerro de fundição. Então disseram: Estes são teus deuses, ó Israel, que te tiraram da terra do Egypto.</p>
+<p><b>5.</b> E Aarão, vendo isto, edificou um altar diante d'ele: e Aarão apregoou, e disse: Ámanhã será festa ao Senhor.</p>
+<p><b>6.</b> E no dia seguinte madrugaram, e offereceram holocaustos, e trouxeram offertas pacificas; e o povo assentou-se a comer e a beber; depois levantaram-se a folgar.</p>
+<p><b>7.</b> Então disse o Senhor a Moysés: Vai, desce; porque o teu povo, que fizeste subir do Egypto, se tem corrompido,</p>
+<p><b>8.</b> E depressa se tem desviado do caminho que eu lhes tinha ordenado: fizeram para si um bezerro de fundição, e perante ele se inclinaram, e sacrificaram-lhe, e disseram: Estes são os teus deuses, ó Israel, que te tiraram da terra do Egypto.</p>
+<p><b>9.</b> Disse mais o Senhor a Moysés: Tenho visto a este povo, e eis que é povo obstinado.</p>
+<p><b>10.</b> Agora pois deixa-me que o meu furor se accenda contra elles, e os consuma: e eu te farei uma grande nação.</p>
+<p><b>11.</b> Porém Moysés supplicou ao Senhor seu Deus, e disse: O Senhor, porque se accende o teu furor contra o teu povo, que tu tiraste da terra do Egypto com grande força e com forte mão?</p>
+<p><b>12.</b> Porque hão de fallar os egypcios, dizendo: Para mal os tirou, para matal-os nos montes, e para destruil-os da face da terra? Torna-te da ira do teu furor, e arrepende-te d'este mal contra o teu povo.</p>
+<p><b>13.</b> Lembra-te de Abrahão, de Isaac, e de Israel, os teus servos, aos quaes por ti mesmo tens jurado, e lhes disseste: Multiplicarei a vossa semente como as estrellas dos céus, e darei á vossa semente toda esta terra, de que tenho dito, para que a possuam por herança eternamente.</p>
+<p><b>14.</b> Então o Senhor arrependeu-se do mal que dissera, que havia de fazer ao seu povo.</p>
+<p><b>15.</b> E tornou-se Moysés, e desceu do monte com as duas taboas do testemunho na sua mão, taboas escriptas de ambas as bandas; de uma e de outra banda escriptas estavam,</p>
+<p><b>16.</b> E aquellas taboas eram obra de Deus; também a escriptura era a mesma escriptura de Deus, esculpida nas taboas.</p>
+<p><b>17.</b> E, ouvindo Josué a voz do povo que jubilava, disse a Moysés: Alarido de guerra ha no arraial.</p>
+<p><b>18.</b> Porém ele disse: Não é alarido dos victoriosos, nem alarido dos vencidos, mas o alarido dos que cantam eu ouço.</p>
+<p><b>19.</b> E aconteceu que, chegando ele ao arraial, e vendo o bezerro e as danças, acendeu-se o furor de Moysés, e arremessou as taboas das suas mãos, e quebrou-as ao pé do monte;</p>
+<p><b>20.</b> E tomou o bezerro que tinham feito, e queimou-o no fogo, moendo-o até que se tornou em pó; e o espargiu sobre as aguas, e deu-o a beber aos filhos de Israel.</p>
+<p><b>21.</b> E Moysés disse a Aarão: Que te tem feito este povo, que sobre ele trouxeste tamanho peccado?</p>
+<p><b>22.</b> Então disse Aarão: Não se accenda a ira do meu senhor: tu sabes que este povo é inclinado ao mal;</p>
+<p><b>23.</b> E elles me disseram: Faze-nos deuses que vão adiante de nós; porque não sabemos que succedeu a este Moysés, a este homem que nos tirou da terra do Egypto.</p>
+<p><b>24.</b> Então eu lhes disse: Quem tem oiro, arranque-o: e deram-m'o, e lancei-o no fogo, e saiu este bezerro.</p>
+<p><b>25.</b> E vendo Moysés que o povo estava despido, porque Aarão o havia despido para vergonha entre os seus inimigos,</p>
+<p><b>26.</b> Poz-se em pé Moysés na porta do arraial, e disse: Quem é do Senhor, venha a mim. Então se ajuntaram a ele todos os filhos de Levi.</p>
+<p><b>27.</b> E disse-lhes: Assim diz o Senhor, o Deus de Israel: Cada um ponha a sua espada sobre a sua coxa: e passae e tornae pelo arraial de porta em porta, e mate cada um a seu irmão, e cada um a seu amigo, e cada um a seu proximo.</p>
+<p><b>28.</b> E os filhos de Levi fizeram conforme á palavra de Moysés: e cairam do povo aquelle dia uns tres mil homens.</p>
+<p><b>29.</b> Porquanto Moysés tinha dito: Consagrae hoje as vossas mãos ao Senhor; porquanto cada um será contra o seu filho, e contra o seu irmão: e isto para ele vos dar hoje benção.</p>
+<p><b>30.</b> E aconteceu que no dia seguinte Moysés disse ao povo: Vós peccastes grande peccado: agora porém subirei ao Senhor; porventura farei propiciação por vosso peccado.</p>
+<p><b>31.</b> Assim tornou-se Moysés ao Senhor, e disse: Ora, este povo peccou peccado grande, fazendo para si deuses d'oiro.</p>
+<p><b>32.</b> Agora pois perdoa o seu peccado, senão risca-me, peço-te, do teu Livro, que tens escripto.</p>
+<p><b>33.</b> Então disse o Senhor a Moysés: Aquelle que peccar contra mim, a este riscarei eu do meu livro.</p>
+<p><b>34.</b> Vai pois agora, conduze este povo para onde te tenho dito: eis que o meu anjo irá adiante de ti; porém no dia da minha visitação visitarei n'elles o seu peccado.</p>
+<p><b>35.</b> Assim feriu o Senhor o povo, porquanto fizeram o bezerro que Aarão tinha feito.</p>
+<h3>Êxodo 33</h3>
+<p><b>1.</b> Disse mais o Senhor a Moysés: Vai, sobe d'aqui, tu e o povo que fizeste subir da terra do Egypto, á terra que jurei a Abrahão, a Isaac, e a Jacó, dizendo: Á tua semente a darei.</p>
+<p><b>2.</b> E enviarei um anjo diante de ti, e lançarei fóra os cananeos, e os amorrheos, e os hetheos, e os phereseos, e os heveos, e os jebuseos,</p>
+<p><b>3.</b> A uma terra que mana leite e mel: porque eu não subirei no meio de ti, porquanto és povo obstinado, para que te não consuma eu no caminho.</p>
+<p><b>4.</b> E, ouvindo o povo esta má palavra, entristeceram-se, e nenhum d'elles poz sobre si os seus atavios.</p>
+<p><b>5.</b> Porquanto o Senhor tinha dito a Moysés: Dize aos filhos de Israel: Povo obstinado és; se um momento subir no meio de ti, te consumirei: porém agora tira de ti os teus atavios, para que eu saiba o que te hei de fazer.</p>
+<p><b>6.</b> Então os filhos d'Israel se despojaram dos seus atavios, ao pé do monte de Horeb.</p>
+<p><b>7.</b> E tomou Moysés a tenda, e a estendeu para si fóra do arraial, desviada longe do arraial, e chamou-a a tenda da congregação: e aconteceu que todo aquelle que buscava o Senhor saiu á tenda da congregação, que estava fóra do arraial.</p>
+<p><b>8.</b> E aconteceu que, saindo Moysés á tenda, todo o povo se levantava, e cada um ficou em pé á porta da sua tenda: e olhavam para Moysés pelas costas, até ele entrar na tenda.</p>
+<p><b>9.</b> E aconteceu que, entrando Moysés na tenda, descia a columna de nuvem, e punha-se á porta da tenda: e o Senhor fallava com Moysés.</p>
+<p><b>10.</b> E, vendo todo o povo a columna de nuvem que estava á porta da tenda, todo o povo se levantou e inclinaram-se cada um á porta da sua tenda.</p>
+<p><b>11.</b> E fallava o Senhor a Moysés cara a cara, como qualquer falla com o seu amigo: depois tornou-se ao arraial; mas o seu servidor Josué, filho de Nun, mancebo, nunca se apartava do meio da tenda.</p>
+<p><b>12.</b> E Moysés disse ao Senhor: Eis que tu me dizes: Faze subir a este povo, porém não me fazes saber a quem has de enviar comigo: e tu disseste: Conheço-te por teu nome, também achaste graça aos meus olhos.</p>
+<p><b>13.</b> Agora pois, se tenho achado graça aos teus olhos, rogo-te que agora me faças saber o teu caminho, e conhecer-te-hei, para que ache graça aos teus olhos: e attenta que esta nação é o teu povo.</p>
+<p><b>14.</b> Disse pois: Irá a minha face contigo para te fazer descançar.</p>
+<p><b>15.</b> Então disse-lhe: Se a tua face não fôr comnosco, não nos faças subir d'aqui.</p>
+<p><b>16.</b> Como pois se saberá agora que tenho achado graça aos teus olhos, eu e o teu povo? acaso não é n'isso que andas tu comnosco? assim separados seremos, eu e o teu povo, de todo o povo que ha sobre a face da terra.</p>
+<p><b>17.</b> Então disse o Senhor a Moysés: Farei também isto, que tens dito; porquanto achaste graça aos meus olhos; e te conheço por nome.</p>
+<p><b>18.</b> Então ele disse: Rogo-te que me mostres a tua gloria.</p>
+<p><b>19.</b> Porém ele disse: Eu farei passar toda a minha bondade por diante de ti, e apregoarei o nome do Senhor diante de ti; e terei misericordia de quem tiver misericordia, e me compadecerei de quem me compadecer.</p>
+<p><b>20.</b> E disse mais: Não poderás ver a minha face, porquanto homem nenhum verá a minha face, e viverá.</p>
+<p><b>21.</b> Disse mais o Senhor: Eis aqui um lugar junto a mim; ali te porás sobre a penha.</p>
+<p><b>22.</b> E acontecerá que, quando a minha gloria passar, te porei n'uma fenda da penha, e te cobrirei com a minha mão, até que eu haja passado.</p>
+<p><b>23.</b> E, havendo eu tirado a minha mão, me verás pelas costas: mas a minha face não se verá.</p>
+<h3>Êxodo 34</h3>
+<p><b>1.</b> Então disse o Senhor a Moysés: Lavra-te duas taboas de pedra, como as primeiras; e eu escreverei nas taboas as mesmas palavras que estavam nas primeiras taboas, que tu quebraste.</p>
+<p><b>2.</b> E apparelha-te para ámanhã, para que subas pela manhã ao monte de Sinai, e ali põe-te diante de mim no cume do monte.</p>
+<p><b>3.</b> E ninguem suba contigo, e também ninguem appareça em todo o monte; nem ovelhas nem bois se apascentem defronte do monte.</p>
+<p><b>4.</b> Então ele lavrou duas taboas de pedra, como as primeiras; e levantou-se Moysés pela manhã de madrugada, e subiu ao monte de Sinai, como o Senhor lhe tinha ordenado: e tomou as duas taboas de pedra na sua mão.</p>
+<p><b>5.</b> E o Senhor desceu n'uma nuvem, e se poz ali junto a ele: e ele apregoou o nome do Senhor.</p>
+<p><b>6.</b> Passando pois o Senhor perante a sua face, clamou: Jehovah o Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficencia e verdade;</p>
+<p><b>7.</b> Que guarda a beneficencia em milhares; que perdoa a iniquidade, e a transgressão, e o peccado; que o culpado não tem por innocente; que visita a iniquidade dos pais sobre os filhos e sobre os filhos dos filhos até á terceira e quarta geração.</p>
+<p><b>8.</b> E Moysés apressou-se, e inclinou a cabeça á terra, encurvou-se,</p>
+<p><b>9.</b> E disse: Senhor, se agora tenho achado graça aos teus olhos, vá agora o Senhor no meio de nós: porque este é povo obstinado; porém perdoa a nossa iniquidade e o nosso peccado, e toma-nos pela tua herança.</p>
+<p><b>10.</b> Então disse: Eis que eu faço um concerto; farei diante de todo o teu povo maravilhas que nunca foram feitas em toda a terra, nem entre gente alguma: de maneira que todo este povo, em cujo meio tu estás, veja a obra do Senhor; porque coisa terrivel é o que faço contigo.</p>
+<p><b>11.</b> Guarda o que eu te ordeno hoje: eis que eu lançarei fóra diante de ti os amorrheos, e os cananeos, e os hetheos, e os pereseos, e os heveos e os jebuseos.</p>
+<p><b>12.</b> Guarda-te que não faças concerto com os moradores da terra aonde has de entrar; para que não seja por laço no meio de ti.</p>
+<p><b>13.</b> Mas os seus altares transtornareis, e as suas estatuas quebrareis, e os seus bosques cortareis.</p>
+<p><b>14.</b> Porque te não inclinarás diante d'outro deus: pois o nome do Senhor é Zeloso: Deus zeloso é ele:</p>
+<p><b>15.</b> Para que não faças concerto com os moradores da terra, e não forniquem após os seus deuses, nem sacrifiquem aos seus deuses, e tu, convidado d'elles, comas dos seus sacrificios,</p>
+<p><b>16.</b> E tomes mulheres das suas filhas para os teus filhos, e suas filhas, fornicando após os seus deuses, façam que também teus filhos forniquem após os seus deuses.</p>
+<p><b>17.</b> Não te farás deuses de fundição.</p>
+<p><b>18.</b> A festa dos pães asmos guardarás; sete dias comerás pães asmos, como te tenho ordenado, ao tempo apontado do mez de Abib: porque no mez d'Abib sais-te do Egypto.</p>
+<p><b>19.</b> Tudo o que abre a madre meu é, até todo o teu gado, que seja macho, abrindo a madre de vaccas e d'ovelhas;</p>
+<p><b>20.</b> O burro porém, que abrir a madre, resgatarás com cordeiro: mas, se o não resgatares, cortar-lhe-has a cabeça: todo o primogenito de teus filhos resgatarás. E ninguem apparecerá vazio diante de mim.</p>
+<p><b>21.</b> Seis dias obrarás, mas ao setimo dia descançarás: na aradura e na sega descançarás.</p>
+<p><b>22.</b> Tambem guardarás a festa das semanas, que é a festa das primicias da sega do trigo, e a festa da colheita á volta do anno.</p>
+<p><b>23.</b> Tres vezes no anno todo o macho entre ti apparecerá perante o Senhor, Jehovah, Deus d'Israel;</p>
+<p><b>24.</b> Porque eu lançarei fóra as nações de diante de ti, e alargarei o teu termo: ninguem cubiçará a tua terra, quando subires para apparecer tres vezes no anno diante do Senhor teu Deus.</p>
+<p><b>25.</b> Não sacrificarás o sangue do meu sacrificio com pão levedado, nem o sacrificio da festa da paschoa ficará da noite para a manhã.</p>
+<p><b>26.</b> As primicias dos primeiros fructos da tua terra trarás á casa do Senhor teu Deus: não cozerás o cabrito no leite de sua mãe.</p>
+<p><b>27.</b> Disse mais o Senhor a Moysés: Escreve-te estas palavras: porque conforme ao teor d'estas palavras tenho feito concerto contigo e com Israel.</p>
+<p><b>28.</b> E esteve ali com o Senhor quarenta dias e quarenta noites: não comeu pão, nem bebeu agua, e escreveu nas taboas as palavras do concerto, os dez mandamentos.</p>
+<p><b>29.</b> E aconteceu que, descendo Moysés do monte Sinai (e Moysés trazia as duas taboas do testemunho em sua mão, quando desceu do monte), Moysés não sabia que a pelle do seu rosto resplandecia, depois que fallara com ele.</p>
+<p><b>30.</b> Olhando pois Aarão e todos os filhos d'Israel para Moysés, eis que a pelle do seu rosto resplandecia; pelo que temeram de chegar-se a ele.</p>
+<p><b>31.</b> Então Moysés os chamou, e Aarão e todos os principes da congregação tornaram-se a ele: e Moysés lhes fallou.</p>
+<p><b>32.</b> Depois chegaram também todos os filhos d'Israel: e ele lhes ordenou tudo o que o Senhor fallára com ele no monte Sinai.</p>
+<p><b>33.</b> Assim acabou Moysés de fallar com elles, e tinha posto um véu sobre o seu rosto.</p>
+<p><b>34.</b> Porém, entrando Moysés perante o Senhor, para fallar com ele, tirava o véu até que sahia: e, saido, fallava com os filhos de Israel o que lhe era ordenado.</p>
+<p><b>35.</b> Assim pois viam os filhos d'Israel o rosto de Moysés, que resplandecia a pelle do rosto de Moysés: e tornou Moysés a pôr o véu sobre o seu rosto, até que entrava para fallar com ele.</p>
+  `,
+  27: `
+<h3>Êxodo 35</h3>
+<p><b>1.</b> Então fez Moysés ajuntar toda a congregação dos filhos d'Israel, e disse-lhes: Estas são as palavras que o Senhor ordenou que se fizessem.</p>
+<p><b>2.</b> Seis dias se trabalhará, mas o setimo dia vos será sancto, o sabbado do repouso ao Senhor: todo aquelle que fizer obra n'ele morrerá.</p>
+<p><b>3.</b> Não accendereis fogo em nenhuma das vossas moradas no dia do sabbado.</p>
+<p><b>4.</b> Fallou mais Moysés a toda a congregação dos filhos d'Israel, dizendo: Esta é a palavra que o Senhor ordenou, dizendo:</p>
+<p><b>5.</b> Tomae, do que vós tendes, uma offerta para o Senhor: cada um, cujo coração é voluntariamente disposto, a trará por offerta alçada ao Senhor; oiro, e prata, e cobre,</p>
+<p><b>6.</b> Como também azul, e purpura, e carmezim, e linho fino, e pellos de cabras.</p>
+<p><b>7.</b> E pelles de carneiros, tintas de vermelho, e pelles de teixugos, madeira de sittim,</p>
+<p><b>8.</b> E azeite para a luminaria, e especiarias para o azeite da uncção, e para o incenso aromatico,</p>
+<p><b>9.</b> E pedras sardonicas, e pedras d'engaste, para o ephod e para o peitoral.</p>
+<p><b>10.</b> E todos os sabios de coração entre vós virão, e farão tudo o que o Senhor tem mandado:</p>
+<p><b>11.</b> O tabernaculo, a sua tenda, e a sua coberta, os seus colchetes, e as suas taboas, as suas barras, as suas columnas, e as suas bases,</p>
+<p><b>12.</b> A arca e os seus varaes, o propiciatorio e o véu da coberta,</p>
+<p><b>13.</b> A mesa, e os seus varaes, e todos os seus vasos; e os pães da proposição,</p>
+<p><b>14.</b> E o castiçal da luminaria, e os seus vasos, e as suas lampadas, e o azeite para a luminaria,</p>
+<p><b>15.</b> E o altar do incenso e os seus varaes, e o azeite da uncção, e o incenso aromatico, e a coberta da porta á entrada do tabernaculo,</p>
+<p><b>16.</b> O altar do holocausto, e o crivo de cobre que terá seus varaes, e todos os seus vasos, a pia e a sua base,</p>
+<p><b>17.</b> As cortinas do pateo, as suas columnas e as suas bases, e a coberta da porta do pateo,</p>
+<p><b>18.</b> As estacas do tabernaculo, e as estacas do pateo, e as suas cordas,</p>
+<p><b>19.</b> Os vestidos do ministerio para ministrar no sanctuario, os vestidos sanctos d'Aarão o sacerdote, e os vestidos de seus filhos, para administrarem o sacerdocio.</p>
+<p><b>20.</b> Então toda a congregação dos filhos d'Israel saiu de diante de Moysés,</p>
+<p><b>21.</b> E veiu todo o homem, a quem o seu coração moveu, e todo aquelle cujo espirito voluntariamente o excitou, e trouxeram a offerta alçada ao Senhor para a obra da tenda da congregação, e para todo o seu serviço, e para os vestidos sanctos.</p>
+<p><b>22.</b> Assim que vieram homens e mulheres, todos dispostos de coração: trouxeram fivelas, e pendentes, e anneis, e braceletes, todo o vaso d'oiro; e todo o homem offerecia offerta d'oiro ao Senhor;</p>
+<p><b>23.</b> E todo o homem que se achou com azul, e purpura, e carmezim, e linho fino, e pellos de cabras, e pelles de carneiro tintas de vermelho, e pelles de teixugos, os trazia;</p>
+<p><b>24.</b> Todo aquelle que offerecia offerta alçada de prata ou de metal, a trazia por offerta alçada ao Senhor; e todo aquelle que se achava com madeira de sittim, a trazia para toda a obra do serviço.</p>
+<p><b>25.</b> E todas as mulheres sabias de coração fiavam com as suas mãos, e traziam o fiado, o azul e a purpura, o carmezim e o linho fino.</p>
+<p><b>26.</b> E todas as mulheres, cujo coração as moveu em sabedoria, fiavam os pellos das cabras.</p>
+<p><b>27.</b> E os principes traziam pedras sardonicas, e pedras d'engastes para o ephod e para o peitoral,</p>
+<p><b>28.</b> E especiarias, e azeite para a luminaria, e para o azeite da uncção, e para o incenso aromatico.</p>
+<p><b>29.</b> Todo o homem e mulher, cujo coração voluntariamente se moveu a trazer alguma coisa para toda a obra que o Senhor ordenara se fizesse pela mão de Moysés, aquillo trouxeram os filhos de Israel por offerta voluntaria ao Senhor.</p>
+<p><b>30.</b> Depois disse Moysés aos filhos de Israel: Eis que o Senhor tem chamado por nome a Bezaleel, o filho de Uri, filho de Ur, da tribu de Judah.</p>
+<p><b>31.</b> E o espirito de Deus o encheu de sabedoria, entendimento e sciencia em todo o artificio,</p>
+<p><b>32.</b> E para inventar invenções, para trabalhar em oiro, e em prata, e em cobre,</p>
+<p><b>33.</b> E em artificio de pedras para engastar, e em artificio de madeira para obrar em toda a obra esmerada.</p>
+<p><b>34.</b> Tambem lhe tem dado no seu coração para ensinar a outros: a ele e a Aholiab, o filho de Ahisamach, da tribu de Dan.</p>
+<p><b>35.</b> Encheu-os de sabedoria do coração, para fazer toda a obra de mestre, e a mais engenhosa, e do bordador, em azul, e em purpura, em carmezim, e em linho fino, e do tecelão: fazendo toda a obra, e inventando invenções.</p>
+<h3>Êxodo 36</h3>
+<p><b>1.</b> Assim obraram Bezaleel e Aholiab, e todo o homem sabio de coração, a quem o Senhor déra sabedoria e intelligencia, para saber como haviam de fazer toda a obra para o serviço do sanctuario, conforme a tudo o que o Senhor tinha ordenado.</p>
+<p><b>2.</b> Porque Moysés chamara a Bezaleel e a Aholiab, e a todo o homem sabio de coração, em cujo coração Deus tinha dado sabedoria: a todo aquelle a quem o seu coração movera que se chegasse á obra para fazel-a.</p>
+<p><b>3.</b> Tomaram pois de diante de Moysés toda a offerta alçada, que trouxeram os filhos de Israel para a obra do serviço do sanctuario, para fazel-a, e ainda elles lhe traziam cada manhã offerta voluntaria.</p>
+<p><b>4.</b> E vieram todos os sabios, que faziam toda a obra do sanctuario, cada um da obra que elles faziam,</p>
+<p><b>5.</b> E fallaram a Moysés, dizendo: O povo traz muito mais do que basta para o serviço da obra que o Senhor ordenou se fizesse.</p>
+<p><b>6.</b> Então mandou Moysés que fizessem passar uma voz pelo arraial, dizendo: Nenhum homem nem mulher faça mais obra alguma para a offerta alçada do sanctuario. Assim o povo foi prohibido de trazer mais,</p>
+<p><b>7.</b> Porque tinham materia bastante para toda a obra que havia de fazer-se, e ainda sobejava.</p>
+<p><b>8.</b> Assim todo o sabio de coração, entre os que faziam a obra, fez o tabernaculo de dez cortinas, de linho fino torcido, e de azul, e de purpura, e de carmezim, com cherubins; da obra mais esmerada as fez.</p>
+<p><b>9.</b> O comprimento de uma cortina era de vinte e oito covados, e a largura de outra cortina de quatro covados: todas as cortinas tinham uma mesma medida.</p>
+<p><b>10.</b> E ele ligou cinco cortinas uma com a outra; e outras cinco cortinas ligou uma com outra.</p>
+<p><b>11.</b> Depois fez laçadas de azul na borda de uma cortina, á extremidade, na juntura: assim também fez na borda, á extremidade da juntura da segunda cortina.</p>
+<p><b>12.</b> Cincoenta laçadas fez n'uma cortina, e cincoenta laçadas fez n'uma extremidade da cortina, que se ligava com a segunda: estas laçadas travavam uma com a outra.</p>
+<p><b>13.</b> Tambem fez cincoenta colchetes de oiro, e com estes colchetes uniu as cortinas uma com a outra; e foi feito assim um tabernaculo.</p>
+<p><b>14.</b> Fez também cortinas de pellos de cabras para a tenda sobre o tabernaculo: de onze cortinas as fez.</p>
+<p><b>15.</b> O comprimento de uma cortina era de trinta covados, e a largura de uma cortina de quatro covados: estas onze cortinas tinham uma mesma medida.</p>
+<p><b>16.</b> E ele uniu cinco cortinas á parte, e seis cortinas á parte,</p>
+<p><b>17.</b> E fez cincoenta laçadas na borda da ultima cortina, na juntura: também fez cincoenta laçadas na borda da cortina, na outra juntura.</p>
+<p><b>18.</b> Fez também cincoenta colchetes de metal, para ajuntar a tenda, para que fosse uma.</p>
+<p><b>19.</b> Fez também para a tenda uma coberta de pelles de carneiros, tintas de vermelho; e por cima uma coberta de pelles de teixugos.</p>
+<p><b>20.</b> Tambem fez taboas levantadas para o tabernaculo, de madeira de sittim.</p>
+<p><b>21.</b> O comprimento de uma taboa era de dez covados, e a largura de cada taboa era de um covado e meio.</p>
+<p><b>22.</b> Cada taboa tinha duas coiceiras, pregadas uma com a outra: assim fez com todas as taboas do tabernaculo.</p>
+<p><b>23.</b> Assim pois fez as taboas para o tabernaculo: vinte taboas para a banda do sul ao meio dia:</p>
+<p><b>24.</b> E fez quarenta bases de prata debaixo das vinte taboas: duas bases debaixo de uma taboa ás suas duas coiceiras, e duas bases de baixo d'outra taboa ás suas duas coiceiras.</p>
+<p><b>25.</b> Tambem fez vinte taboas ao outro lado do tabernaculo da banda do norte,</p>
+<p><b>26.</b> Com as suas quarenta bases de prata; duas bases debaixo de uma taboa, e duas bases debaixo de outra taboa.</p>
+<p><b>27.</b> E ao lado do tabernaculo para o occidente fez seis taboas.</p>
+<p><b>28.</b> Fez também duas taboas para os cantos do tabernaculo aos dois lados,</p>
+<p><b>29.</b> As quaes estavam juntas debaixo, e também se ajuntavam por cima com uma argola: assim fez com ellas ambas nos dois cantos.</p>
+<p><b>30.</b> Assim eram oito taboas com as suas bases de prata, a saber, dezeseis bases: duas bases debaixo de cada taboa.</p>
+<p><b>31.</b> Fez também barras de madeira de sittim: cinco para as taboas d'um lado do tabernaculo,</p>
+<p><b>32.</b> E cinco barras para as taboas do outro lado do tabernaculo; e outras cinco barras para as taboas do tabernaculo d'ambas as bandas do occidente.</p>
+<p><b>33.</b> E fez que a barra do meio passasse pelo meio das taboas d'uma extremidade até á outra.</p>
+<p><b>34.</b> E cobriu as taboas d'oiro, e as suas argolas (os logares das barras) fez d'oiro: as barras também cobriu d'oiro.</p>
+<p><b>35.</b> Depois fez o véu d'azul, e de purpura, e de carmezim, e de linho fino torcido; d'obra esmerada o fez com cherubins.</p>
+<p><b>36.</b> E fez-lhe quatro columnas de madeira de sittim, e as cobriu d'oiro: e seus colchetes fez d'oiro, e fundiu-lhe quatro bases de prata.</p>
+<p><b>37.</b> Fez também para a porta da tenda o véu d'azul, e de purpura, e de carmezim, e de linho fino torcido, da obra do bordador,</p>
+<p><b>38.</b> Com as suas cinco columnas e os seus colchetes; e as suas cabeças e as suas molduras cobriu d'oiro: e as suas cinco bases eram de cobre.</p>
+<h3>Êxodo 37</h3>
+<p><b>1.</b> Fez também Bezaleel a arca de madeira de sittim: o seu comprimento era de dois covados e meio; e a sua largura d'um covado e meio; e a sua altura d'um covado e meio.</p>
+<p><b>2.</b> E cobriu-a d'oiro puro por dentro e por fóra; e fez-lhe uma corôa d'oiro ao redor;</p>
+<p><b>3.</b> E fundiu-lhe quatro argolas d'oiro aos seus quatro cantos, n'um lado duas, e no outro lado duas argolas;</p>
+<p><b>4.</b> E fez varaes de madeira de sittim, e os cobriu d'oiro;</p>
+<p><b>5.</b> E metteu os varaes pelas argolas aos lados da arca, para levar a arca.</p>
+<p><b>6.</b> Fez também d'oiro puro o propiciatorio: o seu comprimento era de dois covados e meio, e a sua largura d'um covado e meio.</p>
+<p><b>7.</b> Fez também dois cherubins d'oiro; d'obra batida os fez, ás duas extremidades do propiciatorio;</p>
+<p><b>8.</b> Um cherubim a uma extremidade d'esta banda, e o outro cherubim á outra extremidade da outra banda: do mesmo propiciatorio fez sair os cherubins ás duas extremidades d'elles.</p>
+<p><b>9.</b> E os cherubins estendiam as azas por cima, cobrindo com as suas azas o propiciatorio: e os seus rostos estavam defronte um do outro: os rostos dos cherubins estavam virados para o propiciatorio.</p>
+<p><b>10.</b> Fez também a mesa de madeira de sittim: o seu comprimento era de dois covados, e a sua largura d'um covado, e a sua altura d'um covado e meio.</p>
+<p><b>11.</b> E cobriu-a d'oiro puro, e fez-lhe uma corôa d'oiro ao redor.</p>
+<p><b>12.</b> Fez-lhe também uma moldura da largura d'uma mão ao redor: e fez uma corôa d'oiro ao redor da sua moldura.</p>
+<p><b>13.</b> Fundiu-lhe também quatro argolas d'oiro; e poz as argolas aos quatro cantos que estavam aos seus quatro pés.</p>
+<p><b>14.</b> Defronte da moldura estavam as argolas para os logares dos varaes, para levar a mesa.</p>
+<p><b>15.</b> Fez também os varaes de madeira de sittim, e os cobriu d'oiro, para levar a mesa.</p>
+<p><b>16.</b> E fez os vasos que haviam de estar sobre a mesa, os seus pratos, e as suas colheres, e as suas escudelas, e as suas cobertas, com que se haviam de cobrir, d'oiro puro.</p>
+<p><b>17.</b> Fez também o castiçal de oiro puro: d'obra batida fez este castiçal: o seu pé, e as suas canas, os seus copos, as suas maçãs, e as suas flôres do mesmo.</p>
+<p><b>18.</b> Seis canas sahiam dos seus lados: tres canas do castiçal, de um lado d'ele, e tres canas do castiçal, d'outro lado.</p>
+<p><b>19.</b> N'uma cana estavam tres copos a modo d'amendoas, uma maçã e uma flôr: e n'outra cana tres copos a modo d'amendoas, uma maçã e uma flôr: assim para as seis canas que sahiam do castiçal.</p>
+<p><b>20.</b> Mas no mesmo castiçal havia quatro copos a modo d'amendoas com as suas maçãs e com as suas flôres.</p>
+<p><b>21.</b> E era uma maçã debaixo de duas canas do mesmo; e outra maçã debaixo de duas canas do mesmo; e mais uma maçã debaixo de duas canas do mesmo: assim se fez para as seis canas, que sahiam d'ele.</p>
+<p><b>22.</b> As suas maçãs e as suas canas eram do mesmo: tudo era uma obra batida de oiro puro.</p>
+<p><b>23.</b> E fez-lhe sete lampadas: os seus espivitadores e os seus apagadores eram d'oiro puro.</p>
+<p><b>24.</b> D'um talento d'oiro puro o fez, e todos os seus vasos.</p>
+<p><b>25.</b> E fez o altar do incenso de madeira de sittim: d'um covado era o seu comprimento, e de um covado a sua largura, quadrado; e de dois covados a sua altura: d'ele mesmo eram feitos os seus cornos.</p>
+<p><b>26.</b> E cobriu-o de oiro puro, a sua coberta, e as suas paredes ao redor, e os seus cornos: e fez-lhe uma corôa de oiro ao redor.</p>
+<p><b>27.</b> Fez-lhe também duas argolas de oiro debaixo da sua corôa, e os seus dois cantos, d'ambos os seus lados, para os logares dos varaes, para leval-o com elles.</p>
+<p><b>28.</b> E os varaes fez de madeira de sittim, e os cobriu de oiro.</p>
+<p><b>29.</b> Tambem fez o azeite sancto da uncção, e o incenso aromatico, puro, de obra do perfumista.</p>
+  `,
+  28: `
+<h3>Êxodo 38</h3>
+<p><b>1.</b> Fez também o altar do holocausto de madeira de sittim: de cinco covados era o seu comprimento, e de cinco covados a sua largura, quadrado; e de tres covados a sua altura.</p>
+<p><b>2.</b> E fez-lhe os seus cornos aos seus quatro cantos; do mesmo eram os seus cornos; e cobriu-o de cobre.</p>
+<p><b>3.</b> Fez também todos os vasos do altar: os caldeirões, e as pás, e as bacias, e os garfos, e os brazeiros: todos os seus vasos fez de cobre.</p>
+<p><b>4.</b> Fez também ao altar um crivo de cobre, de obra de rede, no seu cerco debaixo, até ao meio d'ele.</p>
+<p><b>5.</b> E fundiu quatro argolas ás quatro extremidades do crivo de cobre, para os logares dos varaes.</p>
+<p><b>6.</b> E fez os varaes de madeira de sittim, e os cobriu de cobre.</p>
+<p><b>7.</b> E metteu os varaes pelas argolas aos lados do altar, para leval-o com elles: fel-o oco de taboas.</p>
+<p><b>8.</b> Fez também a pia de cobre com a sua base de cobre, dos espelhos das mulheres que se ajuntavam, ajuntando-se á porta da tenda da congregação.</p>
+<p><b>9.</b> Fez também o pateo da banda do meio dia ao sul: as cortinas do pateo eram de linho fino torcido, de cem covados.</p>
+<p><b>10.</b> As suas vinte columnas e as suas vinte bases eram de cobre: os colchetes d'estas columnas e as suas molduras eram de prata;</p>
+<p><b>11.</b> E da banda do norte cortinas de cem covados; as suas vinte columnas e as suas vinte bases eram de cobre, os colchetes das columnas e as suas molduras eram de prata.</p>
+<p><b>12.</b> E da banda do occidente cortinas de cincoenta covados, as suas columnas dez, e as suas bases dez: os colchetes das columnas e as suas molduras eram de prata.</p>
+<p><b>13.</b> E da banda oriental, ao oriente, cortinas de cincoenta covados.</p>
+<p><b>14.</b> As cortinas d'esta banda da porta eram de quinze covados: as suas columnas tres e as suas bases tres.</p>
+<p><b>15.</b> E da outra banda da porta do pateo de ambos os lados eram cortinas de quinze covados: as suas columnas tres e as suas bases tres.</p>
+<p><b>16.</b> Todas as cortinas do pateo ao redor eram de linho fino torcido.</p>
+<p><b>17.</b> E as bases das columnas eram de cobre: os colchetes das columnas e as suas molduras eram de prata; e a coberta das suas cabeças de prata; e todas as columnas do pateo eram cingidas de prata.</p>
+<p><b>18.</b> E a coberta da porta do pateo era de obra de bordador, de azul, e de purpura, e de carmezim, e de linho fino torcido; e o comprimento era de vinte covados, e a altura, na largura, de cinco covados, defronte das cortinas do pateo.</p>
+<p><b>19.</b> E as suas quatro columnas e as suas quatro bases eram de cobre, os seus colchetes de prata, e a coberta das suas cabeças, e as suas molduras, de prata.</p>
+<p><b>20.</b> E todas as estacas do tabernaculo e do pateo ao redor eram de cobre.</p>
+<p><b>21.</b> Esta é a numeração das coisas contadas do tabernaculo do testemunho, que por ordem de Moysés foram contadas para o ministerio dos levitas por mão de Ithamar, filho de Aarão o sacerdote.</p>
+<p><b>22.</b> Fez pois Bezaleel, o filho de Uri, filho de Hur, da tribu de Judah, tudo quanto o Senhor tinha ordenado a Moysés.</p>
+<p><b>23.</b> E com ele Aholiab, o filho de Ahisamach, da tribu de Dan, um mestre de obra, e engenhoso artifice, e bordador em azul, e em purpura e em carmezim e em linho fino.</p>
+<p><b>24.</b> Todo o oiro gasto na obra, em toda a obra do sanctuario, a saber, o oiro da offerta, foi vinte e nove talentos e setecentos e trinta siclos, conforme ao siclo do Sanctuario;</p>
+<p><b>25.</b> E a prata dos arrolados da congregação foi cem talentos e mil e setecentos e setenta e cinco siclos, conforme ao siclo do sanctuario;</p>
+<p><b>26.</b> Um beca por cada cabeça, isto é, meio siclo, conforme ao siclo do sanctuario: de qualquer que passava aos arrolados, da edade de vinte annos e acima, que foram seiscentos e tres mil e quinhentos e cincoenta.</p>
+<p><b>27.</b> E houve cem talentos de prata para fundir as bases do sanctuario e as bases do véu: para cem bases eram cem talentos; um talento para cada base.</p>
+<p><b>28.</b> Mas dos mil e setecentos e setenta siclos fez os colchetes das columnas, e cobriu as suas cabeças, e as cingiu de molduras.</p>
+<p><b>29.</b> E o cobre da offerta foi setenta talentos e dois mil e quatrocentos siclos.</p>
+<p><b>30.</b> E d'ele fez as bases da porta da tenda da congregação e o altar de cobre, e o crivo de cobre e todos os vasos do altar,</p>
+<p><b>31.</b> E as bases do pateo ao redor, e as bases da porta do pateo, e todas as estacas do tabernaculo e todas as estacas do pateo ao redor.</p>
+<h3>Levítico 1</h3>
+<p><b>1.</b> E chamou o Senhor a Moysés, e fallou com ele da tenda da congregação, dizendo:</p>
+<p><b>2.</b> Falla aos filhos d'Israel, e dize-lhes: Quando algum de vós offerecer offerta ao Senhor, offerecereis as vossas offertas de gado, de vaccas e d'ovelhas.</p>
+<p><b>3.</b> Se a sua offerta fôr holocausto de gado, offerecerá macho sem mancha: á porta da tenda da congregação a offerecerá, de sua propria vontade, perante o Senhor.</p>
+<p><b>4.</b> E porá a sua mão sobre a cabeça do holocausto, para que seja acceito por ele, para a sua expiação.</p>
+<p><b>5.</b> Depois degolará o bezerro perante o Senhor; e os filhos de Aarão, os sacerdotes, offerecerão o sangue, e espargirão o sangue á roda sobre o altar que está diante da porta da tenda da congregação.</p>
+<p><b>6.</b> Então esfolará o holocausto, e o partirá nos seus pedaços.</p>
+<p><b>7.</b> E os filhos d'Aarão, os sacerdotes, porão fogo sobre o altar, pondo em ordem a lenha sobre o fogo.</p>
+<p><b>8.</b> Tambem os filhos d'Aarão, os sacerdotes, porão em ordem os pedaços, a cabeça e o redenho sobre a lenha que está no fogo em cima do altar;</p>
+<p><b>9.</b> Porém a sua fressura e as suas pernas lavar-se-hão com agua; e o sacerdote tudo isto queimará sobre o altar: holocausto é, offerta queimada, de cheiro suave ao Senhor.</p>
+<p><b>10.</b> E se a sua offerta fôr de gado miudo, d'ovelhas ou de cabras, para holocausto, offerecerá macho sem mancha,</p>
+<p><b>11.</b> E o degolará ao lado do altar para a banda do norte perante o Senhor; e os filhos de Aarão, os sacerdotes, espargirão o seu sangue á roda sobre o altar.</p>
+<p><b>12.</b> Depois o partirá nos seus pedaços, como também a sua cabeça e o seu redenho: e o sacerdote os porá em ordem sobre a lenha que está no fogo sobre o altar.</p>
+<p><b>13.</b> Porém a fressura e as pernas lavar-se-hão com agua; e o sacerdote tudo offerecerá, e o queimará sobre o altar; holocausto é, offerta queimada, de cheiro suave ao Senhor.</p>
+<p><b>14.</b> E se a sua offerta ao Senhor fôr holocausto d'aves, offerecerá a sua offerta de rolas ou de pombinhos;</p>
+<p><b>15.</b> E o sacerdote a offerecerá sobre o altar, e lhe torcerá o pescoço com a sua unha, e a queimará sobre o altar; e o seu sangue será espremido na parede do altar;</p>
+<p><b>16.</b> E o seu papo com as suas pennas tirará e o lançará junto ao altar, para a banda do oriente, no lugar da cinza;</p>
+<p><b>17.</b> E fendel-a-ha com as suas azas, porém não a partirá; e o sacerdote a queimará em cima do altar sobre a lenha que está no fogo: holocausto é, offerta queimada de cheiro suave ao Senhor.</p>
+  `,
+  29: `
+<h3>Levítico 2</h3>
+<p><b>1.</b> E quando alguma pessoa offerecer offerta de manjares ao Senhor, a sua offerta será de flor de farinha, e n'ela deitará azeite, e porá o incenso sobre ela;</p>
+<p><b>2.</b> E a trará aos filhos de Aarão, os sacerdotes, um dos quaes tomará d'ela um punhado da flor de farinha, e do seu azeite com todo o seu incenso: e o sacerdote queimará o seu memorial sobre o altar: offerta queimada é de cheiro suave ao Senhor.</p>
+<p><b>3.</b> E o que sobejar da offerta de manjares, será de Aarão e de seus filhos: coisa sanctissima é, de offertas queimadas ao Senhor.</p>
+<p><b>4.</b> E, quando offereceres offerta de manjares, cozida no forno, será de bolos asmos de flor de farinha, amassados com azeite, e coscorões asmos untados com azeite.</p>
+<p><b>5.</b> E, se a tua offerta fôr offerta de manjares, cozida na caçoila, será da flor de farinha sem fermento, amassada com azeite.</p>
+<p><b>6.</b> Em pedaços a partirás, e sobre ela deitarás azeite; offerta é de manjares.</p>
+<p><b>7.</b> E, se a tua offerta fôr offerta de manjares da sertã, far-se-ha da flor de farinha com azeite.</p>
+<p><b>8.</b> Então trarás a offerta de manjares, que se fará d'aquillo, ao Senhor; e se apresentará ao sacerdote, o qual a levará ao altar.</p>
+<p><b>9.</b> E o sacerdote tomará d'aquella offerta de manjares o seu memorial, e a queimará sobre o altar: offerta queimada é de cheiro suave ao Senhor.</p>
+<p><b>10.</b> E, o que sobejar da offerta de manjares, será de Aarão e de seus filhos: coisa sanctissima é de offertas queimadas ao Senhor.</p>
+<p><b>11.</b> Nenhuma offerta de manjares, que offerecerdes ao Senhor, se fará com fermento: porque de nenhum fermento, nem de mel algum, offerecereis offerta queimada ao Senhor.</p>
+<p><b>12.</b> D'elles offerecereis ao Senhor por offerta das primicias; porém sobre o altar não subirão por cheiro suave.</p>
+<p><b>13.</b> E toda a offerta dos teus manjares salgarás com sal; e não deixarás faltar á tua offerta de manjares o sal do concerto do teu Deus: em toda a tua offerta offerecerás sal.</p>
+<p><b>14.</b> E, se offereceres ao Senhor offerta de manjares das primicias, offerecerás a offerta de manjares das tuas primicias de espigas verdes, tostadas ao fogo; isto é, do grão trilhado de espigas verdes cheias.</p>
+<p><b>15.</b> E sobre ela deitarás azeite, e porás sobre ela incenso; offerta é de manjares.</p>
+<p><b>16.</b> Assim o sacerdote queimará o seu memorial do seu grão trilhado, e do seu azeite, com todo o seu incenso: offerta queimada é ao Senhor.</p>
+<h3>Levítico 3</h3>
+<p><b>1.</b> E se a sua offerta fôr sacrificio pacifico: se a offerecer de gado macho ou femea, a offerecerá sem mancha diante do Senhor.</p>
+<p><b>2.</b> E porá a sua mão sobre a cabeça da sua offerta, e a degolará diante da porta da tenda da congregação: e os filhos de Aarão, os sacerdotes, espargirão o sangue sobre o altar em roda.</p>
+<p><b>3.</b> Depois offerecerá do sacrificio pacifico a offerta queimada ao Senhor; a gordura que cobre a fressura, e toda a gordura que está sobre a fressura.</p>
+<p><b>4.</b> Então ambos os rins, e a gordura que está sobre elles, e sobre as tripas, e o redenho que está sobre o figado com os rins, tirará.</p>
+<p><b>5.</b> E os filhos de Aarão o queimarão sobre o altar, em cima do holocausto, que estará sobre a lenha que está no fogo: offerta queimada é de cheiro suave ao Senhor.</p>
+<p><b>6.</b> E, se a sua offerta fôr de gado miudo por sacrificio pacifico ao Senhor, seja macho ou femea, sem mancha o offerecerá.</p>
+<p><b>7.</b> Se offerecer um cordeiro por sua offerta, offerecel-o-ha perante o Senhor;</p>
+<p><b>8.</b> E porá a sua mão sobre a cabeça da sua offerta, e a degolará diante da tenda da congregação; e os filhos de Aarão espargirão o seu sangue sobre o altar em redor.</p>
+<p><b>9.</b> Então do sacrificio pacifico offerecerá ao Senhor por offerta queimada a sua gordura, a cauda toda, a qual tirará do espinhaço, e a gordura que cobre a fressura, e toda a gordura que está sobre a fressura;</p>
+<p><b>10.</b> Como também tirará ambos os rins, e a gordura que está sobre elles, e sobre as tripas, e o redenho que está sobre o figado com os rins.</p>
+<p><b>11.</b> E o sacerdote o queimará sobre o altar: manjar é da offerta queimada ao Senhor.</p>
+<p><b>12.</b> Mas, se a sua offerta fôr uma cabra, perante o Senhor a offerecerá,</p>
+<p><b>13.</b> E porá a sua mão sobre a sua cabeça, e a degolará diante da tenda da congregação; e os filhos de Aarão espargirão o seu sangue sobre o altar em redor.</p>
+<p><b>14.</b> Depois offerecerá d'ela a sua offerta, por offerta queimada ao Senhor, a gordura que cobre a fressura, e toda a gordura que está sobre a fressura;</p>
+<p><b>15.</b> Como também tirará ambos os rins, e a gordura que está sobre elles, e sobre as tripas, e o redenho que está sobre o figado com os rins.</p>
+<p><b>16.</b> E o sacerdote o queimará sobre o altar; manjar é da offerta queimada de cheiro suave. Toda a gordura será do Senhor.</p>
+<p><b>17.</b> Estatuto perpetuo é nas vossas gerações, em todas as vossas habitações: nenhuma gordura nem sangue algum comereis.</p>
+<h3>Levítico 4</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, dizendo: Quando uma alma peccar por erro contra alguns dos mandamentos do Senhor, ácerca do que se não deve fazer, e obrar contra algum d'elles:</p>
+<p><b>3.</b> Se o sacerdote ungido peccar para escandalo do povo, offerecerá pelo seu peccado, que peccou, um novilho sem mancha, ao Senhor, por expiação do peccado.</p>
+<p><b>4.</b> E trará o novilho á porta da tenda da congregação, perante o Senhor, e porá a sua mão sobre a cabeça do novilho, e degolará o novilho perante o Senhor.</p>
+<p><b>5.</b> Então o sacerdote ungido tomará do sangue do novilho, e o trará á tenda da congregação:</p>
+<p><b>6.</b> E o sacerdote molhará o seu dedo no sangue, e d'aquelle sangue espargirá sete vezes perante o Senhor, diante do véu do sanctuario.</p>
+<p><b>7.</b> Tambem porá o sacerdote d'aquelle sangue sobre os cornos do altar do incenso aromatico, perante o Senhor, que está na tenda da congregação: e todo o resto do sangue do novilho derramará á base do altar do holocausto, que está á porta da tenda da congregação.</p>
+<p><b>8.</b> E toda a gordura do novilho da expiação tirará d'ele: a gordura que cobre a fressura, e toda a gordura que está sobre a fressura,</p>
+<p><b>9.</b> E os dois rins, e a gordura que está sobre elles, que está sobre as tripas, e o redenho de sobre o figado, com os rins, o tirará,</p>
+<p><b>10.</b> Como se tira do boi do sacrificio pacifico: e o sacerdote o queimará sobre o altar do holocausto.</p>
+<p><b>11.</b> Mas o coiro do novilho, e toda a sua carne, com a sua cabeça e as suas pernas, e as suas entranhas, e o seu esterco,</p>
+<p><b>12.</b> Todo aquelle novilho levará fóra do arraial a um lugar limpo, onde se lança a cinza, e o queimará com fogo sobre a lenha: onde se lança a cinza se queimará.</p>
+<p><b>13.</b> Mas, se toda a congregação d'Israel errar, e o negocio fôr occulto aos olhos da congregação, e se fizerem, contra um de todos os mandamentos do Senhor, aquillo que se não deve fazer, e forem culpados;</p>
+<p><b>14.</b> E o peccado em que peccarem fôr notorio, então a congregação offerecerá um novilho, por expiação do peccado, e o trará diante da tenda da congregação,</p>
+<p><b>15.</b> E os anciãos da congregação porão as suas mãos sobre a cabeça do novilho perante o Senhor: e degolar-se-ha o novilho perante o Senhor.</p>
+<p><b>16.</b> Então o sacerdote ungido trará do sangue do novilho á tenda da congregação,</p>
+<p><b>17.</b> E o sacerdote molhará o seu dedo n'aquelle sangue, e o espargirá sete vezes perante o Senhor, diante do véu.</p>
+<p><b>18.</b> E d'aquelle sangue porá sobre os cornos do altar, que está perante a face do Senhor, na tenda da congregação: e todo o resto do sangue derramará á base do altar do holocausto, que está diante da porta da tenda da congregação.</p>
+<p><b>19.</b> E tirará d'ele toda a sua gordura, e queimal-a-ha sobre o altar;</p>
+<p><b>20.</b> E fará a este novilho, como fez ao novilho da expiação; assim lhe fará, e o sacerdote por elles fará propiciação, e lhes será perdoado o peccado.</p>
+<p><b>21.</b> Depois levará o novilho fóra do arraial, e o queimará como queimou o primeiro novilho: é expiação do peccado da congregação.</p>
+<p><b>22.</b> Quando um principe peccar, e por erro obrar contra algum de todos os mandamentos do Senhor seu Deus, n'aquillo que se não deve fazer, e assim fôr culpado;</p>
+<p><b>23.</b> Ou se o seu peccado, no qual peccou, lhe fôr notificado, então trará pela sua offerta um bode tirado das cabras, macho sem mancha,</p>
+<p><b>24.</b> E porá a sua mão sobre a cabeça do bode, e o degolará no lugar onde se degola o holocausto, perante a face do Senhor: expiação do peccado é.</p>
+<p><b>25.</b> Depois o sacerdote com o seu dedo tomará do sangue da expiação, e o porá sobre os cornos do altar do holocausto: então o resto do seu sangue derramará á base do altar do holocausto.</p>
+<p><b>26.</b> Tambem queimará sobre o altar toda a sua gordura como gordura do sacrificio pacifico: assim o sacerdote por ele fará expiação do seu peccado, e lhe será perdoado.</p>
+<p><b>27.</b> E, se qualquer outra pessoa do povo da terra peccar por erro, fazendo contra algum dos mandamentos do Senhor, aquillo que se não deve fazer, e assim fôr culpada;</p>
+<p><b>28.</b> Ou se o seu peccado, no qual peccou, lhe fôr notificado, então trará pela sua offerta uma cabra sem mancha, pelo seu peccado que peccou,</p>
+<p><b>29.</b> E porá a sua mão sobre a cabeça da expiação do peccado, e degolará a expiação do peccado no lugar do holocausto.</p>
+<p><b>30.</b> Depois o sacerdote com o seu dedo tomará do seu sangue, e o porá sobre os cornos do altar do holocausto: e todo o resto do seu sangue derramará á base do altar;</p>
+<p><b>31.</b> E tirará toda a gordura, como se tira a gordura do sacrificio pacifico; e o sacerdote a queimará sobre o altar por cheiro suave ao Senhor: e o sacerdote fará propiciação por ela, e lhe será perdoado o peccado.</p>
+<p><b>32.</b> Mas, se pela sua offerta trouxer uma cordeira para expiação do peccado, sem mancha trará,</p>
+<p><b>33.</b> E porá a sua mão sobre a cabeça da expiação do peccado, e a degolará por expiação do peccado, no lugar onde se degola o holocausto.</p>
+<p><b>34.</b> Depois o sacerdote com o seu dedo tomará do sangue da expiação do peccado, e o porá sobre os cornos do altar do holocausto: então todo o resto do seu sangue derramará na base do altar,</p>
+<p><b>35.</b> E tirará toda a sua gordura, como se tira a gordura do cordeiro do sacrificio pacifico; e o sacerdote a queimará sobre o altar, em cima das offertas queimadas do Senhor: assim o sacerdote por ela fará expiação dos seus peccados que peccou, e lhe será perdoado o peccado.</p>
+  `,
+  30: `
+<h3>Levítico 5</h3>
+<p><b>1.</b> E quando alguma pessoa peccar, ouvindo uma voz de blasphemia, de que fôr testemunha, seja que o viu, ou que o soube, se o não denunciar, então levará a sua iniquidade.</p>
+<p><b>2.</b> Ou, quando alguma pessoa tocar em alguma coisa immunda, seja corpo morto de besta fera immunda, seja corpo morto d'animal immundo, seja corpo morto de reptil immundo, ainda que lhe fosse occulto, contudo será ele immundo e culpado.</p>
+<p><b>3.</b> Ou, quando tocar a immundicia d'um homem, seja qualquer que fôr a sua immundicia, com que se faça immundo, e lhe fôr occulto, e o souber depois, será culpado.</p>
+<p><b>4.</b> Ou, quando alguma pessoa jurar, pronunciando temerariamente com os seus beiços, para fazer mal, ou para fazer bem, em tudo o que o homem pronuncia temerariamente com juramento, e lhe fôr occulto, e o souber depois, culpado será n'uma d'estas coisas.</p>
+<p><b>5.</b> Será pois que, culpado sendo n'uma d'estas coisas, confessará aquillo em que peccou,</p>
+<p><b>6.</b> E a sua expiação trará ao Senhor, pelo seu peccado que peccou: uma femea de gado miudo, uma cordeira, ou uma cabrinha pelo peccado: assim o sacerdote por ela fará expiação do seu peccado.</p>
+<p><b>7.</b> Mas, se a sua mão não alcançar o que bastar para gado miudo, então trará, em sua expiação da culpa que commetteu, ao Senhor duas rolas ou dois pombinhos; um para expiação do peccado, e o outro para holocausto;</p>
+<p><b>8.</b> E os trará ao sacerdote, o qual primeiro offerecerá aquelle que é para expiação do peccado; e com a sua unha lhe torcerá a cabeça junto ao pescoço, mas não o partirá:</p>
+<p><b>9.</b> E do sangue da expiação do peccado espargirá sobre a parede do altar, porém o que sobejar d'aquelle sangue espremer-se-ha á base do altar: expiação do peccado é.</p>
+<p><b>10.</b> E do outro fará holocausto conforme ao costume: assim o sacerdote por ela fará expiação do seu peccado que peccou, e lhe será perdoado.</p>
+<p><b>11.</b> Porém, se a sua mão não alcançar duas rolas, ou dois pombinhos, então aquelle que peccou trará pela sua offerta a decima parte d'um epha de flor de farinha, para expiação do peccado: não deitará sobre ela azeite, nem lhe porá em cima o incenso, porquanto é expiação do peccado:</p>
+<p><b>12.</b> E a trará ao sacerdote, e o sacerdote d'ela tomará o seu punho cheio pelo seu memorial, e a queimará sobre o altar, em cima das offertas queimadas do Senhor: expiação de peccado é.</p>
+<p><b>13.</b> Assim o sacerdote por ela fará expiação do seu peccado, que peccou em alguma d'estas coisas, e lhe será perdoado; e o resto será do sacerdote, como a offerta de manjares.</p>
+<p><b>14.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>15.</b> Quando alguma pessoa commetter um trespasso, e peccar por ignorancia nas coisas sagradas do Senhor, então trará ao Senhor pela expiação um carneiro sem mancha do rebanho, conforme á tua estimação em siclos de prata, segundo o siclo do sanctuario, para expiação da culpa.</p>
+<p><b>16.</b> Assim restituirá o que peccar nas coisas sagradas, e ainda de mais accrescentará o seu quinto, e o dará ao sacerdote: assim o sacerdote com o carneiro da expiação fará expiação por ela, e ser-lhe-ha perdoado o peccado.</p>
+<p><b>17.</b> E, se alguma pessoa peccar, e obrar contra algum de todos os mandamentos do Senhor o que se não deve fazer, ainda que o não soubesse, comtudo será ela culpada, e levará a sua iniquidade:</p>
+<p><b>18.</b> E trará ao sacerdote um carneiro sem mancha do rebanho, conforme á tua estimação, para expiação da culpa, e o sacerdote por ela fará expiação do seu erro em que errou sem saber; e lhe será perdoado.</p>
+<p><b>19.</b> Expiação de culpa é: certamente se fez culpado ao Senhor.</p>
+<h3>Levítico 6</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Quando alguma pessoa peccar, e trespassar contra o Senhor, e negar ao seu proximo o que se lhe deu em guarda, ou o que depoz na sua mão, ou o roubo, ou o que retem violentamente ao seu proximo,</p>
+<p><b>3.</b> Ou que achou o perdido, e o negar com falso juramento, ou fizer alguma outra coisa de todas em que o homem costuma peccar;</p>
+<p><b>4.</b> Será pois que, porquanto peccou e ficou culpado, restituirá o roubo que roubou, ou o retido que retem violentamente, ou o deposito que lhe foi dado em guarda, ou o perdido que achou,</p>
+<p><b>5.</b> Ou tudo aquillo sobre que jurou falsamente; e o restituirá no seu cabedal, e ainda sobre isso accrescentará o quinto; áquelle de quem é o dará no dia de sua expiação.</p>
+<p><b>6.</b> E a sua expiação trará ao Senhor: um carneiro sem mancha do rebanho, conforme á tua estimação, para expiação da culpa, trará ao sacerdote:</p>
+<p><b>7.</b> E o sacerdote fará expiação por ela diante do Senhor, e será perdoada de qualquer de todas as coisas que fez, sendo culpada n'ellas.</p>
+<p><b>8.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>9.</b> Dá ordem a Aarão e a seus filhos, dizendo: Esta é a lei do holocausto; o holocausto será queimado sobre o altar toda a noite até á manhã, e o fogo do altar arderá n'ele.</p>
+<p><b>10.</b> E o sacerdote vestirá a sua veste de linho, e vestirá as calças de linho sobre a sua carne, e levantará a cinza, quando o fogo houver consumido o holocausto sobre o altar, e a porá junto ao altar.</p>
+<p><b>11.</b> Depois despirá as suas vestes, e vestirá outras vestes: e levará a cinza fóra do arraial para um lugar limpo.</p>
+<p><b>12.</b> O fogo pois sobre o altar arderá n'ele, não se apagará; mas o sacerdote accenderá lenha n'ele cada manhã, e sobre ele porá em ordem o holocausto, e sobre ele queimará a gordura das offertas pacificas.</p>
+<p><b>13.</b> O fogo arderá continuamente sobre o altar; não se apagará.</p>
+<p><b>14.</b> E esta é a lei da offerta de manjares: um dos filhos de Aarão a offerecerá perante o Senhor diante do altar,</p>
+<p><b>15.</b> E d'ela tomará o seu punho cheio da flor de farinha da offerta e do seu azeite, e todo o incenso que estiver sobre a offerta de manjares: então o accenderá sobre o altar, cheiro suave é isso, por ser memorial ao Senhor.</p>
+<p><b>16.</b> E o restante d'ela comerão Aarão e seus filhos: asmo se comerá no lugar sancto, no pateo da tenda da congregação o comerão.</p>
+<p><b>17.</b> Levedado não se cozerá: sua porção é que lhes dei das minhas offertas queimadas: coisa sanctissima é, como a expiação do peccado e como a expiação da culpa.</p>
+<p><b>18.</b> Todo o macho entre os filhos d'Aarão comerá d'ela: estatuto perpetuo será para as vossas gerações das offertas queimadas do Senhor; tudo o que tocar n'ellas será sancto.</p>
+<p><b>19.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>20.</b> Esta é a offerta d'Aarão e de seus filhos, que offerecerão ao Senhor no dia em que fôr ungido: a decima parte d'um epha de flor de farinha pela offerta de manjares continua; a metade d'ela pela manhã, e a outra metade d'ela á tarde.</p>
+<p><b>21.</b> N'uma caçoila se fará com azeite; cosida a trarás; e os pedaços cosidos da offerta offerecerás em cheiro suave ao Senhor.</p>
+<p><b>22.</b> Tambem o sacerdote, que de entre seus filhos fôr ungido em seu lugar, fará o mesmo; por estatuto perpetuo seja, toda será queimada ao Senhor.</p>
+<p><b>23.</b> Assim toda a offerta do sacerdote totalmente será queimada; não se comerá.</p>
+<p><b>24.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>25.</b> Falla a Aarão e a seus filhos, dizendo: Esta é a lei da expiação do peccado: no lugar onde se degola o holocausto se degolará a expiação do peccado perante o Senhor; coisa sanctissima é.</p>
+<p><b>26.</b> O sacerdote que a offerecer pelo peccado a comerá: no lugar sancto se comerá, no pateo da tenda da congregação.</p>
+<p><b>27.</b> Tudo o que tocar a sua carne será sancto: se espargir alguem do seu sangue sobre o seu vestido, lavarás aquillo sobre o que caiu n'um lugar sancto.</p>
+<p><b>28.</b> E o vaso de barro em que fôr cosida será quebrado; porém, se fôr cosida n'um vaso de cobre, esfregar-se-ha e lavar-se-ha na agua.</p>
+<p><b>29.</b> Todo o macho entre os sacerdotes a comerá: coisa sanctissima é.</p>
+<p><b>30.</b> Porém nenhuma expiação de peccado, cujo sangue se traz á tenda da congregação, para expiar no sanctuario, se comerá: no fogo será queimada.</p>
+<h3>Levítico 7</h3>
+<p><b>1.</b> E esta é a lei da expiação da culpa: coisa sanctissima é.</p>
+<p><b>2.</b> No lugar onde degolam o holocausto, degolarão a expiação da culpa, e o seu sangue se espargirá sobre o altar em redor.</p>
+<p><b>3.</b> E d'ela se offerecerá toda a sua gordura; a cauda, e a gordura que cobre a fressura.</p>
+<p><b>4.</b> Tambem ambos os rins, e a gordura que n'elles ha, que está sobro as tripas, e o redenho sobre o figado, com os rins se tirará,</p>
+<p><b>5.</b> E o sacerdote o queimará sobre o altar em offerta queimada ao Senhor: expiação da culpa é.</p>
+<p><b>6.</b> Todo o macho entre os sacerdotes a comerá: no lugar sancto se comerá: coisa sanctissima é.</p>
+<p><b>7.</b> Como a expiação do peccado, assim será a expiação da culpa: uma mesma lei haverá para ellas; será do sacerdote que houver feito propiciação com ela.</p>
+<p><b>8.</b> Tambem o sacerdote, que offerecer o holocausto d'alguem, o mesmo sacerdote terá o coiro do holocausto que offerecer.</p>
+<p><b>9.</b> Como também toda a offerta que se cozer no forno, com tudo que se preparar na sertã e na caçoila, será do sacerdote que o offerece.</p>
+<p><b>10.</b> Tambem toda a offerta amassada com azeite, ou secca, será de todos os filhos d'Aarão, assim de um como de outro.</p>
+<p><b>11.</b> E esta é a lei do sacrificio pacifico que se offerecerá ao Senhor:</p>
+<p><b>12.</b> Se o offerecer por offerta de louvores, com o sacrificio de louvores, offerecerá bolos asmos amassados com azeite; e coscorões asmos amassados com azeite; e os bolos amassados com azeite serão fritos, de flor de farinha.</p>
+<p><b>13.</b> Com os bolos offerecerá pão levedado pela sua offerta, com o sacrificio de louvores da sua offerta pacifica.</p>
+<p><b>14.</b> E de toda a offerta offerecerá um d'elles por offerta alçada ao Senhor, que será do sacerdote que espargir o sangue da offerta pacifica.</p>
+<p><b>15.</b> Mas a carne do sacrificio de louvores da sua offerta pacifica se comerá no dia do seu offerecimento: nada se deixará d'ela até á manhã.</p>
+<p><b>16.</b> E, se o sacrificio da sua offerta fôr voto, ou offerta voluntaria, no dia em que offerecer o seu sacrificio se comerá; e o que d'ele ficar também se comerá no dia seguinte;</p>
+<p><b>17.</b> E o que ainda ficar da carne do sacrificio ao terceiro dia será queimado no fogo.</p>
+<p><b>18.</b> Porque, se da carne do seu sacrificio pacifico se comer ao terceiro dia, aquelle que a offereceu não será acceito, nem lhe será imputado; coisa abominavel será, e a pessoa que comer d'ela levará a sua iniquidade.</p>
+<p><b>19.</b> E a carne que tocar alguma coisa immunda não se comerá; com fogo será queimada: mas da outra carne qualquer que estiver limpo comerá d'ela.</p>
+<p><b>20.</b> Porém, se alguma pessoa comer a carne do sacrificio pacifico, que é do Senhor, tendo ela sobre si a sua immundicia, aquella pessoa será extirpada dos seus povos.</p>
+<p><b>21.</b> E, se uma pessoa tocar alguma coisa immunda, como immundicia de homem, ou gado immundo, ou qualquer abominação immunda, e comer da carne do sacrificio pacifico, que é do Senhor, aquella pessoa será extirpada dos seus povos.</p>
+<p><b>22.</b> Depois fallou o Senhor a Moysés, dizendo:</p>
+<p><b>23.</b> Falla aos filhos de Israel, dizendo: Nenhuma gordura de boi, nem de carneiro, nem de cabra comereis,</p>
+<p><b>24.</b> Porém pode usar-se da gordura do corpo morto, e da gordura do dilacerado, para toda a obra, mas de nenhuma maneira a comereis;</p>
+<p><b>25.</b> Porque qualquer que comer a gordura do animal, do qual se offerecer ao Senhor offerta queimada, a pessoa que a comer será extirpada dos seus povos.</p>
+<p><b>26.</b> E nenhum sangue comereis em qualquer das vossas habitações, quer de aves quer de gado.</p>
+<p><b>27.</b> Toda a pessoa que comer algum sangue, aquella pessoa será extirpada dos seus povos.</p>
+<p><b>28.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>29.</b> Falla aos filhos de Israel, dizendo: Quem offerecer ao Senhor o seu sacrificio pacifico, trará a sua offerta ao Senhor do seu sacrificio pacifico.</p>
+<p><b>30.</b> As suas proprias mãos trarão as offertas queimadas do Senhor; a gordura do peito com o peito trará para movel-o por offerta movida perante o Senhor.</p>
+<p><b>31.</b> E o sacerdote queimará a gordura sobre o altar, porém o peito será de Aarão e de seus filhos.</p>
+<p><b>32.</b> Tambem a espadua direita dareis ao sacerdote por offerta alçada dos vossos sacrificios pacificos.</p>
+<p><b>33.</b> Aquelle dos filhos de Aarão que offerecer o sangue do sacrificio pacifico, e a gordura, aquelle terá a espadua direita para a sua porção;</p>
+<p><b>34.</b> Porque o peito movido e a espadua alçada tomei dos filhos de Israel dos seus sacrificios pacificos, e os dei a Aarão, o sacerdote, e a seus filhos, por estatuto perpetuo dos filhos de Israel.</p>
+<p><b>35.</b> Esta é a porção de Aarão e a porção de seus filhos das offertas queimadas do Senhor, no dia em que os apresentou para administrar o sacerdocio ao Senhor.</p>
+<p><b>36.</b> O que o Senhor ordenou que se lhes désse d'entre os filhos de Israel no dia em que os ungiu, estatuto perpetuo é pelas suas gerações.</p>
+<p><b>37.</b> Esta é a lei do holocausto, da offerta de manjares, e da expiação do peccado, e da expiação da culpa, e da offerta das consagrações, e do sacrificio pacifico.</p>
+<p><b>38.</b> Que o Senhor ordenou a Moysés no monte Sinai, no dia em que ordenou aos filhos de Israel que offerecessem as suas offertas ao Senhor no deserto de Sinai.</p>
   `
 
 };
