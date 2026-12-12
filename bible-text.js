@@ -7300,25 +7300,25 @@ window.BIBLE_READINGS = {
   `
   71: `
 <h3>Juizes 18</h3>
-<p><b>1.</b> N’aqueles dias não havia rei em Israel: e nos mesmos dias a tribu dos daneos buscava para si herança para habitar; porquanto até áquele dia entre as tribus d’Israel lhe não havia caido em herança bastante sorte.</p>
+<p><b>1.</b> naqueles dias não havia rei em Israel: e nos mesmos dias a tribu dos daneos buscava para si herança para habitar; porquanto até àquele dia entre as tribus de Israel lhe não havia caido em herança bastante sorte.</p>
 <p><b>2.</b> E enviaram os filhos de Dan da sua tribu cinco homens dos seus confins, homens valorosos, de Zora e de Estaol, a espiar e rastejar a terra; e lhes disseram: Ide, rastejae a terra. E vieram á montanha d’Ephraim, até á casa de Micah, e passaram ali a noite.</p>
 <p><b>3.</b> E quando eles estavam junto da casa de Micah, conheceram a voz do mancebo, do levita; e chegaram-se para lá, e lhe disseram: Quem te trouxe aqui, que fazes aqui, e que é o que tens aqui?</p>
 <p><b>4.</b> E ele lhes disse: Assim e assim me tem feito Micah; pois me tem alugado, e eu lhe sirvo de sacerdote.</p>
 <p><b>5.</b> Então lhe disseram: Ora pergunta a Deus, para que possamos saber se prosperará o caminho que levamos.</p>
 <p><b>6.</b> E disse-lhes o sacerdote: Ide em paz; o caminho que levardes está perante o Senhor.</p>
-<p><b>7.</b> Então foram-se aqueles cinco homens, e vieram a Lais; e viram que o povo que havia no meio d’ela estava seguro, conforme ao costume dos sidonios, quieto e confiado; nem havia possessor algum do reino que por causa alguma envergonhasse a alguem n’aquela terra: também estavam longe doa sidonios, e não tinham que fazer com ninguem.</p>
+<p><b>7.</b> Então foram-se aqueles cinco homens, e vieram a Lais; e viram que o povo que havia no meio dela estava seguro, conforme ao costume dos sidonios, quieto e confiado; nem havia possessor algum do reino que por causa alguma envergonhasse a alguem naquela terra: também estavam longe doa sidonios, e não tinham que fazer com ninguém.</p>
 <p><b>8.</b> Então voltaram a seus irmãos, a Zora e a Estaol: e seus irmãos lhes disseram: Que dizeis vós?</p>
-<p><b>9.</b> E eles disseram: Levantae-vos, e subamos a eles; porque examinámos a terra, e eis que é muitissimo boa; pois estareis tranquillos? não sejaes preguiçosos em irdes para entrar a possuir esta terra.</p>
-<p><b>10.</b> Quando lá chegardes, vereis a um povo confiado, e a terra é larga de extensão; porque Deus vol-a entregou na mão; logar em que não ha falta de coisa alguma que ha na terra.</p>
-<p><b>11.</b> Então partiram d’ali, da tribu dos daneos, de Zora e d’Estaol, seiscentos homens armados de armas de guerra.</p>
-<p><b>12.</b> E subiram, e acamparam-se em Kiriath-jearim, em Judah; pelo que chamaram a este logar Mahaneh-dan, até ao dia de hoje; eis que está por detraz de Kiriath-jearim.</p>
+<p><b>9.</b> E eles disseram: Levantae-vos, e subamos a eles; porque examinàmos a terra, e eis que é muitissimo boa; pois estareis tranquillos? não sejaes preguiçosos em irdes para entrar a possuir esta terra.</p>
+<p><b>10.</b> Quando lá chegardes, vereis a um povo confiado, e a terra é larga de extensão; porque Deus vol-a entregou na mão; lugar em que não ha falta de coisa alguma que ha na terra.</p>
+<p><b>11.</b> Então partiram d’ali, da tribu dos daneos, de Zora e destaol, seiscentos homens armados de armas de guerra.</p>
+<p><b>12.</b> E subiram, e acamparam-se em Kiriath-jearim, em Judah; pelo que chamaram a este lugar Mahaneh-dan, até ao dia de hoje; eis que está por detraz de Kiriath-jearim.</p>
 <p><b>13.</b> E d’ali passaram á montanha d’Ephraim; e vieram até á casa de Micah.</p>
-<p><b>14.</b> Então responderam os cinco homens, que foram espiar a terra de Lais, e disseram a seus irmãos: Sabeis vós também que n’aquelas casas ha um ephod, e terafins, e imagem de esculptura e de fundição? vêde pois agora o que haveis de fazer.</p>
+<p><b>14.</b> Então responderam os cinco homens, que foram espiar a terra de Lais, e disseram a seus irmãos: Sabeis vós também que naquelas casas ha um ephod, e terafins, e imagem de esculptura e de fundição? vêde pois agora o que haveis de fazer.</p>
 <p><b>15.</b> Então foram-se para lá, e vieram á casa do mancebo, o levita, em casa de Micah, e o saudaram.</p>
 <p><b>16.</b> E os seiscentos homens, que eram dos filhos de Dan, armados de suas armas de guerra, ficaram á entrada da porta.</p>
 <p><b>17.</b> Porém subindo os cinco homens, que foram espiar a terra, entraram n’ela, e tomaram a imagem d’esculptura, o ephod, e os terafins, e a imagem de fundição, ficando o sacerdote em pé á entrada da porta, com os seiscentos homens que estavam armados com as armas de guerra.</p>
 <p><b>18.</b> Entrando eles pois em casa de Micah, e tomando a imagem de esculptura, e o ephod, e os terafins, e a imagem de fundição, disse-lhes o sacerdote: Que estaes fazendo?</p>
-<p><b>19.</b> E eles lhe disseram: Cala-te, põe a mão na boca, e vem comnosco, e sê-nos por pae e sacerdote: é-te melhor que sejas sacerdote da casa d’um só homem, do que ser sacerdote d’uma tribu e d’uma geração em Israel?</p>
+<p><b>19.</b> E eles lhe disseram: Cala-te, põe a mão na boca, e vem comnosco, e sê-nos por pae e sacerdote: é-te melhor que sejas sacerdote da casa de um só homem, do que ser sacerdote de uma tribu e de uma geração em Israel?</p>
 <p><b>20.</b> Então alegrou-se o coração do sacerdote, e tomou o ephod, e os terafins, e a imagem de esculptura: e entrou no meio do povo.</p>
 <p><b>21.</b> Assim viraram, e partiram: e os meninos, e o gado, e a bagagem puzeram diante de si.</p>
 <p><b>22.</b> E, estando já longe da casa de Micah, os homens que estavam nas casas junto á casa de Micah, se convocaram, e alcançaram os filhos de Dan.</p>
@@ -7326,128 +7326,128 @@ window.BIBLE_READINGS = {
 <p><b>24.</b> Então ele disse: Os meus deuses, que eu fiz, me tomastes, juntamente com o sacerdote, e vos fostes; que mais me fica agora? Como pois me dizeis: Que é o que tens?</p>
 <p><b>25.</b> Porém os filhos de Dan lhe disseram: Não nos faças ouvir a tua voz, para que porventura homens de animo amargoso não se lancem sobre vós, e tu percas a tua vida, e a vida dos da tua casa.</p>
 <p><b>26.</b> Assim seguiram o seu caminho os filhos de Dan: e Micah, vendo que eram mais fortes do que ele, voltou, e tornou-se a sua casa.</p>
-<p><b>27.</b> Elles pois tomaram o que Micah tinha feito, e o sacerdote que tivera, e vieram a Lais, a um povo quieto e confiado, e os feriram ao fio da espada, e queimaram a cidade a fogo.</p>
-<p><b>28.</b> E ninguem houve que os livrasse, porquanto estavam longe de Sidon, e não tinham que fazer com ninguem, e a cidade estava no vale que está junto a Beth-rechob: depois reedificaram a cidade e habitaram n’ela.</p>
-<p><b>29.</b> E chamaram o nome da cidade Dan, conforme ao nome de Dan, seu pae, que nascera a Israel: sendo porém d’antes o nome d’esta cidade Lais.</p>
+<p><b>27.</b> eles pois tomaram o que Micah tinha feito, e o sacerdote que tivera, e vieram a Lais, a um povo quieto e confiado, e os feriram ao fio da espada, e queimaram a cidade a fogo.</p>
+<p><b>28.</b> E ninguém houve que os livrasse, porquanto estavam longe de Sidon, e não tinham que fazer com ninguém, e a cidade estava no vale que está junto a Beth-rechob: depois reedificaram a cidade e habitaram n’ela.</p>
+<p><b>29.</b> E chamaram o nome da cidade Dan, conforme ao nome de Dan, seu pae, que nascera a Israel: sendo porém antes o nome desta cidade Lais.</p>
 <p><b>30.</b> E os filhos de Dan levantaram para si aquela imagem de esculptura: e Jonathan, filho de Gerson, o filho de Manasseh, ele e seus filhos foram sacerdotes da tribu dos daneos, até ao dia do captiveiro da terra.</p>
-<p><b>31.</b> Assim pois a imagem d’esculptura que fizera Micah, estabeleceram entre si, todos os dias que a casa de Deus esteve em Silo. : cap. 17.6 e 21.25. Jos. 19.47. : cap. 13.25. Num. 13.17. Jos. 2.1. : cap. 17.1. : cap. 17.10. : I Reis 22.5. Isa. 30.1. Ose. 4.12. cap. 17.5. ver. 14. : I Reis 22.6. : Jos. 19.47. ver. 27, 28. : ver. 2. : Num. 13.30. Jos. 2.23, 24. : I Reis 23.3. : ver. 7, 27. Deu. 8.9. : Jos. 15.60. : ver. 2. : I Sam. 14.28. : cap. 17.5. : ver. 11. : ver. 2, 14. cap. 17.4, 5. : Job 21.5 e 29.9 e 40.4. Pro. 30.32. Miq. 7.16. cap. 17.10. : ver. 7, 10. Deu. 33.22. Jos. 19.47. : ver. 7. : Num. 13.21. II Sam. 10.6. : Jos. 19.47. Gen. 14.14. cap. 20.1. I Reis 12.29, 30 e 15.20. : cap. 13.1. I Sam. 4.2, 3, 10, 11. Psa. 78.60, 61. : Jos. 18.1. cap. 19.18 e 21.12.</p>
+<p><b>31.</b> Assim pois a imagem d’esculptura que fizera Micah, estabeleceram entre si, todos os dias que a casa de Deus esteve em Silo.</p>
 <h3>Juizes 19</h3>
-<p><b>1.</b> Aconteceu também n’aqueles dias, em que não havia rei em Israel que, houve um homem levita, que peregrinando aos lados da montanha de Ephraim, tomou para si uma mulher concubina, de Beth-lehem de Judah.</p>
-<p><b>2.</b> Porém a sua concubina fornicou contra ele, e foi-se d’ele para casa de seu pae, a Beth-lehem de Judah, e esteve ali alguns dias, a saber, quatro mezes.</p>
-<p><b>3.</b> E seu marido se levantou, e partiu após d’ela, para lhe falar conforme ao seu coração, e para tornar a trazel-a: e o seu moço e um par de jumentos iam com ele: e ela o levou a casa de seu pae, e, vendo-o o pae da moça, alegrou-se ao encontrar-se com ele.</p>
+<p><b>1.</b> Aconteceu também naqueles dias, em que não havia rei em Israel que, houve um homem levita, que peregrinando aos lados da montanha de Ephraim, tomou para si uma mulher concubina, de Beth-lehem de Judah.</p>
+<p><b>2.</b> Porém a sua concubina fornicou contra ele, e foi-se dele para casa de seu pae, a Beth-lehem de Judah, e esteve ali alguns dias, a saber, quatro mezes.</p>
+<p><b>3.</b> E seu marido se levantou, e partiu após dela, para lhe falar conforme ao seu coração, e para tornar a trazel-a: e o seu moço e um par de jumentos iam com ele: e ela o levou a casa de seu pae, e, vendo-o o pae da moça, alegrou-se ao encontrar-se com ele.</p>
 <p><b>4.</b> E seu sogro, o pae da moça, o deteve, e ficou com ele três dias: e comeram e beberam, e passaram ali a noite.</p>
 <p><b>5.</b> E sucedeu que ao quarto dia pela manhã madrugaram, e ele levantou-se para partir: então o pae da moça disse a seu genro: Conforta o teu coração com um bocado de pão, e depois partireis.</p>
 <p><b>6.</b> Assentaram-se pois, e comeram ambos juntos, e beberam; e disse o pae da moça ao homem: Peço-te que ainda esta noite queiras passal-a aqui, e alegre-se o teu coração.</p>
 <p><b>7.</b> Porém o homem levantou-se para partir: mas seu sogro o constrangeu a tornar a passar ali a noite.</p>
 <p><b>8.</b> E, madrugando ao quinto dia pela manhã para partir, disse o pae da moça: Ora conforta o teu coração. E detiveram-se até já declinar o dia: e ambos juntos comeram.</p>
-<p><b>9.</b> Então o homem levantou-se para partir, ele, e a sua concubina, e o seu moço: e disse-lhe seu sogro, o pae da moça: Eis que já o dia se abaixa, e já a tarde vem entrando, peço-te que aqui passes a noite; eis que já o dia vae acabando, passa aqui a noite, e que o teu coração se alegre; e amanhã de madrugada levantae-vos a caminhar, e vae-te para a tua tenda.</p>
-<p><b>10.</b> Porém o homem não quiz ali passar a noite, mas levantou-se, e partiu, e veio até defronte de Jebus (que é Jerusalem), e com ele o par de jumentos albardados, como também a sua concubina.</p>
-<p><b>11.</b> Estando pois já perto de Jebus, e tendo-se já declinado muito o dia, disse o moço a seu senhor: Caminhae agora, e retiremo-nos a esta cidade dos jebuseos, e passemos ali a noite.</p>
+<p><b>9.</b> Então o homem levantou-se para partir, ele, e a sua concubina, e o seu moço: e disse-lhe seu sogro, o pae da moça: Eis que já o dia se abaixa, e já a tarde vem entrando, peço-te que aqui passes a noite; eis que já o dia vae acabando, passa aqui a noite, e que o teu coração se alegre; e àmanhã de madrugada levantae-vos a caminhar, e vae-te para a tua tenda.</p>
+<p><b>10.</b> Porém o homem não quiz ali passar a noite, mas levantou-se, e partiu, e veio até defronte de Jebus (que é Jerusalém), e com ele o par de jumentos albardados, como também a sua concubina.</p>
+<p><b>11.</b> Estando pois já perto de Jebus, e tendo-se já declinado muito o dia, disse o moço a seu senhor: Caminhae agora, e retiremo-nos a esta cidade dos jebuseus, e passemos ali a noite.</p>
 <p><b>12.</b> Porém disse-lhe seu senhor: Não nos retiraremos a nenhuma cidade estranha, que não seja dos filhos de Israel: mas passaremos até Gibeah.</p>
-<p><b>13.</b> Disse mais a seu moço; Caminha, e cheguemos a um d’aqueles logares, e passemos em Gibeah ou em Ramah.</p>
+<p><b>13.</b> Disse mais a seu moço; Caminha, e cheguemos a um daqueles lugares, e passemos em Gibeah ou em Ramah.</p>
 <p><b>14.</b> Passaram pois adiante, e caminharam, e o sol se lhes poz junto a Gibeah, que é cidade de Benjamin.</p>
 <p><b>15.</b> E retiraram-se para lá, para entrarem a passar a noite em Gibeah; e, entrando ele, assentou-se na praça da cidade, porque não houve quem os recolhesse em casa para ali passarem a noite.</p>
-<p><b>16.</b> E eis que um homem velho vinha á tarde do seu trabalho do campo; e era este homem da montanha de Ephraim, mas peregrinava em Gibeah: eram porém os homens d’este logar filhos de Benjamin.</p>
-<p><b>17.</b> Levantando ele pois os olhos, viu a este passageiro na praça da cidade, e disse o velho: Para onde vaes, e d’onde vens?</p>
-<p><b>18.</b> E ele lhe disse: Passamos de Beth-lehem de Judah até aos lados da montanha de Ephraim, d’onde sou; porquanto fui a Beth-lehem de Judah: porém agora vou á casa do Senhor; e ninguem ha que me recolha em casa,</p>
+<p><b>16.</b> E eis que um homem velho vinha á tarde do seu trabalho do campo; e era este homem da montanha de Ephraim, mas peregrinava em Gibeah: eram porém os homens deste lugar filhos de Benjamin.</p>
+<p><b>17.</b> Levantando ele pois os olhos, viu a este passageiro na praça da cidade, e disse o velho: Para onde vaes, e de onde vens?</p>
+<p><b>18.</b> E ele lhe disse: Passamos de Beth-lehem de Judah até aos lados da montanha de Ephraim, de onde sou; porquanto fui a Beth-lehem de Judah: porém agora vou á casa do Senhor; e ninguém ha que me recolha em casa,</p>
 <p><b>19.</b> Ainda que ha palha e pasto para os nossos jumentos, e também pão e vinho ha para mim, e para a tua serva, e para o moço que vem com os teus servos: de coisa nenhuma ha falta.</p>
 <p><b>20.</b> Então disse o velho: Paz seja contigo; tudo quanto te faltar fique ao meu cargo: tão sómente não passes a noite na praça,</p>
 <p><b>21.</b> E trouxe-o a sua casa, e deu pasto aos jumentos: e, lavando-se os pés, comeram e beberam.</p>
-<p><b>22.</b> Estando eles alegrando o seu coração, eis que os homens d’aquela cidade (homens que eram filhos de Belial) cercaram a casa, batendo á porta; e falaram ao velho, senhor da casa, dizendo: Tira para fóra o homem que entrou em tua casa, para que o conheçamos.</p>
-<p><b>23.</b> E o homem, senhor da casa, saiu a eles, e disse-lhes: Não, irmãos meus, ora não façaes similhante mal: já que este homem entrou em minha casa, não façaes tal loucura.</p>
-<p><b>24.</b> Eis que a minha filha virgem e a concubina d’ele vol-as tirarei fóra; humilhae-as a elas, e fazei d’elas o que parecer bem aos vossos olhos; porém a este homem não façaes loucura similhante.</p>
-<p><b>25.</b> Porém aqueles homens não o quizeram ouvir: então aquele homem pegou da sua concubina, e lh’a tirou para fóra: e eles a conheceram e abusaram d’ela toda a noite até pela manhã, e, subindo a alva, a deixaram.</p>
-<p><b>26.</b> E ao romper da manhã veio a mulher, e caiu á porta da casa d’aquele homem, onde estava seu senhor, e ficou ali até que se fez claro.</p>
+<p><b>22.</b> Estando eles alegrando o seu coração, eis que os homens daquela cidade (homens que eram filhos de Belial) cercaram a casa, batendo á porta; e falaram ao velho, senhor da casa, dizendo: Tira para fora o homem que entrou em tua casa, para que o conheçamos.</p>
+<p><b>23.</b> E o homem, senhor da casa, saiu a eles, e disse-lhes: Não, irmãos meus, ora não façaes semelhante mal: já que este homem entrou em minha casa, não façaes tal loucura.</p>
+<p><b>24.</b> Eis que a minha filha virgem e a concubina dele vol-as tirarei fora; humilhae-as a elas, e fazei delas o que parecer bem aos vossos olhos; porém a este homem não façaes loucura semelhante.</p>
+<p><b>25.</b> Porém aqueles homens não o quizeram ouvir: então aquele homem pegou da sua concubina, e lh’a tirou para fora: e eles a conheceram e abusaram dela toda a noite até pela manhã, e, subindo a alva, a deixaram.</p>
+<p><b>26.</b> E ao romper da manhã veio a mulher, e caiu á porta da casa daquele homem, onde estava seu senhor, e ficou ali até que se fez claro.</p>
 <p><b>27.</b> E, levantando-se seu senhor pela manhã, e abrindo as portas da casa, e saindo a seguir o seu caminho, eis que a mulher, sua concubina, jazia á porta da casa, com as mãos sobre o limiar.</p>
-<p><b>28.</b> E ele lhe disse: Levanta-te, e vamo-nos, porém não respondeu; então pôl-a sobre o jumento, e levantou-se o homem, e foi-se para o seu logar.</p>
+<p><b>28.</b> E ele lhe disse: Levanta-te, e vamo-nos, porém não respondeu; então pôl-a sobre o jumento, e levantou-se o homem, e foi-se para o seu lugar.</p>
 <p><b>29.</b> Chegando pois á sua casa, tomou um cutelo, e pegou na sua concubina, e a despedaçou com os seus ossos em doze partes: e enviou-as por todos os termos de Israel.</p>
-<p><b>30.</b> E sucedeu que cada um que tal via dizia: Nunca tal se fez, nem se viu desde o dia em que os filhos d’Israel subiram da terra do Egito, até ao dia d’hoje: ponderae isto no coração, considerae, e fallae. : cap. 17.6 e 18.1 e 21.25. : cap. 17.7. : Gen. 18.5. : Jos. 18.28. : Jos. 15.8, 63. cap. 1.21. II Sam. 5.6. : Jos. 18.28. : Jos. 18.25. : Mat. 25.43. Heb. 13.2. : Jos. 18.1. cap. 18.31 e 20.18. I Sam. 1.3, 7. : Gen. 43.23. cap. 6.23. Gen. 19.2. : Gen. 24.32 e 43.24 e 18.4. João 13.5. : Gen. 19.4. cap. 20.5. Ose. 9.9 e 10.9. Deu. 13.13. Gen. 19.5. Rom. 1.26, 27. : Gen. 19.6, 7. II Sam. 13.12. : Gen. 19.8 e 34.2. Deu. 21.14. : Gen. 4.1. : cap. 20.5. : cap. 20.6. I Sam. 11.7. : cap. 20.7. Pro. 13.10.</p>
+<p><b>30.</b> E sucedeu que cada um que tal via dizia: Nunca tal se fez, nem se viu desde o dia em que os filhos de Israel subiram da terra do Egito, até ao dia d’hoje: ponderae isto no coração, considerae, e fallae.</p>
 <h3>Juizes 20</h3>
-<p><b>1.</b> Então todos os filhos d’Israel sairam, e a congregação se ajuntou, como se fôra um só homem, desde Dan até Berseba como também a terra de Gilead, ao Senhor em Mispah.</p>
-<p><b>2.</b> E dos cantos de todo o povo se apresentaram de todas as tribus d’Israel na congregação do povo de Deus quatrocentos mil homens de pé que arrancavam a espada.</p>
-<p><b>3.</b> (Ouviram pois os filhos de Benjamin que os filhos d’Israel haviam subido a Mispah) E disseram os filhos de Israel: Fallae, como sucedeu esta maldade?</p>
+<p><b>1.</b> Então todos os filhos de Israel sairam, e a congregação se ajuntou, como se fôra um só homem, desde Dan até Berseba como também a terra de Gilead, ao Senhor em Mispah.</p>
+<p><b>2.</b> E dos cantos de todo o povo se apresentaram de todas as tribus de Israel na congregação do povo de Deus quatrocentos mil homens de pé que arrancavam a espada.</p>
+<p><b>3.</b> (Ouviram pois os filhos de Benjamin que os filhos de Israel haviam subido a Mispah) E disseram os filhos de Israel: Fallae, como sucedeu esta maldade?</p>
 <p><b>4.</b> Então respondeu o homem levita, marido da mulher que fôra morta, e disse: Cheguei com a minha concubina a Gibeah cidade de Benjamin, para passar a noite;</p>
 <p><b>5.</b> E os cidadãos de Gibeah se levantaram contra mim, e cercaram a casa de noite: intentaram matar-me, e violaram a minha concubina, de maneira que morreu.</p>
-<p><b>6.</b> Então peguei na minha concubina, e fil-a em pedaços, e a enviei por toda a terra da herança d’Israel: porquanto fizeram tal maleficio e loucura em Israel.</p>
-<p><b>7.</b> Eis que todos sois filhos d’Israel: dae aqui a vossa palavra e conselho.</p>
+<p><b>6.</b> Então peguei na minha concubina, e fil-a em pedaços, e a enviei por toda a terra da herança de Israel: porquanto fizeram tal maleficio e loucura em Israel.</p>
+<p><b>7.</b> Eis que todos sois filhos de Israel: dae aqui a vossa palavra e conselho.</p>
 <p><b>8.</b> Então todo o povo se levantou como um só homem, dizendo: Nenhum de nós irá á sua tenda nem nenhum de nós se retirará á sua casa.</p>
 <p><b>9.</b> Porém isto é o que faremos a Gibeah: procederemos contra ela por sorte.</p>
-<p><b>10.</b> E tomaremos dez homens de cem de todas as tribus d’Israel, e cem de mil, e mil de dez mil, para tomarem mantimento para o povo: para que, vindo eles a Gibeah de Benjamin, lhe façam conforme a toda a loucura que tem feito em Israel.</p>
-<p><b>11.</b> Assim ajuntaram-se contra esta cidade todos os homens d’Israel, alliados como um só homem.</p>
-<p><b>12.</b> E as tribus d’Israel enviaram homens por toda a tribu de Benjamin, dizendo: Que maldade é esta que se fez entre vós?</p>
-<p><b>13.</b> Dae-nos pois agora aqueles homens, filhos de Belial, que estão em Gibeah, para que os matemos, e tiremos d’Israel o mal: porém os filhos de Benjamin não quizeram ouvir a voz de seus irmãos, os filhos d’Israel.</p>
-<p><b>14.</b> Antes os filhos de Benjamin se ajuntaram das cidades em Gibeah, para sairem a pelejar contra os filhos d’Israel.</p>
-<p><b>15.</b> E contaram-se n’aquele dia os filhos de Benjamin, das cidades, vinte e seis mil homens que arrancavam a espada, afóra os moradores de Gibeah, de que se contaram setecentos homens escolhidos.</p>
+<p><b>10.</b> E tomaremos dez homens de cem de todas as tribus de Israel, e cem de mil, e mil de dez mil, para tomarem mantimento para o povo: para que, vindo eles a Gibeah de Benjamin, lhe façam conforme a toda a loucura que tem feito em Israel.</p>
+<p><b>11.</b> Assim ajuntaram-se contra esta cidade todos os homens de Israel, alliados como um só homem.</p>
+<p><b>12.</b> E as tribus de Israel enviaram homens por toda a tribu de Benjamin, dizendo: Que maldade é esta que se fez entre vós?</p>
+<p><b>13.</b> Dae-nos pois agora aqueles homens, filhos de Belial, que estão em Gibeah, para que os matemos, e tiremos de Israel o mal: porém os filhos de Benjamin não quizeram ouvir a voz de seus irmãos, os filhos de Israel.</p>
+<p><b>14.</b> Antes os filhos de Benjamin se ajuntaram das cidades em Gibeah, para sairem a pelejar contra os filhos de Israel.</p>
+<p><b>15.</b> E contaram-se naquele dia os filhos de Benjamin, das cidades, vinte e seis mil homens que arrancavam a espada, afora os moradores de Gibeah, de que se contaram setecentos homens escolhidos.</p>
 <p><b>16.</b> Entre todo este povo havia setecentos homens escolhidos, canhotos, os quaes todos atiravam com a funda uma pedra a um cabello, e não erravam.</p>
-<p><b>17.</b> E contaram-se dos homens d’Israel, afóra os de Benjamin, quatrocentos mil homens que arrancavam da espada, e todos eles homens de guerra.</p>
-<p><b>18.</b> E levantaram-se os filhos d’Israel, e subiram a Beth-el, e perguntaram a Deus, e disseram: Quem d’entre nós subirá o primeiro a pelejar contra Benjamin? E disse o Senhor: Judah subirá primeiro.</p>
-<p><b>19.</b> Levantaram-se pois os filhos d’Israel pela manhã, e acamparam-se contra Gibeah.</p>
-<p><b>20.</b> E os homens d’Israel sairam á peleja contra Benjamin: e ordenaram os homens d’Israel contra eles a peleja ao pé de Gibeah.</p>
-<p><b>21.</b> Então os filhos de Benjamin sairam de Gibeah, e derribaram por terra n’aquele dia vinte e dois mil homens d’Israel.</p>
-<p><b>22.</b> Porém esforçou-se o povo dos homens d’Israel, e tornaram a ordenar a peleja no logar onde no primeiro dia a tinham ordenado.</p>
-<p><b>23.</b> E subiram os filhos d’Israel, e choraram perante o Senhor até á tarde, e perguntaram ao Senhor, dizendo: Tornar-me-hei a chegar á peleja contra os filhos de Benjamin, meu irmão? E disse o Senhor: Subi contra ele.</p>
-<p><b>24.</b> Chegaram-se pois os filhos d’Israel aos filhos de Benjamin, no dia seguinte.</p>
-<p><b>25.</b> Tambem os de Benjamin no dia seguinte lhes sairam ao encontro fóra de Gibeah, e derribaram ainda por terra mais dezoito mil homens, todos dos que arrancavam a espada.</p>
+<p><b>17.</b> E contaram-se dos homens de Israel, afora os de Benjamin, quatrocentos mil homens que arrancavam da espada, e todos eles homens de guerra.</p>
+<p><b>18.</b> E levantaram-se os filhos de Israel, e subiram a Beth-el, e perguntaram a Deus, e disseram: Quem d’entre nós subirá o primeiro a pelejar contra Benjamin? E disse o Senhor: Judah subirá primeiro.</p>
+<p><b>19.</b> Levantaram-se pois os filhos de Israel pela manhã, e acamparam-se contra Gibeah.</p>
+<p><b>20.</b> E os homens de Israel sairam á peleja contra Benjamin: e ordenaram os homens de Israel contra eles a peleja ao pé de Gibeah.</p>
+<p><b>21.</b> Então os filhos de Benjamin sairam de Gibeah, e derribaram por terra naquele dia vinte e dois mil homens de Israel.</p>
+<p><b>22.</b> Porém esforçou-se o povo dos homens de Israel, e tornaram a ordenar a peleja no lugar onde no primeiro dia a tinham ordenado.</p>
+<p><b>23.</b> E subiram os filhos de Israel, e choraram perante o Senhor até á tarde, e perguntaram ao Senhor, dizendo: Tornar-me-hei a chegar á peleja contra os filhos de Benjamin, meu irmão? E disse o Senhor: Subi contra ele.</p>
+<p><b>24.</b> Chegaram-se pois os filhos de Israel aos filhos de Benjamin, no dia seguinte.</p>
+<p><b>25.</b> também os de Benjamin no dia seguinte lhes sairam ao encontro fora de Gibeah, e derribaram ainda por terra mais dezoito mil homens, todos dos que arrancavam a espada.</p>
 <p><b>26.</b> Então todos os filhos de Israel, e todo o povo, subiram, e vieram a Beth-el, e choraram, e estiveram ali perante o Senhor, e jejuaram aquele dia até á tarde: e ofereceram holocaustos e ofertas pacificas perante o Senhor.</p>
-<p><b>27.</b> E os filhos d’Israel perguntaram ao Senhor (porquanto a arca do concerto de Deus estava ali n’aqueles dias;</p>
-<p><b>28.</b> E Phineas, filho d’Eleazar, filho d’Aarão, estava perante ele n’aqueles dias), dizendo: Sairei ainda mais a pelejar contra os filhos de Benjamin, meu irmão, ou pararei? E disse o Senhor; Subi, que amanhã eu t’o entregarei na mão.</p>
+<p><b>27.</b> E os filhos de Israel perguntaram ao Senhor (porquanto a arca do concerto de Deus estava ali naqueles dias;</p>
+<p><b>28.</b> E Phineas, filho deleazar, filho d’Aarão, estava perante ele naqueles dias), dizendo: Sairei ainda mais a pelejar contra os filhos de Benjamin, meu irmão, ou pararei? E disse o Senhor; Subi, que àmanhã eu t’o entregarei na mão.</p>
 <p><b>29.</b> Então Israel poz emboscadas em redor de Gibeah.</p>
-<p><b>30.</b> E subiram os filhos d’Israel ao terceiro dia contra os filhos de Benjamin, e ordenaram a peleja junto a Gibeah, como das outras vezes.</p>
-<p><b>31.</b> Então os filhos de Benjamin sairam ao encontro do povo, e desviaram-se da cidade: e começaram a ferir alguns do povo, atravessando-os, como das outras vezes, pelos caminhos (um dos quaes sobe para Beth-el, e o outro para Gibeah pelo campo), alguns trinta dos homens d’Israel.</p>
-<p><b>32.</b> Então os filhos de Benjamin disseram: Vão derrotados diante de nós como d’antes. Porém os filhos d’Israel disseram: Fujamos, e desviemol-os da cidade para os caminhos.</p>
-<p><b>33.</b> Então todos os homens de Israel se levantaram do seu logar, e ordenaram, a peleja em Baal-tamar: e a emboscada d’Israel saiu do seu logar, da caverna de Gibeah.</p>
+<p><b>30.</b> E subiram os filhos de Israel ao terceiro dia contra os filhos de Benjamin, e ordenaram a peleja junto a Gibeah, como das outras vezes.</p>
+<p><b>31.</b> Então os filhos de Benjamin sairam ao encontro do povo, e desviaram-se da cidade: e começaram a ferir alguns do povo, atravessando-os, como das outras vezes, pelos caminhos (um dos quaes sobe para Beth-el, e o outro para Gibeah pelo campo), alguns trinta dos homens de Israel.</p>
+<p><b>32.</b> Então os filhos de Benjamin disseram: Vão derrotados diante de nós como antes. Porém os filhos de Israel disseram: Fujamos, e desviemol-os da cidade para os caminhos.</p>
+<p><b>33.</b> Então todos os homens de Israel se levantaram do seu lugar, e ordenaram, a peleja em Baal-tamar: e a emboscada de Israel saiu do seu lugar, da caverna de Gibeah.</p>
 <p><b>34.</b> E dez mil homens escolhidos de todo o Israel vieram contra Gibeah, e a peleja se engraveceu: porém eles não sabiam que o mal lhes tocaria.</p>
-<p><b>35.</b> Então feriu o Senhor a Benjamin diante d’Israel; e desfizeram os filhos d’Israel n’aquele dia vinte e cinco mil e cem homens de Benjamin, todos dos que arrancavam espada.</p>
-<p><b>36.</b> E viram os filhos de Benjamin que estavam feridos: porque os homens d’Israel deram logar aos benjamitas, porquanto estavam confiados na emboscada que haviam posto contra Gibeah.</p>
+<p><b>35.</b> Então feriu o Senhor a Benjamin diante de Israel; e desfizeram os filhos de Israel naquele dia vinte e cinco mil e cem homens de Benjamin, todos dos que arrancavam espada.</p>
+<p><b>36.</b> E viram os filhos de Benjamin que estavam feridos: porque os homens de Israel deram lugar aos benjamitas, porquanto estavam confiados na emboscada que haviam posto contra Gibeah.</p>
 <p><b>37.</b> E a emboscada se apressou, e accommetteu a Gibeah: e a emboscada arremetteu contra ela, e feriu ao fio da espada toda a cidade.</p>
-<p><b>38.</b> E os homens d’Israel tinham um signal determinado com a emboscada, que era quando fizessem levantar da cidade uma grande nuvem de fumo.</p>
-<p><b>39.</b> Viraram-se pois os homens d’Israel na peleja; e já Benjamin começava a ferir, dos homens de Israel, quasi trinta homens, atravessando-os, porque diziam: Já infallivelmente estão derrotados diante de nós, como na peleja passada.</p>
+<p><b>38.</b> E os homens de Israel tinham um signal determinado com a emboscada, que era quando fizessem levantar da cidade uma grande nuvem de fumo.</p>
+<p><b>39.</b> Viraram-se pois os homens de Israel na peleja; e já Benjamin começava a ferir, dos homens de Israel, quase trinta homens, atravessando-os, porque diziam: Já infallivelmente estão derrotados diante de nós, como na peleja passada.</p>
 <p><b>40.</b> Então a nuvem de fumo se começou a levantar da cidade, como uma columna de fumo: e, virando-se Benjamin a olhar para traz de si, eis que o fumo da cidade subia ao céu.</p>
-<p><b>41.</b> E os homens d’Israel viraram os rostos, e os homens de Benjamin pasmaram; porque viram que o mal lhes tocaria.</p>
-<p><b>42.</b> E viraram as costas diante dos homens d’Israel, para o caminho do deserto; porém a peleja os apertou; e os das cidades os desfizeram no meio d’eles.</p>
+<p><b>41.</b> E os homens de Israel viraram os rostos, e os homens de Benjamin pasmaram; porque viram que o mal lhes tocaria.</p>
+<p><b>42.</b> E viraram as costas diante dos homens de Israel, para o caminho do deserto; porém a peleja os apertou; e os das cidades os desfizeram no meio deles.</p>
 <p><b>43.</b> E cercaram a Benjamin, e o seguiram, e descançadamente o pisaram, até diante de Gibeah, para o nascente do sol.</p>
 <p><b>44.</b> E cairam de Benjamin dezoito mil homens, todos estes sendo homens valentes.</p>
-<p><b>45.</b> Então viraram as costas, e fugiram para o deserto, á penha de Rimmon; rabiscaram ainda d’eles pelos caminhos uns cinco mil homens: e de perto os seguiram até Gideon, e feriram d’eles dois mil homens.</p>
-<p><b>46.</b> E foram todos os que de Benjamin n’aquele dia cairam vinte e cinco mil homens que arrancavam a espada, todos eles homens valentes.</p>
+<p><b>45.</b> Então viraram as costas, e fugiram para o deserto, á penha de Rimmon; rabiscaram ainda deles pelos caminhos uns cinco mil homens: e de perto os seguiram até Gideon, e feriram deles dois mil homens.</p>
+<p><b>46.</b> E foram todos os que de Benjamin naquele dia cairam vinte e cinco mil homens que arrancavam a espada, todos eles homens valentes.</p>
 <p><b>47.</b> Porém seiscentos homens viraram as costas e fugiram para o deserto, á penha de Rimmon: e ficaram na penha de Rimmon quatro mezes.</p>
-<p><b>48.</b> E os homens d’Israel voltaram para os filhos de Benjamin, e os feriram ao fio da espada, desde os homens da cidade até aos animaes, até a tudo quanto se achava, como também a todas as cidades quantas se acharam pozeram a fogo. : Deu. 13.12. Jos. 22.12. cap. 21.5. I Sam. 11.7. : cap. 18.29. I Sam. 3.20. II Sam. 3.10 e 24.2. Jui. 10.17 e 11.11. I Sam. 7.5 e 10.17. : cap. 8.10. : cap. 19.15. : cap. 19.22, 25, 26. : cap. 19.29. Jos. 7.15. : cap. 19.30. : Deu. 13.14. Jos. 22.13, 16. : Deu. 13.13. cap. 19.22. Deu. 17.12. : cap. 3.15. I Chr. 12.2. : ver. 23, 26. Num. 27.21. cap. 1.1. : Gen. 49.27. : ver. 26, 27. : ver. 21. : ver. 18. : Jos. 18.1. I Sam. 4.3, 4. : Jos. 24.33. Deu. 10.8 e 18.5. : Jos. 8.4. : Jos. 8.14. Isa. 47.11. : Jos. 8.15. : Jos. 8.19. : Jos. 8.20. : Jos. 15.32. : cap. 21.13.</p>
-  `,
+<p><b>48.</b> E os homens de Israel voltaram para os filhos de Benjamin, e os feriram ao fio da espada, desde os homens da cidade até aos animaes, até a tudo quanto se achava, como também a todas as cidades quantas se acharam pozeram a fogo.</p>
+  `
   72: `
 <h3>Juizes 21</h3>
-<p><b>1.</b> Ora tinham jurado os homens d’Israel em Mispah, dizendo: Nenhum de nós dará sua filha por mulher aos benjamitas.</p>
-<p><b>2.</b> Veiu pois o povo a Beth-el, e ali ficaram até á tarde diante de Deus: e levantaram a sua voz, e prantearam com grande pranto,</p>
-<p><b>3.</b> E disseram: Ah! Senhor Deus d’Israel, porque sucedeu isto em Israel, que hoje falte uma tribu em Israel?</p>
+<p><b>1.</b> Ora tinham jurado os homens de Israel em Mispah, dizendo: Nenhum de nós dará sua filha por mulher aos benjamitas.</p>
+<p><b>2.</b> veio pois o povo a Beth-el, e ali ficaram até á tarde diante de Deus: e levantaram a sua voz, e prantearam com grande pranto,</p>
+<p><b>3.</b> E disseram: Ah! Senhor Deus de Israel, porque sucedeu isto em Israel, que hoje falte uma tribu em Israel?</p>
 <p><b>4.</b> E sucedeu que, no dia seguinte, o povo pela manhã se levantou, e edificou ali um altar; e ofereceram holocaustos e ofertas pacificas.</p>
-<p><b>5.</b> E disseram os filhos d’Israel: Quem de todas as tribus d’Israel não subiu ao ajuntamento ao Senhor? Porque se tinha feito um grande juramento ácerca dos que não viessem ao Senhor a Mispah, dizendo: Morrerá certamente.</p>
-<p><b>6.</b> E arrependeram-se os filhos d’Israel ácerca de Benjamin, seu irmão, e disseram: Cortada é hoje d’Israel uma tribu.</p>
-<p><b>7.</b> Que faremos, ácerca de mulheres, com os que ficaram de resto, pois nós temos jurado pelo Senhor que nenhuma de nossas filhas lhes dariamos por mulheres?</p>
-<p><b>8.</b> E disseram: Ha alguma das tribus d’Israel que não subisse ao Senhor a Mispah? E eis que ninguem de Jabes de Gilead viera ao arraial, á congregação.</p>
+<p><b>5.</b> E disseram os filhos de Israel: Quem de todas as tribus de Israel não subiu ao ajuntamento ao Senhor? Porque se tinha feito um grande juramento àcerca dos que não viessem ao Senhor a Mispah, dizendo: Morrerá certamente.</p>
+<p><b>6.</b> E arrependeram-se os filhos de Israel àcerca de Benjamin, seu irmão, e disseram: Cortada é hoje de Israel uma tribu.</p>
+<p><b>7.</b> Que faremos, àcerca de mulheres, com os que ficaram de resto, pois nós temos jurado pelo Senhor que nenhuma de nossas filhas lhes dariamos por mulheres?</p>
+<p><b>8.</b> E disseram: Ha alguma das tribus de Israel que não subisse ao Senhor a Mispah? E eis que ninguém de Jabes de Gilead viera ao arraial, á congregação.</p>
 <p><b>9.</b> Porquanto o povo se contou: e eis que nenhum dos moradores de Jabes de Gilead se achou ali.</p>
-<p><b>10.</b> Então o ajuntamento enviou lá doze mil homens dos mais valentes, e lhes ordenou, dizendo: Ide, e ao fio da espada feri aos moradores de Jabes de Gilead, e ás mulheres e aos meninos.</p>
+<p><b>10.</b> Então o ajuntamento enviou lá doze mil homens dos mais valentes, e lhes ordenou, dizendo: Ide, e ao fio da espada feri aos moradores de Jabes de Gilead, e às mulheres e aos meninos.</p>
 <p><b>11.</b> Porém isto é o que haveis de fazer: A todo o macho e a toda a mulher que se houver deitado com um homem totalmente destruireis.</p>
 <p><b>12.</b> E acharam entre os moradores de Jabes de Gilead quatrocentas moças virgens, que não conheceram homem deitando-se com macho: e as trouxeram ao arraial, a Silo, que está na terra de Canaan.</p>
 <p><b>13.</b> Então todo o ajuntamento enviou, e falou aos filhos de Benjamin, que estavam na penha de Rimmon, e lhes proclamou a paz.</p>
 <p><b>14.</b> E ao mesmo tempo voltaram os benjamitas; e deram-lhes as mulheres que haviam guardado com vida, das mulheres de Jabes de Gilead: porém estas ainda lhes não bastaram.</p>
-<p><b>15.</b> Então o povo se arrependeu por causa de Benjamin: porquanto o Senhor tinha feito abertura nas tribus d’Israel.</p>
-<p><b>16.</b> E disseram os anciãos do ajuntamento: Que faremos ácerca de mulheres para os que ficaram de resto? pois as mulheres são destruidas de Benjamin.</p>
+<p><b>15.</b> Então o povo se arrependeu por causa de Benjamin: porquanto o Senhor tinha feito abertura nas tribus de Israel.</p>
+<p><b>16.</b> E disseram os anciãos do ajuntamento: Que faremos àcerca de mulheres para os que ficaram de resto? pois as mulheres são destruidas de Benjamin.</p>
 <p><b>17.</b> Disseram mais: A herança dos que ficaram de resto é de Benjamin, e nenhuma tribu de Israel deve ser destruida.</p>
-<p><b>18.</b> Porém nós não lhes poderemos dar mulheres de nossas filhas, porque os filhos d’Israel juraram, dizendo: Maldito aquele que der mulher aos benjamitas.</p>
+<p><b>18.</b> Porém nós não lhes poderemos dar mulheres de nossas filhas, porque os filhos de Israel juraram, dizendo: Maldito aquele que der mulher aos benjamitas.</p>
 <p><b>19.</b> Então disseram: Eis que de ano em ano ha solemnidade do Senhor em Silo, que se celebra para o norte de Beth-el, da banda do nascente do sol, pelo caminho alto que sobe de Beth-el a Sichem, e para o sul de Lebona.</p>
 <p><b>20.</b> E mandaram aos filhos de Benjamin, dizendo: Ide, e emboscae-vos nas vinhas,</p>
 <p><b>21.</b> E olhae, e eis ahi, saindo as filhas de Silo a dançar em ranchos, sahi vós das vinhas, e arrebatae-vos cada um sua mulher das filhas de Silo, e ide-vos á terra de Benjamin.</p>
-<p><b>22.</b> E será que, quando seus paes ou seus irmãos vierem a litigar comnosco, nós lhes diremos: Por amor de nós, tende compaixão d’eles, pois n’esta guerra não tomámos mulheres para cada um d’eles: porque não lh’as déstes vós, para que agora ficasseis culpados?</p>
-<p><b>23.</b> E os filhos de Benjamin o fizeram assim, e levaram mulheres conforme ao numero d’eles, das que arrebatavam dos ranchos que dançavam: e foram-se, e voltaram á sua herança, e reedificaram as cidades, e habitaram n’elas.</p>
-<p><b>24.</b> Tambem os filhos d’Israel partiram então d’ali, cada um para a sua tribu e para a sua geração: e sairam d’ali, cada um para a sua herança.</p>
-<p><b>25.</b> N’aqueles dias não havia rei em Israel: porém cada um fazia o que parecia recto aos seus olhos. : cap. 20.1. : cap. 20.18, 26. : II Sam. 24.25. : cap. 5.23. : I Sam. 11.1 e 31.11. : ver. 5. cap. 5.23. I Sam. 11.7. : Num. 31.17. : Jos. 18.1. : cap. 20.47. : ver. 6. : ver. 1. cap. 11.35. : Exo. 15.20. cap. 11.14. I Sam. 18.6. Jer. 31.13. : cap. 20.48. : cap. 17.6 e 18.1 e 19.1. Deu. 12.8.</p>
+<p><b>22.</b> E será que, quando seus paes ou seus irmãos vierem a litigar comnosco, nós lhes diremos: Por amor de nós, tende compaixão deles, pois n’esta guerra não tomàmos mulheres para cada um deles: porque não lh’as déstes vós, para que agora ficasseis culpados?</p>
+<p><b>23.</b> E os filhos de Benjamin o fizeram assim, e levaram mulheres conforme ao numero deles, das que arrebatavam dos ranchos que dançavam: e foram-se, e voltaram á sua herança, e reedificaram as cidades, e habitaram n’elas.</p>
+<p><b>24.</b> também os filhos de Israel partiram então d’ali, cada um para a sua tribu e para a sua geração: e sairam d’ali, cada um para a sua herança.</p>
+<p><b>25.</b> naqueles dias não havia rei em Israel: porém cada um fazia o que parecia reto aos seus olhos.</p>
 <h3>Ruth 1</h3>
 <p><b>1.</b> E sucedeu que, nos dias em que os juizes julgavam, houve uma fome na terra: pelo que um homem de Beth-lehem de Judah saiu a peregrinar nos campos de Moab, ele e sua mulher, e seus dois filhos:</p>
-<p><b>2.</b> E era o nome d’este homem Elimelech, e o nome de sua mulher Noemi, e os nomes de seus dois filhos Mahon e Chilion, ephrateos, de Beth-lehem de Judah: e vieram aos campos de Moab, e ficaram ali.</p>
+<p><b>2.</b> E era o nome deste homem Elimelech, e o nome de sua mulher Noemi, e os nomes de seus dois filhos Mahon e Chilion, ephrateos, de Beth-lehem de Judah: e vieram aos campos de Moab, e ficaram ali.</p>
 <p><b>3.</b> E morreu Elimelech, marido de Noemi: e ficou ela com os seus dois filhos,</p>
-<p><b>4.</b> Os quaes tomaram para si mulheres moabitas: e era o nome d’uma Orpha, e o nome da outra Ruth; e ficaram ali quasi dez anos.</p>
+<p><b>4.</b> Os quaes tomaram para si mulheres moabitas: e era o nome de uma Orpha, e o nome da outra Ruth; e ficaram ali quase dez anos.</p>
 <p><b>5.</b> E morreram também ambos, Mahalon e Chilion, ficando assim esta mulher desamparada dos seus dois filhos e de seu marido.</p>
 <p><b>6.</b> Então se levantou ela com as suas noras, e voltou dos campos de Moab: porquanto na terra de Moab ouviu que o Senhor tinha visitado o seu povo, dando-lhe pão.</p>
-<p><b>7.</b> Pelo que saiu do logar onde estivera, e as suas duas noras com ela. E, indo elas caminhando, para voltarem para a terra de Judah,</p>
-<p><b>8.</b> Disse Noemi ás suas duas noras: Ide, voltae cada uma á casa de sua mãe; e o Senhor use comvosco de benevolencia, como vós usastes com os defuntos e comigo.</p>
+<p><b>7.</b> Pelo que saiu do lugar onde estivera, e as suas duas noras com ela. E, indo elas caminhando, para voltarem para a terra de Judah,</p>
+<p><b>8.</b> Disse Noemi às suas duas noras: Ide, voltae cada uma á casa de sua mãe; e o Senhor use comvosco de benevolencia, como vós usastes com os defuntos e comigo.</p>
 <p><b>9.</b> O Senhor vos dê que acheis descanço cada uma em casa de seu marido. E, beijando-as ela, levantaram a sua voz e choraram.</p>
 <p><b>10.</b> E disseram-lhe: Certamente voltaremos contigo ao teu povo.</p>
 <p><b>11.</b> Porém Noemi disse: Tornae, minhas filhas, porque irieis comigo? tenho eu ainda no meu ventre mais filhos, para que vos fossem por maridos?</p>
@@ -7458,41 +7458,41 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Disse porém Ruth: Não me instes para que te deixe, e me torne de detraz de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares á noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus;</p>
 <p><b>17.</b> Onde quer que morreres morrerei eu, e ali serei sepultada: me faça assim o Senhor, e outro tanto, se outra coisa que não seja a morte me separar de ti.</p>
 <p><b>18.</b> Vendo ela, pois, que de todo estava resolvida para ir com ela, deixou de lhe falar.</p>
-<p><b>19.</b> Assim pois foram-se ambas, até que chegaram a Beth-lehem: e sucedeu que, entrando elas em Beth-lehem, toda a cidade se commoveu por causa d’elas, e diziam: Não é esta Noemi?</p>
+<p><b>19.</b> Assim pois foram-se ambas, até que chegaram a Beth-lehem: e sucedeu que, entrando elas em Beth-lehem, toda a cidade se commoveu por causa delas, e diziam: Não é esta Noemi?</p>
 <p><b>20.</b> Porém ela lhes dizia: Não me chameis Noemi; chamae-me Mara; porque grande amargura me tem dado o Todo-poderoso.</p>
 <p><b>21.</b> Cheia parti, porém vazia o Senhor me fez tornar: porque pois me chamareis Noemi? pois o Senhor testifica contra mim, e o Todo-poderoso me tem feito tanto mal.</p>
-<p><b>22.</b> Assim Noemi voltou, e com ela Ruth a moabita, sua nora, que voltou dos campos de Moab: e chegaram a Beth-lehem no principio da sega das cevadas. : Jui. 2.16. Gen. 12.10 e 26.1. II Reis 8.1. : Jui. 17.8. : ou, Naomi, que é agradavel. : Gen. 25.19. : Jui. 3.30. : Exo. 4.31. Luc. 1.68. Psa. 132.15. Mat. 6.11. : Jos. 24.15. II Tim. 1.16, 17, 18. : ver. 5. cap. 2.20 e 3.1. : Gen. 38.11. Deu. 25.5. : Jui. 2.15. Job 19.21. : Pro. 17.17 e 18.24. : Jui. 11.24. Jos. 24.15, 19. II Reis 2.2. Luc. 24.28. : II Reis 2.2, 4, 6. cap. 2.11, 13. : I Sam. 3.17 e 25.22. II Sam. 19.13. II Reis 6.31. : Act. 21.14. : Mat. 21.10. Isa. 23.7. Lam. 2.15. : que é, agradavel. : que é, amargosa. : Job 1.21. : Exo. 9.21, 32. cap. 2.23. II Sam. 21.9.</p>
+<p><b>22.</b> Assim Noemi voltou, e com ela Ruth a moabita, sua nora, que voltou dos campos de Moab: e chegaram a Beth-lehem no principio da sega das cevadas.</p>
 <h3>Ruth 2</h3>
 <p><b>1.</b> E tinha Noemi um parente de seu marido, homem valente e poderoso, da geração de Elimelech; e era o seu nome Boaz.</p>
-<p><b>2.</b> E Ruth a moabita disse a Noemi: Deixa-me ir ao campo, e apanharei espigas após d’aquele em cujos olhos eu achar graça. E ela lhe disse: Vae, minha filha.</p>
+<p><b>2.</b> E Ruth a moabita disse a Noemi: Deixa-me ir ao campo, e apanharei espigas após daquele em cujos olhos eu achar graça. E ela lhe disse: Vae, minha filha.</p>
 <p><b>3.</b> Foi pois, e chegou, e apanhava espigas no campo após dos segadores: e caiu-lhe em sorte uma parte do campo de Boaz, que era da geração de Elimelech.</p>
 <p><b>4.</b> E eis que Boaz veio de Beth-lehem, e disse aos segadores: O Senhor seja comvosco. E disseram-lhe eles: O Senhor te abençoe.</p>
 <p><b>5.</b> Depois disse Boaz a seu moço, que estava posto sobre os segadores: De quem é esta moça?</p>
 <p><b>6.</b> E respondeu o moço, que estava posto sobre os segadores, e disse: Esta é a moça moabita que voltou com Noemi dos campos de Moab.</p>
 <p><b>7.</b> Disse-me ela: Deixa-me colher espigas, e ajuntal-as entre as gavelas após dos segadores. Assim ela veio, e desde pela manhã está aqui até agora, a não ser um pouco que esteve sentada em casa.</p>
-<p><b>8.</b> Então disse Boaz a Ruth: Não ouves, filha minha? não vás colher a outro campo, nem tão pouco passes d’aqui: porém aqui te ajuntarás com as minhas moças.</p>
-<p><b>9.</b> Os teus olhos estarão attentos no campo que segarem, e irás após d’elas; não dei ordem aos moços, que te não toquem? tendo tu sede, vae aos vasos, e bebe do que os moços tirarem.</p>
+<p><b>8.</b> Então disse Boaz a Ruth: Não ouves, filha minha? não vàs colher a outro campo, nem tão pouco passes d’aqui: porém aqui te ajuntaràs com as minhas moças.</p>
+<p><b>9.</b> Os teus olhos estarão attentos no campo que segarem, e iràs após delas; não dei ordem aos moços, que te não toquem? tendo tu sede, vae aos vasos, e bebe do que os moços tirarem.</p>
 <p><b>10.</b> Então ela caiu sobre o seu rosto, e se inclinou á terra: e disse-lhe: Porque achei graça em teus olhos, para que faças caso de mim, sendo eu uma estrangeira?</p>
-<p><b>11.</b> E respondeu Boaz, e disse-lhe: Bem se me contou quanto fizeste a tua sogra, depois da morte de teu marido: e deixaste a teu pae e a tua mãe, e a terra onde nasceste, e vieste para um povo que d’antes não conheceste.</p>
+<p><b>11.</b> E respondeu Boaz, e disse-lhe: Bem se me contou quanto fizeste a tua sogra, depois da morte de teu marido: e deixaste a teu pae e a tua mãe, e a terra onde nasceste, e vieste para um povo que antes não conheceste.</p>
 <p><b>12.</b> O Senhor galardoe o teu feito: e seja cumprido o teu galardão do Senhor Deus de Israel, sob cujas azas te vieste abrigar.</p>
 <p><b>13.</b> E disse ela: Ache eu graça em teus olhos, senhor meu, pois me consolaste, e pois fallaste ao coração da tua serva, não sendo eu ainda como uma das tuas creadas.</p>
 <p><b>14.</b> E, sendo já horas de comer, disse-lhe Boaz: Achega-te aqui, e come do pão, e molha o teu bocado no vinagre. E ela se assentou ao lado dos segadores, e ele lhe deu do trigo tostado, e comeu, e se fartou, e ainda lhe sobejou.</p>
 <p><b>15.</b> E, levantando-se ela a colher, Boaz deu ordem aos seus moços, dizendo: Até entre as gavelas deixae-a colher, e não lh’o embaraceis.</p>
 <p><b>16.</b> E deixae cair alguns punhados, e deixae-os ficar, para que os colha, e não a reprehendaes.</p>
-<p><b>17.</b> E esteve ela apanhando n’aquele campo até á tarde: e debulhou o que apanhou, e foi quasi um epha de cevada.</p>
+<p><b>17.</b> E esteve ela apanhando naquele campo até á tarde: e debulhou o que apanhou, e foi quase um epha de cevada.</p>
 <p><b>18.</b> E tomou-o, e veio á cidade; e viu sua sogra o que tinha apanhado: também tirou, e deu-lhe o que lhe sobejara depois de fartar-se.</p>
 <p><b>19.</b> Então disse-lhe sua sogra: Onde colheste hoje, e onde trabalhaste? bemdito seja aquele que te reconheceu. E relatou a sua sogra com quem tinha trabalhado, e disse: O nome do homem com quem hoje trabalhei é Boaz.</p>
 <p><b>20.</b> Então Noemi disse a sua nora: Bemdito seja do Senhor, que ainda não tem deixado a sua beneficencia nem para com os vivos nem para com os mortos. Disse-lhe mais Noemi: Este homem é nosso parente chegado, e um d’entre os nossos remidores.</p>
-<p><b>21.</b> E disse Ruth, a moabita: Tambem ainda me disse: Com os moços que tenho te ajuntarás, até que acabem toda a sega que tenho.</p>
+<p><b>21.</b> E disse Ruth, a moabita: também ainda me disse: Com os moços que tenho te ajuntaràs, até que acabem toda a sega que tenho.</p>
 <p><b>22.</b> E disse Noemi a sua nora, Ruth: Melhor é, filha minha, que saias com as suas moças, para que n’outro campo não te encontrem.</p>
-<p><b>23.</b> Assim, ajuntou-se com as moças de Boaz, para colher até que a sega das cevadas e dos trigos se acabou; e ficou com a sua sogra. : cap. 3.2, 12 e 4.21. : Lev. 19.9. Deu. 24.19. : Psa. 129.8. Luc. 1.28. II The. 3.16. : cap. 1.22. : ou, os molhos. : I Sam. 25.23. : cap. 1.14, 16, 17. : I Sam. 24.19. : cap. 1.16. Psa. 17.8 e 35.8 e 57.2 e 63.8. : Gen. 33.15. I Sam. 1.18 e 25.41. : ver. 18. : ver. 14. : ver. 10. Psa. 41.2. : cap. 3.10. II Sam. 2.5. Job 29.13. Pro. 17.17. : cap. 3.9 e 4.6.</p>
-  `,
+<p><b>23.</b> Assim, ajuntou-se com as moças de Boaz, para colher até que a sega das cevadas e dos trigos se acabou; e ficou com a sua sogra.</p>
+  `
   73: `
 <h3>Ruth 3</h3>
 <p><b>1.</b> E disse-lhe Noemi, sua sogra: Minha filha, não hei de eu buscar descanço, para que fiques bem?</p>
 <p><b>2.</b> Ora pois, não é Boaz, com cujas moças estiveste, de nossa parentela? eis que esta noite padejará a cevada na eira.</p>
 <p><b>3.</b> Lava-te pois, e unge-te, e veste os teus vestidos, e desce á eira: porém não te dês a conhecer ao homem, até que tenha acabado de comer e beber.</p>
-<p><b>4.</b> E ha de ser que, quando ele se deitar, notarás o logar em que se deitar; então entra, e descobrir-lhe-has os pés, e te deitarás, e ele te fará saber o que deves fazer.</p>
+<p><b>4.</b> E ha de ser que, quando ele se deitar, notaràs o lugar em que se deitar; então entra, e descobrir-lhe-has os pés, e te deitaràs, e ele te fará saber o que deves fazer.</p>
 <p><b>5.</b> E ela lhe disse: Tudo quanto me disseres, farei.</p>
 <p><b>6.</b> Então foi para a eira, e fez conforme a tudo quanto sua sogra lhe tinha ordenado.</p>
 <p><b>7.</b> Havendo pois Boaz comido e bebido, e estando já o seu coração alegre, veio deitar-se ao pé de uma meda; então veio ela de mansinho, e lhe descobriu os pés, e se deitou.</p>
@@ -7501,55 +7501,55 @@ window.BIBLE_READINGS = {
 <p><b>10.</b> E disse ele: Bemdita sejas tu do Senhor, minha filha; melhor fizeste esta tua ultima beneficencia do que a primeira, pois após de nenhuns mancebos foste, quer pobres quer ricos.</p>
 <p><b>11.</b> Agora pois, minha filha, não temas; tudo quanto disseste te farei, pois toda a cidade do meu povo sabe que és mulher virtuosa.</p>
 <p><b>12.</b> Porém agora é muito verdade que eu sou remidor: mas ainda outro remidor ha mais chegado do que eu.</p>
-<p><b>13.</b> Fica-te aqui esta noite, e será que, pela manhã, se ele te redimir, bem está, ele te redima; porém, se te não quizer redimir, vive o Senhor, que eu te redimirei: deita-te aqui até amanhã.</p>
+<p><b>13.</b> Fica-te aqui esta noite, e será que, pela manhã, se ele te redimir, bem está, ele te redima; porém, se te não quizer redimir, vive o Senhor, que eu te redimirei: deita-te aqui até àmanhã.</p>
 <p><b>14.</b> Ficou-se pois deitada a seus pés até pela manhã, e levantou-se antes que podesse um conhecer a outro, porquanto disse: Não se saiba que alguma mulher veio á eira.</p>
 <p><b>15.</b> Disse mais: Dá cá o roupão que tens sobre ti, e tem mão n’ele. E ela teve mão n’ele; e ele mediu seis medidas de cevada, e lh’as poz em cima; então entrou na cidade,</p>
 <p><b>16.</b> E veio á sua sogra, a qual disse: Quem és tu, minha filha? E ela lhe contou tudo quanto aquele homem lhe fizera.</p>
-<p><b>17.</b> Disse mais: Estas seis medidas de cevada me deu, porque me disse: Não vás vazia a tua sogra.</p>
-<p><b>18.</b> Então disse ela: Está quieta, minha filha, até que saibas como irá o caso, porque aquele homem não descançará até que conclua hoje este negocio. : I Cor. 7.36. I Tim. 5.8. cap. 1.9. : cap. 2.8. : II Sam. 14.2. : Jui. 19.6, 9, 22. II Sam. 13.28. Est. 1.10. : Eze. 16.8. : ver. 12. cap. 2.20. : cap. 2.20. : Pro. 12.4. : ver. 9. cap. 4.1. : Deu. 25.5. cap. 4.5. Mat. 22.24. : Jui. 8.19. Jer. 4.2. : Rom. 12.17 e 14.16. I Cor. 10.32. II Cor. 8.21. I The. 5.22. : Psa. 37.3, 5.</p>
+<p><b>17.</b> Disse mais: Estas seis medidas de cevada me deu, porque me disse: Não vàs vazia a tua sogra.</p>
+<p><b>18.</b> Então disse ela: Está quieta, minha filha, até que saibas como irá o caso, porque aquele homem não descançará até que conclua hoje este negocio.</p>
 <h3>Ruth 4</h3>
 <p><b>1.</b> E Boaz subiu á porta, e assentou-se ali: e eis que o remidor de que Boaz tinha fallado ia passando, e disse-lhe: Ó fulano, desvia-te para cá, assenta-te aqui. E desviou-se para ali, e assentou-se.</p>
 <p><b>2.</b> Então tomou dez homens dos anciãos da cidade, e disse: Assentae-vos aqui. E assentaram-se.</p>
-<p><b>3.</b> Então disse ao remidor: Aquela parte da terra que foi de Elimelech, nosso irmão, Noemi, que tornou da terra dos moabitas, a vendeu.</p>
+<p><b>3.</b> Então disse ao remidor: aquela parte da terra que foi de Elimelech, nosso irmão, Noemi, que tornou da terra dos moabitas, a vendeu.</p>
 <p><b>4.</b> E disse eu: Manifestal-o-hei em teus ouvidos, dizendo: Toma-a diante dos habitantes, e diante dos anciãos do meu povo; se a has de redimir, redime-a, e, se não se houver de redimir, declara-m’o, para que o saiba, pois outro não ha senão tu que a redima, e eu depois de ti. Então disse ele: Eu a redimirei.</p>
-<p><b>5.</b> Disse porém Boaz: No dia em que tomares a terra da mão de Noemi, também a tomarás da mão de Ruth, a moabita, mulher do defunto, para suscitar o nome do defunto sobre a sua herdade.</p>
+<p><b>5.</b> Disse porém Boaz: No dia em que tomares a terra da mão de Noemi, também a tomaràs da mão de Ruth, a moabita, mulher do defunto, para suscitar o nome do defunto sobre a sua herdade.</p>
 <p><b>6.</b> Então disse o remidor: Para mim não a poderei redimir, para que não damne a minha herdade: redime tu a minha remissão para ti, porque eu não a poderei redimir.</p>
 <p><b>7.</b> Havia, pois, já de muito tempo este costume em Israel, emquanto a remissão e contracto, para confirmar todo o negocio, que o homem descalçava o sapato e o dava ao seu proximo: e isto era por testemunho em Israel.</p>
 <p><b>8.</b> Disse pois o remidor a Boaz: Toma-a para ti. E descalçou o sapato.</p>
 <p><b>9.</b> Então Boaz disse aos anciãos e a todo o povo: Sois hoje testemunhas de que tomei tudo quanto foi d’Elimelech, e de Chilion, e de Mahlon, da mão de Noemi,</p>
-<p><b>10.</b> E de que também tomo por mulher a Ruth, a moabita, que foi mulher de Mahlon, para suscitar o nome do defunto sobre a sua herdade, para que o nome do defunto não seja desarraigado d’entre seus irmãos e da porta do seu logar: d’isto sois hoje testemunhas.</p>
-<p><b>11.</b> E todo o povo que estava na porta, e os anciãos, disseram: Somos testemunhas: o Senhor faça a esta mulher, que entra na tua casa, como a Rachel e como a Leah, que ambas edificaram a casa d’Israel; e ha-te já valorosamente em Ephrata, e faze-te nome afamado em Beth-lehem.</p>
-<p><b>12.</b> E seja a tua casa como a casa de Perez (que Tamar pariu a Judah), da semente que o Senhor te der d’esta moça.</p>
+<p><b>10.</b> E de que também tomo por mulher a Ruth, a moabita, que foi mulher de Mahlon, para suscitar o nome do defunto sobre a sua herdade, para que o nome do defunto não seja desarraigado d’entre seus irmãos e da porta do seu lugar: d’isto sois hoje testemunhas.</p>
+<p><b>11.</b> E todo o povo que estava na porta, e os anciãos, disseram: Somos testemunhas: o Senhor faça a esta mulher, que entra na tua casa, como a Rachel e como a Leah, que ambas edificaram a casa de Israel; e ha-te já valorosamente em Ephrata, e faze-te nome afamado em Beth-lehem.</p>
+<p><b>12.</b> E seja a tua casa como a casa de Perez (que Tamar pariu a Judah), da semente que o Senhor te der desta moça.</p>
 <p><b>13.</b> Assim tomou Boaz a Ruth, e ela lhe foi por mulher; e ele entrou a ela, e o Senhor lhe deu conceição, e pariu um filho.</p>
 <p><b>14.</b> Então as mulheres disseram a Noemi: Bemdito seja o Senhor, que não deixou hoje de te dar remidor, e seja o seu nome afamado em Israel.</p>
-<p><b>15.</b> Elle te será por recreador da alma, e conservará a tua velhice, pois tua nora, que te ama, o pariu, e ela te é melhor do que sete filhos.</p>
+<p><b>15.</b> ele te será por recreador da alma, e conservará a tua velhice, pois tua nora, que te ama, o pariu, e ela te é melhor do que sete filhos.</p>
 <p><b>16.</b> E Noemi tomou o filho, e o poz no seu regaço, e foi sua ama.</p>
 <p><b>17.</b> E as visinhas lhe deram um nome, dizendo: A Noemi nasceu um filho. E chamaram o seu nome Obed. Este é o pae de Jessé, pae de David.</p>
 <p><b>18.</b> Estas são pois as gerações de Perez: Perez gerou a Esrom,</p>
 <p><b>19.</b> E Esrom gerou a Arão, e Arão gerou a Amminadab,</p>
 <p><b>20.</b> E Amminadab gerou a Nahasson, e Nahasson gerou a Salmon,</p>
 <p><b>21.</b> E Salmon gerou a Boaz, e Boaz gerou a Obed,</p>
-<p><b>22.</b> E Obed gerou a Jessé, e Jessé gerou a David. : cap. 3.12. : I Reis 21.8. Pro. 31.23. : Jer. 32.7, 8. Gen. 23.18. : Lev. 25.25. : Gen. 38.8. Deu. 25.5, 6. cap. 3.13. Mat. 22.24. : cap. 2.12, 13. : Deu. 25.7, 9. : Deu. 25.6. : Psa. 127.3 e 128.3. : Deu. 25.9. Gen. 35.16, 19. : Gen. 38.29. I Chr. 2.4. Mat. 1.3. I Sam. 2.20. : cap. 3.11. Gen. 29.31 e 33.5. : Luc. 1.58. Rom. 12.15. : I Sam. 1.8. : Luc. 1.58, 59. : Heb. Isai. : I Chr. 2.4, etc. Mat. 1.3. : Num. 1.7. Mat. 1.4, etc. : I Chr. 2.15. Mat. 1.6.</p>
+<p><b>22.</b> E Obed gerou a Jessé, e Jessé gerou a David.</p>
 <h3>I Samuel 1</h3>
 <p><b>1.</b> Houve um homem de Ramathaim de Zophim, da montanha de Ephraim, cujo nome era Elcana, filho de Jeroham, filho de Elihu, filho de Tohu, filho de Suph, ephrateo.</p>
-<p><b>2.</b> E este tinha duas mulheres: o nome d’uma era Anna, e o nome da outra Peninna: e Peninna tinha filhos, porém Anna não tinha filhos.</p>
+<p><b>2.</b> E este tinha duas mulheres: o nome de uma era Anna, e o nome da outra Peninna: e Peninna tinha filhos, porém Anna não tinha filhos.</p>
 <p><b>3.</b> Subia pois este homem da sua cidade de ano em ano a adorar e a sacrificar ao Senhor dos Exercitos em Silo: e estavam ali os sacerdotes do Senhor, Hophni e Phineas, os dois filhos d’Eli.</p>
 <p><b>4.</b> E sucedeu que no dia em que Elcana sacrificava dava ele porções a Peninna, sua mulher, e a todos os seus filhos, e a todas as suas filhas.</p>
 <p><b>5.</b> Porém a Anna dava uma parte excellente; porquanto a Anna amava, porém o Senhor lhe tinha cerrado a madre.</p>
 <p><b>6.</b> E a sua competidora excessivamente a irritava, para a embravecer: porquanto o Senhor lhe tinha cerrado a madre.</p>
 <p><b>7.</b> E assim o fazia ele de ano em ano: desde que subia á casa do Senhor, assim a outra a irritava: pelo que chorava, e não comia.</p>
 <p><b>8.</b> Então Elcana, seu marido, lhe disse: Anna, porque choras? e porque não comes? e porque está mal o teu coração? não te sou eu melhor do que dez filhos?</p>
-<p><b>9.</b> Então Anna se levantou, depois que comeram e beberam em Silo: e Eli, sacerdote, estava assentado n’uma cadeira, junto a um pilar do templo do Senhor.</p>
-<p><b>10.</b> Ella pois, com amargura de alma, orou ao Senhor, e chorou abundantemente.</p>
+<p><b>9.</b> Então Anna se levantou, depois que comeram e beberam em Silo: e Eli, sacerdote, estava assentado numa cadeira, junto a um pilar do templo do Senhor.</p>
+<p><b>10.</b> ela pois, com amargura de alma, orou ao Senhor, e chorou abundantemente.</p>
 <p><b>11.</b> E votou um voto, dizendo: Senhor dos Exercitos! se benignamente attenderes para a afflicção da tua serva, e de mim te lembrares, e da tua serva te não esqueceres, mas á tua serva deres um filho varão, ao Senhor o darei por todos os dias da sua vida, e sobre a sua cabeça não subirá navalha.</p>
 <p><b>12.</b> E sucedeu que, perseverando ela em orar perante o Senhor, Eli fez attenção á sua boca.</p>
 <p><b>13.</b> Porquanto Anna no seu coração fallava, só se moviam os seus beiços, porém não se ouvia a sua voz: pelo que Eli a teve por embriagada.</p>
-<p><b>14.</b> E disse-lhe Eli: Até quando estarás tu embriagada? aparta de ti o teu vinho.</p>
+<p><b>14.</b> E disse-lhe Eli: Até quando estaràs tu embriagada? aparta de ti o teu vinho.</p>
 <p><b>15.</b> Porém Anna respondeu, e disse: Não, senhor meu, eu sou uma mulher attribulada de espirito; nem vinho nem bebida forte tenho bebido: porém tenho derramado a minha alma perante o Senhor.</p>
 <p><b>16.</b> Não tenhas pois a tua serva por filha de Belial: porque da multidão dos meus cuidados e do meu desgosto tenho fallado até agora.</p>
 <p><b>17.</b> Então respondeu Eli, e disse: Vae em paz: e o Deus de Israel te conceda a tua petição que lhe pediste.</p>
-<p><b>18.</b> E disse ela: Ache a tua serva graça em teus olhos. Assim a mulher se foi seu caminho, e comeu, e o seu semblante já não era triste.</p>
-<p><b>19.</b> E levantaram-se de madrugada, e adoraram perante o Senhor, e tornaram-se, e vieram á sua casa, a Rama, e Elcana conheceu a Anna, sua mulher, e o Senhor se lembrou d’ela.</p>
+<p><b>18.</b> E disse ela: Ache a tua serva graça em teus olhos. Assim a mulher se foi seu caminho, e comeu, e o seu semblante já não era triste. [Antes de Cristo 1165]</p>
+<p><b>19.</b> E levantaram-se de madrugada, e adoraram perante o Senhor, e tornaram-se, e vieram á sua casa, a Rama, e Elcana conheceu a Anna, sua mulher, e o Senhor se lembrou dela.</p>
 <p><b>20.</b> E sucedeu que, passado algum tempo, Anna concebeu, e pariu um filho, e chamou o seu nome Samuel; porque, dizia ela, o tenho pedido ao Senhor.</p>
 <p><b>21.</b> E subiu aquele homem Elcana com toda a sua casa, a sacrificar ao Senhor o sacrificio annual e a cumprir o seu voto.</p>
 <p><b>22.</b> Porém Anna não subiu; mas disse a seu marido: Quando o menino fôr desmamado, então o levarei, para que appareça perante o Senhor, e lá fique para sempre.</p>
@@ -7558,30 +7558,30 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> E degolaram um bezerro: e assim trouxeram o menino a Eli.</p>
 <p><b>26.</b> E disse ela: Ah, meu senhor, viva a tua alma, meu senhor; eu sou aquela mulher que aqui esteve contigo, para orar ao Senhor.</p>
 <p><b>27.</b> Por este menino orava eu; e o Senhor me concedeu a minha petição, que eu lhe tinha pedido.</p>
-<p><b>28.</b> Pelo que também ao Senhor eu o entreguei, por todos os dias que viver: pois ao Senhor foi pedido. E ele adorou ali ao Senhor. : I Chr. 6.27, 34. Ruth 1.2. : Exo. 23.14. Deu. 16.16. Luc. 2.41. Deu. 12.5, 6, 7. Jos. 18.1. : Deu. 12.17, 18 e 16.11. : Gen. 30.2. : Job 24.21. : Ruth 4.15. : cap. 3.3. : Job 7.11 e 10.1. : Gen. 28.20. Num. 30.3. Jui. 11.30. Gen. 29.32. Exo. 4.31. II Sam. 16.12. Psa. 25.18. Gen. 8.1 e 30.22. : Num. 6.5. Jui. 13.5. : Psa. 62.8 e 142.2. : Deu. 13.13. : Jui. 18.6. Mar. 5.34. Luc. 7.50 e 8.48. Psa. 20.4, 5. : Gen. 33.15. Ruth 2.13. Ecc. 9.7. : Gen. 4.1 e 30.22. : que é, ouvido por Deus. : ver. 3. : Luc. 2.22. ver. 11, 28. cap. 2.11, 18 e 3.1. Exo. 21.6. : Num. 30.7. : II Sam. 7.25. : Deu. 12.5, 6, 11. : Jos. 18.1. : Luc. 2.22. : Gen. 42.15. II Reis 2.2, 4, 6. : Mat. 7.7. : ver. 11, 22.</p>
-  `,
+<p><b>28.</b> Pelo que também ao Senhor eu o entreguei, por todos os dias que viver: pois ao Senhor foi pedido. E ele adorou ali ao Senhor.</p>
+  `
   74: `
 <h3>I Samuel 2</h3>
 <p><b>1.</b> Então orou Anna, e disse: O meu coração exulta ao Senhor, o meu poder está exaltado no Senhor: a minha boca se dilatou sobre os meus inimigos, porquanto me alegro na tua salvação.</p>
-<p><b>2.</b> Não ha santo como é o Senhor; porque não ha outro fóra de ti: e rocha nenhuma ha como o nosso Deus.</p>
+<p><b>2.</b> Não ha santo como é o Senhor; porque não ha outro fora de ti: e rocha nenhuma ha como o nosso Deus.</p>
 <p><b>3.</b> Não multipliqueis palavras de altissimas altivezas, nem saiam coisas arduas da vossa boca: porque o Senhor é o Deus de conhecimento, e por ele são as obras pesadas na balança.</p>
 <p><b>4.</b> O arco dos fortes foi quebrado, e os que tropeçavam foram cingidos de força.</p>
 <p><b>5.</b> Os fartos se alugaram por pão, e cessaram os famintos: até a esteril pariu sete filhos, e a que tinha muitos filhos enfraqueceu.</p>
-<p><b>6.</b> O Senhor é o que tira a vida e a dá: faz descer á sepultura e faz tornar a subir d’ela.</p>
+<p><b>6.</b> O Senhor é o que tira a vida e a dá: faz descer á sepultura e faz tornar a subir dela.</p>
 <p><b>7.</b> O Senhor empobrece e enriquece: abaixa e também exalta.</p>
 <p><b>8.</b> Levanta o pobre do pó, e desde o esterco exalta o necessitado, para o fazer assentar entre os príncipes, para os fazer herdar o throno de gloria: porque do Senhor são os alicerces da terra, e assentou sobre eles o mundo.</p>
 <p><b>9.</b> Os pés dos seus santos guardará, porém os impios ficarão mudos nas trevas: porque o homem não prevalecerá pela força.</p>
 <p><b>10.</b> Os que contendem com o Senhor serão quebrantados, desde os céus trovejará sobre eles: o Senhor julgará as extremidades da terra: e dará força ao seu rei, e exaltará o poder do seu ungido.</p>
 <p><b>11.</b> Então Elcana foi-se a Rama, á sua casa: porém o menino ficou servindo ao Senhor, perante o sacerdote Eli.</p>
 <p><b>12.</b> Eram porém os filhos d’Eli filhos de Belial, não conheciam ao Senhor.</p>
-<p><b>13.</b> Porquanto o costume d’aqueles sacerdotes com o povo era que, offerecendo alguem algum sacrificio, vinha o moço do sacerdote, estando-se cozendo a carne, com um garfo de três dentes em sua mão;</p>
+<p><b>13.</b> Porquanto o costume daqueles sacerdotes com o povo era que, offerecendo alguem algum sacrificio, vinha o moço do sacerdote, estando-se cozendo a carne, com um garfo de três dentes em sua mão;</p>
 <p><b>14.</b> E dava com ele na caldeira, ou na panela, ou no caldeirão, ou na marmita; e tudo quanto o garfo tirava, o sacerdote tomava para si: assim faziam a todo o Israel que ia ali a Silo.</p>
-<p><b>15.</b> Tambem antes de queimarem a gordura vinha o moço do sacerdote, e dizia ao homem que sacrificava: Dá essa carne para assar ao sacerdote: porque não tomará de ti carne cozida, senão crua.</p>
+<p><b>15.</b> também antes de queimarem a gordura vinha o moço do sacerdote, e dizia ao homem que sacrificava: Dá essa carne para assar ao sacerdote: porque não tomará de ti carne cozida, senão crua.</p>
 <p><b>16.</b> E, dizendo-lhe o homem: Queimem primeiro a gordura de hoje, e depois toma para ti quanto desejar a tua alma, então ele lhe dizia: Não, agora a has de dar, e, se não, por força a tomarei.</p>
-<p><b>17.</b> Era pois muito grande o pecados d’estes mancebos perante o Senhor, porquanto os homens desprezavam a ofertas do Senhor.</p>
+<p><b>17.</b> Era pois muito grande o pecados destes mancebos perante o Senhor, porquanto os homens desprezavam a ofertas do Senhor.</p>
 <p><b>18.</b> Porém Samuel ministrava perante o Senhor, sendo ainda mancebo, vestido com um ephod de linho.</p>
 <p><b>19.</b> E sua mãe lhe fazia uma tunica pequena, e de ano em ano lh’a trazia, quando com seu marido subia a sacrificar o sacrificio annual.</p>
-<p><b>20.</b> E Eli abençoava a Elcana e a sua mulher, e dizia: O Senhor te dê semente d’esta mulher, pela petição que fez ao Senhor. E voltaram para o seu logar.</p>
+<p><b>20.</b> E Eli abençoava a Elcana e a sua mulher, e dizia: O Senhor te dê semente desta mulher, pela petição que fez ao Senhor. E voltaram para o seu lugar.</p>
 <p><b>21.</b> Visitou pois o Senhor a Anna, e concebeu, e pariu três filhos e duas filhas: e o mancebo Samuel crescia diante do Senhor.</p>
 <p><b>22.</b> Era porém Eli já muito velho, e ouvia tudo quanto seus filhos faziam a todo o Israel, e de como se deitavam com as mulheres que em bandos se ajuntavam á porta da tenda da congregação.</p>
 <p><b>23.</b> E disse-lhes: Porque fazeis taes coisas? porque ouço de todo este povo os vossos maleficios.</p>
@@ -7589,121 +7589,121 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> Peccando homem contra homem, os juizes o julgarão; peccando porém o homem contra o Senhor, quem rogará por ele? Mas não ouviram a voz de seu pae, porque o Senhor os queria matar.</p>
 <p><b>26.</b> E o mancebo Samuel ia crescendo, e fazia-se agradavel, assim para com o Senhor como também para com os homens.</p>
 <p><b>27.</b> E veio um homem de Deus a Eli, e disse-lhe: Assim diz o Senhor. Não me manifestei, na verdade, á casa de teu pae, estando eles ainda no Egito, na casa de Pharaó?</p>
-<p><b>28.</b> E m’o escolhi d’entre todas as tribus d’Israel por sacerdote, para oferecer sobre o meu altar, para accender o incenso, e para trazer o ephod perante mim, e dei á casa de teu pae todas as ofertas queimadas dos filhos d’Israel.</p>
-<p><b>29.</b> Porque dáes coices contra o sacrificio e contra a minha ofertas de manjares, que ordenei na minha morada, e honras a teus filhos mais do que a mim, para vos engordardes do principal de todas as ofertas do meu povo d’Israel?</p>
-<p><b>30.</b> Portanto, diz o Senhor Deus d’Israel: Na verdade tinha dito eu que a tua casa e a casa de teu pae andariam diante de mim perpetuamente; porém agora diz o Senhor: Longe de mim tal coisa, porque aos que me honram honrarei, porém os que me desprezam serão envilecidos.</p>
+<p><b>28.</b> E m’o escolhi d’entre todas as tribus de Israel por sacerdote, para oferecer sobre o meu altar, para accender o incenso, e para trazer o ephod perante mim, e dei á casa de teu pae todas as ofertas queimadas dos filhos de Israel.</p>
+<p><b>29.</b> Porque dàes coices contra o sacrificio e contra a minha ofertas de manjares, que ordenei na minha morada, e honras a teus filhos mais do que a mim, para vos engordardes do principal de todas as ofertas do meu povo de Israel?</p>
+<p><b>30.</b> Portanto, diz o Senhor Deus de Israel: Na verdade tinha dito eu que a tua casa e a casa de teu pae andariam diante de mim perpetuamente; porém agora diz o Senhor: Longe de mim tal coisa, porque aos que me honram honrarei, porém os que me desprezam serão envilecidos.</p>
 <p><b>31.</b> Eis que veem dias em que cortarei o teu braço e o braço da casa de teu pae, para que não haja mais velho algum em tua casa.</p>
-<p><b>32.</b> E verás o aperto da morada de Deus, em logar de todo o bem que houvera de fazer a Israel: nem haverá por todos os dias velho algum em tua casa.</p>
-<p><b>33.</b> O homem porém que eu te não desarraigar do meu altar seria para vos consumir os olhos e para te entristecer a alma: e toda a multidão da tua casa morrerá quando chegar á idade varonil.</p>
+<p><b>32.</b> E veràs o aperto da morada de Deus, em lugar de todo o bem que houvera de fazer a Israel: nem haverá por todos os dias velho algum em tua casa.</p>
+<p><b>33.</b> O homem porém que eu te não desarraigar do meu altar seria para vos consumir os olhos e para te entristecer a alma: e toda a multidão da tua casa morrerá quando chegar á edade varonil.</p>
 <p><b>34.</b> E isto te será por signal, a saber: o que sobrevirá a teus dois filhos, a Hophni e a Phineas, que ambos morrerão no mesmo dia.</p>
 <p><b>35.</b> E eu suscitarei para mim um sacerdote fiel, que obrará segundo o meu coração e a minha alma, e eu lhe edificarei uma casa firme, e andará sempre diante do meu ungido.</p>
-<p><b>36.</b> E será que todo aquele que ficar de resto da tua casa virá a inclinar-se diante d’ele por uma moeda de prata e por um bocado de pão, e dirá: Rogo-te que me admittas a algum ministerio sacerdotal, para que possa comer um pedaço de pão. : Phi. 4.6. Luc. 1.46, etc. Psa. 92.10 e 112.9. : Heb. corno. : Exo. 15.11. Deu. 3.24 e 32.4. Deu. 4.35. II Sam. 22.32. : Psa. 94.4. Mal. 3.13. Jud. 15. : Psa. 37.15, 17 e 76.4. Mal. 3.13. : Psa. 34.10. Luc. 1.53. : Psa. 113.9. Isa. 54.1. Jer. 15.9. : Deu. 32.39. Job 5.16. Ose. 6.1. : Job 1.21. Psa. 75.8. : Psa. 113.7, 8. Dan. 4.17. Luc. 1.52. Job 36.7. : Job 38.4, 5, 6. Psa. 24.2. Heb. 1.3. : Psa. 91.11 e 121.3. : Psa. 2.9. cap. 7.10. : Heb. o corno. : ver. 18. cap. 3.1. : Deu. 13.13. Jui. 2.10. Jer. 22.16. Rom. 1.28. : Lev. 3.3, 4, 5, 16. : Gen. 6.11. Mal. 2.8. : ver. 11. Exo. 28.4. II Sam. 6.14. : cap. 1.3. : Gen. 14.19. : Gen. 21.1. ver. 26. Jui. 13.24. cap. 3.19. Luc. 1.80 e 2.40. : Exo. 38.8. : Num. 15.30. : Jos. 11.20. Pro. 15.10. : ver. 21. Pro. 3.4. Luc. 2.52. Act. 2.47. Rom. 14.18. : I Reis 13.1. Exo. 4.14, 27. : Exo. 28.1, 4. Num. 16.5 e 18.1, 7. : Lev. 2.3, 10 e 6.16. Num. 5.9. : Deu. 32.15 e 12.5, 6. : Exo. 29.9. : Jer. 18.9, 10. Psa. 18.21 e 91.14. Mal. 2.9. : II Reis 2.27. Eze. 44.10. cap. 4.11, 18, 20 e 14.3 e 22.18, etc. : Zac. 8.4. : I Reis 13.3. cap. 4.11. : I Reis 2.35. I Chr. 29.22. Eze. 44.15. : II Sam. 7.11, 27. I Reis 11.38. Psa. 2.2 e 18.50. : I Reis 2.27.</p>
+<p><b>36.</b> E será que todo aquele que ficar de resto da tua casa virá a inclinar-se diante dele por uma moeda de prata e por um bocado de pão, e dirá: Rogo-te que me admittas a algum ministerio sacerdotal, para que possa comer um pedaço de pão.</p>
 <h3>I Samuel 3</h3>
-<p><b>1.</b> E o mancebo Samuel servia ao Senhor perante Eli: e a palavra do Senhor era de muita valia n’aqueles dias; não havia visão manifesta.</p>
-<p><b>2.</b> E sucedeu n’aquele dia que, estando Eli deitado no seu locar (e os seus olhos se começavam já a escurecer, que não podia ver),</p>
+<p><b>1.</b> E o mancebo Samuel servia ao Senhor perante Eli: e a palavra do Senhor era de muita valia naqueles dias; não havia visão manifesta.</p>
+<p><b>2.</b> E sucedeu naquele dia que, estando Eli deitado no seu locar (e os seus olhos se começavam já a escurecer, que não podia ver),</p>
 <p><b>3.</b> E estando também Samuel já deitado, antes que a lampada de Deus se apagasse no templo do Senhor, em que estava a arca de Deus,</p>
 <p><b>4.</b> O Senhor chamou a Samuel, e disse ele: Eis-me aqui.</p>
 <p><b>5.</b> E correu a Eli, e disse: Eis-me aqui, porque tu me chamaste. Mas ele disse: Não te chamei eu, torna a deitar-te. E foi e se deitou.</p>
 <p><b>6.</b> E o Senhor tornou a chamar outra vez a Samuel, e Samuel se levantou, e foi-se a Eli, e disse: Eis-me aqui, porque tu me chamaste. Mas ele disse: Não te chamei eu, filho meu, torna a deitar-te.</p>
 <p><b>7.</b> Porém Samuel ainda não conhecia ao Senhor, e ainda não lhe tinha sido manifestada a palavra do Senhor.</p>
 <p><b>8.</b> O Senhor pois tornou a chamar a Samuel terceira vez, e ele se levantou, e foi a Eli, e disse: Eis-me aqui, porque tu me chamaste. Então entendeu Eli que o Senhor chamava o mancebo.</p>
-<p><b>9.</b> Pelo que Eli disse a Samuel: Vae te deitar, e ha de ser que, se te chamar, dirás: Falla, Senhor, porque o teu servo ouve. Então Samuel foi e se deitou no seu logar.</p>
+<p><b>9.</b> Pelo que Eli disse a Samuel: Vae te deitar, e ha de ser que, se te chamar, diràs: Falla, Senhor, porque o teu servo ouve. Então Samuel foi e se deitou no seu lugar.</p>
 <p><b>10.</b> Então veio o Senhor, e poz-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Falla, porque o teu servo ouve.</p>
 <p><b>11.</b> E disse o Senhor a Samuel: Eis aqui vou eu a fazer uma coisa em Israel, a qual todo o que ouvir lhe tinirão ambas as orelhas.</p>
-<p><b>12.</b> N’aquele mesmo dia suscitarei contra Eli tudo quanto tenho fallado contra a sua casa: começal-o-hei e acabal-o-hei.</p>
+<p><b>12.</b> naquele mesmo dia suscitarei contra Eli tudo quanto tenho fallado contra a sua casa: começal-o-hei e acabal-o-hei.</p>
 <p><b>13.</b> Porque já eu lhe fiz saber que julgarei a sua casa para sempre, pela iniquidade que bem conhecia, porque, fazendo-se os seus filhos execraveis, não os reprehendeu.</p>
-<p><b>14.</b> Portanto, jurei á casa d’Eli que nunca jámais será expiada a iniquidade da casa d’Eli com sacrificio nem com ofertas de manjares.</p>
+<p><b>14.</b> Portanto, jurei á casa d’Eli que nunca jàmais será expiada a iniquidade da casa d’Eli com sacrificio nem com ofertas de manjares.</p>
 <p><b>15.</b> E Samuel ficou deitado até pela manhã, e então abriu as portas da casa do Senhor: porém temia Samuel de relatar esta visão a Eli.</p>
 <p><b>16.</b> Então chamou Eli a Samuel, e disse: Samuel, meu filho. E disse ele: Eis-me aqui.</p>
 <p><b>17.</b> E ele disse: Que é a palavra que te falou? peço-te que m’a não encubras: assim Deus te faça, e outro tanto, se me encobrires alguma palavra de todas as palavras que te falou.</p>
 <p><b>18.</b> Então Samuel lhe contou todas aquelas palavras, e nada lhe encobriu. E disse ele: O Senhor é, faça o que bem parecer aos seus olhos.</p>
 <p><b>19.</b> E crescia Samuel, e o Senhor era com ele, e nenhuma de todas as suas palavras deixou cair em terra.</p>
 <p><b>20.</b> E todo o Israel, desde Dan até Berseba, conheceu que Samuel estava confirmado por propheta do Senhor.</p>
-<p><b>21.</b> E continuou o Senhor a apparecer em Silo: porquanto o Senhor se manifestava a Samuel em Silo pela palavra do Senhor. : cap. 2.11. Psa. 74.9. Amós 8.11. ver. 21. : Gen. 27.1 e 48.10. cap. 2.22 e 4.15. : Exo. 27.21. Lev. 24.3. II Chr. 13.11. cap. 1.9. : Act. 19.2. : II Reis 21.22. Jer. 19.3. : cap. 2.30, 36. : cap. 2.29, 30, 31, etc. Eze. 7.3 e 18.30. cap. 2.12, 17, 22, 23, 25. : Num. 15.30, 31. Isa. 22.14. : Ruth 1.17. : Job 1.21 e 2.10. Psa. 39.19. Isa. 39.8. : cap. 2.21. Gen. 39.2, 21, 23. cap. 9.6. : Jui. 20.1. : ver. 1, 4.</p>
+<p><b>21.</b> E continuou o Senhor a apparecer em Silo: porquanto o Senhor se manifestava a Samuel em Silo pela palavra do Senhor.</p>
 <h3>I Samuel 4</h3>
 <p><b>1.</b> E veio a palavra de Samuel a todo o Israel: e Israel saiu ao encontro, á peleja, aos philisteos, e se acamparam junto a Eben-ezer: e os philisteos se acamparam junto a Afek.</p>
 <p><b>2.</b> E os philisteos se dispozeram em ordem de batalha, para sair ao encontro a Israel; e, estendendo-se a peleja, Israel foi ferido diante dos philisteos, porque feriram na batalha, no campo, uns quatro mil homens.</p>
-<p><b>3.</b> E tornando o povo ao arraial, disseram os anciãos d’Israel: Porque nos feriu o Senhor hoje diante dos philisteos? tragamos de Silo a arca do concerto do Senhor, e venha no meio de nós, para que nos livre da mão de nossos inimigos.</p>
+<p><b>3.</b> E tornando o povo ao arraial, disseram os anciãos de Israel: Porque nos feriu o Senhor hoje diante dos philisteos? tragamos de Silo a arca do concerto do Senhor, e venha no meio de nós, para que nos livre da mão de nossos inimigos.</p>
 <p><b>4.</b> Enviou pois o povo a Silo, e trouxeram de lá a arca do concerto do Senhor dos exercitos, que habita entre os cherubins: e os dois filhos d’Eli, Hophni e Phineas estavam ali com a arca do concerto de Deus.</p>
 <p><b>5.</b> E sucedeu que, vindo a arca do concerto do Senhor ao arraial, todo o Israel jubilou com grande jubilo, até que a terra estremeceu.</p>
 <p><b>6.</b> E os philisteos, ouvindo a voz do jubilo, disseram: Que voz de tão grande jubilo é esta no arraial dos hebreos? então souberam que a arca do Senhor era vinda ao arraial.</p>
-<p><b>7.</b> Pelo que os philisteos se atemorisaram; porque diziam: Deus veio ao arraial. E diziam mais: Ai de nós! que tal nunca jámais sucedeu antes.</p>
-<p><b>8.</b> Ai de nós! quem nos livrará da mão d’estes grandiosos deuses? estes são os deuses que feriram aos egypcios com todas as pragas junto ao deserto.</p>
+<p><b>7.</b> Pelo que os philisteos se atemorisaram; porque diziam: Deus veio ao arraial. E diziam mais: Ai de nós! que tal nunca jàmais sucedeu antes.</p>
+<p><b>8.</b> Ai de nós! quem nos livrará da mão destes grandiosos deuses? estes são os deuses que feriram aos egypcios com todas as pragas junto ao deserto.</p>
 <p><b>9.</b> Esforçae-vos, e sêde homens, ó philisteos, para que porventura não venhaes a servir aos hebreos, como eles serviram a vós; sêde pois homens, e pelejae.</p>
 <p><b>10.</b> Então pelejaram os philisteos, e Israel foi ferido, e fugiram cada um para a sua tenda; e foi tão grande o estrago, que cairam de Israel trinta mil homens de pé.</p>
 <p><b>11.</b> E foi tomada a arca de Deus: e os dois filhos d’Eli, Hophni e Phineas, morreram.</p>
 <p><b>12.</b> Então correu da batalha um homem de Benjamin, e chegou no mesmo dia a Silo: e trazia os vestidos rotos, e terra sobre a cabeça.</p>
 <p><b>13.</b> E, chegando ele, eis que Eli estava assentado sobre uma cadeira, vigiando ao pé do caminho; porquanto o seu coração estava tremendo pela arca de Deus: entrando pois aquele homem a annunciar isto na cidade, toda a cidade gritou.</p>
 <p><b>14.</b> E Eli, ouvindo a voz do grito, disse: Que voz de alvoroço é esta? Então chegou aquele homem a grande pressa, e veio, e o annunciou a Eli.</p>
-<p><b>15.</b> E era Eli da idade de noventa e oito anos: e estavam os seus olhos tão escurecidos, que já não podia ver.</p>
+<p><b>15.</b> E era Eli da edade de noventa e oito anos: e estavam os seus olhos tão escurecidos, que já não podia ver.</p>
 <p><b>16.</b> E disse aquele homem a Eli: Eu sou o que venho da batalha; porque eu fugi hoje da batalha. E disse ele: Que coisa sucedeu, filho meu?</p>
 <p><b>17.</b> Então respondeu o que trazia as novas, e disse: Israel fugiu de diante dos philisteos, e houve também grande desfeita entre o povo: e, de mais d’isto, também teus dois filhos, Hophni e Phineas, morreram, e a arca de Deus é tomada.</p>
 <p><b>18.</b> E sucedeu que, fazendo ele menção da arca de Deus, Eli caiu da cadeira para traz, da banda da porta, e quebrou-se-lhe o pescoço e morreu: porquanto o homem era velho e pesado; e tinha ele julgado a Israel quarenta anos.</p>
 <p><b>19.</b> E, estando sua nora, a mulher de Phineas, gravida, e proxima ao parto, e ouvindo estas novas, de que a arca de Deus era tomada, e de que seu sogro e seu marido morreram, encurvou-se e pariu; porquanto as dores lhe sobrevieram.</p>
-<p><b>20.</b> E, ao tempo em que ia morrendo, disseram as mulheres que estavam com ela: Não temas, pois pariste um filho. Ella porém não respondeu, nem fez caso d’isso.</p>
+<p><b>20.</b> E, ao tempo em que ia morrendo, disseram as mulheres que estavam com ela: Não temas, pois pariste um filho. ela porém não respondeu, nem fez caso d’isso.</p>
 <p><b>21.</b> E chamou ao menino Icabod, dizendo: Foi-se a gloria de Israel. Porquanto a arca de Deus foi levada presa, e por causa de seu sogro e de seu marido.</p>
-<p><b>22.</b> E disse: De Israel a gloria é levada presa: pois é tomada a arca de Deus. : cap. 5.1 e 7.13. : II Sam. 6.2. Psa. 80.1 e 99.1. Exo. 25.18, 22. Num. 7.89. : I Cor. 16.13. : Jui. 13.1. : ver. 2. Lev. 26.17. Deu. 28.25. Psa. 78.9, 62. : cap. 2.32. Psa. 78.61. cap. 2.34. Psa. 78.64. : II Sam. 1.2. Jos. 7.6. II Sam. 13.19 e 15.32. Neh. 9.1. Job 2.12. : cap. 1.9. : cap. 3.2. : II Sam. 1.4. : Gen. 35.17. : que é, onde é a gloria. : cap. 14.3. : Psa. 26.8 e 78.61.</p>
+<p><b>22.</b> E disse: De Israel a gloria é levada presa: pois é tomada a arca de Deus.</p>
 <h3>I Samuel 5</h3>
 <p><b>1.</b> Os philisteos pois tomaram a arca de Deus, e a trouxeram de Eben-ezer, a Asdod.</p>
 <p><b>2.</b> E tomaram os philisteos a arca de Deus, e a metteram na casa de Dagon, e a pozeram junto a Dagon.</p>
-<p><b>3.</b> Levantando-se porém de madrugada os d’Asdod, no dia seguinte, eis que Dagon estava caido com o rosto em terra diante da arca do Senhor: e tomaram a Dagon, e tornaram a pôl-o no seu logar.</p>
+<p><b>3.</b> Levantando-se porém de madrugada os d’Asdod, no dia seguinte, eis que Dagon estava caido com o rosto em terra diante da arca do Senhor: e tomaram a Dagon, e tornaram a pôl-o no seu lugar.</p>
 <p><b>4.</b> E, levantando-se de madrugada no dia seguinte pela manhã, eis que Dagon jazia caido com o rosto em terra diante da arca do Senhor; e a cabeça de Dagon e ambas as palmas das suas mãos cortadas sobre o lumiar; sómente o tronco ficou a Dagon.</p>
 <p><b>5.</b> Pelo que nem os sacerdotes de Dagon, nem nenhum de todos os que entram na casa de Dagon pisam o lumiar de Dagon em Asdod, até ao dia d’hoje.</p>
 <p><b>6.</b> Porém a mão do Senhor se aggravou sobre os d’Asdod, e os assollou: e os feriu com hemorrhoidas, a Asdod e aos seus termos.</p>
 <p><b>7.</b> Vendo então os homens d’Asdod que assim foi, disseram: Não fique comnosco a arca do Deus de Israel; pois a sua mão é dura sobre nós, e sobre Dagon, nosso deus.</p>
-<p><b>8.</b> Pelo que enviaram e congregaram a si todos os príncipes dos philisteos, e disseram: Que faremos nós da arca do Deus d’Israel? E responderam: A arca do Deus d’Israel dará volta a Gath. Assim a rodearam com a arca do Deus de Israel.</p>
-<p><b>9.</b> E sucedeu que, desde que a rodearam com ela, a mão do Senhor veio contra aquela cidade, com mui grande vexação: pois feriu aos homens d’aquela cidade, desde o pequeno até ao grande: e tinham hemorrhoidas nas partes secretas.</p>
-<p><b>10.</b> Então enviaram a arca de Deus a Ekron. Succedeu porém que, vindo a arca de Deus a Ekron, os de Ekron exclamaram, dizendo: Transportaram para mim a arca do Deus de Israel, para me matarem, a mim e ao meu povo.</p>
-<p><b>11.</b> E enviaram, e congregaram a todos os príncipes dos philisteos, e disseram: Enviae a arca do Deus de Israel, e torne para o seu logar, para que não mate nem a mim nem ao meu povo. Porque havia mortal vexação em toda a cidade, e a mão de Deus muito se aggravara ali.</p>
-<p><b>12.</b> E os homens que não morriam eram tão feridos com hemorrhoidas que o clamor da cidade subia até o céu. : cap. 4.1 e 7.12. : Jui. 16.23. : Isa. 19.1 e 46.1, 2. Isa. 46.7. : Jer. 50.2. Eze. 6.4, 6. Miq. 1.7. : Sof. 1.9. : ver. 7, 11. Exo. 9.3. Psa. 32.4. Act. 3.11. cap. 6.5. Deu. 28.27. Psa. 78.66. : Deu. 2.15. cap. 7.13 e 12.15. ver. 6, 11. Psa. 78.66. : ver. 6, 9.</p>
-  `,
+<p><b>8.</b> Pelo que enviaram e congregaram a si todos os príncipes dos philisteos, e disseram: Que faremos nós da arca do Deus de Israel? E responderam: A arca do Deus de Israel dará volta a Gath. Assim a rodearam com a arca do Deus de Israel.</p>
+<p><b>9.</b> E sucedeu que, desde que a rodearam com ela, a mão do Senhor veio contra aquela cidade, com mui grande vexação: pois feriu aos homens daquela cidade, desde o pequeno até ao grande: e tinham hemorrhoidas nas partes secretas.</p>
+<p><b>10.</b> Então enviaram a arca de Deus a Ekron. sucedeu porém que, vindo a arca de Deus a Ekron, os de Ekron exclamaram, dizendo: Transportaram para mim a arca do Deus de Israel, para me matarem, a mim e ao meu povo.</p>
+<p><b>11.</b> E enviaram, e congregaram a todos os príncipes dos philisteos, e disseram: Enviae a arca do Deus de Israel, e torne para o seu lugar, para que não mate nem a mim nem ao meu povo. Porque havia mortal vexação em toda a cidade, e a mão de Deus muito se aggravara ali.</p>
+<p><b>12.</b> E os homens que não morriam eram tão feridos com hemorrhoidas que o clamor da cidade subia até o céu.</p>
+  `
   75: `
 <h3>I Samuel 6</h3>
 <p><b>1.</b> Havendo pois estado a arca do Senhor na terra dos philisteos sete mezes,</p>
-<p><b>2.</b> Os philisteos chamaram os sacerdotes e os adivinhadores, dizendo: Que faremos nós da arca do Senhor? fazei-nos saber com que a tornaremos a enviar ao seu logar.</p>
+<p><b>2.</b> Os philisteos chamaram os sacerdotes e os adivinhadores, dizendo: Que faremos nós da arca do Senhor? fazei-nos saber com que a tornaremos a enviar ao seu lugar.</p>
 <p><b>3.</b> Os quaes disseram: Se enviardes a arca do Deus de Israel, não a envieis vazia, porém sem falta lhe enviareis uma ofertas para a expiação da culpa: então sereis curados, e se vos fará saber porque a sua mão se não tira de vós.</p>
 <p><b>4.</b> Então disseram: Qual é a expiação da culpa que lhe havemos de render? E disseram: Segundo o numero dos príncipes dos philisteos, cinco hemorrhoidas de oiro e cinco ratos de oiro: porquanto a praga é uma mesma sobre todos vós e sobre todos os vossos príncipes.</p>
 <p><b>5.</b> Fazei pois umas imagens das vossas hemorrhoidas e as imagens dos vossos ratos, que andam destruindo a terra, e dae gloria ao Deus de Israel: porventura alliviará a sua mão de cima de vós, e de cima do vosso deus, e de cima da vossa terra.</p>
 <p><b>6.</b> Porque pois endurecereis o vosso coração, como os egypcios e Pharaó endureceram o seu coração? porventura depois de os haver tratado tão mal, os não deixaram ir, e eles não se foram?</p>
-<p><b>7.</b> Agora, pois, tomae e fazei-vos um carro novo, e tomae duas vacas que criem, sobre as quaes não tenha subido o jugo, e atae as vacas ao carro, e levae os seus bezerros d’após d’elas a casa.</p>
-<p><b>8.</b> Então tomae a arca do Senhor, e ponde-a sobre o carro, e mettei n’um cofre, ao seu lado, as figuras de oiro que lhe haveis de render em expiação da culpa, e assim a enviareis, para que se vá.</p>
+<p><b>7.</b> Agora, pois, tomae e fazei-vos um carro novo, e tomae duas vacas que criem, sobre as quaes não tenha subido o jugo, e atae as vacas ao carro, e levae os seus bezerros d’após delas a casa.</p>
+<p><b>8.</b> Então tomae a arca do Senhor, e ponde-a sobre o carro, e mettei num cofre, ao seu lado, as figuras de oiro que lhe haveis de render em expiação da culpa, e assim a enviareis, para que se vá.</p>
 <p><b>9.</b> Vêde então: se subir pelo caminho do seu termo a Beth-semes, foi ele que nos fez este grande mal; e, se não, saberemos que não nos tocou a sua mão, e que isto nos sucedeu por acaso.</p>
 <p><b>10.</b> E assim fizeram aqueles homens, e tomaram duas vacas que criavam, e as ataram ao carro: e os seus bezerros encerraram em casa.</p>
 <p><b>11.</b> E pozeram a arca do Senhor sobre o carro, como também o cofre com os ratos de oiro e com as imagens das suas hemorrhoidas.</p>
-<p><b>12.</b> Então as vacas se encaminharam direitamente pelo caminho de Beth-semes, e seguiam um mesmo caminho, andando e berrando, sem se desviarem nem para a direita nem para a esquerda: e os príncipes dos philisteos foram atraz d’elas, até ao termo de Beth-semes.</p>
+<p><b>12.</b> Então as vacas se encaminharam direitamente pelo caminho de Beth-semes, e seguiam um mesmo caminho, andando e berrando, sem se desviarem nem para a direita nem para a esquerda: e os príncipes dos philisteos foram atraz delas, até ao termo de Beth-semes.</p>
 <p><b>13.</b> E andavam os de Beth-semes segando a sega do trigo no vale, e, levantando os seus olhos, viram a arca, e, vendo-a, se alegraram.</p>
 <p><b>14.</b> E o carro veio ao campo de Josué, o beth-semita, e parou ali; e ali estava uma grande pedra: e fenderam a madeira do carro, e ofereceram as vacas ao Senhor em holocausto.</p>
 <p><b>15.</b> E os levitas descenderam a arca do Senhor, como também o cofre que estava junto a ela, em que estavam as obras de oiro, e pozeram-n’os sobre aquela grande pedra: e os homens de Beth-semes ofereceram holocaustos, e sacrificaram sacrificios ao Senhor no mesmo dia.</p>
 <p><b>16.</b> E, vendo aquillo os cinco príncipes dos philisteos, voltaram para Ekron no mesmo dia.</p>
 <p><b>17.</b> Estas pois são as hemorrhoidas de oiro que enviaram os philisteos ao Senhor em expiação da culpa: por Asdod uma, por Gaza outra, por Askelon outra, por Gath outra, por Ekron outra.</p>
-<p><b>18.</b> Como também os ratos de oiro, segundo o numero de todas as cidades dos philisteos, pertencentes aos cinco príncipes, desde as cidades fortes até ás aldeias, e até Abel, a grande pedra sobre a qual pozeram a arca do Senhor, que ainda está até ao dia de hoje no campo de Josué, o beth-semita.</p>
+<p><b>18.</b> Como também os ratos de oiro, segundo o numero de todas as cidades dos philisteos, pertencentes aos cinco príncipes, desde as cidades fortes até às aldeias, e até Abel, a grande pedra sobre a qual pozeram a arca do Senhor, que ainda está até ao dia de hoje no campo de Josué, o beth-semita.</p>
 <p><b>19.</b> E feriu o Senhor os homens de Beth-semes, porquanto olharam para dentro da arca do Senhor, até ferir do povo cinquenta mil e setenta homens: então o povo se entristeceu, porquanto o Senhor fizera tão grande estrago entre o povo.</p>
 <p><b>20.</b> Então disseram os homens de Beth-semes: Quem poderia estar em pé perante o Senhor, este Deus santo? e a quem subirá desde nós?</p>
-<p><b>21.</b> Enviaram pois mensageiros aos habitantes de Kiriath-jearim, dizendo: Os philisteos remetteram a arca do Senhor; descei, pois, e fazei-a subir para vós. : Gen. 41.8. Exo. 7.11. Dan. 2.2 e 5.7. Mat. 2.4. : Exo. 23.15. Deu. 16.16. Lev. 5.15, 16. ver. 9. : ver. 17, 18. Jos. 13.3. Jui. 3.3. : cap. 5.6. Jos. 7.19. Isa. 42.12. Mal. 2.2. João 9.24. : cap. 5.4, 7. Exo. 7.13 e 8.15 e 14.17 e 12.31. : II Sam. 6.3. Num. 19.2. ver. 4, 5. : Jos. 15.10. ver. 3. : Jos. 13.3. : ver. 4. : Exo. 19.21. Num. 4.5, 15, 20. II Sam. 6.7. : II Sam. 6.9. Mal. 3.2. : Jos. 18.14. Jui. 18.12. I Chr. 13.5, 6.</p>
+<p><b>21.</b> Enviaram pois mensageiros aos habitantes de Kiriath-jearim, dizendo: Os philisteos remetteram a arca do Senhor; descei, pois, e fazei-a subir para vós.</p>
 <h3>I Samuel 7</h3>
-<p><b>1.</b> Então vieram os homens de Kiriath-jearim, e levaram a arca do Senhor, e a trouxeram á casa de Abinadab, no outeiro: e consagraram a Eleazar, seu filho, para que guardasse a arca do Senhor.</p>
+<p><b>1.</b> Então vieram os homens de Kiriath-jearim, e levaram a arca do Senhor, e a trouxeram á casa de Abinadab, no outeiro: e consagraram a Eleazar, seu filho, para que guardasse a arca do Senhor. [Antes de Cristo 1120]</p>
 <p><b>2.</b> E sucedeu que, desde aquele dia, a arca ficou em Kiriath-jearim, e tantos dias se passaram que até chegaram vinte anos, e lamentava toda a casa de Israel após do Senhor.</p>
 <p><b>3.</b> Então falou Samuel a toda a casa de Israel, dizendo: Se com todo o vosso coração vos converterdes ao Senhor, tirae d’entre vós os deuses estranhos e os astaroths, e preparae o vosso coração ao Senhor, e servi a ele só, e vos livrará da mão dos philisteos.</p>
 <p><b>4.</b> Então os filhos de Israel tiraram d’entre si aos baalins e aos astaroths, e serviram só ao Senhor.</p>
 <p><b>5.</b> Disse mais Samuel: Congregae a todo o Israel em Mispah: e orarei por vós ao Senhor.</p>
-<p><b>6.</b> E congregaram-se em Mispah, e tiraram agua, e a derramaram perante o Senhor, e jejuaram aquele dia, e disseram ali: Peccámos contra o Senhor. E julgava Samuel os filhos de Israel em Mispah.</p>
-<p><b>7.</b> Ouvindo pois os philisteos que os filhos d’Israel estavam congregados em Mispah, subiram os maioraes dos philisteos contra Israel: o que ouvindo os filhos de Israel, temeram por causa dos philisteos.</p>
-<p><b>8.</b> Pelo que disseram os filhos d’Israel a Samuel: Não cesses de clamar ao Senhor nosso Deus por nós, para que nos livre da mão dos philisteos.</p>
+<p><b>6.</b> E congregaram-se em Mispah, e tiraram àgua, e a derramaram perante o Senhor, e jejuaram aquele dia, e disseram ali: Peccàmos contra o Senhor. E julgava Samuel os filhos de Israel em Mispah.</p>
+<p><b>7.</b> Ouvindo pois os philisteos que os filhos de Israel estavam congregados em Mispah, subiram os maioraes dos philisteos contra Israel: o que ouvindo os filhos de Israel, temeram por causa dos philisteos.</p>
+<p><b>8.</b> Pelo que disseram os filhos de Israel a Samuel: Não cesses de clamar ao Senhor nosso Deus por nós, para que nos livre da mão dos philisteos.</p>
 <p><b>9.</b> Então tomou Samuel um cordeiro de mama, e sacrificou-o inteiro em holocausto ao Senhor: e clamou Samuel ao Senhor por Israel, e o Senhor lhe deu ouvidos.</p>
-<p><b>10.</b> E sucedeu que, estando Samuel sacrificando o holocausto, os philisteos chegaram á peleja contra Israel: e trovejou o Senhor aquele dia com grande trovoada sobre os philisteos, e os aterrou de tal modo que foram derrotados diante dos filhos d’Israel.</p>
-<p><b>11.</b> E os homens d’Israel sairam de Mispah, e perseguiram os philisteos, e os feriram até abaixo de Beth-car.</p>
+<p><b>10.</b> E sucedeu que, estando Samuel sacrificando o holocausto, os philisteos chegaram á peleja contra Israel: e trovejou o Senhor aquele dia com grande trovoada sobre os philisteos, e os aterrou de tal modo que foram derrotados diante dos filhos de Israel.</p>
+<p><b>11.</b> E os homens de Israel sairam de Mispah, e perseguiram os philisteos, e os feriram até abaixo de Beth-car.</p>
 <p><b>12.</b> Então tomou Samuel uma pedra, e a poz entre Mispah e Sen, e chamou o seu nome Eben-ezer: e disse: Até aqui nos ajudou o Senhor.</p>
-<p><b>13.</b> Assim os philisteos foram abatidos, e nunca mais vieram aos termos d’Israel, porquanto foi a mão do Senhor contra os philisteos todos os dias de Samuel.</p>
-<p><b>14.</b> E as cidades que os philisteos tinham tomado a Israel foram restituidas a Israel, desde Ekron até Gath, e até os seus termos Israel arrebatou da mão dos philisteos; e houve paz entre Israel e entre os amorrheos.</p>
+<p><b>13.</b> Assim os philisteos foram abatidos, e nunca mais vieram aos termos de Israel, porquanto foi a mão do Senhor contra os philisteos todos os dias de Samuel.</p>
+<p><b>14.</b> E as cidades que os philisteos tinham tomado a Israel foram restituidas a Israel, desde Ekron até Gath, e até os seus termos Israel arrebatou da mão dos philisteos; e houve paz entre Israel e entre os amorreus.</p>
 <p><b>15.</b> E Samuel julgou a Israel todos os dias da sua vida.</p>
-<p><b>16.</b> E ia de ano, em ano, e rodeava a Beth-el, e a Gilgal, e a Mispah, e julgava a Israel em todos aqueles logares.</p>
-<p><b>17.</b> Porém voltava a Rama, porque estava ali a sua casa, e ali julgava a Israel: e edificou ali um altar ao Senhor. : cap. 6.21. Psa. 132.6. : II Sam. 6.4. : Deu. 30.2-10. I Reis 8.48. Isa. 55.7, 8. Jos. 24.14, 23. Jui. 2.13. : II Chr. 30.19. Job 11.13, 14. Deu. 6.13 e 10.20 e 13.4. Mat. 4.10. Luc. 4.8. : Jui. 2.11. : Jui. 20.1. II Reis 25.23. : II Sam. 14.14. Neh. 9.1, 2. Dan. 9.3, 4, 5. Joel 2.12. Jui. 10.10. I Reis 8.47. Psa. 106.6. : Isa. 37.4. : Psa. 99.6. Jer. 15.1. : Jos. 10.10. Jui. 4.15 e 5.20. cap. 2.10. II Sam. 22.14, 15. : Gen. 28.18 e 31.45 e 35.14. Jos. 4.9 e 24.26. : que é, a pedra de ajuda. : Jui. 13.1. cap. 13.5. : ver. 6. cap. 12.11. Jui. 2.16. : cap. 8.4. : Jui. 21.4.</p>
+<p><b>16.</b> E ia de ano, em ano, e rodeava a Beth-el, e a Gilgal, e a Mispah, e julgava a Israel em todos aqueles lugares.</p>
+<p><b>17.</b> Porém voltava a Rama, porque estava ali a sua casa, e ali julgava a Israel: e edificou ali um altar ao Senhor.</p>
 <h3>I Samuel 8</h3>
 <p><b>1.</b> E sucedeu que, tendo Samuel envelhecido, constituiu a seus filhos por juizes sobre Israel.</p>
 <p><b>2.</b> E era o nome do seu filho primogenito Joel, e o nome do seu segundo Abia: e foram juizes em Berseba.</p>
-<p><b>3.</b> Porém seus filhos não andaram pelos caminhos d’ele, antes se inclinaram á avareza, e tomaram presentes, e perverteram o juizo.</p>
+<p><b>3.</b> Porém seus filhos não andaram pelos caminhos dele, antes se inclinaram á avareza, e tomaram presentes, e perverteram o juizo.</p>
 <p><b>4.</b> Então todos os anciãos de Israel se congregaram, e vieram a Samuel, a Rama.</p>
-<p><b>5.</b> E disseram-lhe: Eis que já estás velho, e teus filhos não andam pelos teus caminhos; constitue-nos pois agora um rei sobre nós, para que ele nos julgue, como o têm todas as nações.</p>
+<p><b>5.</b> E disseram-lhe: Eis que já estàs velho, e teus filhos não andam pelos teus caminhos; constitue-nos pois agora um rei sobre nós, para que ele nos julgue, como o têm todas as nações.</p>
 <p><b>6.</b> Porém esta palavra pareceu mal aos olhos de Samuel, quando disseram: Dá-nos um rei, para que nos julgue. E Samuel orou ao Senhor.</p>
 <p><b>7.</b> E disse o Senhor a Samuel: Ouve a voz do povo em tudo quanto te disserem, pois não te têm rejeitado a ti, antes a mim me têm rejeitado para eu não reinar sobre eles.</p>
 <p><b>8.</b> Conforme a todas as obras que fizeram desde o dia em que os tirei do Egito até ao dia de hoje, e a mim me deixaram, e a outros deuses serviram, assim também te fizeram a ti.</p>
@@ -7714,14 +7714,14 @@ window.BIBLE_READINGS = {
 <p><b>13.</b> E tomará as vossas filhas para perfumistas, cozinheiras, e padeiras.</p>
 <p><b>14.</b> E tomará o melhor das vossas terras, e das vossas vinhas, e dos vossos olivaes, e os dará aos seus creados.</p>
 <p><b>15.</b> E as vossas, sementes, e as vossas vinhas dizimará, para dar aos seus eunuchos, e aos seus creados.</p>
-<p><b>16.</b> Tambem os vossos creados, e as vossas creadas, e os vossos melhores mancebos, e os vossos jumentos tomará, e os empregará no seu trabalho.</p>
+<p><b>16.</b> também os vossos creados, e as vossas creadas, e os vossos melhores mancebos, e os vossos jumentos tomará, e os empregará no seu trabalho.</p>
 <p><b>17.</b> Dizimará o vosso rebanho, e vós lhe servireis de creados.</p>
-<p><b>18.</b> Então n’aquele dia clamareis por causa do vosso rei, que vós houverdes escolhido; mas o Senhor não vos ouvirá n’aquele dia.</p>
+<p><b>18.</b> Então naquele dia clamareis por causa do vosso rei, que vós houverdes escolhido; mas o Senhor não vos ouvirá naquele dia.</p>
 <p><b>19.</b> Porém o povo não quiz ouvir a voz de Samuel; e disseram: Não, mas haverá sobre nós um rei.</p>
 <p><b>20.</b> E nós também seremos como todas as outras nações; e o nosso rei nos julgará, e sairá adiante de nós, e fará as nossas guerras.</p>
 <p><b>21.</b> Ouvindo pois Samuel todas as palavras do povo, as falou perante os ouvidos do Senhor.</p>
-<p><b>22.</b> Então o Senhor disse a Samuel: Dá ouvidos á sua voz, e constitue-lhes rei. Então Samuel disse aos filhos de Israel: Vá-se cada qual á sua cidade. : Deu. 16.18. II Chr. 19.5. Jui. 10.4 e 12.14. Jui. 5.10. I Chr. 6.28. : Jer. 22.15, 16, 17. Exo. 18.21. I Tim. 3.3 e 6.10. Deu. 16.19. Psa. 15.5. : ver. 19, 20. Deu. 17.14. Ose. 13.10. Act. 13.21. : Exo. 16.8. cap. 10.19 e 12.17, 19. Ose. 13.10, 11. : ver. 11. : Deu. 17.16, etc. : cap. 14.52. : I Reis 21.7. Eze. 46.18. : ou, officiaes. : Pro. 1.25, 26, 27, 28. Isa. 1.15. Miq. 3.4. : Jer. 44.16. : ver. 5. : ver. 7. Ose. 13.11.</p>
-  `,
+<p><b>22.</b> Então o Senhor disse a Samuel: Dá ouvidos á sua voz, e constitue-lhes rei. Então Samuel disse aos filhos de Israel: Vá-se cada qual á sua cidade.</p>
+  `
   76: `
 <h3>I Samuel 9</h3>
 <p><b>1.</b> E havia um homem de Benjamin, cujo nome era Kis, filho de Abiel, filho de Zeror, filho de Bechorath, filho de Aphia, filho d’um homem de Benjamin: varão alentado em força.</p>
