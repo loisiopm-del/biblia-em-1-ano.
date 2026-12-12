@@ -2,3 +2,5 @@
 .reader-navigation{display:grid;grid-template-columns:1fr 1fr;gap:10px}.reader-navigation button{margin-top:0;font-size:14px;padding:14px 8px}.reader-navigation button:disabled{opacity:.4;cursor:not-allowed}
 
 .journey-start{font-size:13px;color:#777;margin:0 0 14px}
+
+.developer-contact{display:block;text-align:center;margin:14px auto 4px;color:#456b5d;font-size:14px;text-decoration:underline}
