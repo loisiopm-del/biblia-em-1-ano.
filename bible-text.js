@@ -9230,7 +9230,7 @@ window.BIBLE_READINGS = {
 <h3>2 Reis 3</h3>
 <h4>Eliseu salva três reis com os seus exércitos.</h4>
 <p><b>1.</b> E Jorão, filho de Acabe, começou a reinar sobre Israel em Samaria no décimo oitavo ano de Josafá, rei de Judá: e reinou doze anos.</p>
-<p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estátua de Baal, que seu pai fizera.</p>
+<p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estàtua de Baal, que seu pai fizera.</p>
 <p><b>3.</b> contudo aderiu aos pecados de Jeroboão, filho de Nebate, que fizera pecar a Israel; não se apartou deles.</p>
 <p><b>4.</b> Então Mesa, rei dos moabitas, era criador de gado, e pagava ao rei de Israel cem mil cordeiros, e cem mil carneiros com a sua lã.</p>
 <p><b>5.</b> Sucedeu porém que, morrendo Acabe, se rebelou o rei dos moabitas contra o rei de Israel.</p>
@@ -9307,7 +9307,7 @@ window.BIBLE_READINGS = {
 <p><b>44.</b> Então lhos pôs diante, e comeram, e deixaram sobras, conforme a palavra do Senhor.</p>
 <h3>2 Reis 5</h3>
 <h4>Naamã é curado da lepra.</h4>
-<p><b>1.</b> E Naamã, chefe do exército do rei da Síria, era um grande homem diante do seu senhor, e de muito respeito; porque por ele o Senhor déra livremente aos sírios: e era este varão homem valoroso, porém leproso.</p>
+<p><b>1.</b> E Naamã, chefe do exército do rei da Síria, era um grande homem diante do seu senhor, e de muito respeito; porque por ele o Senhor dera livremente aos sírios: e era este varão homem valoroso, porém leproso.</p>
 <p><b>2.</b> E saíram tropas da Síria, da terra de Israel e, levaram presa uma menina que ficou ao serviço da mulher de Naamã.</p>
 <p><b>3.</b> E disse esta à sua senhora: Oxalá que o meu senhor estivesse diante do profeta que está em Samaria: ele o restauraria da sua lepra.</p>
 <p><b>4.</b> Então entrou Naamã e o notificou a seu senhor, dizendo: Assim e assim falou a menina que é da terra de Israel.</p>
@@ -9315,7 +9315,7 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E levou a carta ao rei de Israel, dizendo: Logo, em chegando a ti esta carta, saibas que eu te enviei Naamã, meu servo, para que o restaures da sua lepra.</p>
 <p><b>7.</b> E sucedeu que, lendo o rei de Israel a carta, rasgou os seus vestidos, e disse: Sou eu Deus, para matar e para vivificar, para que este envie a mim, para eu restaurar a um homem da sua lepra? Pelo que deveras notai, peço-vos, e vede que busca ocasião contra mim.</p>
 <p><b>8.</b> Sucedeu, porém que, ouvindo Eliseu, homem de Deus, que o rei de Israel rasgara os seus vestidos, mandou dizer ao rei: Porque rasgaste os teus vestidos? deixa-o vir a mim, e saberá que há profeta em Israel.</p>
-<p><b>9.</b> Veio pois Naamã com os seus cavalos, e com o seu carro, e parou à porta da casa de Eliseu.</p>
+<p><b>9.</b> Veio, pois Naamã com os seus cavalos, e com o seu carro, e parou à porta da casa de Eliseu.</p>
 <p><b>10.</b> Então Eliseu lhe mandou um mensageiro, dizendo: vai, e lava-te sete vezes no Jordão, e a tua carne te tornará, e ficaràs purificado.</p>
 <p><b>11.</b> Porém Naamã muito se indignou, e se foi dizendo: Eis que eu dizia comigo: Certamente ele sairá, pôr-se-há em pé, e invocará o nome do Senhor seu Deus, e passará a sua mão sobre o lugar, e restaurará o leproso.</p>
 <p><b>12.</b> Não são porventura Abana e Farfar, rios de Damasco, melhores do que todas as águas de Israel? Não me poderia eu lavar neles, e ficar purificado? E voltou-se, e se foi com indignação.</p>
