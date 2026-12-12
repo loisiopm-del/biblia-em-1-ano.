@@ -3013,55 +3013,55 @@ window.BIBLE_READINGS = {
   31: `
 <h3>Levítico 8</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
-<p><b>2.</b> Toma a Aarão e a seus filhos com ele, e os vestidos, e o azeite da uncção, como também o novilho da expiação do pecado, e os dois carneiros, e o cesto dos pães asmos,</p>
-<p><b>3.</b> E ajunta toda a congregação á porta da tenda da congregação.</p>
-<p><b>4.</b> Fez pois Moisés como o Senhor lhe ordenara, e a congregação ajuntou-se á porta da tenda da congregação.</p>
-<p><b>5.</b> Então disse Moisés á congregação: isto é o que o Senhor ordenou que se fizesse.</p>
+<p><b>2.</b> Toma a Aarão e a seus filhos com ele, e os vestidos, e o azeite da unção, como também o novilho da expiação do pecado, e os dois carneiros, e o cesto dos pães asmos,</p>
+<p><b>3.</b> E ajunta toda a congregação à porta da tenda da congregação.</p>
+<p><b>4.</b> Fez pois Moisés como o Senhor lhe ordenara, e a congregação ajuntou-se à porta da tenda da congregação.</p>
+<p><b>5.</b> Então disse Moisés à congregação: isto é o que o Senhor ordenou que se fizesse.</p>
 <p><b>6.</b> E Moisés fez chegar a Aarão e a seus filhos, e os lavou com água,</p>
-<p><b>7.</b> E lhe vestiu a túnica, e cingiu-o com o cinto, e pôz sobre ele o manto; também pôz sobre ele o ephod, e cingiu-o com o cinto de artificio do ephod, e o apertou com ele.</p>
-<p><b>8.</b> Depois pôs-lhe o peitoral, pondo no peitoral o Urim e o Thummim;</p>
-<p><b>9.</b> E pôz a mitra sobre a sua cabeça, e na mitra diante do seu rosto pôz a lamina de ouro, a coroa da santidade, como o Senhor ordenara a Moisés.</p>
-<p><b>10.</b> Então Moisés tomou o azeite da uncção, e ungiu o tabernáculo, e tudo o que havia n'ele, e o santificou;</p>
-<p><b>11.</b> E d'ele espargiu sete vezes sobre o altar, e ungiu o altar e todos os seus vasos, como também a pia e a sua base, para santificá-lo-as.</p>
-<p><b>12.</b> Depois derramou do azeite da uncção sobre a cabeça de Aarão, e ungiu-o, para santificá-lo-o.</p>
-<p><b>13.</b> Tambem Moisés fez chegar os filhos de Aarão, e vestiu-lhes as túnicas, e cingiu-os com o cinto, e apertou-lhes as tiaras, como o Senhor ordenara a Moisés.</p>
+<p><b>7.</b> E lhe vestiu a túnica, e cingiu-o com o cinto, e pôs sobre ele o manto; também pôs sobre ele o éfode, e cingiu-o com o cinto de artifício do éfode, e o apertou com ele.</p>
+<p><b>8.</b> Depois pôs-lhe o peitoral, pondo no peitoral o Urim e o Tumim;</p>
+<p><b>9.</b> E pôs a mitra sobre a sua cabeça, e na mitra diante do seu rosto pôs a lâmina de ouro, a coroa da santidade, como o Senhor ordenara a Moisés.</p>
+<p><b>10.</b> Então Moisés tomou o azeite da unção, e ungiu o tabernàculo, e tudo o que havia nele, e o santificou;</p>
+<p><b>11.</b> E dele espargiu sete vezes sobre o altar, e ungiu o altar e todos os seus vasos, como também a pia e a sua base, para santificá-las.</p>
+<p><b>12.</b> Depois derramou do azeite da unção sobre a cabeça de Aarão, e ungiu-o, para santificá-lo.</p>
+<p><b>13.</b> Também Moisés fez chegar os filhos de Aarão, e vestiu-lhes as túnicas, e cingiu-os com o cinto, e apertou-lhes as tiaras, como o Senhor ordenara a Moisés.</p>
 <p><b>14.</b> Então fez chegar o novilho da expiação do pecado; e Aarão e seus filhos puseram as suas mãos sobre a cabeça do novilho da expiação do pecado;</p>
-<p><b>15.</b> E o degolou; e Moisés tomou o sangue, e pôz d'ele com o seu dedo sobre os cornos do altar em redor, e expiou o altar: depois derramou o resto do sangue á base do altar, e o santificou, para fazer expiação sobre ele.</p>
+<p><b>15.</b> E o degolou; e Moisés tomou o sangue, e pôs dele com o seu dedo sobre os cornos do altar em redor, e expiou o altar: depois derramou o resto do sangue à base do altar, e o santificou, para fazer expiação sobre ele.</p>
 <p><b>16.</b> Depois tomou toda a gordura que está na fressura, e o redenho do fígado, e os dois rins e a sua gordura: e Moisés o queimou sobre o altar.</p>
-<p><b>17.</b> Mas o novilho com o seu coiro, e a sua carne, e o seu esterco queimou com fogo fora do arraial, como o Senhor ordenara a Moisés.</p>
+<p><b>17.</b> Mas o novilho com o seu couro, e a sua carne, e o seu esterco queimou com fogo fora do arraial, como o Senhor ordenara a Moisés.</p>
 <p><b>18.</b> Depois fez chegar o carneiro do holocausto; e Aarão e seus filhos puseram as suas mãos sobre a cabeça do carneiro:</p>
 <p><b>19.</b> E o degolou; e Moisés espargiu o sangue sobre o altar em redor.</p>
 <p><b>20.</b> Partiu também o carneiro nos seus pedaços; e Moisés queimou a cabeça, e os pedaços e a gordura.</p>
 <p><b>21.</b> Porém a fressura e as pernas lavou com água; e Moisés queimou todo o carneiro sobre o altar: holocausto de cheiro suave, uma oferta queimada era ao Senhor, como o Senhor ordenou a Moisés.</p>
 <p><b>22.</b> Depois fez chegar o outro carneiro, o carneiro da consagração: e Aarão com seus filhos puseram as suas mãos sobre a cabeça do carneiro,</p>
 <p><b>23.</b> E o degolou; e Moisés tomou do seu sangue, e o pôs sobre a ponta da orelha direita de Aarão, e sobre o polegar da sua mão direita, e sobre o polegar do seu pé direito.</p>
-<p><b>24.</b> Tambem fez chegar os filhos de Aarão; e Moisés pôs d'aquele sangue sobre a ponta da orelha direita d'eles, e sobre o polegar da sua mão direita, e sobre o polegar do seu pé direito: e Moisés espargiu o resto do sangue sobre o altar em redor.</p>
+<p><b>24.</b> Também fez chegar os filhos de Aarão; e Moisés pôs d'aquele sangue sobre a ponta da orelha direita deles, e sobre o polegar da sua mão direita, e sobre o polegar do seu pé direito: e Moisés espargiu o resto do sangue sobre o altar em redor.</p>
 <p><b>25.</b> E tomou a gordura, e a cauda, e toda a gordura que está na fressura, e o redenho do fígado, e ambos os rins, e a sua gordura e a espadua direita.</p>
-<p><b>26.</b> Tambem do cesto dos pães asmos, que estava diante do Senhor, tomou um bolo asmo, e um bolo de pão azeitado, e um coscorão, e os pôs sobre a gordura e sobre a espadua direita.</p>
+<p><b>26.</b> Também do cesto dos pães asmos, que estava diante do Senhor, tomou um bolo asmo, e um bolo de pão azeitado, e um coscorão, e os pôs sobre a gordura e sobre a espadua direita.</p>
 <p><b>27.</b> E tudo isto deu nas mãos de Aarão e nas mãos de seus filhos: e os moveu por oferta de movimento perante o Senhor.</p>
 <p><b>28.</b> Depois Moisés tomou-os das suas mãos, e os queimou no altar sobre o holocausto; estas foram uma consagração, por cheiro suave, oferta queimada ao Senhor.</p>
 <p><b>29.</b> E tomou Moisés o peito, e moveu-o por oferta de movimento perante o Senhor: aquela foi a porção de Moisés do carneiro da consagração, como o Senhor ordenara a Moisés.</p>
-<p><b>30.</b> Tomou Moisés também do azeite da uncção, e do sangue que estava sobre o altar, e o espargiu sobre Aarão e sobre os seus vestidos, e sobre os seus filhos, e sobre os vestidos de seus filhos com ele; e santificou a Aarão e os seus vestidos, e seus filhos, e os vestidos de seus filhos com ele.</p>
+<p><b>30.</b> Tomou Moisés também do azeite da unção, e do sangue que estava sobre o altar, e o espargiu sobre Aarão e sobre os seus vestidos, e sobre os seus filhos, e sobre os vestidos de seus filhos com ele; e santificou a Aarão e os seus vestidos, e seus filhos, e os vestidos de seus filhos com ele.</p>
 <p><b>31.</b> E Moisés disse a Aarão, e a seus filhos: Cozei a carne diante da porta da tenda da congregação, e ali a comei com o pão que está no cesto da consagração, como tenho ordenado, dizendo: Aarão e seus filhos a comerão.</p>
 <p><b>32.</b> Mas o que sobejar da carne e do pão, queimareis com fogo.</p>
-<p><b>33.</b> Tambem da porta da tenda da congregação não saireis em sete dias, até ao dia em que se cumprirem os dias da vossa consagração: porquanto por sete dias ele vos consagrará.</p>
+<p><b>33.</b> Também da porta da tenda da congregação não saireis em sete dias, até ao dia em que se cumprirem os dias da vossa consagração: porquanto por sete dias ele vos consagrará.</p>
 <p><b>34.</b> Como se fez n'este dia, assim o Senhor ordenou se fizesse, para fazer expiação por vós.</p>
-<p><b>35.</b> Ficareis pois á porta da tenda da congregação dia e noite por sete dias, e fareis a guarda do Senhor, para que não morraes: porque assim me foi ordenado.</p>
+<p><b>35.</b> Ficareis pois à porta da tenda da congregação dia e noite por sete dias, e fareis a guarda do Senhor, para que não morrais: porque assim me foi ordenado.</p>
 <p><b>36.</b> E Aarão e seus filhos fizeram todas as coisas que o Senhor ordenou pela mão de Moisés.</p>
 <h3>Levítico 9</h3>
 <p><b>1.</b> E aconteceu, ao dia oitavo, que Moisés chamou a Aarão e seus filhos, e os anciãos de Israel,</p>
 <p><b>2.</b> E disse a Aarão: Toma-te um bezerro, para expiação do pecado, e um carneiro para holocausto, sem mancha: e traze-os perante o Senhor.</p>
-<p><b>3.</b> Depois falarás aos filhos de Israel, dizendo: Tomae um bode para expiação do pecado, e um bezerro, e um cordeiro d'um ano, sem mancha, para holocausto:</p>
-<p><b>4.</b> Tambem um boi e um carneiro por sacrificio pacifico, para sacrificar perante o Senhor, e oferta de manjares, amassada com azeite: porquanto hoje o Senhor vos aparecerá.</p>
+<p><b>3.</b> Depois falaràs aos filhos de Israel, dizendo: Tomae um bode para expiação do pecado, e um bezerro, e um cordeiro d'um ano, sem mancha, para holocausto:</p>
+<p><b>4.</b> Também um boi e um carneiro por sacrificio pacifico, para sacrificar perante o Senhor, e oferta de manjares, amassada com azeite: porquanto hoje o Senhor vos aparecerá.</p>
 <p><b>5.</b> Então trouxeram o que ordenou Moisés, diante da tenda da congregação, e chegou-se toda a congregação, e se pôs perante o Senhor.</p>
 <p><b>6.</b> E disse Moisés: Esta coisa que o Senhor ordenou fareis: e a gloria do Senhor vos aparecerá.</p>
 <p><b>7.</b> E disse Moisés a Aarão: Chega-te ao altar, e faze a tua expiação de pecado e o teu holocausto; e faze expiação por ti e pelo povo: depois faze a oferta do povo, e faze expiação por eles, como ordenou o Senhor.</p>
 <p><b>8.</b> Então Aarão se chegou ao altar, e degolou o bezerro da expiação que era por ele.</p>
-<p><b>9.</b> E os filhos d'Aarão trouxeram-lhe o sangue, e molhou o seu dedo no sangue, e o pôs sobre os cornos do altar; e o resto do sangue derramou á base do altar.</p>
+<p><b>9.</b> E os filhos d'Aarão trouxeram-lhe o sangue, e molhou o seu dedo no sangue, e o pôs sobre os cornos do altar; e o resto do sangue derramou à base do altar.</p>
 <p><b>10.</b> Mas a gordura, e os rins, e o redenho do fígado de expiação do pecado queimou sobre o altar, como o Senhor ordenara a Moisés.</p>
-<p><b>11.</b> Porém a carne e o coiro queimou com fogo fora do arraial.</p>
+<p><b>11.</b> Porém a carne e o couro queimou com fogo fora do arraial.</p>
 <p><b>12.</b> Depois degolou o holocausto, e os filhos d'Aarão lhe entregaram o sangue, e espargiu-o sobre o altar em redor.</p>
-<p><b>13.</b> Tambem lhe entregaram o holocausto nos seus pedaços, com a cabeça; e queimou-o sobre o altar.</p>
+<p><b>13.</b> Também lhe entregaram o holocausto nos seus pedaços, com a cabeça; e queimou-o sobre o altar.</p>
 <p><b>14.</b> E lavou a fressura e as pernas, e as queimou sobre o holocausto no altar.</p>
 <p><b>15.</b> Depois fez chegar a oferta do povo, e tomou o bode da expiação do pecado, que era do povo, e o degolou, e o preparou por expiação do pecado, como o primeiro.</p>
 <p><b>16.</b> Fez também chegar o holocausto, e o preparou segundo o rito.</p>
@@ -3074,25 +3074,25 @@ window.BIBLE_READINGS = {
 <p><b>23.</b> Então entraram Moisés e Aarão na tenda da congregação: depois sairam, e abençoaram ao povo; e a gloria do Senhor apareceu a todo o povo,</p>
 <p><b>24.</b> Porque o fogo saiu de diante do Senhor, e consumiu o holocausto e a gordura sobre o altar: o que vendo todo o povo, jubilaram e cairam sobre as suas faces.</p>
 <h3>Levítico 10</h3>
-<p><b>1.</b> E os filhos d'Aarão, Nadab e Abihu, tomaram cada um o seu incensario, e puzeram n'eles fogo, e puzeram incenso sobre ele, e trouxeram fogo estranho perante a face do Senhor, o que lhes não ordenara.</p>
+<p><b>1.</b> E os filhos d'Aarão, Nadab e Abihu, tomaram cada um o seu incensario, e puzeram neles fogo, e puzeram incenso sobre ele, e trouxeram fogo estranho perante a face do Senhor, o que lhes não ordenara.</p>
 <p><b>2.</b> Então saiu fogo de diante do Senhor, e os consumiu; e morreram perante o Senhor.</p>
 <p><b>3.</b> E disse Moisés a Aarão: Isto é o que o Senhor falou, dizendo: Serei santificado n'aqueles que se cheguem a mim, e serei glorificado diante de todo o povo. Porém Aarão calou-se.</p>
-<p><b>4.</b> E Moisés chamou a Misael e a Elzaphan, filhos d'Ussiel, tio de Aarão, e disse-lhes: Chegae, tirae a vossos irmãos de diante do santuário, para fora do arraial.</p>
+<p><b>4.</b> E Moisés chamou a Misael e a Elzaphan, filhos d'Ussiel, tio de Aarão, e disse-lhes: Chegae, tirae a vossos irmãos de diante do santuàrio, para fora do arraial.</p>
 <p><b>5.</b> Então chegaram, e levaram-n'os nas suas túnicas para fora do arraial, como Moisés tinha dito.</p>
-<p><b>6.</b> E Moisés disse a Aarão, e a seus filhos Eleazar e Ithamar: Não descobrireis as vossas cabeças, nem rasgareis vossos vestidos, para que não morraes, nem venha grande indignação sobre toda a congregação: mas vossos irmãos, toda a casa de Israel, lamentem este incendio que o Senhor acendeu.</p>
-<p><b>7.</b> Nem saireis da porta da tenda da congregação, para que não morraes; porque está sobre vós o azeite da uncção do Senhor. E fizeram conforme á palavra de Moisés.</p>
+<p><b>6.</b> E Moisés disse a Aarão, e a seus filhos Eleazar e Ithamar: Não descobrireis as vossas cabeças, nem rasgareis vossos vestidos, para que não morrais, nem venha grande indignação sobre toda a congregação: mas vossos irmãos, toda a casa de Israel, lamentem este incendio que o Senhor acendeu.</p>
+<p><b>7.</b> Nem saireis da porta da tenda da congregação, para que não morrais; porque está sobre vós o azeite da unção do Senhor. E fizeram conforme á palavra de Moisés.</p>
 <p><b>8.</b> E falou o Senhor a Aarão, dizendo:</p>
-<p><b>9.</b> Vinho nem bebida forte tu e teus filhos contigo não bebereis, quando entrardes na tenda da congregação, para que não morraes: estatuto perpetuo será isso entre as vossas gerações;</p>
+<p><b>9.</b> Vinho nem bebida forte tu e teus filhos contigo não bebereis, quando entrardes na tenda da congregação, para que não morrais: estatuto perpetuo será isso entre as vossas gerações;</p>
 <p><b>10.</b> E para fazer diferença entre o santo e o profano e entre o imundo e o limpo,</p>
 <p><b>11.</b> E para ensinar aos filhos d'Israel todos os estatutos que o Senhor lhes tem falado pela mão de Moisés.</p>
 <p><b>12.</b> E disse Moisés a Aarão, e a Eleazar e a Ithamar, seus filhos, que lhe ficaram: Tomae a oferta de manjares, restante das ofertas queimadas do Senhor, e comei-a sem levadura junto ao altar, porquanto uma coisa santíssima é.</p>
 <p><b>13.</b> Portanto o comereis no lugar santo; porque isto é a tua porção, e a porção de teus filhos das ofertas queimadas do Senhor: porque assim me foi ordenado.</p>
-<p><b>14.</b> Tambem o peito da oferta do movimento e a espadua da oferta alçada comereis em lugar limpo, tu, e teus filhos e tuas filhas contigo; porque foram dados por tua porção, e por porção de teus filhos, dos sacrificios pacificos dos filhos de Israel.</p>
+<p><b>14.</b> Também o peito da oferta do movimento e a espadua da oferta alçada comereis em lugar limpo, tu, e teus filhos e tuas filhas contigo; porque foram dados por tua porção, e por porção de teus filhos, dos sacrificios pacificos dos filhos de Israel.</p>
 <p><b>15.</b> A espadua da oferta alçada e o peito da oferta do movimento trarão com as ofertas queimadas de gordura, para mover por oferta de movimento perante o Senhor; o que será por estatuto perpetuo, para ti e para teus filhos contigo, como o Senhor tem ordenado.</p>
 <p><b>16.</b> E Moisés diligentemente buscou o bode da expiação, e eis que já era queimado: portanto indignou-se grandemente contra Eleazar e contra Ithamar, os filhos que de Aarão ficaram, dizendo:</p>
 <p><b>17.</b> Porque não comestes a expiação do pecado no lugar santo? pois uma coisa santíssima é: e o Senhor a deu a vós, para que levasseis a iniquidade da congregação, para fazer expiação por eles diante do Senhor.</p>
-<p><b>18.</b> Eis-que não se trouxe o seu sangue para dentro do santuário; certamente haveis de comel-a no santuário, como tenho ordenado.</p>
-<p><b>19.</b> Então disse Aarão a Moisés: Eis-que hoje ofereceram a sua expiação de pecado e o seu holocausto perante o Senhor, e taes coisas me sucederam: se eu hoje comera a expiação do pecado, seria pois aceito aos olhos do Senhor?</p>
+<p><b>18.</b> Eis-que não se trouxe o seu sangue para dentro do santuàrio; certamente haveis de comel-a no santuàrio, como tenho ordenado.</p>
+<p><b>19.</b> Então disse Aarão a Moisés: Eis-que hoje ofereceram a sua expiação de pecado e o seu holocausto perante o Senhor, e tais coisas me sucederam: se eu hoje comera a expiação do pecado, seria pois aceito aos olhos do Senhor?</p>
 <p><b>20.</b> E Moisés ouvindo isto, foi aceito aos seus olhos.</p>
   `,
   32: `
@@ -3103,7 +3103,7 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> D'estes porém não comereis, dos que remoem ou dos que teem unhas fendidas: o camelo, que remoe mas não tem unhas fendidas; este vos será imundo;</p>
 <p><b>5.</b> E o coelho, porque remoe, mas não tem as unhas fendidas; este vos será imundo;</p>
 <p><b>6.</b> E a lebre, porque remoe, mas não tem as unhas fendidas esta vos será imunda.</p>
-<p><b>7.</b> Tambem o porco, porque tem unhas fendidas, e a fenda das unhas se divide em duas, mas não remoe; este vos será imundo.</p>
+<p><b>7.</b> Também o porco, porque tem unhas fendidas, e a fenda das unhas se divide em duas, mas não remoe; este vos será imundo.</p>
 <p><b>8.</b> Da sua carne não comereis, nem tocareis no seu cadaver; estes vos serão imundos.</p>
 <p><b>9.</b> Isto comereis de tudo o que ha nas águas, tudo o que tem barbatanas e escamas nas águas, nos mares e nos rios; aquilo comereis.</p>
 <p><b>10.</b> Mas tudo o que não tem barbatanas nem escamas, nos mares e nos rios, de todo o reptil das águas, e de toda a alma vivente que ha nas águas, estes serão para vós abominação.</p>
@@ -3120,35 +3120,35 @@ window.BIBLE_READINGS = {
 <p><b>21.</b> Mas isto comereis de todo o reptil que vôa, que anda sobre quatro pés: o que tiver pernas sobre os seus pés, para saltar com elas sobre a terra.</p>
 <p><b>22.</b> D'eles comereis estes: o gafanhoto segundo a sua especie, e o solham segundo a sua especie, e o hargol segundo a sua especie, e o hagab segundo a sua especie.</p>
 <p><b>23.</b> E todo o reptil que vôa, que tem quatro pés, será para vós uma abominação,</p>
-<p><b>24.</b> E por estes sereis imundos: qualquer que tocar os seus cadáveres, imundo será até á tarde.</p>
-<p><b>25.</b> Qualquer que levar os seus cadáveres lavará os seus vestidos, e será imundo até á tarde.</p>
-<p><b>26.</b> Todo o animal que tem unhas fendidas, mas a fenda não se divide em duas, e todo o que não remoe, vos será por imundo: qualquer que tocar n'eles será imundo.</p>
-<p><b>27.</b> E tudo o que anda sobre as suas patas, de todo o animal que anda a quatro pés, vos será por imundo: qualquer que tocar nos seus cadáveres será imundo até á tarde.</p>
-<p><b>28.</b> E o que levar os seus cadáveres lavará os seus vestidos, e será imundo até á tarde: eles vos serão por imundos.</p>
-<p><b>29.</b> Estes também vos serão por imundos entre os reptis que se arrastam sobre a terra: a doninha, e o rato, e o cágado segundo a sua especie,</p>
+<p><b>24.</b> E por estes sereis imundos: qualquer que tocar os seus cadàveres, imundo será até á tarde.</p>
+<p><b>25.</b> Qualquer que levar os seus cadàveres lavará os seus vestidos, e será imundo até á tarde.</p>
+<p><b>26.</b> Todo o animal que tem unhas fendidas, mas a fenda não se divide em duas, e todo o que não remoe, vos será por imundo: qualquer que tocar neles será imundo.</p>
+<p><b>27.</b> E tudo o que anda sobre as suas patas, de todo o animal que anda a quatro pés, vos será por imundo: qualquer que tocar nos seus cadàveres será imundo até á tarde.</p>
+<p><b>28.</b> E o que levar os seus cadàveres lavará os seus vestidos, e será imundo até á tarde: eles vos serão por imundos.</p>
+<p><b>29.</b> Estes também vos serão por imundos entre os reptis que se arrastam sobre a terra: a doninha, e o rato, e o càgado segundo a sua especie,</p>
 <p><b>30.</b> E o ouriço cacheiro, e o lagarto, e a lagartixa, e a lesma e a toupeira.</p>
 <p><b>31.</b> Estes vos serão por imundos entre todo o reptil; qualquer que os tocar, estando eles mortos, será imundo até á tarde.</p>
-<p><b>32.</b> E tudo aquilo sobre o que d'eles cair alguma coisa, estando eles mortos, será imundo; seja vaso de madeira, ou vestido, ou pele, ou saco, qualquer instrumento, com que se faz alguma obra, será metido na água, e será imundo até á tarde; depois será limpo.</p>
-<p><b>33.</b> E todo o vaso de barro, em que cair alguma coisa d'eles, tudo o que houver n'ele será imundo, e o vaso quebrareis.</p>
+<p><b>32.</b> E tudo aquilo sobre o que deles cair alguma coisa, estando eles mortos, será imundo; seja vaso de madeira, ou vestido, ou pele, ou saco, qualquer instrumento, com que se faz alguma obra, será metido na água, e será imundo até á tarde; depois será limpo.</p>
+<p><b>33.</b> E todo o vaso de barro, em que cair alguma coisa deles, tudo o que houver nele será imundo, e o vaso quebrareis.</p>
 <p><b>34.</b> Todo o manjar que se come, sobre o que vier tal água, será imundo; e toda a bebida que se bebe, em todo o vaso, será imunda.</p>
 <p><b>35.</b> E aquilo sobre o que cair alguma coisa de seu corpo morto, será imundo: o forno e o vaso de barro serão quebrados; imundos são: portanto vos serão por imundos.</p>
 <p><b>36.</b> Porém a fonte ou cisterna, em que se recolhem águas, será limpa, mas quem tocar no seu cadaver será imundo.</p>
-<p><b>37.</b> E, se dos seus cadáveres cair alguma coisa sobre alguma semente de semear, que se semeia, será limpa;</p>
+<p><b>37.</b> E, se dos seus cadàveres cair alguma coisa sobre alguma semente de semear, que se semeia, será limpa;</p>
 <p><b>38.</b> Mas se fôr deitada água sobre a semente, e se do seu cadaver cair alguma coisa sobre ela, vos será por imunda.</p>
 <p><b>39.</b> E se morrer algum dos animais, que vos servem de mantimento, quem tocar no seu cadaver será imundo até á tarde;</p>
 <p><b>40.</b> E quem comer do seu cadaver lavará os seus vestidos, e será imundo até á tarde; e quem levar o seu corpo morto lavará os seus vestidos, e será imundo até á tarde.</p>
-<p><b>41.</b> Tambem todo o reptil, que se arrasta sobre a terra, será abominação; não se comerá.</p>
+<p><b>41.</b> Também todo o reptil, que se arrasta sobre a terra, será abominação; não se comerá.</p>
 <p><b>42.</b> Tudo o que anda sobre o ventre, e tudo o que anda sobre quatro pés, ou que tem mais pés, entre todo o reptil que se arrasta sobre a terra, não comereis, porquanto são uma abominação.</p>
-<p><b>43.</b> Não façaes as vossas almas abominaveis por nenhum reptil que se arrasta, nem n'eles vos contamineis, para ser imundos por eles;</p>
+<p><b>43.</b> Não façais as vossas almas abominaveis por nenhum reptil que se arrasta, nem neles vos contamineis, para ser imundos por eles;</p>
 <p><b>44.</b> Porque eu sou o Senhor vosso Deus: portanto vós os santificareis, e sereis santos, porque eu sou santo; e não contaminareis as vossas almas por nenhum reptil que se arrasta sobre a terra;</p>
-<p><b>45.</b> Porque eu sou o Senhor, que vos faço subir da terra do Egito, para que eu seja vosso Deus, e para que sejaes santos; porque eu sou santo.</p>
+<p><b>45.</b> Porque eu sou o Senhor, que vos faço subir da terra do Egito, para que eu seja vosso Deus, e para que sejais santos; porque eu sou santo.</p>
 <p><b>46.</b> Esta é a lei dos animais, e das aves, e de toda a alma vivente que se move nas águas, e de toda a alma que se arrasta sobre a terra;</p>
 <p><b>47.</b> Para fazer diferença entre o imundo e o limpo; e entre os animais que se podem comer e os animais que não se podem comer.</p>
 <h3>Levítico 12</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos d'Israel, dizendo: Se uma mulher conceber e parir um macho, será imunda sete dias, assim como nos dias da separação da sua enfermidade será imunda.</p>
 <p><b>3.</b> E no dia oitavo se circumcidará ao menino a carne do seu prepucio.</p>
-<p><b>4.</b> Depois ficará ela trinta e três dias no sangue da sua purificação; nenhuma coisa santa tocará, e não virá ao santuário até que se cumpram os dias da sua purificação.</p>
+<p><b>4.</b> Depois ficará ela trinta e três dias no sangue da sua purificação; nenhuma coisa santa tocará, e não virá ao santuàrio até que se cumpram os dias da sua purificação.</p>
 <p><b>5.</b> Mas, se parir uma femea, será imunda duas semanas, como na sua separação: depois ficará sessenta e seis dias no sangue da sua purificação.</p>
 <p><b>6.</b> E, quando forem cumpridos os dias da sua purificação por filho ou por filha, trará um cordeiro d'um ano por holocausto, e um pombinho ou uma rola para expiação do pecado, diante da porta da tenda da congregação, ao sacerdote,</p>
 <p><b>7.</b> O qual o oferecerá perante o Senhor, e por ela fará propiciação; e será limpa do fluxo do seu sangue: esta é a lei da que parir macho ou femea.</p>
@@ -3198,8 +3198,8 @@ window.BIBLE_READINGS = {
 <p><b>42.</b> Porém, se na calva, ou na meia calva houver praga branca avermelhada, lepra é, florescendo na sua calva ou na sua meia calva.</p>
 <p><b>43.</b> Havendo pois o sacerdote examinado, e eis que, se a inchação da praga na sua calva ou meia calva está branca, tirando a vermelho, como parece a lepra na pele da carne,</p>
 <p><b>44.</b> Leproso é aquele homem, imundo está: o sacerdote o declarará totalmente por imundo, na sua cabeça tem a sua praga.</p>
-<p><b>45.</b> Tambem os vestidos do leproso, em quem está a praga, serão rasgados, e a sua cabeça será descoberta, e cobrirá o beiço superior, e clamará: Imundo, imundo.</p>
-<p><b>46.</b> Todos os dias em que a praga houver n'ele, será imundo; imundo está, habitará só: a sua habitação será fora do arraial.</p>
+<p><b>45.</b> Também os vestidos do leproso, em quem está a praga, serão rasgados, e a sua cabeça será descoberta, e cobrirá o beiço superior, e clamará: Imundo, imundo.</p>
+<p><b>46.</b> Todos os dias em que a praga houver nele, será imundo; imundo está, habitará só: a sua habitação será fora do arraial.</p>
 <p><b>47.</b> Quando também em algum vestido houver praga de lepra, em vestido de lã, ou em vestido de linho,</p>
 <p><b>48.</b> Ou no fio urdido, ou no fio tecido, seja de linho, ou seja de lã, ou em pele, ou em qualquer obra de peles,</p>
 <p><b>49.</b> E a praga no vestido, ou na pele, ou no fio urdido, ou no fio tecido, ou em qualquer coisa de peles aparecer verde ou vermelha, praga de lepra é, pelo que se mostrará ao sacerdote,</p>
@@ -3208,9 +3208,9 @@ window.BIBLE_READINGS = {
 <p><b>52.</b> Pelo que se queimará aquele vestido, ou fio urdido, ou fio tecido de lã, ou de linho, ou de qualquer obra de peles, em que houver a praga, porque lepra roedora é; com fogo se queimará.</p>
 <p><b>53.</b> Mas, o sacerdote, vendo, e eis que, se a praga se não estendeu no vestido, ou no fio urdido, ou no tecido, ou em qualquer obra de peles,</p>
 <p><b>54.</b> Então o sacerdote ordenará que se lave aquilo no qual havia a praga, e o encerrará segunda vez por sete dias;</p>
-<p><b>55.</b> E o sacerdote, examinando a praga, depois que fôr lavada, e eis que se a praga não mudou o seu parecer, nem a praga se estendeu, imundo está, com fogo o queimarás; praga penetrante é, seja raso em todo ou em parte.</p>
+<p><b>55.</b> E o sacerdote, examinando a praga, depois que fôr lavada, e eis que se a praga não mudou o seu parecer, nem a praga se estendeu, imundo está, com fogo o queimaràs; praga penetrante é, seja raso em todo ou em parte.</p>
 <p><b>56.</b> Mas se o sacerdote vir que a praga se tem recolhido, depois que fôr lavada, então a rasgará do vestido, ou da pele, ou do fio urdido ou tecido;</p>
-<p><b>57.</b> E, se ainda aparecer no vestido, ou no fio urdido ou tecido ou em qualquer coisa de peles, lepra brotante é: com fogo queimarás aquilo em que ha a praga;</p>
+<p><b>57.</b> E, se ainda aparecer no vestido, ou no fio urdido ou tecido ou em qualquer coisa de peles, lepra brotante é: com fogo queimaràs aquilo em que ha a praga;</p>
 <p><b>58.</b> Mas o vestido, ou fio urdido ou tecido, ou qualquer coisa de peles, que lavares, e de que a praga se retirar, se lavará segunda vez, e será limpo.</p>
 <p><b>59.</b> Esta é a lei da praga da lepra do vestido de lã, ou de linho, ou do fio urdido ou tecido, ou de qualquer coisa de peles, para declaral-o por limpo, ou para declaral-o por imundo.</p>
 <h3>Levítico 14</h3>
@@ -3224,22 +3224,22 @@ window.BIBLE_READINGS = {
 <p><b>8.</b> E aquele que tem a purificar-se lavará os seus vestidos, e rapará todo o seu pelo, e se lavará com água; assim será limpo: e depois entrará no arraial, porém ficará fora da sua tenda por sete dias;</p>
 <p><b>9.</b> E será que ao setimo dia rapará todo o seu pelo, a sua cabeça, e a sua barba, e as sobrancelhas dos seus olhos; e rapará todo o seu outro pelo, e lavará os seus vestidos, e lavará a sua carne com água, e será limpo.</p>
 <p><b>10.</b> E ao dia oitavo tomará dois cordeiros sem mancha, e uma cordeira sem mancha, de um ano, e três dizimas de flor de farinha para oferta de manjares, amassada com azeite, e um log de azeite;</p>
-<p><b>11.</b> E o sacerdote que faz a purificação apresentará ao homem que houver de purificar-se com aquelas coisas perante o Senhor, á porta da tenda da congregação.</p>
+<p><b>11.</b> E o sacerdote que faz a purificação apresentará ao homem que houver de purificar-se com aquelas coisas perante o Senhor, à porta da tenda da congregação.</p>
 <p><b>12.</b> E o sacerdote tomará um dos cordeiros, e o oferecerá por expiação da culpa, e o log de azeite; e os moverá por oferta movida perante o Senhor.</p>
 <p><b>13.</b> Então degolará o cordeiro no lugar em que se degola a expiação do pecado e o holocausto, no lugar santo; porque assim a expiação da culpa como a expiação do pecado é para o sacerdote; coisa santíssima é.</p>
 <p><b>14.</b> E o sacerdote tomará do sangue da expiação da culpa, e o sacerdote o porá sobre a ponta da orelha direita d'aquele que tem a purificar-se, e sobre o dedo polegar da sua mão direita, e no dedo polegar do seu pé direito.</p>
-<p><b>15.</b> Tambem o sacerdote tomará do log de azeite, e o derramará na palma da sua propria mão esquerda.</p>
+<p><b>15.</b> Também o sacerdote tomará do log de azeite, e o derramará na palma da sua propria mão esquerda.</p>
 <p><b>16.</b> Então o sacerdote molhará o seu dedo direito no azeite que está na sua mão esquerda, e d'aquele azeite com o seu dedo espargirá sete vezes perante o Senhor;</p>
 <p><b>17.</b> E o restante do azeite, que está na sua mão, o sacerdote porá sobre a ponta da orelha direita d'aquele que tem a purificar-se, e sobre o dedo polegar da sua mão direita, e sobre o dedo polegar do seu pé direito, em cima do sangue da expiação da culpa;</p>
 <p><b>18.</b> E o restante do azeite que está na mão do sacerdote, o porá sobre a cabeça d'aquele que tem a purificar-se: assim o sacerdote fará expiação por ele perante o Senhor.</p>
-<p><b>19.</b> Tambem o sacerdote fará a expiação do pecado, e fará expiação por aquele que tem a purificar-se da sua imundícia; e depois degolará o holocausto;</p>
+<p><b>19.</b> Também o sacerdote fará a expiação do pecado, e fará expiação por aquele que tem a purificar-se da sua imundícia; e depois degolará o holocausto;</p>
 <p><b>20.</b> E o sacerdote oferecerá o holocausto e a oferta de manjares sobre o altar: assim o sacerdote fará expiação por ele, e será limpo.</p>
 <p><b>21.</b> Porém se fôr pobre, e a sua mão não alcançar tanto, tomará um cordeiro para expiação da culpa em oferta de movimento, para fazer expiação por ele, e a dizima de flor de farinha, amassada com azeite, para oferta de manjares, e um log de azeite,</p>
 <p><b>22.</b> E duas rolas, ou dois pombinhos, conforme alcançar a sua mão, dos quais um será para expiação do pecado, e o outro para holocausto.</p>
-<p><b>23.</b> E ao oitavo dia da sua purificação os trará ao sacerdote, á porta da tenda da congregação, perante o Senhor,</p>
+<p><b>23.</b> E ao oitavo dia da sua purificação os trará ao sacerdote, à porta da tenda da congregação, perante o Senhor,</p>
 <p><b>24.</b> E o sacerdote tomará o cordeiro da expiação da culpa, e o log de azeite, e o sacerdote os moverá por oferta movida perante o Senhor.</p>
 <p><b>25.</b> Então degolará o cordeiro da expiação da culpa, e o sacerdote tomará do sangue da expiação da culpa, e o porá sobre a ponta da orelha direita d'aquele que tem a purificar-se, e sobre o dedo polegar da sua mão direita, e sobre o dedo polegar do seu pé direito.</p>
-<p><b>26.</b> Tambem o sacerdote derramará do azeite na palma da sua propria mão esquerda;</p>
+<p><b>26.</b> Também o sacerdote derramará do azeite na palma da sua propria mão esquerda;</p>
 <p><b>27.</b> Depois o sacerdote com o seu dedo direito espargirá do azeite que está na sua mão esquerda, sete vezes perante o Senhor,</p>
 <p><b>28.</b> E o sacerdote porá do azeite que está na sua mão na ponta da orelha direita d'aquele que tem a purificar-se, e no dedo polegar da sua mão direita, e no dedo polegar do seu pé direito; no lugar do sangue da expiação da culpa.</p>
 <p><b>29.</b> E o que sobejar do azeite que está na mão do sacerdote porá sobre a cabeça do que tem a purificar-se, para fazer expiação por ele perante o Senhor.</p>
@@ -3260,7 +3260,7 @@ window.BIBLE_READINGS = {
 <p><b>44.</b> Então o sacerdote entrará, e, examinando, eis que, se a praga na casa se tem estendido, lepra roedora ha na casa: imunda está.</p>
 <p><b>45.</b> Portanto se derribará a casa, as suas pedras, e a sua madeira, como também todo o barro da casa; e se levará para fora da cidade a um lugar imundo.</p>
 <p><b>46.</b> E o que entrar n'aquela casa, em qualquer dia em que estiver fechada, será imundo até á tarde.</p>
-<p><b>47.</b> Tambem o que se deitar a dormir em tal casa, lavará os seus vestidos: e o que comer em tal casa lavará os seus vestidos.</p>
+<p><b>47.</b> Também o que se deitar a dormir em tal casa, lavará os seus vestidos: e o que comer em tal casa lavará os seus vestidos.</p>
 <p><b>48.</b> Porém, tornando o sacerdote a entrar, e, examinando, eis que, se a praga na casa se não tem estendido, depois que a casa foi rebocada, o sacerdote declarará a casa por limpa, porque a praga está curada.</p>
 <p><b>49.</b> Depois tomará para expiar a casa duas aves, e pau de cedro, e carmezim e hissopo:</p>
 <p><b>50.</b> E degolará uma ave n'um vaso de barro sobre águas vivas:</p>
@@ -3275,22 +3275,22 @@ window.BIBLE_READINGS = {
   33: `
 <h3>Levítico 15</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés e a Aarão, dizendo:</p>
-<p><b>2.</b> Fallae aos filhos de Israel, e dizei-lhes; Qualquer homem que tiver fluxo da sua carne, será imundo por causa do seu fluxo.</p>
+<p><b>2.</b> Falai aos filhos de Israel, e dizei-lhes; Qualquer homem que tiver fluxo da sua carne, será imundo por causa do seu fluxo.</p>
 <p><b>3.</b> Esta pois será a sua imundícia por causa do seu fluxo: se a sua carne vasa do seu fluxo, ou se a sua carne estanca do seu fluxo, esta é a sua imundícia.</p>
 <p><b>4.</b> Toda a cama, em que se deitar o que tiver fluxo, será imunda; e toda a coisa, sobre o que se assentar, será imunda.</p>
 <p><b>5.</b> E, qualquer que tocar a sua cama, lavará os seus vestidos, e se banhará em água, e será imundo até á tarde.</p>
 <p><b>6.</b> E aquele que se assentar sobre aquilo em que se assentou o que tem o fluxo, lavará os seus vestidos, e se banhará em água e será imundo até á tarde.</p>
 <p><b>7.</b> E aquele que tocar a carne do que tem o fluxo, lavará os seus vestidos, e se banhará em água, e será imundo até á tarde.</p>
 <p><b>8.</b> Quando também o que tem o fluxo cuspir sobre um limpo, então lavará este os seus vestidos, e se banhará em água, e será imundo até á tarde.</p>
-<p><b>9.</b> Tambem toda a cela, em que cavalgar o que tem o fluxo, será imunda.</p>
-<p><b>10.</b> E qualquer que tocar em alguma coisa que estiver debaixo d'ele, será imundo até á tarde; e aquele que a levar, lavará os seus vestidos, e se banhará em água, e será imundo até á tarde.</p>
-<p><b>11.</b> Tambem todo aquele, a quem tocar o que tem o fluxo, sem haver lavado as suas mãos com água, lavará os seus vestidos, e se banhará em água e será imundo até á tarde.</p>
+<p><b>9.</b> Também toda a cela, em que cavalgar o que tem o fluxo, será imunda.</p>
+<p><b>10.</b> E qualquer que tocar em alguma coisa que estiver debaixo dele, será imundo até á tarde; e aquele que a levar, lavará os seus vestidos, e se banhará em água, e será imundo até á tarde.</p>
+<p><b>11.</b> Também todo aquele, a quem tocar o que tem o fluxo, sem haver lavado as suas mãos com água, lavará os seus vestidos, e se banhará em água e será imundo até á tarde.</p>
 <p><b>12.</b> E o vaso de barro, que tocar o que tem o fluxo, será quebrado; porém todo o vaso de madeira será lavado com água.</p>
 <p><b>13.</b> Quando, pois, o que tem o fluxo, estiver limpo do seu fluxo, contar-se-ha sete dias para a sua purificação, e lavará os seus vestidos, e banhará a sua carne em águas vivas; e será limpo.</p>
-<p><b>14.</b> E ao dia oitavo tomará duas rolas ou dois pombinhos, e virá perante o Senhor, á porta da tenda da congregação, e os dará ao sacerdote:</p>
+<p><b>14.</b> E ao dia oitavo tomará duas rolas ou dois pombinhos, e virá perante o Senhor, à porta da tenda da congregação, e os dará ao sacerdote:</p>
 <p><b>15.</b> E o sacerdote oferecerá um para expiação do pecado, e o outro para holocausto; e assim o sacerdote fará por ele expiação do seu fluxo perante o Senhor.</p>
-<p><b>16.</b> Tambem o homem, quando sair d'ele a semente da copula, toda a sua carne banhará com água, e será imundo até á tarde.</p>
-<p><b>17.</b> Tambem todo o vestido, e toda a pele em que houver semente da copula, se lavará com água, e será imundo até á tarde.</p>
+<p><b>16.</b> Também o homem, quando sair dele a semente da copula, toda a sua carne banhará com água, e será imundo até á tarde.</p>
+<p><b>17.</b> Também todo o vestido, e toda a pele em que houver semente da copula, se lavará com água, e será imundo até á tarde.</p>
 <p><b>18.</b> E também a mulher, com que homem se deitar com semente da copula, ambos se banharão com água, e serão imundos até á tarde;</p>
 <p><b>19.</b> Mas a mulher, quando tiver fluxo, e o seu fluxo de sangue estiver na sua carne, estará sete dias na sua separação, e qualquer que a tocar será imundo até á tarde.</p>
 <p><b>20.</b> E tudo aquilo, sobre o que ela se deitar durante a sua separação, será imundo; e tudo, sobre o que se assentar, será imundo.</p>
@@ -3298,23 +3298,23 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> E qualquer que tocar alguma coisa, sobre o que ela se tiver assentado, lavará os seus vestidos, e se banhará com água, e será imundo até á tarde.</p>
 <p><b>23.</b> Se também alguma coisa estiver sobre a cama, ou sobre o vaso em que ela se assentou, se a tocar, será imundo até á tarde.</p>
 <p><b>24.</b> E se, com efeito, qualquer homem se deitar com ela, e a sua imundícia estiver sobre ele, imundo será por sete dias; também toda a cama, sobre que se deitar, será imunda.</p>
-<p><b>25.</b> Tambem a mulher, quando manar o fluxo do seu sangue, por muitos dias fora do tempo da sua separação, ou quando tiver fluxo de sangue por mais tempo do que a sua separação, todos os dias do fluxo da sua imundícia será imunda, como nos dias da sua separação.</p>
+<p><b>25.</b> Também a mulher, quando manar o fluxo do seu sangue, por muitos dias fora do tempo da sua separação, ou quando tiver fluxo de sangue por mais tempo do que a sua separação, todos os dias do fluxo da sua imundícia será imunda, como nos dias da sua separação.</p>
 <p><b>26.</b> Toda a cama, sobre que se deitar todos os dias do seu fluxo, ser-lhe-ha como a cama da sua separação; e toda a coisa, sobre que se assentar, será imunda, conforme á imundícia da sua separação.</p>
 <p><b>27.</b> E qualquer que a tocar será imundo; portanto lavará os seus vestidos, e se banhará com água, e será imundo até á tarde.</p>
 <p><b>28.</b> Porém quando fôr limpa do seu fluxo, então se contarão sete dias, e depois será limpa.</p>
-<p><b>29.</b> E ao oitavo dia tomará duas rolas, ou dois pombinhos, e os trará ao sacerdote, á porta da tenda da congregação.</p>
+<p><b>29.</b> E ao oitavo dia tomará duas rolas, ou dois pombinhos, e os trará ao sacerdote, à porta da tenda da congregação.</p>
 <p><b>30.</b> Então o sacerdote oferecerá um para expiação do pecado, e o outro para holocausto: e o sacerdote fará por ela expiação do fluxo da sua imundícia perante o Senhor.</p>
-<p><b>31.</b> Assim separareis os filhos de Israel das suas imundícias, para que não morram nas suas imundícias, contaminando o meu tabernáculo, que está no meio d'eles.</p>
+<p><b>31.</b> Assim separareis os filhos de Israel das suas imundícias, para que não morram nas suas imundícias, contaminando o meu tabernàculo, que está no meio deles.</p>
 <p><b>32.</b> Esta é a lei d'aquele que tem o fluxo, e d'aquele de quem sai a semente da copula, e que fica por ela imundo;</p>
 <p><b>33.</b> Como também da mulher enferma na sua separação, e d'aquele que padece do seu fluxo, seja macho ou femea, e do homem que se deita com mulher imunda.</p>
 <h3>Levítico 16</h3>
 <p><b>1.</b> E falou o Senhor a Moisés, depois que morreram os dois filhos de Aarão, quando se chegaram diante do Senhor e morreram.</p>
-<p><b>2.</b> Disse pois o Senhor a Moisés: Dize a Aarão, teu irmão que não entre no santuário em todo o tempo, para dentro do véu, diante do propiciatorio que está sobre a arca, para que não morra; porque eu apareço na nuvem sobre o propiciatorio.</p>
-<p><b>3.</b> Com isto Aarão entrará no santuário: com um novilho, para expiação do pecado, e um carneiro para holocausto.</p>
+<p><b>2.</b> Disse pois o Senhor a Moisés: Dize a Aarão, teu irmão que não entre no santuàrio em todo o tempo, para dentro do véu, diante do propiciatorio que está sobre a arca, para que não morra; porque eu apareço na nuvem sobre o propiciatorio.</p>
+<p><b>3.</b> Com isto Aarão entrará no santuàrio: com um novilho, para expiação do pecado, e um carneiro para holocausto.</p>
 <p><b>4.</b> Vestirá ele a túnica santa de linho, e terá ceroulas de linho sobre a sua carne, e cingir-se-ha com um cinto de linho, e se cobrirá com uma mitra de linho: estes são vestidos santos: por isso banhará a sua carne na água, e os vestirá.</p>
 <p><b>5.</b> E da congregação dos filhos de Israel tomará dois bodes para expiação do pecado e um carneiro para holocausto.</p>
 <p><b>6.</b> Depois Aarão oferecerá o novilho da expiação, que será para ele; e fará expiação por si e pela sua casa.</p>
-<p><b>7.</b> Tambem tomará ambos os bodes, e os porá perante o Senhor, á porta da tenda da congregação.</p>
+<p><b>7.</b> Também tomará ambos os bodes, e os porá perante o Senhor, à porta da tenda da congregação.</p>
 <p><b>8.</b> E Aarão lançará sortes sobre os dois bodes: uma sorte pelo Senhor, e a outra sorte pelo bode emissario.</p>
 <p><b>9.</b> Então Aarão fará chegar o bode, sobre o qual cair a sorte pelo Senhor, e o oferecerá para expiação do pecado.</p>
 <p><b>10.</b> Mas o bode, sobre que cair a sorte para ser bode emissario, apresentar-se-ha vivo perante o Senhor, para fazer expiação com ele, para envial-o ao deserto como bode emissario.</p>
@@ -3323,39 +3323,39 @@ window.BIBLE_READINGS = {
 <p><b>13.</b> E porá o incenso sobre o fogo perante o Senhor, e a nuvem do incenso cobrirá o propiciatorio, que está sobre o testemunho, para que não morra.</p>
 <p><b>14.</b> E tomará do sangue do novilho, e com o seu dedo espargirá sobre a face do propiciatorio, para a banda do oriente; e perante o propiciatorio espargirá sete vezes do sangue com o seu dedo.</p>
 <p><b>15.</b> Depois degolará o bode da expiação, que será para o povo, e trará o seu sangue para dentro do véu; e fará com o seu sangue como fez com o sangue do novilho, e o espargirá sobre o propiciatorio, e perante a face do propiciatorio.</p>
-<p><b>16.</b> Assim fará expiação pelo santuário por causa das imundícias dos filhos de Israel e das suas transgressões, segundo todos os seus pecados: e assim fará para a tenda da congregação que mora com eles no meio das suas imundícias.</p>
-<p><b>17.</b> E nenhum homem estará na tenda da congregação quando ele entrar a fazer expiação no santuário, até que ele saia: assim fará expiação por si mesmo, e pela sua casa, e por toda a congregação de Israel.</p>
+<p><b>16.</b> Assim fará expiação pelo santuàrio por causa das imundícias dos filhos de Israel e das suas transgressões, segundo todos os seus pecados: e assim fará para a tenda da congregação que mora com eles no meio das suas imundícias.</p>
+<p><b>17.</b> E nenhum homem estará na tenda da congregação quando ele entrar a fazer expiação no santuàrio, até que ele saia: assim fará expiação por si mesmo, e pela sua casa, e por toda a congregação de Israel.</p>
 <p><b>18.</b> Então sairá ao altar, que está perante o Senhor, e fará expiação por ele; e tomará do sangue do novilho, e do sangue do bode, e o porá sobre os cornos do altar ao redor.</p>
 <p><b>19.</b> E d'aquele sangue espargirá sobre ele com o seu dedo sete vezes, e o purificará das imundícias dos filhos de Israel, e o santificará.</p>
-<p><b>20.</b> Havendo pois acabado de expiar o santuário, e a tenda da congregação, e o altar, então fará chegar o bode vivo.</p>
+<p><b>20.</b> Havendo pois acabado de expiar o santuàrio, e a tenda da congregação, e o altar, então fará chegar o bode vivo.</p>
 <p><b>21.</b> E Aarão porá ambas as suas mãos sobre a cabeça do bode vive, e sobre ele confessará todas as iniquidades dos filhos de Israel, e todas as suas transgressões, segundo todos os seus pecados: e os porá sobre a cabeça do bode, e envial-o-ha ao deserto, pela mão d'um homem designado para isso.</p>
-<p><b>22.</b> Assim aquele bode levará sobre si todas as iniquidades d'eles á terra solitaria; e enviará o bode ao deserto.</p>
-<p><b>23.</b> Depois Aarão virá á tenda da congregação, e despirá os vestidos de linho, que havia vestido quando entrara no santuário, e ali os deixará.</p>
+<p><b>22.</b> Assim aquele bode levará sobre si todas as iniquidades deles á terra solitaria; e enviará o bode ao deserto.</p>
+<p><b>23.</b> Depois Aarão virá á tenda da congregação, e despirá os vestidos de linho, que havia vestido quando entrara no santuàrio, e ali os deixará.</p>
 <p><b>24.</b> E banhará a sua carne em água no lugar santo, e vestirá os seus vestidos; então sairá e preparará o seu holocausto, e o holocausto do povo, e fará expiação por si e pelo povo.</p>
-<p><b>25.</b> Tambem queimará a gordura da expiação do pecado sobre o altar.</p>
+<p><b>25.</b> Também queimará a gordura da expiação do pecado sobre o altar.</p>
 <p><b>26.</b> E aquele que tiver levado o bode (que era bode emissario) lavará os seus vestidos, e banhará a sua carne em água; e depois entrará no arraial.</p>
-<p><b>27.</b> Mas o novilho da expiação, e o bode da expiação do pecado, cujo sangue foi trazido para fazer expiação no santuário, será levado fora do arraial: porém as suas peles, a sua carne, e o seu esterco queimarão com fogo.</p>
+<p><b>27.</b> Mas o novilho da expiação, e o bode da expiação do pecado, cujo sangue foi trazido para fazer expiação no santuàrio, será levado fora do arraial: porém as suas peles, a sua carne, e o seu esterco queimarão com fogo.</p>
 <p><b>28.</b> E aquele que os queimar lavará os seus vestidos, e banhará a sua carne em água; e depois entrará no arraial.</p>
 <p><b>29.</b> E isto vos será por estatuto perpetuo: no setimo mez, aos dez do mez, afligireis as vossas almas, e nenhuma obra fareis, nem o natural nem o estrangeiro que peregrina entre vós.</p>
 <p><b>30.</b> Porque n'aquele dia fará expiação por vós, para purificar-vos: e sereis purificados de todos os vossos pecados perante o Senhor.</p>
-<p><b>31.</b> É um sábado de descanço para vós, e afligireis as vossas almas: isto é estatuto perpetuo.</p>
+<p><b>31.</b> É um sàbado de descanço para vós, e afligireis as vossas almas: isto é estatuto perpetuo.</p>
 <p><b>32.</b> E o sacerdote, que fôr ungido, e que fôr sagrado, para administrar o sacerdocio no lugar de seu pai, fará a expiação, havendo vestido os vestidos de linho, os vestidos santos:</p>
-<p><b>33.</b> Assim expiará o santo santuário; também expiará a tenda da congregação e o altar; similhantemente fará expiação pelos sacerdotes e por todo o povo da congregação.</p>
+<p><b>33.</b> Assim expiará o santo santuàrio; também expiará a tenda da congregação e o altar; similhantemente fará expiação pelos sacerdotes e por todo o povo da congregação.</p>
 <p><b>34.</b> E isto vos será por estatuto perpetuo, para fazer expiação pelos filhos d'Israel de todos os seus pecados, uma vez no ano. E fez Aarão como o Senhor ordenara a Moisés.</p>
 <h3>Levítico 17</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala a Aarão e aos seus filhos, e a todos os filhos d'Israel, e dize-lhes: Esta é a palavra que o Senhor ordenou, dizendo:</p>
 <p><b>3.</b> Qualquer homem da casa de Israel que degolar boi, ou cordeiro, ou cabra, no arraial, ou quem os degolar fora do arraial,</p>
-<p><b>4.</b> E os não trouxer á porta da tenda da congregação, para oferecer oferta ao Senhor diante do tabernáculo do Senhor, a tal homem será imputado o sangue; derramou sangue: pelo que tal homem será extirpado do seu povo,</p>
-<p><b>5.</b> Para que os filhos de Israel, trazendo os seus sacrificios, que sacrificam sobre a face do campo, os tragam ao Senhor, á porta da tenda da congregação, ao sacerdote, e os sacrifiquem por sacrificios pacificos ao Senhor.</p>
-<p><b>6.</b> E o sacerdote espargirá o sangue sobre o altar do Senhor, á porta da tenda da congregação, e queimará a gordura por cheiro suave ao Senhor.</p>
+<p><b>4.</b> E os não trouxer à porta da tenda da congregação, para oferecer oferta ao Senhor diante do tabernàculo do Senhor, a tal homem será imputado o sangue; derramou sangue: pelo que tal homem será extirpado do seu povo,</p>
+<p><b>5.</b> Para que os filhos de Israel, trazendo os seus sacrificios, que sacrificam sobre a face do campo, os tragam ao Senhor, à porta da tenda da congregação, ao sacerdote, e os sacrifiquem por sacrificios pacificos ao Senhor.</p>
+<p><b>6.</b> E o sacerdote espargirá o sangue sobre o altar do Senhor, à porta da tenda da congregação, e queimará a gordura por cheiro suave ao Senhor.</p>
 <p><b>7.</b> E nunca mais sacrificarão os seus sacrificios aos demônios, após os quais eles fornicam: isto ser-lhes-ha por estatuto perpetuo nas suas gerações.</p>
 <p><b>8.</b> Dize-lhes pois: Qualquer homem da casa de Israel, ou dos estrangeiros que peregrinam entre vós, que oferecer holocausto ou sacrificio,</p>
-<p><b>9.</b> E não trouxer á porta da tenda da congregação, para oferecel-o ao Senhor, o tal homem será extirpado dos seus povos.</p>
+<p><b>9.</b> E não trouxer à porta da tenda da congregação, para oferecel-o ao Senhor, o tal homem será extirpado dos seus povos.</p>
 <p><b>10.</b> E, qualquer homem da casa de Israel, ou dos estrangeiros que peregrinam entre eles, que comer algum sangue, contra aquela alma que comer sangue, eu porei a minha face, e a extirparei do seu povo.</p>
 <p><b>11.</b> Porque a alma da carne está no sangue; pelo que vol o tenho dado sobre o altar, para fazer expiação pelas vossas almas: porquanto é o sangue que fará expiação pela alma.</p>
 <p><b>12.</b> Portanto tenho dito aos filhos de Israel: Nenhuma alma de entre vós comerá sangue, nem o estrangeiro, que peregrine entre vós, comerá sangue.</p>
-<p><b>13.</b> Tambem, qualquer homem dos filhos de Israel, ou dos estrangeiros que peregrinam entre eles, que caçar caça d'animal ou d'ave que se come, derramará o seu sangue, e o cobrirá com pó;</p>
+<p><b>13.</b> Também, qualquer homem dos filhos de Israel, ou dos estrangeiros que peregrinam entre eles, que caçar caça d'animal ou d'ave que se come, derramará o seu sangue, e o cobrirá com pó;</p>
 <p><b>14.</b> Porquanto é a alma de toda a carne; o seu sangue é pela sua alma: por isso tenho dito aos filhos de Israel: Não comereis o sangue de nenhuma carne, porque a alma de toda a carne é o seu sangue; qualquer que o comer será extirpado.</p>
 <p><b>15.</b> E toda a alma entre os naturais, ou entre os estrangeiros, que comer corpo morto ou dilacerado, lavará os seus vestidos, e se banhará com água, e será imunda até á tarde; depois será limpa.</p>
 <p><b>16.</b> Mas, se os não lavar, nem banhar a sua carne, levará sobre si a sua iniquidade.</p>
@@ -3365,26 +3365,26 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Eu sou o Senhor vosso Deus.</p>
 <p><b>3.</b> Não fareis segundo as obras da terra do Egito, em que habitastes, nem fareis segundo as obras da terra de Canaan, na qual eu vos meto, nem andareis nos seus estatutos.</p>
-<p><b>4.</b> Fareis conforme aos meus juízos, e os meus estatutos guardareis, para andardes n'eles: Eu sou o Senhor vosso Deus.</p>
+<p><b>4.</b> Fareis conforme aos meus juízos, e os meus estatutos guardareis, para andardes neles: Eu sou o Senhor vosso Deus.</p>
 <p><b>5.</b> Portanto os meus estatutos e os meus juízos guardareis; os quais, fazendo o homem, viverá por eles: Eu sou o Senhor.</p>
 <p><b>6.</b> Nenhum homem se chegará a qualquer parenta da sua carne, para descobrir a sua nudez: Eu sou o Senhor.</p>
-<p><b>7.</b> Não descobrirás a nudez de tua mãe: ela é tua mãe; não descobrirás a sua nudez.</p>
-<p><b>8.</b> Não descobrirás a nudez da mulher de teu pai.</p>
-<p><b>9.</b> A nudez de tua irmã, filha de teu pai, ou filha de tua mãe, nascida em casa, ou fora da casa, a sua nudez não descobrirás.</p>
-<p><b>10.</b> A nudez da filha do teu filho, ou da filha de tua filha, a sua nudez não descobrirás: porque ela é tua nudez.</p>
-<p><b>11.</b> A nudez da filha da mulher de teu pai, gerada de teu pai (ela é tua irmã), a sua nudez não descobrirás.</p>
-<p><b>12.</b> A nudez da irmã de teu pai não descobrirás; ela é parenta de teu pai.</p>
-<p><b>13.</b> A nudez da irmã de tua mãe não descobrirás; pois ela é parenta de tua mãe.</p>
-<p><b>14.</b> A nudez do irmão de teu pai não descobrirás; não chegarás á sua mulher; ela é tua tia.</p>
-<p><b>15.</b> A nudez de tua nora não descobrirás: ela é mulher de teu filho: não descobrirás a sua nudez.</p>
-<p><b>16.</b> A nudez da mulher de teu irmão não descobrirás; é a nudez de teu irmão.</p>
-<p><b>17.</b> A nudez d'uma mulher e de sua filha não descobrirás: não tomarás a filha de seu filho, nem a filha de sua filha, para descobrir a sua nudez; parentas são: maldade é.</p>
-<p><b>18.</b> E não tomarás uma mulher com sua irmã, para afligil-a, descobrindo a sua nudez com ela na sua vida.</p>
-<p><b>19.</b> E não chegarás á mulher durante a separação da sua imundícia, para descobrir a sua nudez,</p>
-<p><b>20.</b> Nem te deitarás com a mulher de teu proximo para copula de semente, para te contaminar com ela.</p>
-<p><b>21.</b> E da tua semente não darás para fazer passar pelo fogo perante Molech; e não profanarás o nome de teu Deus: Eu sou o Senhor.</p>
-<p><b>22.</b> Com macho te não deitarás, como se fosse mulher: abominação é;</p>
-<p><b>23.</b> Nem te deitarás com um animal, para te não contaminar com ele: nem a mulher se porá perante um animal, para ajuntar-se com ele; confusão é.</p>
+<p><b>7.</b> Não descobriràs a nudez de tua mãe: ela é tua mãe; não descobriràs a sua nudez.</p>
+<p><b>8.</b> Não descobriràs a nudez da mulher de teu pai.</p>
+<p><b>9.</b> A nudez de tua irmã, filha de teu pai, ou filha de tua mãe, nascida em casa, ou fora da casa, a sua nudez não descobriràs.</p>
+<p><b>10.</b> A nudez da filha do teu filho, ou da filha de tua filha, a sua nudez não descobriràs: porque ela é tua nudez.</p>
+<p><b>11.</b> A nudez da filha da mulher de teu pai, gerada de teu pai (ela é tua irmã), a sua nudez não descobriràs.</p>
+<p><b>12.</b> A nudez da irmã de teu pai não descobriràs; ela é parenta de teu pai.</p>
+<p><b>13.</b> A nudez da irmã de tua mãe não descobriràs; pois ela é parenta de tua mãe.</p>
+<p><b>14.</b> A nudez do irmão de teu pai não descobriràs; não chegaràs á sua mulher; ela é tua tia.</p>
+<p><b>15.</b> A nudez de tua nora não descobriràs: ela é mulher de teu filho: não descobriràs a sua nudez.</p>
+<p><b>16.</b> A nudez da mulher de teu irmão não descobriràs; é a nudez de teu irmão.</p>
+<p><b>17.</b> A nudez d'uma mulher e de sua filha não descobriràs: não tomaràs a filha de seu filho, nem a filha de sua filha, para descobrir a sua nudez; parentas são: maldade é.</p>
+<p><b>18.</b> E não tomaràs uma mulher com sua irmã, para afligil-a, descobrindo a sua nudez com ela na sua vida.</p>
+<p><b>19.</b> E não chegaràs á mulher durante a separação da sua imundícia, para descobrir a sua nudez,</p>
+<p><b>20.</b> Nem te deitaràs com a mulher de teu proximo para copula de semente, para te contaminar com ela.</p>
+<p><b>21.</b> E da tua semente não daràs para fazer passar pelo fogo perante Molech; e não profanaràs o nome de teu Deus: Eu sou o Senhor.</p>
+<p><b>22.</b> Com macho te não deitaràs, como se fosse mulher: abominação é;</p>
+<p><b>23.</b> Nem te deitaràs com um animal, para te não contaminar com ele: nem a mulher se porá perante um animal, para ajuntar-se com ele; confusão é.</p>
 <p><b>24.</b> Com nenhuma d'estas coisas vos contamineis: porque em todas estas coisas se contaminaram as gentes que eu lanço fora de diante da vossa face.</p>
 <p><b>25.</b> Pelo que a terra está contaminada; e eu visitarei sobre ela a sua iniquidade, e a terra vomitará os seus moradores.</p>
 <p><b>26.</b> Porém vós guardareis os meus estatutos e os meus juízos, e nenhuma d'estas abominações fareis, nem o natural, nem o estrangeiro que peregrina entre vós;</p>
@@ -3395,36 +3395,36 @@ window.BIBLE_READINGS = {
 <h3>Levítico 19</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala a toda a congregação dos filhos de Israel, e dize-lhes: Santos sereis, porque Eu, o Senhor vosso Deus, sou santo.</p>
-<p><b>3.</b> Cada um temerá a sua mãe e a seu pai, e guardará os meus sábados: Eu sou o Senhor vosso Deus.</p>
+<p><b>3.</b> Cada um temerá a sua mãe e a seu pai, e guardará os meus sàbados: Eu sou o Senhor vosso Deus.</p>
 <p><b>4.</b> Não vos virareis para os ídolos, nem vos fareis deuses de fundição: Eu sou o Senhor vosso Deus.</p>
 <p><b>5.</b> E, quando sacrificardes sacrificio pacifico ao Senhor, da vossa propria vontade o sacrificareis.</p>
 <p><b>6.</b> No dia em que o sacrificardes, e no dia seguinte, se comerá; mas o que sobejar ao terceiro dia será queimado com fogo.</p>
-<p><b>7.</b> E, se alguma coisa d'ele fôr comida ao terceiro dia, coisa abominavel é: não será aceita.</p>
+<p><b>7.</b> E, se alguma coisa dele fôr comida ao terceiro dia, coisa abominavel é: não será aceita.</p>
 <p><b>8.</b> E qualquer que o comer levará a sua iniquidade, porquanto profanou a santidade do Senhor; por isso tal alma será extirpada do seu povo.</p>
-<p><b>9.</b> Quando também segardes a sega da vossa terra, o canto do teu campo não segarás totalmente, nem as espigas caidas colherás da tua sega.</p>
-<p><b>10.</b> Similhantemente não rabiscarás a tua vinha, nem colherás os bagos caidos da tua vinha: deixal-os-has ao pobre e ao estrangeiro: Eu sou o Senhor vosso Deus.</p>
+<p><b>9.</b> Quando também segardes a sega da vossa terra, o canto do teu campo não segaràs totalmente, nem as espigas caidas colheràs da tua sega.</p>
+<p><b>10.</b> Similhantemente não rabiscaràs a tua vinha, nem colheràs os bagos caidos da tua vinha: deixal-os-has ao pobre e ao estrangeiro: Eu sou o Senhor vosso Deus.</p>
 <p><b>11.</b> Não furtareis nem mentireis, nem usareis de falsidade cada um com o seu proximo;</p>
-<p><b>12.</b> Nem jurareis falso pelo meu nome, pois profanarás o nome do teu Deus: Eu sou o Senhor.</p>
-<p><b>13.</b> Não oprimirás o teu proximo, nem o roubarás: a paga do jornaleiro não ficará contigo até á manhã.</p>
-<p><b>14.</b> Não amaldiçoarás ao surdo, nem porás tropeço diante do cego: mas terás temor do teu Deus: Eu sou o Senhor.</p>
-<p><b>15.</b> Não fareis injustiça no juizo: não aceitarás o pobre, nem respeitarás o grande; com justiça julgarás o teu proximo.</p>
-<p><b>16.</b> Não andarás como mexeriqueiro entre os teus povos: não te porás contra o sangue do teu proximo: Eu sou o Senhor.</p>
-<p><b>17.</b> Não aborrecerás a teu irmão no teu coração: não deixarás de reprehender o teu proximo, e n'ele não sofrerás pecado.</p>
-<p><b>18.</b> Não te vingarás nem guardarás ira contra os filhos do teu povo; mas amarás o teu proximo como a ti mesmo: Eu sou o Senhor.</p>
-<p><b>19.</b> Guardareis os meus estatutos: não permitirás que se ajuntem misturadamente os teus animais de diferente especie: no teu campo não semearás semente de mistura, e vestido de diversos estofos misturados não vestireis.</p>
+<p><b>12.</b> Nem jurareis falso pelo meu nome, pois profanaràs o nome do teu Deus: Eu sou o Senhor.</p>
+<p><b>13.</b> Não oprimiràs o teu proximo, nem o roubaràs: a paga do jornaleiro não ficará contigo até á manhã.</p>
+<p><b>14.</b> Não amaldiçoaràs ao surdo, nem poràs tropeço diante do cego: mas teràs temor do teu Deus: Eu sou o Senhor.</p>
+<p><b>15.</b> Não fareis injustiça no juizo: não aceitaràs o pobre, nem respeitaràs o grande; com justiça julgaràs o teu proximo.</p>
+<p><b>16.</b> Não andaràs como mexeriqueiro entre os teus povos: não te poràs contra o sangue do teu proximo: Eu sou o Senhor.</p>
+<p><b>17.</b> Não aborreceràs a teu irmão no teu coração: não deixaràs de reprehender o teu proximo, e nele não sofreràs pecado.</p>
+<p><b>18.</b> Não te vingaràs nem guardaràs ira contra os filhos do teu povo; mas amaràs o teu proximo como a ti mesmo: Eu sou o Senhor.</p>
+<p><b>19.</b> Guardareis os meus estatutos: não permitiràs que se ajuntem misturadamente os teus animais de diferente especie: no teu campo não semearàs semente de mistura, e vestido de diversos estofos misturados não vestireis.</p>
 <p><b>20.</b> E, quando um homem se deitar com uma mulher que fôr serva desposada do homem, e não fôr resgatada, nem se lhe houver dado liberdade, então serão açoitados; não morrerão, pois não foi libertada.</p>
-<p><b>21.</b> E, por expiação da sua culpa, trará ao Senhor, á porta da tenda da congregação, um carneiro da expiação,</p>
+<p><b>21.</b> E, por expiação da sua culpa, trará ao Senhor, à porta da tenda da congregação, um carneiro da expiação,</p>
 <p><b>22.</b> E, com o carneiro da expiação da culpa, o sacerdote fará propiciação por ele perante o Senhor, pelo seu pecado que pecou; e o seu pecado, que pecou, lhe será perdoado.</p>
-<p><b>23.</b> E, quando tiverdes entrado na terra, e plantardes toda a arvore de comer, ser-vos-ha incircumciso o seu fruto; três anos vos será incircumciso; d'ele não se comerá.</p>
+<p><b>23.</b> E, quando tiverdes entrado na terra, e plantardes toda a arvore de comer, ser-vos-ha incircumciso o seu fruto; três anos vos será incircumciso; dele não se comerá.</p>
 <p><b>24.</b> Porém no quarto ano todo o seu fruto será santo para dar louvores ao Senhor.</p>
 <p><b>25.</b> E no quinto ano comereis o seu fruto, para que vos faça crescer a sua novidade: Eu sou o Senhor vosso Deus.</p>
 <p><b>26.</b> Não comereis coisa alguma com o sangue; não agourareis nem adivinhareis.</p>
-<p><b>27.</b> Não cortareis o cabelo, arredondando os cantos da vossa cabeça, nem damnificarás a ponta da tua barba.</p>
+<p><b>27.</b> Não cortareis o cabelo, arredondando os cantos da vossa cabeça, nem damnificaràs a ponta da tua barba.</p>
 <p><b>28.</b> Pelos mortos não dareis golpes na vossa carne: nem fareis marca alguma sobre vós: Eu sou o Senhor.</p>
-<p><b>29.</b> Não contaminarás a tua filha, fazendo-a fornicar: para que a terra não fornique, nem se encha de maldade.</p>
-<p><b>30.</b> Guardareis os meus sábados, e o meu santuário reverenciareis: Eu sou o Senhor.</p>
+<p><b>29.</b> Não contaminaràs a tua filha, fazendo-a fornicar: para que a terra não fornique, nem se encha de maldade.</p>
+<p><b>30.</b> Guardareis os meus sàbados, e o meu santuàrio reverenciareis: Eu sou o Senhor.</p>
 <p><b>31.</b> Não vos virareis para os adivinhadores e encantadores; não os busqueis, contaminando-vos com eles: Eu sou o Senhor vosso Deus.</p>
-<p><b>32.</b> Diante das cãs te levantarás, e honrarás a face do velho; e terás temor do teu Deus: Eu sou o Senhor.</p>
+<p><b>32.</b> Diante das cãs te levantaràs, e honraràs a face do velho; e teràs temor do teu Deus: Eu sou o Senhor.</p>
 <p><b>33.</b> E quando o estrangeiro peregrinar contigo na vossa terra, não o oprimireis.</p>
 <p><b>34.</b> Como um natural entre vós será o estrangeiro que peregrina comvosco: amal-o-has como a ti mesmo, pois estrangeiros fostes na terra do Egito: Eu sou o Senhor vosso Deus.</p>
 <p><b>35.</b> Não cometereis injustiça no juizo, nem na vara, nem no peso, nem na medida.</p>
@@ -3432,28 +3432,28 @@ window.BIBLE_READINGS = {
 <p><b>37.</b> Pelo que guardareis todos os meus estatutos, e todos os meus juízos, e os fareis: Eu sou o Senhor.</p>
 <h3>Levítico 20</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
-<p><b>2.</b> Tambem dirás aos filhos de Israel: Qualquer que, dos filhos de Israel, ou dos estrangeiros que peregrinam em Israel, dér da sua semente a Molech, certamente morrerá; o povo da terra o apedrejará com pedras.</p>
-<p><b>3.</b> E eu porei a minha face contra esse homem, e o extirparei do meio do seu povo, porquanto deu da sua semente a Molech, para contaminar o meu santuário e profanar o meu santo nome.</p>
+<p><b>2.</b> Também diràs aos filhos de Israel: Qualquer que, dos filhos de Israel, ou dos estrangeiros que peregrinam em Israel, dér da sua semente a Molech, certamente morrerá; o povo da terra o apedrejará com pedras.</p>
+<p><b>3.</b> E eu porei a minha face contra esse homem, e o extirparei do meio do seu povo, porquanto deu da sua semente a Molech, para contaminar o meu santuàrio e profanar o meu santo nome.</p>
 <p><b>4.</b> E, se o povo da terra de alguma maneira esconder os seus olhos d'aquele homem que houver dado da sua semente a Molech, assim que o não matem,</p>
-<p><b>5.</b> Então eu porei a minha face contra aquele homem, e contra a sua familia, e o extirparei do meio do seu povo, com todos os que fornicam após d'ele, fornicando após de Molech.</p>
-<p><b>6.</b> Quando uma alma se virar para os adivinhadores e encantadores, para fornicar após d'eles, eu porei a minha face contra aquela alma, e a extirparei do meio do seu povo.</p>
+<p><b>5.</b> Então eu porei a minha face contra aquele homem, e contra a sua familia, e o extirparei do meio do seu povo, com todos os que fornicam após dele, fornicando após de Molech.</p>
+<p><b>6.</b> Quando uma alma se virar para os adivinhadores e encantadores, para fornicar após deles, eu porei a minha face contra aquela alma, e a extirparei do meio do seu povo.</p>
 <p><b>7.</b> Portanto santificai-vos, e sêde santos, pois Eu sou o Senhor vosso Deus.</p>
 <p><b>8.</b> E guardae os meus estatutos, e fazei-os: Eu sou o Senhor que vos santifica.</p>
 <p><b>9.</b> Quando um homem amaldiçoar a seu pai ou a sua mãe certamente morrerá: amaldiçoou a seu pai ou a sua mãe; o seu sangue é sobre ele.</p>
-<p><b>10.</b> Tambem o homem que adulterar com a mulher de outro, havendo adulterado com a mulher do seu proximo, certamente morrerá o adultero e a adultera.</p>
+<p><b>10.</b> Também o homem que adulterar com a mulher de outro, havendo adulterado com a mulher do seu proximo, certamente morrerá o adultero e a adultera.</p>
 <p><b>11.</b> E o homem que se deitar com a mulher de seu pai descobriu a nudez de seu pai; ambos certamente morrerão: o seu sangue é sobre eles.</p>
 <p><b>12.</b> Similhantemente, quando um homem se deitar com a sua nora, ambos certamente morrerão: fizeram confusão; o seu sangue é sobre eles.</p>
 <p><b>13.</b> Quando também um homem se deitar com outro homem, como com mulher, ambos fizeram abominação; certamente morrerão; o seu sangue é sobre eles.</p>
 <p><b>14.</b> E, quando um homem tomar uma mulher e a sua mãe, maldade é: a ele e a elas queimarão com fogo, para que não haja maldade no meio de vós.</p>
 <p><b>15.</b> Quando também um homem se deitar com um animal, certamente morrerá; e matareis o animal.</p>
-<p><b>16.</b> Tambem a mulher que se chegar a algum animal, para ter ajuntamento com ele, aquela mulher matarás com o animal; certamente morrerão; o seu sangue é sobre eles.</p>
+<p><b>16.</b> Também a mulher que se chegar a algum animal, para ter ajuntamento com ele, aquela mulher mataràs com o animal; certamente morrerão; o seu sangue é sobre eles.</p>
 <p><b>17.</b> E, quando um homem tomar a sua irmã, filha de seu pai, ou filha de sua mãe, e ele vir a nudez d'ela, e ela vir a sua, torpeza é: portanto serão extirpados aos olhos dos filhos do seu povo: descobriu a nudez de sua irmã, levará sobre si a sua iniquidade.</p>
 <p><b>18.</b> E, quando um homem se deitar com uma mulher que tem a sua enfermidade, e descobriu a sua nudez, descobrindo a sua fonte, e ela descobrir a fonte do seu sangue, ambos serão extirpados do meio do seu povo.</p>
-<p><b>19.</b> Tambem a nudez da irmã de tua mãe, ou da irmã de teu pai não descobrirás: porquanto descobriu a sua parenta, sobre si levarão a sua iniquidade.</p>
+<p><b>19.</b> Também a nudez da irmã de tua mãe, ou da irmã de teu pai não descobriràs: porquanto descobriu a sua parenta, sobre si levarão a sua iniquidade.</p>
 <p><b>20.</b> Quando também um homem se deitar com a sua tia descobriu a nudez de seu tio: seu pecado sobre si levarão; sem filhos morrerão.</p>
 <p><b>21.</b> E quando um homem tomar a mulher de seu irmão, imundícia é: a nudez de seu irmão descobriu: sem filhos ficarão.</p>
 <p><b>22.</b> Guardae pois todos os meus estatutos, e todos os meus juízos, e fazei-os, para que vos não vomite a terra, na qual eu vos meto para habitar n'ela.</p>
-<p><b>23.</b> E não andeis nos estatutos da gente que eu lanço fora diante da vossa face, porque fizeram todas estas coisas: portanto fui enfadado d'eles.</p>
+<p><b>23.</b> E não andeis nos estatutos da gente que eu lanço fora diante da vossa face, porque fizeram todas estas coisas: portanto fui enfadado deles.</p>
 <p><b>24.</b> E a vós vos tenho dito: Em herança possuireis a sua terra, e eu a darei a vós, para possuil-a em herança, terra que mana leite e mel: Eu sou o Senhor vosso Deus, que vos separei dos povos.</p>
 <p><b>25.</b> Fareis pois diferença entre os animais limpos e imundos, e entre as aves imundas e as limpas; e as vossas almas não fareis abominaveis por causa dos animais, ou das aves, ou de tudo o que se arrasta sobre a terra; as quais coisas apartae de vós, para tel-as por imundas.</p>
 <p><b>26.</b> E ser-me-heis santos, porque Eu, o Senhor, sou santo, e separei-vos dos povos, para serdes meus.</p>
@@ -3468,11 +3468,11 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> Não farão calva na sua cabeça, e não raparão a ponta da sua barba, nem darão golpes na sua carne.</p>
 <p><b>6.</b> Santos serão a seu Deus, e não profanarão o nome do seu Deus, porque oferecem as ofertas queimadas do Senhor, o pão do seu Deus: portanto serão santos.</p>
 <p><b>7.</b> Não tomarão mulher prostituta ou infame, nem tomarão mulher repudiada de seu marido; pois santo é a seu Deus.</p>
-<p><b>8.</b> Portanto o santificarás, porquanto oferece o pão do teu Deus: santo será para ti, pois Eu, o Senhor que vos santifica, sou santo.</p>
+<p><b>8.</b> Portanto o santificaràs, porquanto oferece o pão do teu Deus: santo será para ti, pois Eu, o Senhor que vos santifica, sou santo.</p>
 <p><b>9.</b> E quando a filha d'um sacerdote começar a fornicar, profana a seu pai; com fogo será queimada.</p>
-<p><b>10.</b> E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o azeite da uncção, e que fôr sagrado para vestir os vestidos, não descobrirá a sua cabeça nem rasgará os seus vestidos;</p>
+<p><b>10.</b> E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o azeite da unção, e que fôr sagrado para vestir os vestidos, não descobrirá a sua cabeça nem rasgará os seus vestidos;</p>
 <p><b>11.</b> E não se chegará a cadaver algum, nem por causa de seu pai, nem por sua mãe, se contaminará;</p>
-<p><b>12.</b> Nem sairá do santuário, para que não profane o santuário do seu Deus, pois a coroa do azeite da uncção do seu Deus está sobre ele; Eu sou o Senhor.</p>
+<p><b>12.</b> Nem sairá do santuàrio, para que não profane o santuàrio do seu Deus, pois a coroa do azeite da unção do seu Deus está sobre ele; Eu sou o Senhor.</p>
 <p><b>13.</b> E ele tomará uma mulher na sua virgindade.</p>
 <p><b>14.</b> Viuva, ou repudiada, ou deshonrada, ou prostituta, estas não tomará, mas virgem dos seus povos tomará por mulher.</p>
 <p><b>15.</b> E não profanará a sua semente entre os seus povos; porque Eu sou o Senhor que o santifico.</p>
@@ -3481,9 +3481,9 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> Pois nenhum homem em quem houver alguma deformidade se chegará: como homem cego, ou côxo, ou de nariz chato, ou de membros demasiadamente compridos,</p>
 <p><b>19.</b> Ou homem que tiver quebrado o pé, ou quebrada a mão,</p>
 <p><b>20.</b> Ou corcovado, ou anão, ou que tiver belida no olho, ou sarna, ou impigens, ou que tiver testiculo quebrado.</p>
-<p><b>21.</b> Nenhum homem da semente de Aarão, o sacerdote, em quem houver alguma deformidade, se chegará para oferecer as ofertas queimadas do Senhor: falta n'ele ha; não se chegará para oferecer o pão do seu Deus.</p>
+<p><b>21.</b> Nenhum homem da semente de Aarão, o sacerdote, em quem houver alguma deformidade, se chegará para oferecer as ofertas queimadas do Senhor: falta nele ha; não se chegará para oferecer o pão do seu Deus.</p>
 <p><b>22.</b> O pão do seu Deus das santidades de santidades e das coisas santas poderá comer.</p>
-<p><b>23.</b> Porém até ao véu não entrará, nem se chegará ao altar, porquanto falta ha n'ele, para que não profane os meus santuários; porque Eu sou o Senhor que os santifico.</p>
+<p><b>23.</b> Porém até ao véu não entrará, nem se chegará ao altar, porquanto falta ha nele, para que não profane os meus santuàrios; porque Eu sou o Senhor que os santifico.</p>
 <p><b>24.</b> E Moisés falou isto a Aarão e a seus filhos, e a todos os filhos de Israel.</p>
 <h3>Levítico 22</h3>
 <p><b>1.</b> Depois falou o Senhor a Moisés, dizendo:</p>
@@ -3493,12 +3493,12 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> Ou qualquer que tocar a algum reptil, pelo que se fez imundo, ou a algum homem, pelo que se fez imundo, segundo toda a sua imundícia.</p>
 <p><b>6.</b> O homem que o tocar será imundo até á tarde, e não comerá das coisas santas, mas banhará a sua carne em água.</p>
 <p><b>7.</b> E havendo-se o sol já posto, então será limpo, e depois comerá das coisas santas; porque este é o seu pão.</p>
-<p><b>8.</b> O corpo morto e o dilacerado não comerá, para n'ele se não contaminar: Eu sou o Senhor.</p>
-<p><b>9.</b> Guardarão pois o meu mandamento, para que por isso não levem pecado, e morram n'ele, havendo-as profanado: Eu sou o Senhor que os santifico.</p>
-<p><b>10.</b> Tambem nenhum estranho comerá das coisas santas: nem o hospede do sacerdote nem o jornaleiro comerão das coisas santas.</p>
+<p><b>8.</b> O corpo morto e o dilacerado não comerá, para nele se não contaminar: Eu sou o Senhor.</p>
+<p><b>9.</b> Guardarão pois o meu mandamento, para que por isso não levem pecado, e morram nele, havendo-as profanado: Eu sou o Senhor que os santifico.</p>
+<p><b>10.</b> Também nenhum estranho comerá das coisas santas: nem o hospede do sacerdote nem o jornaleiro comerão das coisas santas.</p>
 <p><b>11.</b> Mas quando o sacerdote comprar alguma alma com o seu dinheiro, aquela comerá d'elas, e o nascido na sua casa: estes comerão do seu pão.</p>
 <p><b>12.</b> E, quando a filha do sacerdote se casar com homem estranho, ela não comerá da oferta movida das coisas santas.</p>
-<p><b>13.</b> Mas quando a filha do sacerdote fôr viuva ou repudiada, e não tiver semente, e se houver tornado á casa de seu pai, como na sua mocidade, do pão de seu pai comerá; mas nenhum estranho comerá d'ele.</p>
+<p><b>13.</b> Mas quando a filha do sacerdote fôr viuva ou repudiada, e não tiver semente, e se houver tornado á casa de seu pai, como na sua mocidade, do pão de seu pai comerá; mas nenhum estranho comerá dele.</p>
 <p><b>14.</b> E quando alguem por erro comer a coisa santa, sobre ela acrescentará seu quinto, e o dará ao sacerdote com a coisa santa.</p>
 <p><b>15.</b> Assim não profanarão as coisas santas dos filhos de Israel, que oferecem ao Senhor,</p>
 <p><b>16.</b> Nem os farão levar a iniquidade da culpa, comendo as suas coisas santas: pois Eu sou o Senhor que as santifico.</p>
@@ -3506,14 +3506,14 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> Fala a Aarão, e a seus filhos, e a todos os filhos de Israel, e dize-lhes: Qualquer que, da casa de Israel, ou dos estrangeiros em Israel, oferecer a sua oferta, quer dos seus votos, quer das suas ofertas voluntarias, que oferecerem ao Senhor em holocausto,</p>
 <p><b>19.</b> Segundo a sua vontade, oferecerá macho sem mancha, das vacas, dos cordeiros, ou das cabras.</p>
 <p><b>20.</b> Nenhuma coisa em que haja defeito oferecereis, porque não seria aceita por vós.</p>
-<p><b>21.</b> E, quando alguem oferecer sacrificio pacifico ao Senhor, separando das vacas ou das ovelhas um voto, ou oferta voluntaria, sem mancha será, para que seja aceito; nenhum defeito haverá n'ele.</p>
-<p><b>22.</b> O cego, ou quebrado, ou aleijado, o verrugoso, ou sarnoso, ou cheio de impigens, este não oferecereis ao Senhor, e d'eles não poreis oferta queimada ao Senhor sobre o altar.</p>
-<p><b>23.</b> Porém boi, ou gado miudo, comprido ou curto de membros, poderás oferecer por oferta voluntaria, mas por voto não será aceito.</p>
+<p><b>21.</b> E, quando alguem oferecer sacrificio pacifico ao Senhor, separando das vacas ou das ovelhas um voto, ou oferta voluntaria, sem mancha será, para que seja aceito; nenhum defeito haverá nele.</p>
+<p><b>22.</b> O cego, ou quebrado, ou aleijado, o verrugoso, ou sarnoso, ou cheio de impigens, este não oferecereis ao Senhor, e deles não poreis oferta queimada ao Senhor sobre o altar.</p>
+<p><b>23.</b> Porém boi, ou gado miudo, comprido ou curto de membros, poderàs oferecer por oferta voluntaria, mas por voto não será aceito.</p>
 <p><b>24.</b> O machucado, ou moido, ou despedaçado, ou cortado, não oferecereis ao Senhor: não fareis isto na vossa terra.</p>
-<p><b>25.</b> Tambem da mão do estrangeiro nenhum manjar oferecereis ao vosso Deus, de todas estas coisas, pois a sua corrupção está n'elas; falta n'elas ha; não serão aceitas por vós.</p>
+<p><b>25.</b> Também da mão do estrangeiro nenhum manjar oferecereis ao vosso Deus, de todas estas coisas, pois a sua corrupção está n'elas; falta n'elas ha; não serão aceitas por vós.</p>
 <p><b>26.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>27.</b> Quando nascer o boi, ou cordeiro, ou cabra, sete dias estará debaixo de sua mãe; depois, desde o dia oitavo em diante, será aceito por oferta queimada ao Senhor.</p>
-<p><b>28.</b> Tambem boi ou gado miudo, a ele e a seu filho não degolareis n'um dia.</p>
+<p><b>28.</b> Também boi ou gado miudo, a ele e a seu filho não degolareis n'um dia.</p>
 <p><b>29.</b> E, quando sacrificardes sacrificio de louvores ao Senhor, o sacrificareis da vossa vontade.</p>
 <p><b>30.</b> No mesmo dia se comerá; nada deixareis ficar até á manhã: Eu sou o Senhor.</p>
 <p><b>31.</b> Pelo que guardareis os meus mandamentos, e os fareis: Eu sou o Senhor.</p>
@@ -3522,26 +3522,26 @@ window.BIBLE_READINGS = {
 <h3>Levítico 23</h3>
 <p><b>1.</b> Depois falou o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: As solemnidades do Senhor, que convocareis, serão santas convocações: estas são as minhas solemnidades:</p>
-<p><b>3.</b> Seis dias obra se fará, mas ao setimo dia será o sábado do descanço, santa convocação; nenhuma obra fareis; sábado do Senhor é em todas as vossas habitações.</p>
+<p><b>3.</b> Seis dias obra se fará, mas ao setimo dia será o sàbado do descanço, santa convocação; nenhuma obra fareis; sàbado do Senhor é em todas as vossas habitações.</p>
 <p><b>4.</b> Estas são as solemnidades do Senhor, as santas convocações, que convocareis ao seu tempo determinado;</p>
-<p><b>5.</b> No mez primeiro, aos quatorze do mez, pela tarde, é a Páscoa do Senhor.</p>
+<p><b>5.</b> No mez primeiro, aos quatorze do mez, pela tarde, é a Pàscoa do Senhor.</p>
 <p><b>6.</b> E aos quinze dias d'este mez é a festa dos asmos do Senhor: sete dias comereis asmos.</p>
 <p><b>7.</b> No primeiro dia tereis santa convocação: nenhuma obra servil fareis;</p>
 <p><b>8.</b> Mas sete dias oferecereis oferta queimada ao Senhor: ao setimo dia haverá santa convocação: nenhuma obra servil fareis.</p>
 <p><b>9.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>10.</b> Fala aos filhos de Israel, e dize-lhes: Quando houverdes entrado na terra, que vos hei de dar, e segardes a sua sega, então trareis um mólho das primícias da vossa sega ao sacerdote:</p>
-<p><b>11.</b> E ele moverá o mólho perante o Senhor, para que sejaes aceitos: ao seguinte dia do sábado o moverá o sacerdote.</p>
+<p><b>11.</b> E ele moverá o mólho perante o Senhor, para que sejais aceitos: ao seguinte dia do sàbado o moverá o sacerdote.</p>
 <p><b>12.</b> E no dia em que moverdes o mólho, preparareis um cordeiro sem mancha, de um ano, em holocausto ao Senhor,</p>
 <p><b>13.</b> E a sua oferta de manjares, duas dizimas de flor de farinha, amassada com azeite, para oferta queimada em cheiro suave ao Senhor, e a sua libação de vinho, o quarto de um hin.</p>
 <p><b>14.</b> E não comereis pão, nem trigo tostado, nem espigas verdes, até áquele mesmo dia em que trouxerdes a oferta do vosso Deus: estatuto perpetuo é por vossas gerações, em todas as vossas habitações.</p>
-<p><b>15.</b> Depois para vós contareis desde o dia seguinte ao sábado, desde o dia em que trouxerdes o mólho da oferta movida: sete semanas inteiras serão.</p>
-<p><b>16.</b> Até ao dia seguinte, ao setimo sábado, contareis cinquenta dias: então oferecereis nova oferta de manjares ao Senhor.</p>
+<p><b>15.</b> Depois para vós contareis desde o dia seguinte ao sàbado, desde o dia em que trouxerdes o mólho da oferta movida: sete semanas inteiras serão.</p>
+<p><b>16.</b> Até ao dia seguinte, ao setimo sàbado, contareis cinquenta dias: então oferecereis nova oferta de manjares ao Senhor.</p>
 <p><b>17.</b> Das vossas habitações trareis dois pães de movimento: de duas dizimas de farinha serão, levedados se cozerão: primícias são ao Senhor.</p>
-<p><b>18.</b> Tambem com o pão oferecereis sete cordeiros sem mancha, de um ano, e um novilho, e dois carneiros; holocausto serão ao Senhor, com a sua oferta de manjares, e as suas libações, por oferta queimada de cheiro suave ao Senhor.</p>
-<p><b>19.</b> Tambem oferecereis um bode para expiação do pecado, e dois cordeiros de um ano por sacrificio pacifico.</p>
+<p><b>18.</b> Também com o pão oferecereis sete cordeiros sem mancha, de um ano, e um novilho, e dois carneiros; holocausto serão ao Senhor, com a sua oferta de manjares, e as suas libações, por oferta queimada de cheiro suave ao Senhor.</p>
+<p><b>19.</b> Também oferecereis um bode para expiação do pecado, e dois cordeiros de um ano por sacrificio pacifico.</p>
 <p><b>20.</b> Então o sacerdote os moverá com o pão das primícias por oferta movida perante o Senhor, com os dois cordeiros: santidade serão ao Senhor para o sacerdote.</p>
 <p><b>21.</b> E n'aquele mesmo dia apregoareis que tereis santa convocação: nenhuma obra servil fareis: estatuto perpetuo é em todas as vossas habitações pelas vossas gerações.</p>
-<p><b>22.</b> E, quando segardes a sega da vossa terra, não acabarás de segar os cantos do teu campo, nem colhereis as espigas caidas da tua sega; para o pobre e para o estrangeiro as deixarás: Eu sou o Senhor vosso Deus.</p>
+<p><b>22.</b> E, quando segardes a sega da vossa terra, não acabaràs de segar os cantos do teu campo, nem colhereis as espigas caidas da tua sega; para o pobre e para o estrangeiro as deixaràs: Eu sou o Senhor vosso Deus.</p>
 <p><b>23.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>24.</b> Fala aos filhos de Israel, dizendo: No mez setimo, ao primeiro do mez, tereis descanço, memoria da jubilação, santa convocação.</p>
 <p><b>25.</b> Nenhuma obra servil fareis, mas oferecereis oferta queimada ao Senhor.</p>
@@ -3549,15 +3549,15 @@ window.BIBLE_READINGS = {
 <p><b>27.</b> Mas aos dez d'este mez setimo será o dia da expiação: tereis santa convocação, e afligireis as vossas almas; e oferecereis oferta queimada ao Senhor.</p>
 <p><b>28.</b> E n'aquele mesmo dia nenhuma obra fareis, porque é o dia da expiação, para fazer expiação por vós perante o Senhor vosso Deus.</p>
 <p><b>29.</b> Porque toda a alma, que n'aquele mesmo dia se não afligir, será extirpada do seu povo.</p>
-<p><b>30.</b> Tambem toda a alma, que n'aquele mesmo dia fizer alguma obra, aquela alma eu destruirei do meio do seu povo.</p>
+<p><b>30.</b> Também toda a alma, que n'aquele mesmo dia fizer alguma obra, aquela alma eu destruirei do meio do seu povo.</p>
 <p><b>31.</b> Nenhuma obra fareis: estatuto perpetuo é pelas vossas gerações em todas as vossas habitações.</p>
-<p><b>32.</b> Sábado de descanço vos será; então afligireis as vossas almas: aos nove do mez á tarde, d'uma tarde a outra tarde, celebrareis o vosso sábado.</p>
+<p><b>32.</b> Sàbado de descanço vos será; então afligireis as vossas almas: aos nove do mez á tarde, d'uma tarde a outra tarde, celebrareis o vosso sàbado.</p>
 <p><b>33.</b> E falou o Senhor a Moisés, dizendo:</p>
-<p><b>34.</b> Fala aos filhos de Israel, dizendo: Aos quinze dias d'este mez setimo será a festa dos tabernáculos ao Senhor por sete dias.</p>
+<p><b>34.</b> Fala aos filhos de Israel, dizendo: Aos quinze dias d'este mez setimo será a festa dos tabernàculos ao Senhor por sete dias.</p>
 <p><b>35.</b> Ao primeiro dia haverá santa convocação: nenhuma obra servil fareis.</p>
 <p><b>36.</b> Sete dias oferecereis ofertas queimadas ao Senhor: ao dia oitavo tereis santa convocação, e oferecereis ofertas queimadas ao Senhor: dia de prohibição é, nenhuma obra servil fareis.</p>
 <p><b>37.</b> Estas são as solemnidades do Senhor, que apregoareis para santas convocações, para oferecer ao Senhor oferta queimada, holocausto e oferta de manjares, sacrificio e libações, cada qual em seu dia proprio:</p>
-<p><b>38.</b> Além dos sábados do Senhor, e além dos vossos dons, e além de todos os vossos votos, e além de todas as vossas ofertas voluntarias que dareis ao Senhor.</p>
+<p><b>38.</b> Além dos sàbados do Senhor, e além dos vossos dons, e além de todos os vossos votos, e além de todas as vossas ofertas voluntarias que dareis ao Senhor.</p>
 <p><b>39.</b> Porém aos quinze dias do mez setimo, quando tiverdes recolhido a novidade da terra, celebrareis a festa do Senhor por sete dias; ao dia primeiro haverá descanço, e ao dia oitavo haverá descanço.</p>
 <p><b>40.</b> E ao primeiro dia tomareis para vós ramos de formosas árvores, ramos de palmas, ramos de árvores espessas, e salgueiros de ribeiras; e vos alegrareis perante o Senhor vosso Deus por sete dias.</p>
 <p><b>41.</b> E celebrareis esta festa ao Senhor por sete dias cada ano: estatuto perpetuo é pelas vossas gerações; no mez setimo a celebrareis.</p>
@@ -3569,17 +3569,17 @@ window.BIBLE_READINGS = {
 <p><b>2.</b> Ordena aos filhos d'Israel que te tragam azeite de oliveiras, puro, batido, para a luminaria, para acender as lâmpadas continuamente.</p>
 <p><b>3.</b> Aarão as porá em ordem perante o Senhor continuamente, desde a tarde até á manhã, fora do véu do testemunho, na tenda da congregação: estatuto perpetuo é pelas vossas gerações.</p>
 <p><b>4.</b> Sobre o castiçal puro porá em ordem as lâmpadas perante o Senhor continuamente.</p>
-<p><b>5.</b> Tambem tomarás da flor de farinha, e d'ela cozerás doze bolos: cada bolo será de duas dizimas.</p>
-<p><b>6.</b> E os porás em duas fileiras, seis em cada fileira, sobre a mesa pura, perante o Senhor.</p>
-<p><b>7.</b> E sobre cada fileira porás incenso puro, para que seja para o pão por oferta memorial; oferta queimada é ao Senhor.</p>
-<p><b>8.</b> Em cada dia de sábado, isto se porá em ordem perante o Senhor continuamente, pelos filhos de Israel, por concerto perpetuo.</p>
+<p><b>5.</b> Também tomaràs da flor de farinha, e d'ela cozeràs doze bolos: cada bolo será de duas dizimas.</p>
+<p><b>6.</b> E os poràs em duas fileiras, seis em cada fileira, sobre a mesa pura, perante o Senhor.</p>
+<p><b>7.</b> E sobre cada fileira poràs incenso puro, para que seja para o pão por oferta memorial; oferta queimada é ao Senhor.</p>
+<p><b>8.</b> Em cada dia de sàbado, isto se porá em ordem perante o Senhor continuamente, pelos filhos de Israel, por concerto perpetuo.</p>
 <p><b>9.</b> E será de Aarão e de seus filhos, os quais o comerão no lugar santo, porque uma coisa santíssima é para ele, das ofertas queimadas ao Senhor, por estatuto perpetuo.</p>
 <p><b>10.</b> E saiu um filho d'uma mulher israelita, o qual era filho d'um homem egípcio, no meio dos filhos de Israel; e o filho da israelita e um homem israelita porfiaram no arraial.</p>
 <p><b>11.</b> Então o filho da mulher israelita blasphemou o nome do Senhor, e o amaldiçoou, pelo que o trouxeram a Moisés: e o nome de sua mãe era Shelomith, filha de Dibri, da tribu de Dan.</p>
 <p><b>12.</b> E o levaram á prisão, até que se lhes fizesse declaração pela boca do Senhor.</p>
 <p><b>13.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>14.</b> Tira o que tem blasphemado para fora do arraial; e todos os que o ouviram porão as suas mãos sobre a sua cabeça: então toda a congregação o apedrejará.</p>
-<p><b>15.</b> E aos filhos de Israel falarás, dizendo: Qualquer que amaldiçoar o seu Deus, levará sobre si o seu pecado.</p>
+<p><b>15.</b> E aos filhos de Israel falaràs, dizendo: Qualquer que amaldiçoar o seu Deus, levará sobre si o seu pecado.</p>
 <p><b>16.</b> E aquele que blasphemar o nome do Senhor, certamente morrerá; toda a congregação certamente o apedrejará; assim o estrangeiro como o natural, blasphemando o nome do Senhor, será morto.</p>
 <p><b>17.</b> E quem matar a alguem certamente morrerá.</p>
 <p><b>18.</b> Mas quem matar um animal, o restituirá, vida por vida.</p>
@@ -3592,28 +3592,28 @@ window.BIBLE_READINGS = {
   36: `
 <h3>Levítico 25</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés no monte de Sinai, dizendo:</p>
-<p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Quando tiverdes entrado na terra, que eu vos dou, então a terra descançará um sábado ao Senhor.</p>
-<p><b>3.</b> Seis anos semearás a tua terra, e seis anos podarás a tua vinha, e colherás a sua novidade:</p>
-<p><b>4.</b> Porém ao setimo ano haverá sábado de descanço para a terra, um sábado ao Senhor: não semearás o teu campo nem podarás a tua vinha.</p>
-<p><b>5.</b> O que nascer de si mesmo da tua sega não segarás, e as uvas da tua separação não vindimarás: ano de descanço será para a terra.</p>
-<p><b>6.</b> E o sábado da terra vos será por alimento, a ti, e ao teu servo, e á tua serva, e ao teu jornaleiro, e ao estrangeiro que peregrina contigo;</p>
+<p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Quando tiverdes entrado na terra, que eu vos dou, então a terra descançará um sàbado ao Senhor.</p>
+<p><b>3.</b> Seis anos semearàs a tua terra, e seis anos podaràs a tua vinha, e colheràs a sua novidade:</p>
+<p><b>4.</b> Porém ao setimo ano haverá sàbado de descanço para a terra, um sàbado ao Senhor: não semearàs o teu campo nem podaràs a tua vinha.</p>
+<p><b>5.</b> O que nascer de si mesmo da tua sega não segaràs, e as uvas da tua separação não vindimaràs: ano de descanço será para a terra.</p>
+<p><b>6.</b> E o sàbado da terra vos será por alimento, a ti, e ao teu servo, e á tua serva, e ao teu jornaleiro, e ao estrangeiro que peregrina contigo;</p>
 <p><b>7.</b> E ao teu gado, e aos teus animais, que estão na tua terra, toda a sua novidade será por mantimento.</p>
-<p><b>8.</b> Tambem contarás sete semanas d'anos, sete vezes sete anos: de maneira que os dias das sete semanas d'anos te serão quarenta e nove anos.</p>
-<p><b>9.</b> Então no mez setimo, aos dez do mez, farás passar a trombeta do jubileu: no dia da expiação fareis passar a trombeta por toda a vossa terra.</p>
+<p><b>8.</b> Também contaràs sete semanas d'anos, sete vezes sete anos: de maneira que os dias das sete semanas d'anos te serão quarenta e nove anos.</p>
+<p><b>9.</b> Então no mez setimo, aos dez do mez, faràs passar a trombeta do jubileu: no dia da expiação fareis passar a trombeta por toda a vossa terra.</p>
 <p><b>10.</b> E santificareis o ano quinquagesimo, e apregoareis liberdade na terra a todos os seus moradores: ano de jubileu vos será, e tornareis, cada um á sua possessão, e tornareis, cada um á sua familia.</p>
-<p><b>11.</b> O ano quinquagesimo vos será jubileu: não semearás nem segarás o que n'ele nascer de si mesmo, nem n'ele vindimareis as uvas das separações,</p>
+<p><b>11.</b> O ano quinquagesimo vos será jubileu: não semearàs nem segaràs o que nele nascer de si mesmo, nem nele vindimareis as uvas das separações,</p>
 <p><b>12.</b> Porque jubileu é, santo será para vós: a novidade do campo comereis.</p>
 <p><b>13.</b> N'este ano do jubileu tornareis cada um á sua possessão.</p>
 <p><b>14.</b> E quando venderdes alguma coisa ao vosso proximo, ou a comprardes da mão do vosso proximo, ninguem oprima a seu irmão:</p>
-<p><b>15.</b> Conforme ao numero dos anos desde o jubileu, comprarás ao teu proximo; e conforme ao numero dos anos das novidades, ele a venderá a ti.</p>
-<p><b>16.</b> Conforme á multidão dos anos, augmentarás o seu preço, e conforme á diminuição dos anos abaixarás o seu preço; porque conforme ao numero das novidades é que ele te vende.</p>
-<p><b>17.</b> Ninguem pois oprima ao seu proximo; mas terás temor do teu Deus: porque Eu sou o Senhor vosso Deus.</p>
+<p><b>15.</b> Conforme ao numero dos anos desde o jubileu, compraràs ao teu proximo; e conforme ao numero dos anos das novidades, ele a venderá a ti.</p>
+<p><b>16.</b> Conforme á multidão dos anos, augmentaràs o seu preço, e conforme á diminuição dos anos abaixaràs o seu preço; porque conforme ao numero das novidades é que ele te vende.</p>
+<p><b>17.</b> Ninguem pois oprima ao seu proximo; mas teràs temor do teu Deus: porque Eu sou o Senhor vosso Deus.</p>
 <p><b>18.</b> E fazei os meus estatutos, e guardae os meus juízos, e fazei-os: assim habitareis seguros na terra.</p>
 <p><b>19.</b> E a terra dará o seu fruto, e comereis a fartar, e n'ela habitareis seguros.</p>
 <p><b>20.</b> E se disserdes: Que comeremos no ano setimo? eis que não havemos de semear nem colher a nossa novidade;</p>
 <p><b>21.</b> Então eu mandarei a minha benção sobre vós no sexto ano, para que dê fruto por três anos.</p>
 <p><b>22.</b> E no oitavo ano semeareis, e comereis da novidade velha até ao ano nono: até que venha a sua novidade, comereis a velha.</p>
-<p><b>23.</b> Tambem a terra não se venderá em perpetuidade, porque a terra é minha: pois vós sois estrangeiros e peregrinos comigo.</p>
+<p><b>23.</b> Também a terra não se venderá em perpetuidade, porque a terra é minha: pois vós sois estrangeiros e peregrinos comigo.</p>
 <p><b>24.</b> Portanto em toda a terra da vossa possessão dareis resgate á terra.</p>
 <p><b>25.</b> Quando teu irmão empobrecer e vender alguma porção da sua possessão, então virá o seu resgatador, seu parente, e resgatará o que vendeu seu irmão.</p>
 <p><b>26.</b> E se alguem não tiver resgatador, porém a sua mão alcançar e achar o que basta para o seu resgate,</p>
@@ -3626,17 +3626,17 @@ window.BIBLE_READINGS = {
 <p><b>33.</b> E, havendo feito resgate um dos levitas, então a compra da casa e da cidade da sua possessão sairá no jubileu: porque as casas das cidades dos levitas são a sua possessão no meio dos filhos de Israel.</p>
 <p><b>34.</b> Mas o campo do arrabalde das suas cidades não se venderá, porque lhes é possessão perpetua.</p>
 <p><b>35.</b> E, quando teu irmão empobrecer, e as suas forças decairem, então sustental-o-has, como estrangeiro e peregrino, para que viva contigo.</p>
-<p><b>36.</b> Não tomarás d'ele usura nem ganho; mas do teu Deus terás temor, para que teu irmão viva contigo.</p>
-<p><b>37.</b> Não lhe darás teu dinheiro com usura, nem darás o teu manjar por interesse.</p>
+<p><b>36.</b> Não tomaràs dele usura nem ganho; mas do teu Deus teràs temor, para que teu irmão viva contigo.</p>
+<p><b>37.</b> Não lhe daràs teu dinheiro com usura, nem daràs o teu manjar por interesse.</p>
 <p><b>38.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra do Egito, para vos dar a terra de Canaan, para ser vosso Deus.</p>
-<p><b>39.</b> Quando também teu irmão empobrecer, estando ele contigo, e se vender a ti, não o farás servir serviço de escravo.</p>
+<p><b>39.</b> Quando também teu irmão empobrecer, estando ele contigo, e se vender a ti, não o faràs servir serviço de escravo.</p>
 <p><b>40.</b> Como jornaleiro, como peregrino estará contigo; até ao ano do jubileu te servirá:</p>
 <p><b>41.</b> Então sairá do teu serviço, ele e seus filhos com ele, e tornará á sua familia, e á possessão de seus pães tornará.</p>
 <p><b>42.</b> Porque são meus servos, que tirei da terra do Egito: não serão vendidos como se vendem os escravos.</p>
-<p><b>43.</b> Não te assenhorearás d'ele com rigor, mas do teu Deus terás temor.</p>
-<p><b>44.</b> E quanto a teu escravo ou a tua escrava que tiveres, serão das gentes que estão ao redor de vós; d'eles comprareis escravos e escravas.</p>
-<p><b>45.</b> Tambem os comprareis dos filhos dos forasteiros que peregrinam entre vós, d'eles e das suas gerações que estiverem comvosco, que tiverem gerado na vossa terra; e vos serão por possessão.</p>
-<p><b>46.</b> E possuil-os-heis por herança para vossos filhos depois de vós, para herdarem a possessão; perpetuamente os fareis servir: mas sobre vossos irmãos, os filhos de Israel, cada um sobre seu irmão, não vos assenhoreareis d'ele com rigor.</p>
+<p><b>43.</b> Não te assenhorearàs dele com rigor, mas do teu Deus teràs temor.</p>
+<p><b>44.</b> E quanto a teu escravo ou a tua escrava que tiveres, serão das gentes que estão ao redor de vós; deles comprareis escravos e escravas.</p>
+<p><b>45.</b> Também os comprareis dos filhos dos forasteiros que peregrinam entre vós, deles e das suas gerações que estiverem comvosco, que tiverem gerado na vossa terra; e vos serão por possessão.</p>
+<p><b>46.</b> E possuil-os-heis por herança para vossos filhos depois de vós, para herdarem a possessão; perpetuamente os fareis servir: mas sobre vossos irmãos, os filhos de Israel, cada um sobre seu irmão, não vos assenhoreareis dele com rigor.</p>
 <p><b>47.</b> E quando a mão do estrangeiro e peregrino que está contigo alcançar riqueza, e teu irmão, que está com ele, empobrecer, e se vender ao estrangeiro ou peregrino que está contigo, ou á raça da linhagem do estrangeiro.</p>
 <p><b>48.</b> Depois que se houver vendido, haverá resgate para ele: um de seus irmãos o resgatará;</p>
 <p><b>49.</b> Ou seu tio, ou o filho de seu tio o resgatará; ou um dos seus parentes, da sua familia, o resgatará; ou, se a sua mão alcançar riqueza, se resgatará a si mesmo.</p>
@@ -3648,16 +3648,16 @@ window.BIBLE_READINGS = {
 <p><b>55.</b> Porque os filhos de Israel me são servos; meus servos são eles, que tirei da terra do Egito: Eu sou o Senhor vosso Deus.</p>
 <h3>Levítico 26</h3>
 <p><b>1.</b> Não fareis para vós ídolos, nem vos levantareis imagem de esculptura nem estatua, nem poreis pedra figurada na vossa terra, para inclinar-vos a ela: porque Eu sou o Senhor vosso Deus.</p>
-<p><b>2.</b> Guardareis os meus sábados, e reverenciareis o meu santuário: Eu sou o Senhor.</p>
+<p><b>2.</b> Guardareis os meus sàbados, e reverenciareis o meu santuàrio: Eu sou o Senhor.</p>
 <p><b>3.</b> Se andardes nos meus estatutos, e guardardes os meus mandamentos, e os fizerdes,</p>
 <p><b>4.</b> Então eu vos darei as vossas chuvas a seu tempo; e a terra dará a sua novidade, e a arvore do campo dará o seu fruto:</p>
 <p><b>5.</b> E a debulha se vos chegará á vindima, e a vindima se chegará á sementeira: e comereis o vosso pão a fartar, e habitareis seguros na vossa terra.</p>
-<p><b>6.</b> Tambem darei paz na terra, e dormireis seguros, e não haverá quem vos espante: e farei cessar as más bestas da terra, e pela vossa terra não passará espada.</p>
+<p><b>6.</b> Também darei paz na terra, e dormireis seguros, e não haverá quem vos espante: e farei cessar as màs bestas da terra, e pela vossa terra não passará espada.</p>
 <p><b>7.</b> E perseguireis os vossos inimigos, e cairão á espada diante de vós.</p>
 <p><b>8.</b> Cinco de vós perseguirão um cento, e cem de vós perseguirão dez mil; e os vossos inimigos cairão á espada diante de vós.</p>
 <p><b>9.</b> E para vós olharei, e vos farei frutificar, e vos multiplicarei, e confirmarei o meu concerto comvosco.</p>
 <p><b>10.</b> E comereis o deposito velho, depois de envelhecido; e tirareis fora o velho por causa do novo.</p>
-<p><b>11.</b> E porei o meu tabernáculo no meio de vós, e a minha alma de vós não se enfadará.</p>
+<p><b>11.</b> E porei o meu tabernàculo no meio de vós, e a minha alma de vós não se enfadará.</p>
 <p><b>12.</b> E andarei no meio de vós, e eu vos serei por Deus, e vós me sereis por povo.</p>
 <p><b>13.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra dos egípcios, para que não fosseis seus escravos: e quebrantei os timões do vosso jugo, e vos fiz andar direitos.</p>
 <p><b>14.</b> Mas, se me não ouvirdes, e não fizerdes todos estes mandamentos,</p>
@@ -3674,35 +3674,35 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> Porque trarei sobre vós a espada, que executará a vingança do concerto; e ajuntados estareis nas vossas cidades: então enviarei a peste entre vós, e sereis entregues na mão do inimigo.</p>
 <p><b>26.</b> Quando eu vos quebrantar o sustento do pão, então dez mulheres cozerão o vosso pão n'um forno, e tornar-vos-hão o vosso pão por peso; e comereis, mas não vos fartareis.</p>
 <p><b>27.</b> E se com isto me não ouvirdes, mas ainda andardes contrariamente comigo,</p>
-<p><b>28.</b> Tambem eu comvosco andarei contrariamente em furor; e vos castigarei sete vezes mais por causa dos vossos pecados.</p>
+<p><b>28.</b> Também eu comvosco andarei contrariamente em furor; e vos castigarei sete vezes mais por causa dos vossos pecados.</p>
 <p><b>29.</b> Porque comereis a carne de vossos filhos, e a carne de vossas filhas comereis.</p>
-<p><b>30.</b> E destruirei os vossos altos, e desfarei as vossas imagens do sol, e lançarei os vossos cadáveres sobre os cadáveres mortos dos vossos deuses; a minha alma se enfadará de vós.</p>
-<p><b>31.</b> E porei as vossas cidades por deserto, e assolarei os vossos santuários, e não cheirarei o vosso cheiro suave.</p>
+<p><b>30.</b> E destruirei os vossos altos, e desfarei as vossas imagens do sol, e lançarei os vossos cadàveres sobre os cadàveres mortos dos vossos deuses; a minha alma se enfadará de vós.</p>
+<p><b>31.</b> E porei as vossas cidades por deserto, e assolarei os vossos santuàrios, e não cheirarei o vosso cheiro suave.</p>
 <p><b>32.</b> E assolarei a terra e se espantarão d'isso os vossos inimigos que n'ela morarem.</p>
 <p><b>33.</b> E vos espalharei entre as nações, e desembainharei a espada após de vós; e a vossa terra será assolada, e as vossas cidades serão desertas.</p>
-<p><b>34.</b> Então a terra folgará nos seus sábados, todos os dias da sua assolação, e vós estareis na terra dos vossos inimigos; então a terra descançará, e folgará nos seus sábados.</p>
-<p><b>35.</b> Todos os dias da assolação descançará, porque não descançou nos vossos sábados, quando habitaveis n'ela.</p>
+<p><b>34.</b> Então a terra folgará nos seus sàbados, todos os dias da sua assolação, e vós estareis na terra dos vossos inimigos; então a terra descançará, e folgará nos seus sàbados.</p>
+<p><b>35.</b> Todos os dias da assolação descançará, porque não descançou nos vossos sàbados, quando habitaveis n'ela.</p>
 <p><b>36.</b> E, quanto aos que de vós ficarem, eu meterei tal pavor nos seus corações, nas terras dos seus inimigos, que o sonido d'uma folha movida os perseguirá; e fugirão como de fugida da espada; e cairão sem ninguem os perseguir.</p>
 <p><b>37.</b> E cairão uns sobre os outros como de diante da espada, sem ninguem os perseguir; e não podereis parar diante dos vossos inimigos.</p>
 <p><b>38.</b> E perecereis entre as gentes, e a terra dos vossos inimigos vos consumirá.</p>
 <p><b>39.</b> E aqueles que entre vós ficarem se derreterão pela sua iniquidade nas terras dos vossos inimigos, e pela iniquidade de seus pães com eles se derreterão.</p>
 <p><b>40.</b> Então confessarão a sua iniquidade, e a iniquidade de seus pães, com os seus trespassos, com que trespassaram contra mim; como também eles andaram contrariamente para comigo,</p>
 <p><b>41.</b> Eu também andei com eles contrariamente, e os fiz entrar na terra dos seus inimigos; se então o seu coração incircumciso se humilhar, e então tomarem por bem o castigo da sua iniquidade,</p>
-<p><b>42.</b> Tambem eu me lembrarei do meu concerto com Jacob, e também do meu concerto com Isaac, e também do meu concerto com Abrahão me lembrarei, e da terra me lembrarei.</p>
-<p><b>43.</b> E a terra será desamparada d'eles, e folgará nos seus sábados, sendo assolada por causa d'eles; e tomarão por bem o castigo da sua iniquidade, em razão mesmo de que rejeitaram os meus juízos e a sua alma se enfastiou dos meus estatutos.</p>
-<p><b>44.</b> E, demais d'isto também, estando eles na terra dos seus inimigos, não os rejeitarei nem me enfadarei d'eles, para consumil-os e invalidar o meu concerto com eles, porque Eu sou o Senhor seu Deus.</p>
-<p><b>45.</b> Antes por amor d'eles me lembrarei do concerto com os seus antepassados, que tirei da terra do Egito perante os olhos das nações, para lhes ser por Deus: Eu sou o Senhor.</p>
+<p><b>42.</b> Também eu me lembrarei do meu concerto com Jacob, e também do meu concerto com Isaac, e também do meu concerto com Abrahão me lembrarei, e da terra me lembrarei.</p>
+<p><b>43.</b> E a terra será desamparada deles, e folgará nos seus sàbados, sendo assolada por causa deles; e tomarão por bem o castigo da sua iniquidade, em razão mesmo de que rejeitaram os meus juízos e a sua alma se enfastiou dos meus estatutos.</p>
+<p><b>44.</b> E, demais d'isto também, estando eles na terra dos seus inimigos, não os rejeitarei nem me enfadarei deles, para consumil-os e invalidar o meu concerto com eles, porque Eu sou o Senhor seu Deus.</p>
+<p><b>45.</b> Antes por amor deles me lembrarei do concerto com os seus antepassados, que tirei da terra do Egito perante os olhos das nações, para lhes ser por Deus: Eu sou o Senhor.</p>
 <p><b>46.</b> Estes são os estatutos, e os juízos, e as leis que deu o Senhor entre si e os filhos de Israel, no monte Sinai, pela mão de Moisés.</p>
 <h3>Levítico 27</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Quando alguem fizer particular voto, segundo a tua avaliação serão as pessoas ao Senhor.</p>
-<p><b>3.</b> Se fôr a tua avaliação d'um macho, da edade de vinte anos até á edade de sessenta, será a tua avaliação de cinquenta siclos de prata, segundo o siclo do santuário.</p>
+<p><b>3.</b> Se fôr a tua avaliação d'um macho, da edade de vinte anos até á edade de sessenta, será a tua avaliação de cinquenta siclos de prata, segundo o siclo do santuàrio.</p>
 <p><b>4.</b> Porém, se fôr femea, a tua avaliação será de trinta siclos.</p>
 <p><b>5.</b> E, se fôr de cinco anos até vinte, a tua avaliação d'um macho será vinte siclos, e da femea dez siclos.</p>
 <p><b>6.</b> E, se fôr d'um mez até cinco anos, a tua avaliação d'um macho será de cinco siclos de prata, e a tua avaliação pela femea será de três siclos de prata.</p>
 <p><b>7.</b> E, se fôr de sessenta anos e acima, pelo macho a tua avaliação será de quinze siclos, e pela femea dez siclos.</p>
 <p><b>8.</b> Mas, se fôr mais pobre do que a tua avaliação, então apresentar-se-ha diante do sacerdote, para que o sacerdote o avalie: conforme ao que alcançar a mão do que fez o voto, o avaliará o sacerdote.</p>
-<p><b>9.</b> E, se fôr animal de que se oferece oferta ao Senhor, tudo quanto der d'ele ao Senhor será santo.</p>
+<p><b>9.</b> E, se fôr animal de que se oferece oferta ao Senhor, tudo quanto der dele ao Senhor será santo.</p>
 <p><b>10.</b> Não o mudará, nem o trocará bom por mau, ou mau por bom: se porém em alguma maneira trocar animal por animal, o tal e o trocado serão ambos santos.</p>
 <p><b>11.</b> E, se fôr algum animal imundo, dos que se não oferecem em oferta ao Senhor, então apresentará o animal diante do sacerdote,</p>
 <p><b>12.</b> E o sacerdote o avaliará, seja bom ou seja mau: segundo a avaliação do sacerdote, assim será.</p>
@@ -3714,16 +3714,16 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> Mas, se santificar o seu campo depois do ano do jubileu, então o sacerdote lhe contará o dinheiro conforme aos anos restantes até ao ano do jubileu, e isto se abaterá da tua avaliação.</p>
 <p><b>19.</b> E se aquele que santificou o campo d'alguma maneira o resgatar, então acrescentará o quinto, a mais do dinheiro da tua avaliação, e lhe ficará.</p>
 <p><b>20.</b> E se não resgatar o campo, ou se vender o campo a outro homem, nunca mais se resgatará.</p>
-<p><b>21.</b> Porém, havendo o campo saido no ano do jubileu, será santo ao Senhor, como campo consagrado: a possessão d'ele será do sacerdote.</p>
+<p><b>21.</b> Porém, havendo o campo saido no ano do jubileu, será santo ao Senhor, como campo consagrado: a possessão dele será do sacerdote.</p>
 <p><b>22.</b> E se santificar ao Senhor o campo que comprou, e não fôr do campo da sua possessão,</p>
 <p><b>23.</b> Então o sacerdote lhe contará a soma da tua avaliação até ao ano do jubileu; e no mesmo dia dará a tua avaliação por santidade ao Senhor.</p>
 <p><b>24.</b> No ano do jubileu o campo tornará áquele de quem o comprou, áquele cuja era a possessão do campo.</p>
-<p><b>25.</b> E toda a tua avaliação se fará conforme ao siclo do santuário: o siclo será de vinte geras.</p>
+<p><b>25.</b> E toda a tua avaliação se fará conforme ao siclo do santuàrio: o siclo será de vinte geras.</p>
 <p><b>26.</b> Mas o que primeiro nascer d'um animal, ninguem ao Senhor santificará; seja boi ou gado miudo, do Senhor é.</p>
 <p><b>27.</b> Mas, se fôr d'um animal imundo, o resgatará, segundo a tua estimação, e sobre ele acrescentará o seu quinto: e, se não se resgatar, vender-se-ha segundo a tua estimação.</p>
 <p><b>28.</b> Todavia, nenhuma coisa consagrada, que algum consagrar ao Senhor de tudo o que tem, d'homem, ou d'animal, ou do campo da sua possessão, se venderá nem resgatará: toda a coisa consagrada será uma coisa santíssima ao Senhor.</p>
 <p><b>29.</b> Toda a coisa consagrada que fôr consagrada do homem, não será resgatada: certamente morrerá.</p>
-<p><b>30.</b> Tambem todas as dizimas do campo, da semente do campo, do fruto das árvores, são do Senhor: santas são ao Senhor.</p>
+<p><b>30.</b> Também todas as dizimas do campo, da semente do campo, do fruto das árvores, são do Senhor: santas são ao Senhor.</p>
 <p><b>31.</b> Porém, se algum das suas dizimas resgatar alguma coisa, acrescentará o seu quinto sobre ela.</p>
 <p><b>32.</b> Tocante a todas as dizimas de vacas e ovelhas, tudo o que passar debaixo da vara, o dizimo será santo ao Senhor.</p>
 <p><b>33.</b> Não esquadrinhará entre o bom e o mau, nem o trocará: mas, se em alguma maneira o trocar, o tal e o trocado será santo; não será resgatado.</p>
@@ -3751,71 +3751,71 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> E ajuntaram toda a congregação no primeiro dia do mez segundo, e declararam a sua descendencia segundo as suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, cabeça por cabeça;</p>
 <p><b>19.</b> Como o Senhor ordenara a Moisés, assim os contou no deserto de Sinai.</p>
 <p><b>20.</b> Foram pois os filhos de Ruben, o primogenito d'Israel; as suas gerações pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes, cabeça por cabeça, todo o macho de vinte anos e para cima, todos os que podiam sair á guerra;</p>
-<p><b>21.</b> Foram contados d'eles, da tribu de Ruben, quarenta e seis mil e quinhentos.</p>
+<p><b>21.</b> Foram contados deles, da tribu de Ruben, quarenta e seis mil e quinhentos.</p>
 <p><b>22.</b> Dos filhos de Simeão, as suas gerações pelas suas famílias, segundo a casa dos seus pães; os seus contados, pelo numero dos nomes, cabeça por cabeça, todo o macho de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>23.</b> Foram contados d'eles, da tribu de Simeão, cinquenta e nove mil e trezentos.</p>
+<p><b>23.</b> Foram contados deles, da tribu de Simeão, cinquenta e nove mil e trezentos.</p>
 <p><b>24.</b> Dos filhos de Gad, as suas gerações pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>25.</b> Foram contados d'eles, da tribu de Gad, quarenta e cinco mil e seiscentos e cinquenta.</p>
+<p><b>25.</b> Foram contados deles, da tribu de Gad, quarenta e cinco mil e seiscentos e cinquenta.</p>
 <p><b>26.</b> Dos filhos de Judah, as suas gerações pelas suas famílias, segundo a casa de seus pães; pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>27.</b> Foram contados d'eles, da tribu de Judah, setenta e quatro mil e seiscentos.</p>
+<p><b>27.</b> Foram contados deles, da tribu de Judah, setenta e quatro mil e seiscentos.</p>
 <p><b>28.</b> Dos filhos d'Issacar, as suas gerações pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>29.</b> Foram contados d'eles, da tribu d'Issacar, cinquenta e quatro mil e quatrocentos.</p>
+<p><b>29.</b> Foram contados deles, da tribu d'Issacar, cinquenta e quatro mil e quatrocentos.</p>
 <p><b>30.</b> Dos filhos de Zebulon, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>31.</b> Foram contados d'eles, da tribu de Zebulon, cinquenta e sete mil e quatrocentos.</p>
+<p><b>31.</b> Foram contados deles, da tribu de Zebulon, cinquenta e sete mil e quatrocentos.</p>
 <p><b>32.</b> Dos filhos de José, dos filhos d'Efraim, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>33.</b> Foram contados d'eles, da tribu d'Efraim, quarenta mil e quinhentos.</p>
+<p><b>33.</b> Foram contados deles, da tribu d'Efraim, quarenta mil e quinhentos.</p>
 <p><b>34.</b> Dos filhos de Manassés, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>35.</b> Foram contados d'eles, da tribu de Manassés, trinta e dois mil e duzentos.</p>
+<p><b>35.</b> Foram contados deles, da tribu de Manassés, trinta e dois mil e duzentos.</p>
 <p><b>36.</b> Dos filhos de Benjamin, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>37.</b> Foram contados d'eles, da tribu de Benjamin, trinta e cinco mil e quatrocentos.</p>
+<p><b>37.</b> Foram contados deles, da tribu de Benjamin, trinta e cinco mil e quatrocentos.</p>
 <p><b>38.</b> Dos filhos de Dan, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>39.</b> Foram contados d'eles, da tribu de Dan, sessenta e dois mil e setecentos.</p>
+<p><b>39.</b> Foram contados deles, da tribu de Dan, sessenta e dois mil e setecentos.</p>
 <p><b>40.</b> Dos filhos d'Aser, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>41.</b> Foram contados d'eles, da tribu d'Aser, quarenta e um mil e quinhentos.</p>
+<p><b>41.</b> Foram contados deles, da tribu d'Aser, quarenta e um mil e quinhentos.</p>
 <p><b>42.</b> Dos filhos de Naftali, as suas gerações, pelas suas famílias, segundo a casa de seus pães, pelo numero dos nomes dos de vinte anos e para cima, todos os que podiam sair á guerra,</p>
-<p><b>43.</b> Foram contados d'eles, da tribu de Naftali, cinquenta e três mil e quatrocentos.</p>
+<p><b>43.</b> Foram contados deles, da tribu de Naftali, cinquenta e três mil e quatrocentos.</p>
 <p><b>44.</b> Estes foram os contados, que contou Moisés e Aarão, e os príncipes d'Israel, doze homens, cada um era pela casa de seus pães.</p>
 <p><b>45.</b> Assim foram todos os contados dos filhos d'Israel, segundo a casa de seus pães, de vinte anos e para cima, todos os que podiam sair á guerra em Israel;</p>
 <p><b>46.</b> Todos os contados pois foram seiscentos e três mil e quinhentos e cinquenta.</p>
 <p><b>47.</b> Mas os levitas, segundo a tribu de seus pães, não foram contados entre eles,</p>
 <p><b>48.</b> Porquanto o Senhor tinha falado a Moisés, dizendo:</p>
-<p><b>49.</b> Porém não contarás a tribu de Levi, nem tomarás a soma d'eles entre os filhos d'Israel:</p>
-<p><b>50.</b> Mas tu põe os levitas sobre o tabernáculo do testemunho, e sobre todos os seus vasos, e sobre tudo o que pertence a ele: eles levarão o tabernáculo e todos os seus vasos; e eles o administrarão, e assentarão o seu arraial ao redor do tabernáculo.</p>
-<p><b>51.</b> E, quando o tabernáculo partir, os levitas o desarmarão; e, quando o tabernáculo assentar no arraial, os levitas o armarão; e o estranho que se chegar morrerá.</p>
+<p><b>49.</b> Porém não contaràs a tribu de Levi, nem tomaràs a soma deles entre os filhos d'Israel:</p>
+<p><b>50.</b> Mas tu põe os levitas sobre o tabernàculo do testemunho, e sobre todos os seus vasos, e sobre tudo o que pertence a ele: eles levarão o tabernàculo e todos os seus vasos; e eles o administrarão, e assentarão o seu arraial ao redor do tabernàculo.</p>
+<p><b>51.</b> E, quando o tabernàculo partir, os levitas o desarmarão; e, quando o tabernàculo assentar no arraial, os levitas o armarão; e o estranho que se chegar morrerá.</p>
 <p><b>52.</b> E os filhos d'Israel assentarão as suas tendas, cada um no seu esquadrão, e cada um junto á sua bandeira, segundo os seus exercitos.</p>
-<p><b>53.</b> Mas os levitas assentarão as suas tendas ao redor do tabernáculo do testemunho, para que não haja indignação sobre a congregação dos filhos d'Israel, pelo que os levitas terão o cuidado da guarda do tabernáculo do testemunho.</p>
+<p><b>53.</b> Mas os levitas assentarão as suas tendas ao redor do tabernàculo do testemunho, para que não haja indignação sobre a congregação dos filhos d'Israel, pelo que os levitas terão o cuidado da guarda do tabernàculo do testemunho.</p>
 <p><b>54.</b> Assim fizeram os filhos d'Israel: conforme a tudo o que o Senhor ordenara a Moisés, assim o fizeram.</p>
 <h3>Números 2</h3>
 <p><b>1.</b> E falou o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>2.</b> Os filhos d'Israel assentarão as suas tendas, cada um debaixo da sua bandeira, segundo as insignias da casa de seus pães; ao redor, defronte da tenda da congregação, assentarão as suas tendas.</p>
 <p><b>3.</b> Os que assentarem as suas tendas da banda do oriente para o nascente serão os da bandeira do exército de Judah, segundo os seus esquadrões, e Naasson, filho d'Amminadab, será principe dos filhos de Judah.</p>
-<p><b>4.</b> E o seu exército, e os que foram contados d'eles, foram setenta e quatro mil e seiscentos.</p>
+<p><b>4.</b> E o seu exército, e os que foram contados deles, foram setenta e quatro mil e seiscentos.</p>
 <p><b>5.</b> E junto a ele assentará as suas tendas a tribu d'Issacar, e Nathanael, filho de Suhar, será principe dos filhos d'Issacar.</p>
-<p><b>6.</b> E o seu exército, e os que foram contados d'eles, foram cinquenta e quatro mil e quatrocentos.</p>
+<p><b>6.</b> E o seu exército, e os que foram contados deles, foram cinquenta e quatro mil e quatrocentos.</p>
 <p><b>7.</b> Depois a tribu de Zebulon; e Eliab, filho de Helon, será principe dos filhos de Zebulon.</p>
-<p><b>8.</b> E o seu exército, e os que foram contados d'eles, foram cinquenta e sete mil e quatrocentos.</p>
+<p><b>8.</b> E o seu exército, e os que foram contados deles, foram cinquenta e sete mil e quatrocentos.</p>
 <p><b>9.</b> Todos os que foram contados do exército de Judah, cento e oitenta e seis mil e quatrocentos, segundo os seus esquadrões, estes marcharão os primeiros.</p>
 <p><b>10.</b> A bandeira do exército de Ruben, segundo os seus esquadrões, estará para a banda do sul: e Eliasur, filho de Sedeur, será principe dos filhos de Ruben.</p>
-<p><b>11.</b> E o seu exército, e os que foram contados d'eles foram quarenta e seis mil e quinhentos.</p>
+<p><b>11.</b> E o seu exército, e os que foram contados deles foram quarenta e seis mil e quinhentos.</p>
 <p><b>12.</b> E junto a ele assentará as suas tendas a tribu de Simeão; e Selumiel, filho de Surisaddai, será principe dos filhos de Simeão.</p>
-<p><b>13.</b> E o seu exército, e os que foram contados d'eles, foram cinquenta e nove mil e trezentos.</p>
+<p><b>13.</b> E o seu exército, e os que foram contados deles, foram cinquenta e nove mil e trezentos.</p>
 <p><b>14.</b> Depois a tribu de Gad; e Eliasaph, filho de Rehuel, será principe dos filhos de Gad.</p>
-<p><b>15.</b> E o seu exército, e os que foram contados d'eles, foram quarenta e cinco mil e seiscentos e cinquenta.</p>
+<p><b>15.</b> E o seu exército, e os que foram contados deles, foram quarenta e cinco mil e seiscentos e cinquenta.</p>
 <p><b>16.</b> Todos os que foram contados no exército de Ruben foram cento e cinquenta e um mil e quatrocentos e cinquenta, segundo os seus esquadrões: e estes marcharão, os segundos.</p>
 <p><b>17.</b> Então partirá a tenda da congregação com o exército dos levitas no meio dos exercitos: como assentaram as suas tendas, assim marcharão, cada um no seu lugar, segundo as suas bandeiras.</p>
 <p><b>18.</b> A bandeira do exército d'Efraim, segundo os seus esquadrões, estará para a banda do ocidente; e Elisama, filho d'Ammihud, será principe dos filhos d'Efraim.</p>
-<p><b>19.</b> E o seu exército, e os que foram contados d'eles, foram quarenta mil e quinhentos.</p>
+<p><b>19.</b> E o seu exército, e os que foram contados deles, foram quarenta mil e quinhentos.</p>
 <p><b>20.</b> E junto a ele a tribu de Manassés: e Gamaliel, filho de Pedazur, será principe dos filhos de Manassés.</p>
-<p><b>21.</b> E o seu exército, e os que foram contados d'eles, foram trinta e dois mil e duzentos.</p>
+<p><b>21.</b> E o seu exército, e os que foram contados deles, foram trinta e dois mil e duzentos.</p>
 <p><b>22.</b> Depois a tribu de Benjamin: e Abidan, filho de Gideoni, será principe dos filhos de Benjamin,</p>
-<p><b>23.</b> E o seu exército, e os que foram contados d'eles, foram trinta e cinco mil e quatrocentos.</p>
+<p><b>23.</b> E o seu exército, e os que foram contados deles, foram trinta e cinco mil e quatrocentos.</p>
 <p><b>24.</b> Todos os que foram contados no exército de Efraim foram cento e oito mil e cem, segundo os seus esquadrões: e estes marcharão os terceiros.</p>
 <p><b>25.</b> A bandeira do exército de Dan estará para o norte, segundo os seus esquadrões: e Ahiezer, filho de Ammisaddai, será principe dos filhos de Dan.</p>
-<p><b>26.</b> E o seu exército, e os que foram contados d'eles, foram sessenta e dois mil e setecentos.</p>
+<p><b>26.</b> E o seu exército, e os que foram contados deles, foram sessenta e dois mil e setecentos.</p>
 <p><b>27.</b> E junto a ele assentará as suas tendas a tribu de Aser: e Pagiel, filho de Ochran, será principe dos filhos de Aser.</p>
-<p><b>28.</b> E o seu exército, e os que foram contados d'eles, foram quarenta e um mil e quinhentos.</p>
+<p><b>28.</b> E o seu exército, e os que foram contados deles, foram quarenta e um mil e quinhentos.</p>
 <p><b>29.</b> Depois a tribu de Naftali: e Ahira, filho de Enan, será principe dos filhos de Naftali.</p>
-<p><b>30.</b> E o seu exército, e os que foram contados d'eles, foram cinquenta e três mil e quatrocentos.</p>
+<p><b>30.</b> E o seu exército, e os que foram contados deles, foram cinquenta e três mil e quatrocentos.</p>
 <p><b>31.</b> Todos os que foram contados no exército de Dan foram cento e cinquenta e sete mil e seiscentos: estes marcharão no ultimo lugar, segundo as suas bandeiras.</p>
 <p><b>32.</b> Estes são os que foram contados dos filhos de Israel, segundo a casa de seus pães: todos os que foram contados dos exercitos pelos seus esquadrões foram seiscentos e três mil e quinhentos e cinquenta.</p>
 <p><b>33.</b> Mas os levitas não foram contados entre os filhos de Israel, como o Senhor ordenara a Moisés.</p>
@@ -3827,50 +3827,50 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Mas Nadab e Abihu morreram perante o Senhor, quando ofereceram fogo estranho perante o Senhor no deserto de Sinai, e não tiveram filhos: porém Eleasar e Ithamar administraram o sacerdocio diante de Aarão, seu pai.</p>
 <p><b>5.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>6.</b> Faze chegar a tribu de Levi, e põe-n'a diante de Aarão, o sacerdote, para que o sirvam,</p>
-<p><b>7.</b> E tenham cuidado da sua guarda, e da guarda de toda a congregação, diante da tenda da congregação, para administrar o ministério do tabernáculo.</p>
-<p><b>8.</b> E tenham cuidado de todos os vasos da tenda da congregação, e da guarda dos filhos de Israel, para administrar o ministério do tabernáculo.</p>
-<p><b>9.</b> Darás pois os levitas a Aarão e a seus filhos: d'entre os filhos de Israel lhes são dados em dadiva.</p>
-<p><b>10.</b> Mas a Aarão e a seus filhos ordenarás que guardem o seu sacerdocio, e estranho que chegar morrerá.</p>
+<p><b>7.</b> E tenham cuidado da sua guarda, e da guarda de toda a congregação, diante da tenda da congregação, para administrar o ministério do tabernàculo.</p>
+<p><b>8.</b> E tenham cuidado de todos os vasos da tenda da congregação, e da guarda dos filhos de Israel, para administrar o ministério do tabernàculo.</p>
+<p><b>9.</b> Daràs pois os levitas a Aarão e a seus filhos: d'entre os filhos de Israel lhes são dados em dadiva.</p>
+<p><b>10.</b> Mas a Aarão e a seus filhos ordenaràs que guardem o seu sacerdocio, e estranho que chegar morrerá.</p>
 <p><b>11.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>12.</b> E eu, eis que, tenho tomado os levitas do meio dos filhos de Israel, em lugar de todo o primogenito, que abre a madre, entre os filhos de Israel: e os levitas serão meus.</p>
 <p><b>13.</b> Porque todo o primogenito meu é: desde o dia em que tenho ferido a todo o primogenito na terra do Egito, santifiquei-me todo o primogenito em Israel, desde o homem até ao animal: meus serão; Eu sou o Senhor.</p>
 <p><b>14.</b> E falou o Senhor a Moisés no deserto de Sinai, dizendo:</p>
-<p><b>15.</b> Conta os filhos de Levi, segundo a casa de seus pães, pelas suas gerações; contarás a todo o macho da edade de um ano e para cima.</p>
+<p><b>15.</b> Conta os filhos de Levi, segundo a casa de seus pães, pelas suas gerações; contaràs a todo o macho da edade de um ano e para cima.</p>
 <p><b>16.</b> E Moisés os contou conforme ao mandado do Senhor, como lhe foi ordenado.</p>
 <p><b>17.</b> Estes pois foram os filhos de Levi pelos seus nomes: Gerson, e Kohath e Merari.</p>
 <p><b>18.</b> E estes são os nomes dos filhos de Gerson pelas suas gerações; Libni e Simei.</p>
 <p><b>19.</b> E os filhos de Kohath pelas suas gerações: Amram, e Jizhar, Hebron e Uziel.</p>
 <p><b>20.</b> E os filhos de Merari pelas suas gerações: Maheli e Musi: estas são as gerações dos levitas, segundo a casa de seus pães.</p>
 <p><b>21.</b> De Gerson é a geração dos libnitas e a geração dos simeitas: estas são as gerações dos gersonitas.</p>
-<p><b>22.</b> Os que d'eles foram contados pelo numero de todo o macho da edade de um mez e para cima, os que d'eles foram contados foram sete mil e quinhentos.</p>
-<p><b>23.</b> As gerações dos gersonitas assentarão as suas tendas atraz do tabernáculo, ao ocidente.</p>
+<p><b>22.</b> Os que deles foram contados pelo numero de todo o macho da edade de um mez e para cima, os que deles foram contados foram sete mil e quinhentos.</p>
+<p><b>23.</b> As gerações dos gersonitas assentarão as suas tendas atraz do tabernàculo, ao ocidente.</p>
 <p><b>24.</b> E o principe da casa paterna dos gersonitas será Eliasaph, filho de Lael.</p>
-<p><b>25.</b> E a guarda dos filhos de Gerson na tenda da congregação será o tabernáculo, e a tenda, a sua coberta, e o véu da porta da tenda da congregação,</p>
-<p><b>26.</b> E as cortinas do pateo, e o pavilhão da porta do pateo, que estão junto ao tabernáculo e junto ao altar, em redor: como também as suas cordas para todo o seu serviço.</p>
+<p><b>25.</b> E a guarda dos filhos de Gerson na tenda da congregação será o tabernàculo, e a tenda, a sua coberta, e o véu da porta da tenda da congregação,</p>
+<p><b>26.</b> E as cortinas do pateo, e o pavilhão da porta do pateo, que estão junto ao tabernàculo e junto ao altar, em redor: como também as suas cordas para todo o seu serviço.</p>
 <p><b>27.</b> E de Kohath é a geração dos amramitas, e a geração dos jiznaritas, e a geração dos hebronitas, e a geração dos hussielitas: estas são as gerações dos kohathitas.</p>
-<p><b>28.</b> Pelo numero contado de todo o macho da edade de um mez e para cima, foram cito mil e seiscentos, que tinham cuidado da guarda do santuário.</p>
-<p><b>29.</b> As gerações dos filhos de Kohath assentarão as suas tendas ao lado do tabernáculo, da banda do sul.</p>
+<p><b>28.</b> Pelo numero contado de todo o macho da edade de um mez e para cima, foram cito mil e seiscentos, que tinham cuidado da guarda do santuàrio.</p>
+<p><b>29.</b> As gerações dos filhos de Kohath assentarão as suas tendas ao lado do tabernàculo, da banda do sul.</p>
 <p><b>30.</b> E o principe de casa paterna das gerações dos kohathitas será Elisaphan, filho de Ussiel.</p>
-<p><b>31.</b> E a sua guarda será a arca, e a mesa, e o castiçal, e os altares, e os vasos do santuário com que ministram, e o véu com todo o seu serviço.</p>
-<p><b>32.</b> E o principe dos príncipes de Levi será Eleasar, filho de Aarão, o sacerdote: terá a superintendencia sobre os que teem cuidado da guarda do santuário.</p>
+<p><b>31.</b> E a sua guarda será a arca, e a mesa, e o castiçal, e os altares, e os vasos do santuàrio com que ministram, e o véu com todo o seu serviço.</p>
+<p><b>32.</b> E o principe dos príncipes de Levi será Eleasar, filho de Aarão, o sacerdote: terá a superintendencia sobre os que teem cuidado da guarda do santuàrio.</p>
 <p><b>33.</b> De Merari é a geração dos mahelitas e a geração dos musitas; estas são as gerações de Merari.</p>
-<p><b>34.</b> E os que d'eles foram contados pelo numero de todo o macho de um mez e para cima foram seis mil e duzentos.</p>
-<p><b>35.</b> E o principe da casa paterna das gerações de Merari será Suriel, filho de Abihail: assentarão as suas tendas ao lado do tabernáculo, da banda do norte.</p>
-<p><b>36.</b> E o cargo da guarda dos filhos de Merari serão as tábuas do tabernáculo, e os seus varaes, e as suas colunas, e as suas bases, e todos os seus vasos, com todo o seu serviço,</p>
+<p><b>34.</b> E os que deles foram contados pelo numero de todo o macho de um mez e para cima foram seis mil e duzentos.</p>
+<p><b>35.</b> E o principe da casa paterna das gerações de Merari será Suriel, filho de Abihail: assentarão as suas tendas ao lado do tabernàculo, da banda do norte.</p>
+<p><b>36.</b> E o cargo da guarda dos filhos de Merari serão as tàbuas do tabernàculo, e os seus varais, e as suas colunas, e as suas bases, e todos os seus vasos, com todo o seu serviço,</p>
 <p><b>37.</b> E as colunas do pateo em redor, e as suas bases, e as suas estacas e as suas cordas.</p>
-<p><b>38.</b> E os que assentarão as suas tendas diante do tabernáculo, ao oriente, diante da tenda da congregação, para a banda do nascente, serão Moisés e Aarão, com seus filhos, tendo o cuidado da guarda do santuário, pela guarda dos filhos de Israel: e o estranho que se chegar morrerá.</p>
+<p><b>38.</b> E os que assentarão as suas tendas diante do tabernàculo, ao oriente, diante da tenda da congregação, para a banda do nascente, serão Moisés e Aarão, com seus filhos, tendo o cuidado da guarda do santuàrio, pela guarda dos filhos de Israel: e o estranho que se chegar morrerá.</p>
 <p><b>39.</b> Todos os que foram contados dos levitas, que contou Moisés e Aarão, por mandado do Senhor, segundo as suas gerações, todo o macho de um mez e para cima, foram vinte e dois mil.</p>
 <p><b>40.</b> E disse o Senhor a Moisés: Conta todo e primogenito macho dos filhos d'Israel, da edade d'um mez e para cima, e toma o numero dos seus nomes.</p>
-<p><b>41.</b> E para mim tomarás os levitas (Eu sou o Senhor), em lugar de todo o primogenito dos filhos d'Israel, e os animais dos levitas, em lugar de todo o primogenito entre os animais dos filhos d'Israel.</p>
+<p><b>41.</b> E para mim tomaràs os levitas (Eu sou o Senhor), em lugar de todo o primogenito dos filhos d'Israel, e os animais dos levitas, em lugar de todo o primogenito entre os animais dos filhos d'Israel.</p>
 <p><b>42.</b> E contou Moisés, como o Senhor lhe ordenara, todo o primogenito entre os filhos d'Israel.</p>
-<p><b>43.</b> E todos os primogênitos dos machos, pelo numero dos nomes dos da edade d'um mez e para cima, segundo os que foram contados d'eles, foram vinte e dois mil e duzentos e sessenta e três.</p>
+<p><b>43.</b> E todos os primogênitos dos machos, pelo numero dos nomes dos da edade d'um mez e para cima, segundo os que foram contados deles, foram vinte e dois mil e duzentos e sessenta e três.</p>
 <p><b>44.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>45.</b> Toma os levitas em lugar de todo o primogenito entre os filhos d'Israel, e os animais dos levitas em lugar dos seus animais: porquanto os levitas serão meus: Eu sou o Senhor.</p>
 <p><b>46.</b> Quanto aos duzentos e setenta e três, que se houverem de resgatar, que sobrepujam aos levitas dos primogênitos dos filhos d'Israel,</p>
-<p><b>47.</b> Tomarás por cada cabeça cinco siclos: conforme ao siclo do santuário os tomarás, a vinte geras o siclo.</p>
-<p><b>48.</b> E a Aarão e a seus filhos darás o dinheiro dos resgatados, dos que sobejam entre eles.</p>
+<p><b>47.</b> Tomaràs por cada cabeça cinco siclos: conforme ao siclo do santuàrio os tomaràs, a vinte geras o siclo.</p>
+<p><b>48.</b> E a Aarão e a seus filhos daràs o dinheiro dos resgatados, dos que sobejam entre eles.</p>
 <p><b>49.</b> Então Moisés tomou o dinheiro do resgate dos que sobejaram sobre os resgatados pelos levitas.</p>
-<p><b>50.</b> Dos primogênitos dos filhos d'Israel tomou o dinheiro, mil e trezentos e sessenta e cinco siclos, segundo o siclo do santuário.</p>
+<p><b>50.</b> Dos primogênitos dos filhos d'Israel tomou o dinheiro, mil e trezentos e sessenta e cinco siclos, segundo o siclo do santuàrio.</p>
 <p><b>51.</b> E Moisés deu o dinheiro dos resgatados a Aarão e a seus filhos, segundo o mandado do Senhor, como o Senhor ordenara a Moisés.</p>
   `,
   38: `
@@ -3880,54 +3880,54 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Da edade de trinta anos e para cima até aos cinquenta anos será todo aquele que entrar n'este exército, para fazer obra na tenda da congregação.</p>
 <p><b>4.</b> Este será o ministério dos filhos de Kohath na tenda da congregação, nas coisas santíssimas.</p>
 <p><b>5.</b> Quando partir o arraial, Aarão e seus filhos virão, e tirarão o véu da coberta, e com ele cobrirão a arca do testemunho;</p>
-<p><b>6.</b> E pôr-lhe-hão por cima uma coberta de peles de teixugos, e sobre ela estenderão um pano, todo d'azul, e lhe meterão os varaes.</p>
-<p><b>7.</b> Tambem sobre a mesa da proposição estenderão um pano d'azul: e sobre ela porão os pratos os seus incensarios, e as taças e escudelas; também o pão continuo estará sobre ela.</p>
-<p><b>8.</b> Depois estenderão em cima d'eles um pano de carmezim, e com a coberta de peles de teixugos o cobrirão, e lhe porão os seus varaes.</p>
+<p><b>6.</b> E pôr-lhe-hão por cima uma coberta de peles de teixugos, e sobre ela estenderão um pano, todo d'azul, e lhe meterão os varais.</p>
+<p><b>7.</b> Também sobre a mesa da proposição estenderão um pano d'azul: e sobre ela porão os pratos os seus incensarios, e as taças e escudelas; também o pão continuo estará sobre ela.</p>
+<p><b>8.</b> Depois estenderão em cima deles um pano de carmezim, e com a coberta de peles de teixugos o cobrirão, e lhe porão os seus varais.</p>
 <p><b>9.</b> Então tomarão um pano d'azul, e cobrirão o castiçal da luminaria, e as suas lâmpadas, e os seus espivitadores, e os seus apagadores, e todos os seus vasos d'azeite, com que o servem.</p>
-<p><b>10.</b> E meterão, a ele e a todos os seus vasos, na coberta de peles de teixugos: e o porão sobre os varaes.</p>
-<p><b>11.</b> E sobre o altar d'ouro estenderão um pano d'azul, e com a coberta de peles de teixugos o cobrirão, e lhe porão os seus varaes.</p>
-<p><b>12.</b> Tambem tomarão todos os vasos do ministério, com que servem no santuário; e os porão n'um pano d'azul, e os cobrirão com uma coberta de peles de teixugos, e os porão sobre os varaes.</p>
-<p><b>13.</b> E tirarão as cinzas do altar, e por cima d'ele estenderão um pano de purpura.</p>
-<p><b>14.</b> E sobre ele porão todos os seus instrumentos com que o servem: os seus brazeiros, os garfos, e as pás, e as bacias; todos os vasos do altar: e por cima d'ele estenderão uma coberta de peles de teixugos, e lhe porão os seus varaes.</p>
-<p><b>15.</b> Havendo pois Aarão e seus filhos, ao partir do arraial, acabado de cobrir o santuário, e todos os instrumentos do santuário, então os filhos de Kohath virão para leval-o; mas no santuário não tocarão, para que não morram: este é o cargo dos filhos de Kohath na tenda da congregação.</p>
-<p><b>16.</b> Porém o cargo d'Eleasar, filho d'Aarão, o sacerdote, será o azeite da luminaria, e o incenso aromatico, e a continua oferta dos manjares, e azeite da uncção, o cargo de todo o tabernáculo, e de tudo que n'ele ha, no santuário e nos seus vasos.</p>
+<p><b>10.</b> E meterão, a ele e a todos os seus vasos, na coberta de peles de teixugos: e o porão sobre os varais.</p>
+<p><b>11.</b> E sobre o altar d'ouro estenderão um pano d'azul, e com a coberta de peles de teixugos o cobrirão, e lhe porão os seus varais.</p>
+<p><b>12.</b> Também tomarão todos os vasos do ministério, com que servem no santuàrio; e os porão n'um pano d'azul, e os cobrirão com uma coberta de peles de teixugos, e os porão sobre os varais.</p>
+<p><b>13.</b> E tirarão as cinzas do altar, e por cima dele estenderão um pano de purpura.</p>
+<p><b>14.</b> E sobre ele porão todos os seus instrumentos com que o servem: os seus brazeiros, os garfos, e as pàs, e as bacias; todos os vasos do altar: e por cima dele estenderão uma coberta de peles de teixugos, e lhe porão os seus varais.</p>
+<p><b>15.</b> Havendo pois Aarão e seus filhos, ao partir do arraial, acabado de cobrir o santuàrio, e todos os instrumentos do santuàrio, então os filhos de Kohath virão para leval-o; mas no santuàrio não tocarão, para que não morram: este é o cargo dos filhos de Kohath na tenda da congregação.</p>
+<p><b>16.</b> Porém o cargo d'Eleasar, filho d'Aarão, o sacerdote, será o azeite da luminaria, e o incenso aromatico, e a continua oferta dos manjares, e azeite da unção, o cargo de todo o tabernàculo, e de tudo que nele ha, no santuàrio e nos seus vasos.</p>
 <p><b>17.</b> E falou o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>18.</b> Não deixareis extirpar a tribu das gerações dos kohatitas do meio dos levitas.</p>
 <p><b>19.</b> Mas isto lhes fareis, para que vivam e não morram, quando chegarem á Santidade das Santidades: Aarão e seus filhos virão, e a cada um porão no seu ministério e no seu cargo.</p>
-<p><b>20.</b> Porem não entrarão a ver, quando cobrirem o santuário, para que não morram.</p>
+<p><b>20.</b> Porem não entrarão a ver, quando cobrirem o santuàrio, para que não morram.</p>
 <p><b>21.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>22.</b> Toma também a soma dos filhos de Gerson, segundo a casa de seus pães, segundo as suas gerações;</p>
-<p><b>23.</b> Da edade de trinta anos e para cima, até aos cinquenta, contarás a todo aquele que entrar a servir no seu serviço, para administrar o ministério na tenda da congregação.</p>
+<p><b>23.</b> Da edade de trinta anos e para cima, até aos cinquenta, contaràs a todo aquele que entrar a servir no seu serviço, para administrar o ministério na tenda da congregação.</p>
 <p><b>24.</b> Este será o ministério das gerações dos gersonitas, no serviço e no cargo.</p>
-<p><b>25.</b> Levarão pois as cortinas do tabernáculo, e a tenda da congregação, e a sua coberta, e a coberta de peles de teixugos, que está em cima sobre ele, e o véu da porta da tenda da congregação,</p>
-<p><b>26.</b> E as cortinas do pateo, e o véu da porta do pateo, que está junto ao tabernáculo, e junto ao altar em redor, e as suas cordas, e todos os instrumentos do seu ministério, com tudo o que se adereçar para eles, para que ministrem.</p>
+<p><b>25.</b> Levarão pois as cortinas do tabernàculo, e a tenda da congregação, e a sua coberta, e a coberta de peles de teixugos, que está em cima sobre ele, e o véu da porta da tenda da congregação,</p>
+<p><b>26.</b> E as cortinas do pateo, e o véu da porta do pateo, que está junto ao tabernàculo, e junto ao altar em redor, e as suas cordas, e todos os instrumentos do seu ministério, com tudo o que se adereçar para eles, para que ministrem.</p>
 <p><b>27.</b> Todo o ministério dos filhos dos gersonitas, em todo o seu cargo, e em todo o seu ministério, será segundo o mandado d'Aarão e de seus filhos: e lhes encomendareis em guarda todo o seu cargo.</p>
 <p><b>28.</b> Este é o ministério das gerações dos filhos dos gersonitas na tenda da congregação: e a sua guarda será debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
-<p><b>29.</b> Quanto aos filhos de Merari, segundo as suas gerações e segundo a casa de seus pães os contarás;</p>
-<p><b>30.</b> Da edade de trinta anos e para cima, até aos cinquenta, contarás a todo aquele que entrar n'este serviço, para administrar o ministério da tenda da congregação.</p>
-<p><b>31.</b> Esta pois será a guarda do seu cargo, segundo todo o seu ministério, na tenda da congregação: as tábuas do tabernáculo, e os seus varaes, e as suas colunas, e as suas bases;</p>
+<p><b>29.</b> Quanto aos filhos de Merari, segundo as suas gerações e segundo a casa de seus pães os contaràs;</p>
+<p><b>30.</b> Da edade de trinta anos e para cima, até aos cinquenta, contaràs a todo aquele que entrar n'este serviço, para administrar o ministério da tenda da congregação.</p>
+<p><b>31.</b> Esta pois será a guarda do seu cargo, segundo todo o seu ministério, na tenda da congregação: as tàbuas do tabernàculo, e os seus varais, e as suas colunas, e as suas bases;</p>
 <p><b>32.</b> Como também as colunas do pateo em redor, e as suas bases, e as suas estacas, e as suas cordas, com todos os seus instrumentos, e com todo o seu ministério; e contareis os vasos da guarda do seu cargo, nome por nome.</p>
 <p><b>33.</b> Este é o ministério das gerações dos filhos de Merari, segundo todo o seu ministério, na tenda da congregação, debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
 <p><b>34.</b> Moisés, pois, e Aarão e os príncipes da congregação contaram os filhos dos kohathitas, segundo as suas gerações e segundo a casa de seus pães;</p>
 <p><b>35.</b> Da edade de trinta anos e para cima, até ao cinquenta, todo aquele que entrou n'este serviço, para o ministério da tenda da congregação.</p>
-<p><b>36.</b> Os que d'eles foram contados, pois, segundo as sua gerações, foram dois mil e setecentos e cinquenta.</p>
+<p><b>36.</b> Os que deles foram contados, pois, segundo as sua gerações, foram dois mil e setecentos e cinquenta.</p>
 <p><b>37.</b> Estes são os que foram contados das gerações dos kohathitas, de todo aquele que ministrava na tenda da congregação, os quais contaram Moisés e Aarão, conforme ao mandado do Senhor pela mão de Moisés.</p>
 <p><b>38.</b> Similhantemente os que foram contados dos filhos de Gerson, segundo as suas gerações, e segundo a casa de seus pães,</p>
 <p><b>39.</b> Da edade de trinta anos e para cima, até aos cinquenta, todo aquele que entrou n'este serviço, para o ministério na tenda da congregação.</p>
-<p><b>40.</b> Os que d'eles foram contados, segundo as suas gerações, segundo a casa de seus pães, foram dois mil e seiscentos e trinta.</p>
+<p><b>40.</b> Os que deles foram contados, segundo as suas gerações, segundo a casa de seus pães, foram dois mil e seiscentos e trinta.</p>
 <p><b>41.</b> Estes são os contados das gerações dos filhos de Gerson, de todo aquele que ministrava na tenda da congregação: os quais contaram Moisés e Aarão, conforme ao mandado do Senhor.</p>
 <p><b>42.</b> E os que foram contados das gerações dos filhos de Merari, segundo as suas gerações, segundo a casa de seus pães;</p>
 <p><b>43.</b> Da edade de trinta anos e para cima, até aos cinquenta, todo aquele que entrou n'este serviço, para o ministério na tenda da congregação.</p>
-<p><b>44.</b> Foram pois os que foram d'eles contados, segundo as suas gerações, três mil e duzentos.</p>
+<p><b>44.</b> Foram pois os que foram deles contados, segundo as suas gerações, três mil e duzentos.</p>
 <p><b>45.</b> Estes são os contados das gerações dos filhos de Merari: os quais contaram Moisés e Aarão, conforme ao mandado do Senhor, pela mão de Moisés.</p>
-<p><b>46.</b> Todos os que d'eles foram contados, que contaram Moisés e Aarão, e os príncipes de Israel, dos levitas, segundo as suas gerações, segundo a casa de seus pães;</p>
+<p><b>46.</b> Todos os que deles foram contados, que contaram Moisés e Aarão, e os príncipes de Israel, dos levitas, segundo as suas gerações, segundo a casa de seus pães;</p>
 <p><b>47.</b> Da edade de trinta anos e para cima, até aos cinquenta, todo aquele que entrava a executar o ministério da administração, e o ministério do cargo na tenda da congregação.</p>
-<p><b>48.</b> Os que d'eles foram contados foram oito mil quinhentos e oitenta.</p>
-<p><b>49.</b> Conforme ao mandado do Senhor, pela mão de Moisés, foram contados, cada qual segundo o seu ministério, e segundo o seu cargo: e foram, os que d'eles foram contados, aqueles que o Senhor ordenara a Moisés.</p>
+<p><b>48.</b> Os que deles foram contados foram oito mil quinhentos e oitenta.</p>
+<p><b>49.</b> Conforme ao mandado do Senhor, pela mão de Moisés, foram contados, cada qual segundo o seu ministério, e segundo o seu cargo: e foram, os que deles foram contados, aqueles que o Senhor ordenara a Moisés.</p>
 <h3>Números 5</h3>
 <p><b>1.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Ordena aos filhos de Israel que lancem fora do arraial a todo o leproso, e a todo o que padece fluxo, e a todos os imundos por causa de contacto com algum morto.</p>
-<p><b>3.</b> Desde o[o?] homem até á mulher os lançareis: fora do arraial os lançareis, para que não contaminem os seus arraiaes, no meio dos quais eu habito.</p>
+<p><b>3.</b> Desde o[o?] homem até á mulher os lançareis: fora do arraial os lançareis, para que não contaminem os seus arraiais, no meio dos quais eu habito.</p>
 <p><b>4.</b> E os filhos de Israel fizeram assim, e os lançaram fora do arraial: como o Senhor falara a Moisés, assim fizeram os filhos de Israel.</p>
 <p><b>5.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>6.</b> Dize aos filhos de Israel: Quando homem ou mulher fizer algum de todos os pecados humanos, trespassando contra o Senhor, tal alma culpada é.</p>
@@ -3941,16 +3941,16 @@ window.BIBLE_READINGS = {
 <p><b>14.</b> E o espirito de ciumes vier sobre ele, e de sua mulher tiver ciumes, por ela se haver contaminado, ou sobre ele vier o espirito de ciumes, e de sua mulher tiver ciumes, não se havendo ela contaminado,</p>
 <p><b>15.</b> Então aquele varão trará a sua mulher perante o sacerdote, e juntamente trará a sua oferta por ela: uma decima de epha de farinha de cevada, sobre a qual não deitará azeite, nem sobre ela porá incenso, porquanto é oferta de manjares de ciumes, oferta memorativa, que traz a iniquidade em memoria.</p>
 <p><b>16.</b> E o sacerdote a fará chegar, e a porá perante a face do Senhor.</p>
-<p><b>17.</b> E o sacerdote tomará água santa n'um vaso de barro; também tomará o sacerdote do pó que houver no chão do tabernáculo, e o deitará na água.</p>
+<p><b>17.</b> E o sacerdote tomará água santa n'um vaso de barro; também tomará o sacerdote do pó que houver no chão do tabernàculo, e o deitará na água.</p>
 <p><b>18.</b> Então o sacerdote apresentará a mulher perante o Senhor, e descobrirá a cabeça da mulher; e a oferta memorativa de manjares, que é a oferta de manjares dos ciumes, porá sobre as suas mãos, e a água amarga, que traz comsigo a maldição, estará na mão do sacerdote.</p>
-<p><b>19.</b> E o sacerdote a conjurará, e dirá áquela mulher: Se ninguem contigo se deitou, e se não te apartaste de teu marido pela imundícia, d'estas águas amargas, amaldiçoantes, serás livre.</p>
+<p><b>19.</b> E o sacerdote a conjurará, e dirá áquela mulher: Se ninguem contigo se deitou, e se não te apartaste de teu marido pela imundícia, d'estas águas amargas, amaldiçoantes, seràs livre.</p>
 <p><b>20.</b> Mas, se te apartaste de teu marido, e te contaminaste, e algum homem, fora de teu marido, se deitou contigo;</p>
 <p><b>21.</b> Então o sacerdote conjurará á mulher com a conjuração da maldição; e o sacerdote dirá á mulher: O Senhor te ponha por maldição e por conjuração no meio do teu povo, fazendo-te o Senhor descair a côxa e inchar o ventre.</p>
 <p><b>22.</b> E esta água amaldiçoante entre nas tuas entranhas, para te fazer inchar o ventre, e te fazer descair a côxa. Então a mulher dirá: Amen, Amen.</p>
 <p><b>23.</b> Depois o sacerdote escreverá estas mesmas maldições n'um livro, e com a água amarga as apagará.</p>
 <p><b>24.</b> E a água amarga, amaldiçoante, dará a beber á mulher, e a água amaldiçoante entrará n'ela para amargurar.</p>
 <p><b>25.</b> E o sacerdote tomará a oferta de manjares dos ciumes da mão da mulher, e moverá a oferta de manjares perante o Senhor; e a oferecerá sobre o altar.</p>
-<p><b>26.</b> Tambem o sacerdote tomará um punhado da oferta de manjares, da oferta memorativa, e sobre o altar o queimará: e depois dará a beber a água á mulher.</p>
+<p><b>26.</b> Também o sacerdote tomará um punhado da oferta de manjares, da oferta memorativa, e sobre o altar o queimará: e depois dará a beber a água á mulher.</p>
 <p><b>27.</b> E, havendo-lhe dado a beber aquela água, será que, se ela se tiver contaminado, e contra seu marido tiver trespassado, a água amaldiçoante entrará n'ela para amargura, e o seu ventre se inchará, e a sua côxa descairá; e aquela mulher será por maldição no meio do seu povo.</p>
 <p><b>28.</b> E, se a mulher se não tiver contaminado, mas estiver limpa, então será livre, e conceberá semente.</p>
 <p><b>29.</b> Esta é a lei dos ciumes, quando a mulher, em poder de seu marido, se desviar e fôr contaminada;</p>
@@ -3966,15 +3966,15 @@ window.BIBLE_READINGS = {
 <p><b>7.</b> Por seu pai, ou por sua mãe, por seu irmão, ou por sua irmã, por eles se não contaminará, quando forem mortos; porquanto o nazireado do seu Deus está sobre a sua cabeça.</p>
 <p><b>8.</b> Todos os dias do seu nazireado santo será ao Senhor.</p>
 <p><b>9.</b> E se o morto vier a morrer junto a ele por acaso, subitamente, que contaminasse a cabeça do seu nazireado, então no dia da sua purificação rapará a sua cabeça, e ao setimo dia a rapará.</p>
-<p><b>10.</b> E ao oitavo dia trará duas rolas, ou dois pombinhos, ao sacerdote, á porta da tenda da congregação:</p>
+<p><b>10.</b> E ao oitavo dia trará duas rolas, ou dois pombinhos, ao sacerdote, à porta da tenda da congregação:</p>
 <p><b>11.</b> E o sacerdote oferecerá um para expiação do pecado, e o outro para holocausto; e fará propiciação por ele, do que pecou no corpo morto: assim n'aquele mesmo dia santificará a sua cabeça.</p>
 <p><b>12.</b> Então separará os dias do seu nazireado ao Senhor, e para expiação do trespasso trará um cordeiro d'um ano: e os dias antecedentes serão perdidos, porquanto o seu nazireado foi contaminado.</p>
-<p><b>13.</b> E esta é a lei do nazireo: no dia em que se cumprirem os dias do seu nazireado, tral-o-hão á porta da tenda da congregação:</p>
+<p><b>13.</b> E esta é a lei do nazireo: no dia em que se cumprirem os dias do seu nazireado, tral-o-hão à porta da tenda da congregação:</p>
 <p><b>14.</b> E ele oferecerá a sua oferta ao Senhor, um cordeiro sem mancha d'um ano em holocausto, e uma cordeira sem mancha de um ano para expiação do pecado, e um carneiro sem mancha por oferta pacifica;</p>
 <p><b>15.</b> E um cesto de bolos asmos, bolos de flor de farinha com azeite, amassados, e coscorões asmos untados com azeite, como também a sua oferta de manjares, e as suas libações.</p>
 <p><b>16.</b> E o sacerdote os trará perante o Senhor, e sacrificará a sua expiação do pecado, e o seu holocausto:</p>
-<p><b>17.</b> Tambem sacrificará o carneiro em sacrificio pacifico ao Senhor, com o cesto dos bolos asmos: e o sacerdote oferecerá a sua oferta de manjares, e a sua libação.</p>
-<p><b>18.</b> Então o nazireo á porta da tenda da congregação rapará a cabeça do seu nazireado, e tomará o cabelo da cabeça do seu nazireado, e o porá sobre o fogo que está debaixo do sacrificio pacifico.</p>
+<p><b>17.</b> Também sacrificará o carneiro em sacrificio pacifico ao Senhor, com o cesto dos bolos asmos: e o sacerdote oferecerá a sua oferta de manjares, e a sua libação.</p>
+<p><b>18.</b> Então o nazireo à porta da tenda da congregação rapará a cabeça do seu nazireado, e tomará o cabelo da cabeça do seu nazireado, e o porá sobre o fogo que está debaixo do sacrificio pacifico.</p>
 <p><b>19.</b> Depois o sacerdote tomará a espadua cozida do carneiro, e um bolo asmo do cesto, e um coscorão asmo, e os porá nas mãos do nazireo, depois de haver rapado o seu nazireado.</p>
 <p><b>20.</b> E o sacerdote os moverá em oferta de movimento perante o Senhor; isto é santo para o sacerdote, juntamente com o peito da oferta de movimento, e com a espadua da oferta alçada; e depois o nazireo beba vinho.</p>
 <p><b>21.</b> Esta é a lei do nazireo, que fizer voto da sua oferta ao Senhor pelo seu nazireado, além do que alcançar a sua mão: segundo o seu voto, que fizer, assim fará conforme á lei do seu nazireado.</p>
@@ -3987,11 +3987,11 @@ window.BIBLE_READINGS = {
   `,
   39: `
 <h3>Números 7</h3>
-<p><b>1.</b> E aconteceu, no dia em que Moisés acabou de levantar o tabernáculo, e o ungiu, e o santificou, e todos os seus vasos; também o altar, e todos os seus vasos, e os ungiu, e os santificou,</p>
+<p><b>1.</b> E aconteceu, no dia em que Moisés acabou de levantar o tabernàculo, e o ungiu, e o santificou, e todos os seus vasos; também o altar, e todos os seus vasos, e os ungiu, e os santificou,</p>
 <p><b>2.</b> Que os príncipes d'Israel, os Cabeças da casa de seus pães, os que foram príncipes das tribos, que estavam sobre os que foram contados, ofereceram,</p>
-<p><b>3.</b> E trouxeram a sua oferta perante o Senhor, seis carros cobertos, e doze bois; por dois príncipes um carro, e por cada um um boi: e os trouxeram diante do tabernáculo.</p>
+<p><b>3.</b> E trouxeram a sua oferta perante o Senhor, seis carros cobertos, e doze bois; por dois príncipes um carro, e por cada um um boi: e os trouxeram diante do tabernàculo.</p>
 <p><b>4.</b> E falou o Senhor a Moisés, dizendo:</p>
-<p><b>5.</b> Toma os d'eles, e serão para servir no ministério da tenda da congregação: e os darás aos levitas, a cada qual segundo o seu ministério.</p>
+<p><b>5.</b> Toma os deles, e serão para servir no ministério da tenda da congregação: e os daràs aos levitas, a cada qual segundo o seu ministério.</p>
 <p><b>6.</b> Assim Moisés tomou os carros e os bois, e os deu aos levitas.</p>
 <p><b>7.</b> Dois carros e quatro bois deu aos filhos de Gerson, segundo o seu ministério:</p>
 <p><b>8.</b> E quatro carros e oito bois deu aos filhos de Merari, segundo o seu ministério, debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
@@ -3999,80 +3999,80 @@ window.BIBLE_READINGS = {
 <p><b>10.</b> E ofereceram os príncipes para a consagração do altar, no dia em que foi ungido; ofereceram pois os príncipes a sua oferta perante o altar.</p>
 <p><b>11.</b> E disse o Senhor a Moisés: Cada principe oferecerá a sua oferta (cada qual em seu dia) para a consagração do altar.</p>
 <p><b>12.</b> O que pois no primeiro dia ofereceu a sua oferta foi Naasson, filho d'Amminadab, pela tribu de Judah.</p>
-<p><b>13.</b> E a sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>13.</b> E a sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>14.</b> Uma taça de dez siclos de ouro, cheia de incenso;</p>
 <p><b>15.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>16.</b> Um bode para expiação do pecado;</p>
 <p><b>17.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Naasson, filho d'Amminadab.</p>
 <p><b>18.</b> No segundo dia fez a sua oferta Nathanael, filho de Suhar, principe d'Issacar.</p>
-<p><b>19.</b> E pela sua oferta ofereceu um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário: ambos cheios de flor de farinha amassada com azeite, para a oferta de manjares;</p>
+<p><b>19.</b> E pela sua oferta ofereceu um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio: ambos cheios de flor de farinha amassada com azeite, para a oferta de manjares;</p>
 <p><b>20.</b> Uma taça de dez siclos de ouro, cheia de incenso;</p>
 <p><b>21.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>22.</b> Um bode para expiação do pecado;</p>
 <p><b>23.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Nathanael, filho de Suhar.</p>
 <p><b>24.</b> No terceiro dia ofereceu o principe dos filhos de Zebulon, Eliab, filho de Helon.</p>
-<p><b>25.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha amassada com azeite, para oferta de manjares;</p>
+<p><b>25.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha amassada com azeite, para oferta de manjares;</p>
 <p><b>26.</b> Uma taça de dez siclos de ouro, cheia de incenso;</p>
 <p><b>27.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>28.</b> Um bode para expiação do pecado;</p>
 <p><b>29.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta d'Eliab, filho de Helon.</p>
 <p><b>30.</b> No quarto dia ofereceu o principe dos filhos de Ruben, Elizur, filho de Sedeur:</p>
-<p><b>31.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>31.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>32.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>33.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>34.</b> Um bode para expiação do pecado;</p>
 <p><b>35.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Elizur, filho de Sedeur.</p>
 <p><b>36.</b> No quinto dia ofereceu o principe dos filhos de Simeão, Selumiel, filho de Surisaddai.</p>
-<p><b>37.</b> A sua oferta foi um prato de prata, de peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha amassada com azeite, para oferta de manjares;</p>
+<p><b>37.</b> A sua oferta foi um prato de prata, de peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha amassada com azeite, para oferta de manjares;</p>
 <p><b>38.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>39.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>40.</b> Um bode para expiação do pecado.</p>
 <p><b>41.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Selumiel, filho de Surisaddai.</p>
 <p><b>42.</b> No sexto dia ofereceu o principe dos filhos de Gad, Eliasaph, filho de Dehuel.</p>
-<p><b>43.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>43.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>44.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>45.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>46.</b> Um bode para expiação do pecado;</p>
 <p><b>47.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta d'Eliasaph, filho de Dehuel.</p>
 <p><b>48.</b> No setimo dia ofereceu o principe dos filhos d'Efraim, Elisama, filho d'Ammihud.</p>
-<p><b>49.</b> A sua oferta foi um prato de prata do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>49.</b> A sua oferta foi um prato de prata do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>50.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>51.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>52.</b> Um bode para expiação do pecado;</p>
 <p><b>53.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta d'Elisama, filho d'Ammihud.</p>
 <p><b>54.</b> No oitavo dia ofereceu o principe dos filhos de Manassés, Gamaliel, filho de Pedazur:</p>
-<p><b>55.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha amassada, com azeite para oferta de manjares;</p>
+<p><b>55.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha amassada, com azeite para oferta de manjares;</p>
 <p><b>56.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>57.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>58.</b> Um bode para expiação do pecado;</p>
 <p><b>59.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Gamaliel, filho de Pedazur.</p>
 <p><b>60.</b> No dia nono ofereceu o principe dos filhos de Benjamin, Abidan, filho de Gideoni:</p>
-<p><b>61.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>61.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>62.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>63.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>64.</b> Um bode para expiação do pecado;</p>
 <p><b>65.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano; esta foi a oferta d'Abidan, filho de Gideoni.</p>
 <p><b>66.</b> No decimo dia ofereceu o principe dos filhos de Dan, Ahieser, filho d'Amisaddai,</p>
-<p><b>67.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>67.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>68.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>69.</b> Um novilho, um carneiro, um cordeiro d'um ano, para holocausto;</p>
 <p><b>70.</b> Um bode para expiação do pecado;</p>
 <p><b>71.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta d'Ahieser, filho d'Amisaddai.</p>
 <p><b>72.</b> No dia undecimo ofereceu o principe dos filhos d'Aser, Pagiel, filho d'Ochran.</p>
-<p><b>73.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>73.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>74.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>75.</b> Um novilho, um carneiro, um cordeiro d'um ano para holocausto;</p>
 <p><b>76.</b> Um bode para expiação do pecado;</p>
 <p><b>77.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta de Pagiel, filho d'Ochran.</p>
 <p><b>78.</b> No duodecimo dia ofereceu o principe dos filhos de Naftali, Ahira, filho d'Enan.</p>
-<p><b>79.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuário; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
+<p><b>79.</b> A sua oferta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do santuàrio; ambos cheios de flor de farinha, amassada com azeite, para oferta de manjares;</p>
 <p><b>80.</b> Uma taça de dez siclos d'ouro, cheia de incenso;</p>
 <p><b>81.</b> Um novilho, um carneiro, um cordeiro d'um ano para holocausto;</p>
 <p><b>82.</b> Um bode para expiação do pecado;</p>
 <p><b>83.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um ano: esta foi a oferta d'Ahira, filho d'Enan.</p>
 <p><b>84.</b> Esta é a consagração do altar, feita pelos príncipes d'Israel, no dia em que foi ungido, doze pratos de prata, doze bacias de prata, doze taças d'ouro.</p>
-<p><b>85.</b> Cada prato de prata de cento e trinta siclos, e cada bacia de setenta: toda a prata dos vasos foi dois mil e quatrocentos siclos, segundo o siclo do santuário:</p>
-<p><b>86.</b> Doze taças d'ouro cheias de incenso, cada taça de dez siclos, segundo o siclo do santuário: todo o ouro das taças foi de cento e vinte siclos;</p>
+<p><b>85.</b> Cada prato de prata de cento e trinta siclos, e cada bacia de setenta: toda a prata dos vasos foi dois mil e quatrocentos siclos, segundo o siclo do santuàrio:</p>
+<p><b>86.</b> Doze taças d'ouro cheias de incenso, cada taça de dez siclos, segundo o siclo do santuàrio: todo o ouro das taças foi de cento e vinte siclos;</p>
 <p><b>87.</b> Todos os bois para holocausto foram doze novilhos, doze carneiros, doze cordeiros d'um ano, com a sua oferta de manjares, e doze bodes para expiação do pecado.</p>
 <p><b>88.</b> E todos os bois para sacrificio pacifico foram vinte e quatro novilhos: os carneiros sessenta, os bodes sessenta, os cordeiros d'um ano sessenta: esta é a consagração do altar, depois que foi ungido.</p>
 <p><b>89.</b> E, quando Moisés entrava na tenda da congregação para falar com Ele, então ouvia a voz que lhe falava de cima do propiciatorio, que está sobre a arca do testemunho entre os dois cherubins: assim com ele falava.</p>
@@ -4083,84 +4083,84 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> E era esta obra do candieiro de ouro batido; desde o seu pé até ás suas flores era batido: conforme ao modelo que o Senhor mostrara a Moisés, assim ele fez o candieiro.</p>
 <p><b>5.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>6.</b> Toma os levitas do meio dos filhos de Israel, e purifica-os;</p>
-<p><b>7.</b> E assim lhes farás, para os purificar: Esparge sobre eles a água da expiação; e sobre toda a sua carne farão passar a navalha, e lavarão os seus vestidos, e se purificarão.</p>
-<p><b>8.</b> Então tomarão um novilho, com a sua oferta de manjares de flor de farinha amassada com azeite; e tomarás outro novilho, para expiação do pecado.</p>
-<p><b>9.</b> E farás chegar os levitas perante a tenda da congregação; e farás ajuntar toda a congregação dos filhos de Israel.</p>
-<p><b>10.</b> Farás pois chegar os levitas perante o Senhor; e os filhos de Israel porão as suas mãos sobre os levitas.</p>
+<p><b>7.</b> E assim lhes faràs, para os purificar: Esparge sobre eles a água da expiação; e sobre toda a sua carne farão passar a navalha, e lavarão os seus vestidos, e se purificarão.</p>
+<p><b>8.</b> Então tomarão um novilho, com a sua oferta de manjares de flor de farinha amassada com azeite; e tomaràs outro novilho, para expiação do pecado.</p>
+<p><b>9.</b> E faràs chegar os levitas perante a tenda da congregação; e faràs ajuntar toda a congregação dos filhos de Israel.</p>
+<p><b>10.</b> Faràs pois chegar os levitas perante o Senhor; e os filhos de Israel porão as suas mãos sobre os levitas.</p>
 <p><b>11.</b> E Aarão moverá os levitas por oferta de movimento perante o Senhor pelos filhos de Israel; e serão para servirem no ministério do Senhor.</p>
 <p><b>12.</b> E os levitas porão as suas mãos sobre a cabeça dos novilhos: então sacrifica tu um para expiação do pecado, e o outro para holocausto ao Senhor, para fazer expiação sobre os levitas.</p>
-<p><b>13.</b> E porás os levitas perante Aarão, e perante os seus filhos, e os moverás por oferta de movimento ao Senhor.</p>
-<p><b>14.</b> E separarás os levitas do meio dos filhos de Israel, para que os levitas meus sejam.</p>
-<p><b>15.</b> E depois os levitas entrarão para fazerem o serviço da tenda da congregação: e tu os purificarás, e por oferta de movimento os moverás.</p>
+<p><b>13.</b> E poràs os levitas perante Aarão, e perante os seus filhos, e os moveràs por oferta de movimento ao Senhor.</p>
+<p><b>14.</b> E separaràs os levitas do meio dos filhos de Israel, para que os levitas meus sejam.</p>
+<p><b>15.</b> E depois os levitas entrarão para fazerem o serviço da tenda da congregação: e tu os purificaràs, e por oferta de movimento os moveràs.</p>
 <p><b>16.</b> Porquanto eles do meio dos filhos de Israel, me são dados: em lugar de todo aquele que abre a madre, do primogenito de cada qual dos filhos de Israel, para mim os tenho tomado.</p>
 <p><b>17.</b> Porque meu é todo o primogenito entre os filhos de Israel, entre os homens e entre os animais; no dia em que, na terra do Egito, feri a todo o primogenito, os santifiquei para mim.</p>
 <p><b>18.</b> E tomei os levitas em lugar de todo o primogenito entre os filhos de Israel.</p>
-<p><b>19.</b> E os levitas, dados a Aarão e a seus filhos, do meio dos filhos de Israel, tenho dado para ministrarem o ministério dos filhos de Israel na tenda da congregação, e para fazer expiação pelos filhos de Israel, para que não haja praga entre os filhos de Israel, chegando-se os filhos de Israel ao santuário.</p>
+<p><b>19.</b> E os levitas, dados a Aarão e a seus filhos, do meio dos filhos de Israel, tenho dado para ministrarem o ministério dos filhos de Israel na tenda da congregação, e para fazer expiação pelos filhos de Israel, para que não haja praga entre os filhos de Israel, chegando-se os filhos de Israel ao santuàrio.</p>
 <p><b>20.</b> E fez Moisés e Aarão, e toda a congregação dos filhos de Israel, com os levitas assim: conforme a tudo o que o Senhor ordenara a Moisés ácerca dos levitas, assim os filhos de Israel lhes fizeram.</p>
 <p><b>21.</b> E os levitas se purificaram, e lavaram os seus vestidos, e Aarão os moveu por oferta movida perante o Senhor, e Aarão fez expiação por eles, para purifical-os.</p>
 <p><b>22.</b> E depois vieram os levitas, para ministrarem o seu ministério na tenda da congregação, perante Aarão e perante os seus filhos: como o Senhor ordenara a Moisés ácerca dos levitas, assim lhes fizeram.</p>
 <p><b>23.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>24.</b> Isto é o ofício dos levitas: Da edade de vinte e cinco anos e para cima entrarão, para fazerem o serviço no ministério da tenda da congregação;</p>
 <p><b>25.</b> Mas desde a edade de cinquenta anos sairá da milicia d'este ministério, e nunca mais servirá:</p>
-<p><b>26.</b> Porém com os seus irmãos servirá na tenda da congregação, para terem cuidado da guarda; porém o ministério não ministrará: assim farás com os levitas nas suas guardas.</p>
+<p><b>26.</b> Porém com os seus irmãos servirá na tenda da congregação, para terem cuidado da guarda; porém o ministério não ministrará: assim faràs com os levitas nas suas guardas.</p>
 <h3>Números 9</h3>
 <p><b>1.</b> E falou o Senhor a Moisés no deserto de Sinai, no ano segundo da sua saida da terra do Egito, no mez primeiro, dizendo:</p>
-<p><b>2.</b> Que os filhos de Israel celebrem a Páscoa a seu tempo determinado.</p>
+<p><b>2.</b> Que os filhos de Israel celebrem a Pàscoa a seu tempo determinado.</p>
 <p><b>3.</b> No dia quatorze d'este mez, pela tarde, a seu tempo determinado a celebrareis: segundo todos os seus estatutos, e segundo todos os seus ritos, a celebrareis.</p>
-<p><b>4.</b> Disse pois Moisés aos filhos de Israel que celebrassem a Páscoa.</p>
-<p><b>5.</b> Então celebraram a Páscoa no dia quatorze do mez primeiro, pela tarde, no deserto de Sinai; conforme a tudo o que o Senhor ordenara a Moisés, assim fizeram os filhos de Israel.</p>
-<p><b>6.</b> E houve alguns que estavam imundos pelo corpo de um homem morto; e no mesmo dia não podiam celebrar a Páscoa: pelo que se chegaram perante Moisés e perante Aarão aquele mesmo dia.</p>
+<p><b>4.</b> Disse pois Moisés aos filhos de Israel que celebrassem a Pàscoa.</p>
+<p><b>5.</b> Então celebraram a Pàscoa no dia quatorze do mez primeiro, pela tarde, no deserto de Sinai; conforme a tudo o que o Senhor ordenara a Moisés, assim fizeram os filhos de Israel.</p>
+<p><b>6.</b> E houve alguns que estavam imundos pelo corpo de um homem morto; e no mesmo dia não podiam celebrar a Pàscoa: pelo que se chegaram perante Moisés e perante Aarão aquele mesmo dia.</p>
 <p><b>7.</b> E aqueles homens disseram-lhe: Imundos estamos nós pelo corpo de um homem morto; porque seriamos privados de oferecer a oferta do Senhor a seu tempo determinado no meio dos filhos de Israel?</p>
 <p><b>8.</b> E disse-lhes Moisés: Esperae, e ouvirei o que o Senhor vos ordenará.</p>
 <p><b>9.</b> Então falou o Senhor a Moisés, dizendo:</p>
-<p><b>10.</b> Fala aos filhos de Israel, dizendo: Quando alguem entre vós, ou entre as vossas gerações, fôr imundo por corpo morto, ou se achar em jornada longe de vós, comtudo ainda celebrará a Páscoa ao Senhor.</p>
+<p><b>10.</b> Fala aos filhos de Israel, dizendo: Quando alguem entre vós, ou entre as vossas gerações, fôr imundo por corpo morto, ou se achar em jornada longe de vós, comtudo ainda celebrará a Pàscoa ao Senhor.</p>
 <p><b>11.</b> No mez segundo, no dia quatorze, de tarde, a celebrarão: com pães asmos e ervas amargas a comerão.</p>
-<p><b>12.</b> D'ela nada deixarão até á manhã, e d'ela não quebrarão osso algum: segundo todo o estatuto da Páscoa a celebrarão.</p>
-<p><b>13.</b> Porém, quando um homem fôr limpo, e não estiver de caminho, e deixar de celebrar a Páscoa, tal alma dos seus povos será extirpada: porquanto não ofereceu a oferta do Senhor a seu tempo determinado; tal homem levará o seu pecado.</p>
-<p><b>14.</b> E, quando um estrangeiro peregrinar entre vós, e também celebrar a Páscoa ao Senhor, segundo o estatuto da Páscoa e segundo o seu rito assim a celebrará: um mesmo estatuto haverá para vós, assim para o estrangeiro como para o natural da terra.</p>
-<p><b>15.</b> E no dia de levantar o tabernáculo, a nuvem cobriu o tabernáculo sobre a tenda do testemunho: e á tarde estava sobre o tabernáculo como uma aparência de fogo até á manhã.</p>
+<p><b>12.</b> D'ela nada deixarão até á manhã, e d'ela não quebrarão osso algum: segundo todo o estatuto da Pàscoa a celebrarão.</p>
+<p><b>13.</b> Porém, quando um homem fôr limpo, e não estiver de caminho, e deixar de celebrar a Pàscoa, tal alma dos seus povos será extirpada: porquanto não ofereceu a oferta do Senhor a seu tempo determinado; tal homem levará o seu pecado.</p>
+<p><b>14.</b> E, quando um estrangeiro peregrinar entre vós, e também celebrar a Pàscoa ao Senhor, segundo o estatuto da Pàscoa e segundo o seu rito assim a celebrará: um mesmo estatuto haverá para vós, assim para o estrangeiro como para o natural da terra.</p>
+<p><b>15.</b> E no dia de levantar o tabernàculo, a nuvem cobriu o tabernàculo sobre a tenda do testemunho: e á tarde estava sobre o tabernàculo como uma aparência de fogo até á manhã.</p>
 <p><b>16.</b> Assim era de continuo: a nuvem o cobria, e de noite havia aparência de fogo.</p>
 <p><b>17.</b> Mas sempre que a nuvem se alçava sobre a tenda, os filhos de Israel após d'ela partiam: e no lugar onde a nuvem parava, ali os filhos de Israel assentavam o seu arraial.</p>
-<p><b>18.</b> Segundo o dito do Senhor, os filhos de Israel partiam, e segundo o dito do Senhor assentavam o arraial: todos os dias em que a nuvem parava sobre o tabernáculo assentavam o arraial.</p>
-<p><b>19.</b> E, quando a nuvem se detinha muitos dias sobre o tabernáculo, então os filhos de Israel tinham cuidado da guarda do Senhor, e não partiam.</p>
-<p><b>20.</b> E era que, quando a nuvem poucos dias estava sobre o tabernáculo, segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam.</p>
+<p><b>18.</b> Segundo o dito do Senhor, os filhos de Israel partiam, e segundo o dito do Senhor assentavam o arraial: todos os dias em que a nuvem parava sobre o tabernàculo assentavam o arraial.</p>
+<p><b>19.</b> E, quando a nuvem se detinha muitos dias sobre o tabernàculo, então os filhos de Israel tinham cuidado da guarda do Senhor, e não partiam.</p>
+<p><b>20.</b> E era que, quando a nuvem poucos dias estava sobre o tabernàculo, segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam.</p>
 <p><b>21.</b> Porém era que, quando a nuvem desde a tarde até a manhã ficava ali, e a nuvem se alçava pela manhã, então partiam: quer de dia quer de noite, alçando-se a nuvem, partiam.</p>
-<p><b>22.</b> Ou, quando a nuvem sobre o tabernáculo se detinha dois dias, ou um mez, ou um ano, ficando sobre ele, então os filhos d'Israel se alojavam, e não partiam; e alçando-se ela partiam.</p>
+<p><b>22.</b> Ou, quando a nuvem sobre o tabernàculo se detinha dois dias, ou um mez, ou um ano, ficando sobre ele, então os filhos d'Israel se alojavam, e não partiam; e alçando-se ela partiam.</p>
 <p><b>23.</b> Segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam: da guarda do Senhor tinham cuidado segundo o dito do Senhor pela mão de Moisés.</p>
 <h3>Números 10</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
-<p><b>2.</b> Faze-te duas trombetas de prata: d'obra batida as farás: e te serão para a convocação da congregação, e para a partida dos arraiaes.</p>
-<p><b>3.</b> E, quando as tocarem ambas, então toda a congregação se congregará a ti á porta da tenda da congregação.</p>
+<p><b>2.</b> Faze-te duas trombetas de prata: d'obra batida as faràs: e te serão para a convocação da congregação, e para a partida dos arraiais.</p>
+<p><b>3.</b> E, quando as tocarem ambas, então toda a congregação se congregará a ti à porta da tenda da congregação.</p>
 <p><b>4.</b> Mas, quando tocar uma só, então a ti se congregarão os príncipes, os Cabeças dos milhares de Israel.</p>
-<p><b>5.</b> Quando, retinindo, as tocardes, então partirão os arraiaes que alojados estão da banda do oriente.</p>
-<p><b>6.</b> Mas, quando a segunda vez, retinindo, as tocardes, então partirão os arraiaes que se alojam da banda do sul: retinindo, as tocarão para as suas partidas.</p>
+<p><b>5.</b> Quando, retinindo, as tocardes, então partirão os arraiais que alojados estão da banda do oriente.</p>
+<p><b>6.</b> Mas, quando a segunda vez, retinindo, as tocardes, então partirão os arraiais que se alojam da banda do sul: retinindo, as tocarão para as suas partidas.</p>
 <p><b>7.</b> Porém, ajuntando a congregação, as tocareis; mas sem retinir.</p>
 <p><b>8.</b> E os filhos d'Aarão, sacerdotes, tocarão as trombetas: e a vós serão por estatuto perpetuo nas vossas gerações.</p>
 <p><b>9.</b> E, quando na vossa terra sairdes a pelejar contra o inimigo, que vos aperta, também tocareis as trombetas retinindo, e perante o Senhor vosso Deus haverá lembrança de vós, e sereis salvos de vossos inimigos.</p>
 <p><b>10.</b> Similhantemente, no dia da vossa alegria, e nas vossas solemnidades, e nos princípios dos vossos meses, também tocareis as trombetas sobre os vossos holocaustos, sobre os vossos sacrificios pacificos, e vos serão por memorial perante vosso Deus: Eu sou o Senhor vosso Deus.</p>
-<p><b>11.</b> E aconteceu, no ano segundo, no segundo mez, aos vinte do mez, que a nuvem se alçou de sobre o tabernáculo da congregação.</p>
+<p><b>11.</b> E aconteceu, no ano segundo, no segundo mez, aos vinte do mez, que a nuvem se alçou de sobre o tabernàculo da congregação.</p>
 <p><b>12.</b> E os filhos d'Israel se partiram segundo as suas partidas do deserto de Sinai: e a nuvem parou no deserto de Paran.</p>
 <p><b>13.</b> Assim partiram pela primeira vez segundo o dito do Senhor, pela mão de Moisés.</p>
 <p><b>14.</b> Porque primeiramente partiu a bandeira do arraial dos filhos de Judah segundo os seus exercitos: e sobre o seu exército estava Naasson, filho d'Amminadab.</p>
 <p><b>15.</b> E sobre o exército da tribu dos filhos d'Issacar, Nathanael, filho de Suhar.</p>
 <p><b>16.</b> E sobre o exército da tribu dos filhos de Zebulon, Eliab, filho de Helon.</p>
-<p><b>17.</b> Então desarmaram o tabernáculo, e os filhos de Gerson e os filhos de Merari partiram, levando o tabernáculo.</p>
+<p><b>17.</b> Então desarmaram o tabernàculo, e os filhos de Gerson e os filhos de Merari partiram, levando o tabernàculo.</p>
 <p><b>18.</b> Depois partiu a bandeira do arraial de Ruben segundo os seus exercitos: e sobre o seu exército estava Elizur, filho de Sedeur.</p>
 <p><b>19.</b> E sobre o exército da tribu dos filhos de Simeão, Selumiel, filho de Surisaddai.</p>
 <p><b>20.</b> E sobre o exército da tribu dos filhos de Gad, Eliasaph, filho de Dehuel.</p>
-<p><b>21.</b> Então partiram os kohathitas, levando o santuário; e os outros levantaram o tabernáculo, entretanto que estes vinham.</p>
+<p><b>21.</b> Então partiram os kohathitas, levando o santuàrio; e os outros levantaram o tabernàculo, entretanto que estes vinham.</p>
 <p><b>22.</b> Depois partiu a bandeira do arraial dos filhos d'Efraim segundo os seus exercitos: e sobre o seu exército estava Elisama, filho d'Ammihud.</p>
 <p><b>23.</b> E sobre o exército da tribu dos filhos de Manassés, Gamaliel, filho de Pedazur.</p>
 <p><b>24.</b> E sobre o exército da tribu dos filhos de Benjamin, Abidan, filho de Gideoni.</p>
-<p><b>25.</b> Então partiu a bandeira do arraial dos filhos de Dan, fechando todos os arraiaes segundo os seus exercitos: e sobre o seu exército estava Ahiezer, filho de Ammisaddai.</p>
+<p><b>25.</b> Então partiu a bandeira do arraial dos filhos de Dan, fechando todos os arraiais segundo os seus exercitos: e sobre o seu exército estava Ahiezer, filho de Ammisaddai.</p>
 <p><b>26.</b> E sobre o exército da tribu dos filhos d'Aser, Pagiel, filho de Ochran.</p>
 <p><b>27.</b> E sobre o exército da tribu dos filhos de Naftali, Ahira, filho d'Enan.</p>
 <p><b>28.</b> Estas eram as partidas dos filhos d'Israel segundo os seus exercitos, quando partiam.</p>
 <p><b>29.</b> Disse então Moisés a Hobab, filho de Reguel o midianita, sogro de Moisés: Nós caminhamos para aquele lugar, de que o Senhor disse: Vol-o darei: vai comnosco, e te faremos bem; porque o Senhor falou bem sobre Israel.</p>
 <p><b>30.</b> Porém ele lhe disse: Não irei; antes irei á minha terra e á minha parentela.</p>
-<p><b>31.</b> E ele disse: Ora não nos deixes: porque tu sabes que nós nos alojamos no deserto; nos servirás d'olhos.</p>
+<p><b>31.</b> E ele disse: Ora não nos deixes: porque tu sabes que nós nos alojamos no deserto; nos serviràs d'olhos.</p>
 <p><b>32.</b> E será que, vindo tu comnosco, e sucedendo o bem, com que o Senhor nos fará bem, também nós te faremos bem.</p>
-<p><b>33.</b> Assim partiram do monte do Senhor caminho de três dias: e a arca do concerto do Senhor caminhou diante d'eles caminho de três dias, para lhes buscar lugar de descanço.</p>
+<p><b>33.</b> Assim partiram do monte do Senhor caminho de três dias: e a arca do concerto do Senhor caminhou diante deles caminho de três dias, para lhes buscar lugar de descanço.</p>
 <p><b>34.</b> E a nuvem do Senhor ia sobre eles de dia, quando partiam do arraial.</p>
 <p><b>35.</b> Era pois que, partindo a arca, Moisés dizia: Levanta-te, Senhor, e dissipados sejam os teus inimigos, e fujam diante de ti os aborrecedores.</p>
 <p><b>36.</b> E, pousando ela, dizia: Torna-te, ó Senhor, para os muitos milhares d'Israel.</p>
@@ -4170,26 +4170,26 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> E aconteceu que, queixando-se o povo, era mal aos ouvidos do Senhor; porque o Senhor ouviu-o, e a sua ira se acendeu, e o fogo do Senhor ardeu entre eles, e consumiu os que estavam na ultima parte do arraial.</p>
 <p><b>2.</b> Então o povo clamou a Moisés, e Moisés orou ao Senhor, e o fogo se apagou.</p>
 <p><b>3.</b> Pelo que chamou aquele lugar Tabera, porquanto o fogo do Senhor se acendera entre eles.</p>
-<p><b>4.</b> E o vulgo, que estava no meio d'eles, veiu a ter grande desejo: pelo que os filhos d'Israel tornaram a chorar, e disseram: Quem nos dará carne a comer?</p>
+<p><b>4.</b> E o vulgo, que estava no meio deles, veiu a ter grande desejo: pelo que os filhos d'Israel tornaram a chorar, e disseram: Quem nos dará carne a comer?</p>
 <p><b>5.</b> Lembramo-nos dos peixes que no Egito comiamos de graça; e dos pepinos, e dos melões, e dos pórros, e das cebolas, e dos alhos.</p>
 <p><b>6.</b> Mas agora a nossa alma se seca; coisa nenhuma ha senão este maná diante dos nossos olhos.</p>
 <p><b>7.</b> E era o maná como semente de coentro, e a sua côr como a côr de bedelio.</p>
-<p><b>8.</b> Espalhava-se o povo, e o colhia, e em moinhos o moia, ou n'um gral o pizava, e em panelas o cozia, e d'ele fazia bolos: e o seu sabor era como o sabor d'azeite fresco.</p>
+<p><b>8.</b> Espalhava-se o povo, e o colhia, e em moinhos o moia, ou n'um gral o pizava, e em panelas o cozia, e dele fazia bolos: e o seu sabor era como o sabor d'azeite fresco.</p>
 <p><b>9.</b> E, quando o orvalho descia de noite sobre o arraial, o maná descia sobre ele.</p>
-<p><b>10.</b> Então Moisés ouviu chorar o povo pelas suas famílias, cada qual á porta da sua tenda: e a ira do Senhor grandemente se acendeu, e pareceu mal aos olhos de Moisés.</p>
+<p><b>10.</b> Então Moisés ouviu chorar o povo pelas suas famílias, cada qual à porta da sua tenda: e a ira do Senhor grandemente se acendeu, e pareceu mal aos olhos de Moisés.</p>
 <p><b>11.</b> E disse Moisés ao Senhor: Porque fizeste mal a teu servo, e porque não achei graça aos teus olhos; que pusesses sobre mim o cargo de todo este povo?</p>
 <p><b>12.</b> Concebi eu porventura todo este povo? pari-o eu? que me dissesses: leva-o ao teu colo, como o aio leva o que cria, á terra que juraste a seus pães?</p>
 <p><b>13.</b> D'onde teria eu carne para dar a todo este povo? porquanto contra mim choram, dizendo: Dá-nos carne a comer:</p>
 <p><b>14.</b> Eu só não posso levar a todo este povo, porque muito pesado é para mim.</p>
 <p><b>15.</b> E se assim fazes comigo, mata-me eu t'o peço, se tenho achado graça aos teus olhos, e não me deixes ver o meu mal.</p>
-<p><b>16.</b> E disse o Senhor a Moisés: Ajunta-me setenta homens dos anciãos d'Israel, de quem sabes que são anciãos do povo, e seus oficiais: e os trarás perante a tenda da congregação, e ali se porão contigo.</p>
+<p><b>16.</b> E disse o Senhor a Moisés: Ajunta-me setenta homens dos anciãos d'Israel, de quem sabes que são anciãos do povo, e seus oficiais: e os traràs perante a tenda da congregação, e ali se porão contigo.</p>
 <p><b>17.</b> Então eu descerei e ali falarei contigo, e tirarei do espirito que está sobre ti, e o porei sobre eles: e contigo levarão o cargo do povo, para que tu só o não leves.</p>
-<p><b>18.</b> E dirás ao povo: Santificai-vos para ámanhã, e comereis carne: porquanto chorastes aos ouvidos do Senhor, dizendo: Quem nos dará carne a comer? pois bem nos ia no Egito: pelo que o Senhor vos dará carne, e comereis:</p>
+<p><b>18.</b> E diràs ao povo: Santificai-vos para ámanhã, e comereis carne: porquanto chorastes aos ouvidos do Senhor, dizendo: Quem nos dará carne a comer? pois bem nos ia no Egito: pelo que o Senhor vos dará carne, e comereis:</p>
 <p><b>19.</b> Não comereis um dia, nem dois dias, nem cinco dias, nem dez dias, nem vinte dias;</p>
-<p><b>20.</b> Até um mez inteiro, até vos sair pelos narizes, até que vos enfastieis d'ela: porquanto rejeitastes ao Senhor, que está no meio de vós, e chorastes diante d'ele, dizendo: Porque saimos do Egito?</p>
+<p><b>20.</b> Até um mez inteiro, até vos sair pelos narizes, até que vos enfastieis d'ela: porquanto rejeitastes ao Senhor, que está no meio de vós, e chorastes diante dele, dizendo: Porque saimos do Egito?</p>
 <p><b>21.</b> E disse Moisés: Seiscentos mil homens de pé é este povo, no meio do qual estou: e tu tens dito: Dar-lhes-hei carne, e comerão um mez inteiro.</p>
 <p><b>22.</b> Degolar-se-hão para eles ovelhas e vacas, que lhes bastem? ou ajuntar-se-hão para eles todos os peixes do mar, que lhes bastem?</p>
-<p><b>23.</b> Porém o Senhor disse a Moisés: Seria pois encurtada a mão do Senhor? agora verás se a minha palavra te acontecerá ou não.</p>
+<p><b>23.</b> Porém o Senhor disse a Moisés: Seria pois encurtada a mão do Senhor? agora veràs se a minha palavra te acontecerá ou não.</p>
 <p><b>24.</b> E saiu Moisés, e falou as palavras do Senhor ao povo, e ajuntou setenta homens dos anciãos do povo e os pôs de roda da tenda.</p>
 <p><b>25.</b> Então o Senhor desceu na nuvem, e lhe falou; e, tirando do espirito, que estava sobre ele, o pôs sobre aqueles setenta anciãos: e aconteceu que, assim como o espirito repousou sobre eles, profetizaram; mas depois nunca mais.</p>
 <p><b>26.</b> Porém no arraial ficaram dois homens; o nome d'um era Eldad, e o nome do outro Medad; e repousou sobre eles o espirito (porquanto estavam entre os escritos, aiuda que não sairam á tenda), e profetizavam no arraial.</p>
@@ -4207,7 +4207,7 @@ window.BIBLE_READINGS = {
 <p><b>2.</b> E disseram: Porventura falou o Senhor somente por Moisés? não falou também por nós? E o Senhor o ouviu.</p>
 <p><b>3.</b> E era o homem Moisés mui manso, mais de que todos os homens que havia sobre a terra.</p>
 <p><b>4.</b> E logo o Senhor disse a Moisés, e a Aarão, e a Miriam: Vós três sahi á tenda da congregação. E sairam eles três.</p>
-<p><b>5.</b> Então o Senhor desceu na columna da nuvem, e se pôs á porta da tenda: depois chamou a Aarão e a Miriam, e eles sairam ambos.</p>
+<p><b>5.</b> Então o Senhor desceu na columna da nuvem, e se pôs à porta da tenda: depois chamou a Aarão e a Miriam, e eles sairam ambos.</p>
 <p><b>6.</b> E disse: Ouvi agora as minhas palavras; se entre vós houver profeta, Eu, o Senhor, em visão a ele me farei conhecer, ou em sonhos falarei com ele.</p>
 <p><b>7.</b> Não é assim com o meu servo Moisés que é fiel em toda a minha casa.</p>
 <p><b>8.</b> Boca a boca falo com ele, e de vista, e não por figuras; pois ele vê a similhança do Senhor: porque pois não tivestes temor de falar contra o meu servo, contra Moisés?</p>
@@ -4238,8 +4238,8 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Estes são os nomes dos homens que Moisés enviou a espiar aquela terra: e a Hosea, filho de Nun, Moisés chamou Josué.</p>
 <p><b>17.</b> Enviou-os pois Moisés a espiar a terra de Canaan: e disse-lhes: Subi por aqui para a banda do sul, e subi á montanha:</p>
 <p><b>18.</b> E vêde que terra é, e o povo que n'ela habita; se é forte ou fraco; se pouco ou muito.</p>
-<p><b>19.</b> E qual é a terra em que habita, se boa ou má: e quais são as cidades em que habita; ou em arraiaes, ou em fortalezas.</p>
-<p><b>20.</b> Tambem qual é a terra, se grossa ou magra: se n'ela ha árvores, ou não: e esforçae-vos, e tomae do fruto da terra. E eram aqueles dias os dias das primícias das uvas.</p>
+<p><b>19.</b> E qual é a terra em que habita, se boa ou má: e quais são as cidades em que habita; ou em arraiais, ou em fortalezas.</p>
+<p><b>20.</b> Também qual é a terra, se grossa ou magra: se n'ela ha árvores, ou não: e esforçae-vos, e tomae do fruto da terra. E eram aqueles dias os dias das primícias das uvas.</p>
 <p><b>21.</b> Assim subiram, e espiaram a terra desde o deserto de Zin, até Rehob, á entrada de Hamath.</p>
 <p><b>22.</b> E subiram para a banda do sul, e vieram até Hebron; e estavam ali Aiman, Sesai, e Talmai, filhos d'Enac: e Hebron foi edificada sete anos antes de Zoan no Egito.</p>
 <p><b>23.</b> Depois vieram até ao vale d'Escol, e d'ali cortaram um ramo de vide com um cacho d'uvas, o qual trouxeram dois homens sobre uma verga: como também das romãs e dos figos.</p>
@@ -4252,7 +4252,7 @@ window.BIBLE_READINGS = {
 <p><b>30.</b> Então Caleb fez calar o povo perante Moisés, e disse: Subamos animosamente, e possuamol-a em herança: porque certamente prevaleceremos contra ela.</p>
 <p><b>31.</b> Porém os homens que com ele subiram disseram: Não poderemos subir contra aquele povo, porque é mais forte do que nós.</p>
 <p><b>32.</b> E infamaram a terra que tinham espiado para com os filhos d'Israel, dizendo: A terra, pelo meio da qual passamos a espiar, é terra que consome os seus moradores; e todo o povo que vimos no meio d'ela são homens de grande estatura.</p>
-<p><b>33.</b> Tambem vimos ali gigantes, filhos d'Enac, descendentes dos gigantes: e eramos aos nossos olhos como gafanhotos, e assim também eramos aos seus olhos.</p>
+<p><b>33.</b> Também vimos ali gigantes, filhos d'Enac, descendentes dos gigantes: e eramos aos nossos olhos como gafanhotos, e assim também eramos aos seus olhos.</p>
   `,
   41: `
 <h3>Números 14</h3>
@@ -4262,19 +4262,19 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> E diziam um ao outro: Levantemo-nos um capitão, e voltemos ao Egito.</p>
 <p><b>5.</b> Então Moisés e Aarão cairam sobre os seus rostos perante todo o ajuntamento dos filhos de Israel.</p>
 <p><b>6.</b> E Josué, filho de Nun, e Caleb filho de Jefoné, dos que espiaram a terra, rasgaram os seus vestidos.</p>
-<p><b>7.</b> E falaram a toda a congregação dos filhos d’Israel, dizendo: A terra pelo meio da qual passámos a espiar é terra muito boa.</p>
+<p><b>7.</b> E falaram a toda a congregação dos filhos d’Israel, dizendo: A terra pelo meio da qual passàmos a espiar é terra muito boa.</p>
 <p><b>8.</b> Se o Senhor se agradar de nós, então nos porá n’esta terra, e nol-a dará: terra que mana leite e mel.</p>
-<p><b>9.</b> Tão somente não sejaes rebeldes contra o Senhor, e não temaes o povo d’esta terra, porquanto são eles nosso pão: retirou-se d’eles o seu amparo, e o Senhor é comnosco; não os temaes.</p>
+<p><b>9.</b> Tão somente não sejais rebeldes contra o Senhor, e não temais o povo d’esta terra, porquanto são eles nosso pão: retirou-se d’eles o seu amparo, e o Senhor é comnosco; não os temais.</p>
 <p><b>10.</b> Então disse toda a congregação que os apedrejassem com pedras: porém a gloria do Senhor apareceu na tenda da congregação a todos os filhos d’Israel.</p>
 <p><b>11.</b> E disse o Senhor a Moisés: Até quando me provocará este povo? e até quando me não crerão por todos os sinais que fiz no meio d’eles?</p>
 <p><b>12.</b> Com pestilencia o ferirei, e o rejeitarei: e te farei a ti povo maior e mais forte do que este.</p>
 <p><b>13.</b> E disse Moisés ao Senhor: Assim os egípcios o ouvirão; porquanto com a tua força fizeste subir este povo do meio d’eles.</p>
-<p><b>14.</b> E dirão aos moradores d’esta terra, os que ouviram que tu, ó Senhor, estás no meio d’este povo, que de cara a cara, ó Senhor, lhes apareces, que tua nuvem está sobre eles, e que vaes adiante d’eles n’uma columna de nuvem de dia, e n’uma columna de fogo de noite.</p>
+<p><b>14.</b> E dirão aos moradores d’esta terra, os que ouviram que tu, ó Senhor, estàs no meio d’este povo, que de cara a cara, ó Senhor, lhes apareces, que tua nuvem está sobre eles, e que vais adiante d’eles n’uma columna de nuvem de dia, e n’uma columna de fogo de noite.</p>
 <p><b>15.</b> E matarias este povo como a um só homem? as gentes pois, que ouviram a tua fama, falarão, dizendo:</p>
 <p><b>16.</b> Porquanto o Senhor não podia pôr este povo na terra que lhes tinha jurado; por isso os matou no deserto.</p>
 <p><b>17.</b> Agora, pois, rogo-te que a força do meu Senhor se engrandeça; como tens falado, dizendo:</p>
 <p><b>18.</b> O Senhor é longanimo, e grande em beneficencia, que perdôa a iniquidade e a transgressão, que o culpado não tem por inocente, e visita a iniquidade dos pães sobre os filhos até á terceira e quarta geração.</p>
-<p><b>19.</b> Perdôa pois a iniquidade d’este povo, segundo a grandeza da tua benignidade: e como tambem perdoaste a este povo desde a terra do Egito até aqui.</p>
+<p><b>19.</b> Perdôa pois a iniquidade d’este povo, segundo a grandeza da tua benignidade: e como também perdoaste a este povo desde a terra do Egito até aqui.</p>
 <p><b>20.</b> E disse o Senhor: Conforme á tua palavra lhe perdoei.</p>
 <p><b>21.</b> Porém tão certamente como eu vivo, que a gloria do Senhor encherá toda a terra,</p>
 <p><b>22.</b> E que todos os homens que viram a minha gloria e os meus sinais, que fiz no Egito e no deserto; e me tentaram estas dez vezes, e não obedeceram á minha voz;</p>
@@ -4282,22 +4282,22 @@ window.BIBLE_READINGS = {
 <p><b>24.</b> Porém o meu servo Caleb, porquanto n’ele houve outro espirito, e perseverou em seguir-me, eu o levarei á terra em que entrou, e a sua semente a possuirá em herança:</p>
 <p><b>25.</b> E os amalequitas e os cananeus habitam no vale: tornae-vos ámanhã, e caminhae para o deserto pelo caminho do Mar Vermelho.</p>
 <p><b>26.</b> Depois falou o Senhor a Moisés e a Aarão, dizendo:</p>
-<p><b>27.</b> Até quando sofrerei esta má congregação, que murmura contra mim? tenho ouvido as murmurações dos filhos de Israel, com que murmuram contra mim.</p>
+<p><b>27.</b> Até quando sofrerei esta mà congregação, que murmura contra mim? tenho ouvido as murmurações dos filhos de Israel, com que murmuram contra mim.</p>
 <p><b>28.</b> Dize-lhes: Assim eu vivo, diz o Senhor, que, como falastes aos meus ouvidos, assim farei a vós outros.</p>
-<p><b>29.</b> N’este deserto cairão os vossos cadáveres, como tambem todos os que de vós foram contados segundo toda a vossa conta, de vinte anos e para cima, os que d’entre vós contra mim murmurastes;</p>
+<p><b>29.</b> N’este deserto cairão os vossos cadàveres, como também todos os que de vós foram contados segundo toda a vossa conta, de vinte anos e para cima, os que d’entre vós contra mim murmurastes;</p>
 <p><b>30.</b> Não entrareis na terra, pela qual levantei a minha mão que vos faria habitar n’ela, salvo Caleb, filho de Jefoné, e Josué, filho de Nun.</p>
 <p><b>31.</b> Mas os vossos filhos, de que dizeis: Por presa serão, meterei n’ela; e eles saberão da terra que vós desprezastes.</p>
-<p><b>32.</b> Porém, quanto a vós, os vossos cadáveres cairão n’este deserto.</p>
-<p><b>33.</b> E vossos filhos pastorearão n’este deserto quarenta anos, e levarão sobre si as vossas fornicações, até que os vossos cadáveres se consumam n’este deserto.</p>
+<p><b>32.</b> Porém, quanto a vós, os vossos cadàveres cairão n’este deserto.</p>
+<p><b>33.</b> E vossos filhos pastorearão n’este deserto quarenta anos, e levarão sobre si as vossas fornicações, até que os vossos cadàveres se consumam n’este deserto.</p>
 <p><b>34.</b> Segundo o numero dos dias em que espiastes esta terra, quarenta dias, por cada dia um ano, levareis sobre vós as vossas iniquidades quarenta anos, e conhecereis o meu apartamento.</p>
-<p><b>35.</b> Eu, o Senhor, falei: se assim não fizer a toda esta má congregação, que se levantou contra mim, n’este deserto se consumirão, e ahi falecerão.</p>
+<p><b>35.</b> Eu, o Senhor, falei: se assim não fizer a toda esta mà congregação, que se levantou contra mim, n’este deserto se consumirão, e ahi falecerão.</p>
 <p><b>36.</b> E os homens que Moisés mandara a espiar a terra, e que, voltando, fizeram murmurar toda a congregação contra ele, infamando a terra,</p>
 <p><b>37.</b> Aqueles mesmos homens, que infamaram a terra, morreram da praga perante o Senhor.</p>
 <p><b>38.</b> Mas Josué, filho de Nun, e Caleb, filho de Jefoné, que eram dos homens que foram espiar a terra, ficaram com vida.</p>
 <p><b>39.</b> E falou Moisés estas palavras a todos os filhos de Israel: então o povo se contristou muito.</p>
 <p><b>40.</b> E levantaram-se pela manhã de madrugada, e subiram ao cume do monte, dizendo: Eis-nos aqui, e subiremos ao logar que o Senhor tem dito; porquanto havemos pecado.</p>
-<p><b>41.</b> Mas Moisés disse: Porque quebrantaes o mandado do Senhor? pois isso não prosperará.</p>
-<p><b>42.</b> Não subaes, pois o Senhor não estará no meio de vós, para que não sejaes feridos diante dos vossos inimigos.</p>
+<p><b>41.</b> Mas Moisés disse: Porque quebrantais o mandado do Senhor? pois isso não prosperará.</p>
+<p><b>42.</b> Não subais, pois o Senhor não estará no meio de vós, para que não sejais feridos diante dos vossos inimigos.</p>
 <p><b>43.</b> Porque os amalequitas e os cananeus estão ali diante da vossa face, e caireis á espada: pois, porquanto vos desviastes do Senhor, o Senhor não será comvosco.</p>
 <p><b>44.</b> Comtudo, temerariamente, tentaram subir ao cume do monte: mas a arca do concerto do Senhor e Moisés não se apartaram do meio do arraial.</p>
 <p><b>45.</b> Então desceram os amalequitas e os cananeus, que habitavam na montanha, e os feriram, derrotando-os até Horma.</p>
@@ -4307,15 +4307,15 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> E ao Senhor fizerdes oferta queimada, holocausto, ou sacrificio, para lhe separar um voto, ou em oferta voluntaria, ou nas vossas solemnidades, para ao Senhor fazer um cheiro suave de ovelhas ou vacas;</p>
 <p><b>4.</b> Então aquele que oferecer a sua oferta ao Senhor, por oferta de manjares oferecerá uma decima de flor de farinha misturada com a quarta parte d’um hin de azeite.</p>
 <p><b>5.</b> E de vinho para libação preparareis a quarta parte de um hin, para holocausto ou para sacrificio por cada cordeiro:</p>
-<p><b>6.</b> E por cada carneiro prepararás uma oferta de manjares de duas décimas de flor de farinha, misturada com a terça parte d’um hin de azeite.</p>
-<p><b>7.</b> E de vinho para a libação oferecerás a terça parte de um hin ao Senhor, em cheiro suave.</p>
+<p><b>6.</b> E por cada carneiro prepararàs uma oferta de manjares de duas décimas de flor de farinha, misturada com a terça parte d’um hin de azeite.</p>
+<p><b>7.</b> E de vinho para a libação ofereceràs a terça parte de um hin ao Senhor, em cheiro suave.</p>
 <p><b>8.</b> E, quando preparares novilho para holocausto ou sacrificio, para separar um voto, ou um sacrificio pacifico ao Senhor,</p>
-<p><b>9.</b> Com o novilho oferecerás uma oferta de manjares de três décimas de flor de farinha misturada com a metade d’um hin de azeite,</p>
-<p><b>10.</b> E de vinho para a libação oferecerás a metade de um hin, oferta queimada em cheiro suave ao Senhor.</p>
+<p><b>9.</b> Com o novilho ofereceràs uma oferta de manjares de três décimas de flor de farinha misturada com a metade d’um hin de azeite,</p>
+<p><b>10.</b> E de vinho para a libação ofereceràs a metade de um hin, oferta queimada em cheiro suave ao Senhor.</p>
 <p><b>11.</b> Assim se fará com cada boi, ou com cada carneiro, ou com o gado miudo dos cordeiros ou das cabras.</p>
 <p><b>12.</b> Segundo o numero que oferecerdes, assim o fareis com cada um, segundo o numero d’eles.</p>
 <p><b>13.</b> Todo o natural assim fará estas coisas, oferecendo oferta queimada em cheiro suave ao Senhor.</p>
-<p><b>14.</b> Quando tambem peregrinar comvosco algum estrangeiro, ou que estiver no meio de vós nas vossas gerações, e ele oferecer uma oferta queimada de cheiro suave ao Senhor, como vós fizerdes assim fará ele.</p>
+<p><b>14.</b> Quando também peregrinar comvosco algum estrangeiro, ou que estiver no meio de vós nas vossas gerações, e ele oferecer uma oferta queimada de cheiro suave ao Senhor, como vós fizerdes assim fará ele.</p>
 <p><b>15.</b> Um mesmo estatuto haja para vós, ó congregação, e para o estrangeiro que entre vós peregrina, por estatuto perpetuo nas vossas gerações; como vós, assim será o peregrino perante o Senhor.</p>
 <p><b>16.</b> Uma mesma lei e um mesmo direito haverá para vós e para o estrangeiro que peregrina comvosco.</p>
 <p><b>17.</b> Falou mais o Senhor a Moisés, dizendo:</p>
@@ -4333,51 +4333,51 @@ window.BIBLE_READINGS = {
 <p><b>29.</b> Para o natural dos filhos de Israel, e para o estrangeiro que no meio d’eles peregrina, uma mesma lei vos será, para aquele que isso fizer por erro.</p>
 <p><b>30.</b> Mas a alma que fizer alguma coisa á mão levantada, quer seja dos naturais quer dos estrangeiros, injuria ao Senhor: e tal alma será extirpada do meio do seu povo,</p>
 <p><b>31.</b> Pois desprezou a palavra do Senhor, e anulou o seu mandamento: totalmente será extirpada aquela alma, a sua iniquidade será sobre ela.</p>
-<p><b>32.</b> Estando pois os filhos de Israel no deserto, acharam um homem apanhando lenha no dia de sábado.</p>
+<p><b>32.</b> Estando pois os filhos de Israel no deserto, acharam um homem apanhando lenha no dia de sàbado.</p>
 <p><b>33.</b> E os que o acharam apanhando lenha o trouxeram a Moisés e a Aarão, e a toda a congregação.</p>
 <p><b>34.</b> E o puseram em guarda; porquanto ainda não estava declarado o que se lhe devia fazer.</p>
 <p><b>35.</b> Disse pois o Senhor a Moisés: Certamente morrerá o tal homem; toda a congregação com pedras o apedrejará para fora do arraial.</p>
 <p><b>36.</b> Então toda a congregação o tirou para fora do arraial, e com pedras o apedrejaram, e morreu, como o Senhor ordenara a Moisés.</p>
 <p><b>37.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>38.</b> Fala aos filhos de Israel, e dize-lhes: Que nas bordas dos seus vestidos façam franjas pelas suas gerações: e nas franjas das bordas porão um cordão de azul.</p>
-<p><b>39.</b> E nas franjas vos estará, para que o vejaes, e vos lembreis de todos os mandamentos do Senhor, e os façaes: e não seguireis após o vosso coração, nem após os vossos olhos, após os quais andaes fornicando.</p>
-<p><b>40.</b> Para que vos lembreis de todos os meus mandamentos, e os façaes, e santos sejaes a vosso Deus.</p>
+<p><b>39.</b> E nas franjas vos estará, para que o vejais, e vos lembreis de todos os mandamentos do Senhor, e os façais: e não seguireis após o vosso coração, nem após os vossos olhos, após os quais andais fornicando.</p>
+<p><b>40.</b> Para que vos lembreis de todos os meus mandamentos, e os façais, e santos sejais a vosso Deus.</p>
 <p><b>41.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra do Egito, para vos ser por Deus: Eu sou o Senhor vosso Deus.</p>
 <h3>Números 16</h3>
 <p><b>1.</b> E Coré, filho de Jizhar, filho de Kohath, filho de Levi, tomou comsigo a Dathan e a Abiram, filhos de Eliab, e a On, filho de Peleth, filhos de Ruben,</p>
-<p><b>2.</b> E levantaram-se perante Moisés com duzentos e cinquenta homens dos filhos de Israel, maioraes da congregação, chamados ao ajuntamento, varões de nome,</p>
-<p><b>3.</b> E se congregaram contra Moisés e contra Aarão, e lhes disseram: Baste-vos, pois toda esta congregação, pois que toda a congregação é santa, todos eles são santos, e o Senhor está no meio d’eles: porque pois vos elevaes sobre a congregação do Senhor?</p>
+<p><b>2.</b> E levantaram-se perante Moisés com duzentos e cinquenta homens dos filhos de Israel, maiorais da congregação, chamados ao ajuntamento, varões de nome,</p>
+<p><b>3.</b> E se congregaram contra Moisés e contra Aarão, e lhes disseram: Baste-vos, pois toda esta congregação, pois que toda a congregação é santa, todos eles são santos, e o Senhor está no meio d’eles: porque pois vos elevais sobre a congregação do Senhor?</p>
 <p><b>4.</b> Como Moisés isto ouviu, caiu sobre o seu rosto,</p>
 <p><b>5.</b> E falou a Coré e a toda a sua congregação, dizendo: Ámanhã pela manhã o Senhor fará saber quem é seu, e quem o santo que ele fará chegar a si: e aquele a quem escolher fará chegar a si.</p>
 <p><b>6.</b> Fazei isto: tomae vós incensarios, Coré e toda a sua congregação;</p>
 <p><b>7.</b> E, pondo fogo n’eles ámanhã, sobre eles deitae incenso perante o Senhor: e será que o homem a quem o Senhor escolher, este será o santo: baste-vos, filhos de Levi.</p>
 <p><b>8.</b> Disse mais Moisés a Coré: Ouvi agora, filhos de Levi:</p>
-<p><b>9.</b> Porventura pouco para vós é que o Deus de Israel vos separou da congregação de Israel, para vos fazer chegar a si, a administrar o ministério do tabernáculo do Senhor e estar perante a congregação para ministrar-lhe:</p>
-<p><b>10.</b> E te fez chegar, e todos os teus irmãos, os filhos de Levi, contigo; ainda tambem procuraes o sacerdocio?</p>
-<p><b>11.</b> Pelo que tu e toda a tua congregação congregados estaes contra o Senhor; e Aarão, que é ele, que murmuraes contra ele?</p>
+<p><b>9.</b> Porventura pouco para vós é que o Deus de Israel vos separou da congregação de Israel, para vos fazer chegar a si, a administrar o ministério do tabernàculo do Senhor e estar perante a congregação para ministrar-lhe:</p>
+<p><b>10.</b> E te fez chegar, e todos os teus irmãos, os filhos de Levi, contigo; ainda também procurais o sacerdocio?</p>
+<p><b>11.</b> Pelo que tu e toda a tua congregação congregados estais contra o Senhor; e Aarão, que é ele, que murmurais contra ele?</p>
 <p><b>12.</b> E Moisés enviou a chamar a Dathan e a Abiram, filhos de Eliab: porém eles disseram: Não subiremos;</p>
-<p><b>13.</b> Porventura pouco é que nos fizeste subir de uma terra que mana leite e mel, para nos matares n’este deserto, senão que tambem totalmente te assenhoreias de nós?</p>
-<p><b>14.</b> Nem tão pouco nos trouxeste a uma terra que mana leite e mel, nem nos déste campos e vinhas em herança; porventura arrancarás os olhos a estes homens? não subiremos.</p>
+<p><b>13.</b> Porventura pouco é que nos fizeste subir de uma terra que mana leite e mel, para nos matares n’este deserto, senão que também totalmente te assenhoreias de nós?</p>
+<p><b>14.</b> Nem tão pouco nos trouxeste a uma terra que mana leite e mel, nem nos déste campos e vinhas em herança; porventura arrancaràs os olhos a estes homens? não subiremos.</p>
 <p><b>15.</b> Então Moisés irou-se muito, e disse ao Senhor; Não atentes para a sua oferta; nem um só jumento tomei d’eles, nem a nenhum d’eles fiz mal.</p>
 <p><b>16.</b> Disse mais Moisés a Coré: Tu e toda a tua congregação vos ponde perante o Senhor, tu, e eles, e Aarão, ámanhã.</p>
-<p><b>17.</b> E tomae cada um o seu incensario, e n’eles ponde incenso; e trazei cada um o seu incensario perante o Senhor, duzentos e cinquenta incensarios; tambem tu e Aarão, cada qual o seu incensario.</p>
+<p><b>17.</b> E tomae cada um o seu incensario, e n’eles ponde incenso; e trazei cada um o seu incensario perante o Senhor, duzentos e cinquenta incensarios; também tu e Aarão, cada qual o seu incensario.</p>
 <p><b>18.</b> Tomaram pois cada qual o seu incensario, e n’eles puseram fogo, e n’eles deitaram incenso, e se puseram perante a porta da tenda da congregação com Moisés e Aarão.</p>
-<p><b>19.</b> E Coré fez ajuntar contra eles toda a congregação á porta da tenda da congregação: então a gloria do Senhor apareceu a toda a congregação.</p>
+<p><b>19.</b> E Coré fez ajuntar contra eles toda a congregação à porta da tenda da congregação: então a gloria do Senhor apareceu a toda a congregação.</p>
 <p><b>20.</b> E falou o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>21.</b> Apartae-vos do meio d’esta congregação, e os consumirei como n’um momento.</p>
 <p><b>22.</b> Mas eles se prostraram sobre os seus rostos, e disseram: Ó Deus, Deus dos espiritos de toda a carne, pecaria um só homem, e indignar-te-has tu tanto contra toda esta congregação?</p>
 <p><b>23.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>24.</b> Fala a toda esta congregação, dizendo: Levantae-vos do redor da habitação de Coré, Dathan e Abiram.</p>
 <p><b>25.</b> Então Moisés levantou-se, e foi a Dathan e a Abiram: e após d’ele foram os anciãos de Israel.</p>
-<p><b>26.</b> E falou á congregação, dizendo: Desviae-vos, peço-vos, das tendas d’estes impios homens, e não toqueis nada do que é seu, para que porventura não pereçaes em todos os seus pecados.</p>
-<p><b>27.</b> Levantaram-se pois do redor da habitação de Coré, Dathan e Abiram. E Dathan e Abiram sairam, e se puseram á porta das suas tendas, juntamente com as suas mulheres, e seus filhos, e suas crianças.</p>
+<p><b>26.</b> E falou à congregação, dizendo: Desviae-vos, peço-vos, das tendas d’estes impios homens, e não toqueis nada do que é seu, para que porventura não pereçais em todos os seus pecados.</p>
+<p><b>27.</b> Levantaram-se pois do redor da habitação de Coré, Dathan e Abiram. E Dathan e Abiram sairam, e se puseram à porta das suas tendas, juntamente com as suas mulheres, e seus filhos, e suas crianças.</p>
 <p><b>28.</b> Então disse Moisés: N’isto conhecereis que o Senhor me enviou a fazer todos estes feitos, que de meu coração não procedem.</p>
 <p><b>29.</b> Se estes morrerem como morrem todos os homens, e se forem visitados como se visitam todos os homens, então o Senhor me não enviou.</p>
 <p><b>30.</b> Mas, se o Senhor crear alguma coisa nova, e a terra abrir a sua boca e os tragar com tudo o que é seu, e vivos descerem ao sepulchro, então conhecereis que estes homens irritaram ao Senhor.</p>
 <p><b>31.</b> E aconteceu que, acabando ele de falar todas estas palavras, a terra que estava debaixo d’eles se fendeu.</p>
-<p><b>32.</b> E a terra abriu a sua boca, e os tragou com as suas casas, como tambem a todos os homens que pertenciam a Coré, e a toda a sua fazenda.</p>
+<p><b>32.</b> E a terra abriu a sua boca, e os tragou com as suas casas, como também a todos os homens que pertenciam a Coré, e a toda a sua fazenda.</p>
 <p><b>33.</b> E eles e tudo o que era seu desceram vivos ao sepulchro, e a terra os cobriu, e pereceram do meio da congregação.</p>
-<p><b>34.</b> E todo o Israel, que estava ao redor d’eles, fugiu do clamor d’eles; porque diziam: Para que porventura tambem nos não trague a terra a nós.</p>
+<p><b>34.</b> E todo o Israel, que estava ao redor d’eles, fugiu do clamor d’eles; porque diziam: Para que porventura também nos não trague a terra a nós.</p>
 <p><b>35.</b> Então saiu fogo do Senhor, e consumiu os duzentos e cinquenta homens que ofereciam o incenso.</p>
 <p><b>36.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>37.</b> Dize a Eleazar, filho de Aarão, o sacerdote, que tome os incensarios do meio do incendio, e espalhe o fogo longe, porque santos são;</p>
@@ -4389,83 +4389,83 @@ window.BIBLE_READINGS = {
 <p><b>43.</b> Vieram pois Moisés e Aarão perante a tenda da congregação.</p>
 <p><b>44.</b> Então falou o Senhor a Moisés, dizendo:</p>
 <p><b>45.</b> Levantae-vos do meio d’esta congregação, e a consumirei como n’um momento: então se prostraram sobre os seus rostos,</p>
-<p><b>46.</b> E disse Moisés a Aarão: Toma o teu incensario, e põe n’ele fogo do altar, e deita incenso sobre ele, e vae depressa á congregação, e faze expiação por eles: porque grande indignação saiu de diante do Senhor; já começou a praga.</p>
+<p><b>46.</b> E disse Moisés a Aarão: Toma o teu incensario, e põe n’ele fogo do altar, e deita incenso sobre ele, e vae depressa à congregação, e faze expiação por eles: porque grande indignação saiu de diante do Senhor; já começou a praga.</p>
 <p><b>47.</b> E tomou-o Aarão, como Moisés tinha falado, e correu ao meio da congregação; e eis que já a praga havia começado entre o povo; e deitou incenso n’ele, e fez expiação pelo povo.</p>
 <p><b>48.</b> E estava em pé entre os mortos e os vivos; e cessou a praga.</p>
 <p><b>49.</b> E os que morreram d’aquela praga foram quatorze mil e setecentos, fora os que morreram pela causa de Coré.</p>
-<p><b>50.</b> E voltou Aarão a Moisés á porta da tenda da congregação: e cessou a praga.</p>
+<p><b>50.</b> E voltou Aarão a Moisés à porta da tenda da congregação: e cessou a praga.</p>
   `,
   42: `
 <h3>Números 17</h3>
 <p><b>1.</b> Então falou o Senhor a Moisés, dizendo:</p>
-<p><b>2.</b> Fala aos filhos d’Israel, e toma d’eles uma vara por cada casa paterna de todos os seus príncipes, segundo as casas de seus pães doze varas; e escreverás o nome de cada um sobre a sua vara.</p>
-<p><b>3.</b> Porém o nome de Aarão escreverás sobre a vara de Levi; porque cada cabeça da casa de seus pães terá uma vara.</p>
-<p><b>4.</b> E as porás na tenda da congregação, perante o testemunho, onde eu virei a vós.</p>
+<p><b>2.</b> Fala aos filhos d’Israel, e toma d’eles uma vara por cada casa paterna de todos os seus príncipes, segundo as casas de seus pães doze varas; e escreveràs o nome de cada um sobre a sua vara.</p>
+<p><b>3.</b> Porém o nome de Aarão escreveràs sobre a vara de Levi; porque cada cabeça da casa de seus pães terá uma vara.</p>
+<p><b>4.</b> E as poràs na tenda da congregação, perante o testemunho, onde eu virei a vós.</p>
 <p><b>5.</b> E será que a vara do homem que eu tiver escolhido florescerá; assim farei cessar as murmurações dos filhos d’Israel contra mim, com que murmuram contra vós.</p>
-<p><b>6.</b> Falou pois Moisés aos filhos d’Israel: e todos os seus maioraes deram-lhe cada um uma vara, por cada maioral uma vara, segundo as casas de seus pães; doze varas; e a vara d’Aarão estava entre as suas varas.</p>
+<p><b>6.</b> Falou pois Moisés aos filhos d’Israel: e todos os seus maiorais deram-lhe cada um uma vara, por cada maioral uma vara, segundo as casas de seus pães; doze varas; e a vara d’Aarão estava entre as suas varas.</p>
 <p><b>7.</b> E Moisés pôs estas varas perante o Senhor na tenda do testemunho.</p>
 <p><b>8.</b> Sucedeu pois que no dia seguinte Moisés entrou na tenda do testemunho, e eis-que a vara d’Aarão, pela casa de Levi, florescia; porque produzira flores, e brotara renovos e dera amêndoas.</p>
 <p><b>9.</b> Então Moisés tirou todas as varas de diante do Senhor a todos os filhos d’Israel; e eles o viram, e tomaram cada um a sua vara.</p>
-<p><b>10.</b> Então o Senhor disse a Moisés: Torna a pôr a vara d’Aarão perante o testemunho, para que se guarde por signal para os filhos rebeldes: assim farás acabar as suas murmurações contra mim, e não morrerão.</p>
-<p><b>11.</b> E Moisés fez assim; como lhe ordenára o Senhor, assim fez.</p>
+<p><b>10.</b> Então o Senhor disse a Moisés: Torna a pôr a vara d’Aarão perante o testemunho, para que se guarde por signal para os filhos rebeldes: assim faràs acabar as suas murmurações contra mim, e não morrerão.</p>
+<p><b>11.</b> E Moisés fez assim; como lhe ordenàra o Senhor, assim fez.</p>
 <p><b>12.</b> Então falaram os filhos de Israel a Moisés, dizendo: Eis-aqui, nós expiramos, perecemos, nós perecemos todos.</p>
-<p><b>13.</b> Todo aquele que se aproximar do tabernáculo do Senhor, morrerá: seremos pois todos consumidos?</p>
+<p><b>13.</b> Todo aquele que se aproximar do tabernàculo do Senhor, morrerá: seremos pois todos consumidos?</p>
 <h3>Números 18</h3>
-<p><b>1.</b> Então disse o Senhor a Aarão: Tu, e teus filhos, e a casa de teu pae contigo, levareis sobre vós a iniquidade do santuário: e tu e teus filhos contigo levareis sobre vós a iniquidade do vosso sacerdocio.</p>
-<p><b>2.</b> E tambem farás chegar contigo a teus irmãos, a tribu de Levi, a tribu de teu pae, para que se ajuntem a ti, e te sirvam; mas tu e teus filhos contigo estareis perante a tenda do testemunho.</p>
-<p><b>3.</b> E eles farão a tua guarda, a guarda de toda a tenda: mas não se chegarão aos vasos do santuário, e ao altar, para que não morram, tanto eles como vós.</p>
+<p><b>1.</b> Então disse o Senhor a Aarão: Tu, e teus filhos, e a casa de teu pae contigo, levareis sobre vós a iniquidade do santuàrio: e tu e teus filhos contigo levareis sobre vós a iniquidade do vosso sacerdocio.</p>
+<p><b>2.</b> E também faràs chegar contigo a teus irmãos, a tribu de Levi, a tribu de teu pae, para que se ajuntem a ti, e te sirvam; mas tu e teus filhos contigo estareis perante a tenda do testemunho.</p>
+<p><b>3.</b> E eles farão a tua guarda, a guarda de toda a tenda: mas não se chegarão aos vasos do santuàrio, e ao altar, para que não morram, tanto eles como vós.</p>
 <p><b>4.</b> Mas se ajuntarão a ti, e farão a guarda da tenda da congregação em todo o ministério da tenda; e o estranho não se chegará a vós.</p>
-<p><b>5.</b> Vós pois fareis a guarda do santuário e a guarda do altar; para que não haja outra vez furor sobre os filhos d’Israel.</p>
+<p><b>5.</b> Vós pois fareis a guarda do santuàrio e a guarda do altar; para que não haja outra vez furor sobre os filhos d’Israel.</p>
 <p><b>6.</b> E eu, eis-que eu tenho tomado vossos irmãos, os levitas, do meio dos filhos d’Israel: a vós são dados em dadiva pelo Senhor, para administrar o ministério da tenda da congregação.</p>
 <p><b>7.</b> Mas tu e teus filhos contigo guardareis o vosso sacerdocio em todo o negocio do altar, e no que estiver dentro do véu, isto administrareis: eu vos tenho dado o vosso sacerdocio em dadiva ministerial, e o estranho que se chegar morrerá.</p>
-<p><b>8.</b> Disse mais o Senhor a Aarão: E eu, eis-que te tenho dado a guarda das minhas ofertas alçadas, com todas as coisas santas dos filhos d’Israel; por causa da uncção as tenho dado a ti e a teus filhos por estatuto perpetuo.</p>
-<p><b>9.</b> Isto terás das coisas santíssimas do fogo: todas as suas ofertas com todas as suas ofertas de manjares, e com todas as suas expiações do pecado, e com todas as suas expiações da culpa, que me restituirão; será coisa santíssima para ti e para teus filhos.</p>
-<p><b>10.</b> No logar santíssimo o comerás: todo o macho o comerá; santidade será para ti.</p>
-<p><b>11.</b> Tambem isto será teu: a oferta alçada dos seus dons com todas as ofertas movidas dos filhos d’Israel; a ti, a teus filhos, e a tuas filhas contigo, as tenho dado por estatuto perpetuo; todo o que estiver limpo na tua casa as comerá.</p>
+<p><b>8.</b> Disse mais o Senhor a Aarão: E eu, eis-que te tenho dado a guarda das minhas ofertas alçadas, com todas as coisas santas dos filhos d’Israel; por causa da unção as tenho dado a ti e a teus filhos por estatuto perpetuo.</p>
+<p><b>9.</b> Isto teràs das coisas santíssimas do fogo: todas as suas ofertas com todas as suas ofertas de manjares, e com todas as suas expiações do pecado, e com todas as suas expiações da culpa, que me restituirão; será coisa santíssima para ti e para teus filhos.</p>
+<p><b>10.</b> No logar santíssimo o comeràs: todo o macho o comerá; santidade será para ti.</p>
+<p><b>11.</b> Também isto será teu: a oferta alçada dos seus dons com todas as ofertas movidas dos filhos d’Israel; a ti, a teus filhos, e a tuas filhas contigo, as tenho dado por estatuto perpetuo; todo o que estiver limpo na tua casa as comerá.</p>
 <p><b>12.</b> Tudo o melhor do azeite, e tudo o melhor do mosto e do grão, as suas primícias que derem ao Senhor, as tenho dado a ti.</p>
 <p><b>13.</b> Os primeiros frutos de tudo que houver na terra, que trouxerem ao Senhor, serão teus: todo o que estiver limpo na tua casa os comerá.</p>
 <p><b>14.</b> Toda a coisa consagrada em Israel será tua.</p>
-<p><b>15.</b> Tudo o que abrir a madre, de toda a carne que trouxerem ao Senhor, tanto d’homens como d’animais, será teu; porém os primogênitos dos homens resgatarás; tambem os primogênitos dos animais imundos resgatarás.</p>
-<p><b>16.</b> Os que pois d’eles se houverem de resgatar resgatarás, da edade d’um mez, segundo a tua avaliação, por cinco siclos de dinheiro, segundo o siclo do santuário, que é de vinte geras.</p>
-<p><b>17.</b> Mas o primogenito de vaca, ou primogenito d’ovelha, ou primogenito de cabra, não resgatarás, santos são: o seu sangue espargirás sobre o altar, e a sua gordura queimarás em oferta queimada de cheiro suave ao Senhor.</p>
+<p><b>15.</b> Tudo o que abrir a madre, de toda a carne que trouxerem ao Senhor, tanto d’homens como d’animais, será teu; porém os primogênitos dos homens resgataràs; também os primogênitos dos animais imundos resgataràs.</p>
+<p><b>16.</b> Os que pois d’eles se houverem de resgatar resgataràs, da edade d’um mez, segundo a tua avaliação, por cinco siclos de dinheiro, segundo o siclo do santuàrio, que é de vinte geras.</p>
+<p><b>17.</b> Mas o primogenito de vaca, ou primogenito d’ovelha, ou primogenito de cabra, não resgataràs, santos são: o seu sangue espargiràs sobre o altar, e a sua gordura queimaràs em oferta queimada de cheiro suave ao Senhor.</p>
 <p><b>18.</b> E a carne d’eles será tua: assim como o peito do movimento, e como o hombro direito, tua será.</p>
 <p><b>19.</b> Todas as ofertas alçadas das santidades, que os filhos de Israel oferecerem ao Senhor, tenho dado a ti, e a teus filhos e a tuas filhas contigo, por estatuto perpetuo: concerto perpetuo de sal perante o Senhor é, para ti e para a tua semente contigo.</p>
-<p><b>20.</b> Disse tambem o Senhor a Aarão: Na sua terra possessão nenhuma terás, e no meio d’eles, nenhuma parte terás: eu sou a tua parte e a tua herança no meio dos filhos d’Israel.</p>
+<p><b>20.</b> Disse também o Senhor a Aarão: Na sua terra possessão nenhuma teràs, e no meio d’eles, nenhuma parte teràs: eu sou a tua parte e a tua herança no meio dos filhos d’Israel.</p>
 <p><b>21.</b> E eis-que aos filhos de Levi tenho dado todos os dizimos em Israel por herança, pelo seu ministério que administra, o ministério da tenda da congregação.</p>
 <p><b>22.</b> E nunca mais os filhos de Israel se chegarão á tenda da congregação, para que não levem sobre si o pecado, e morram.</p>
 <p><b>23.</b> Mas os levitas administrarão o ministério da tenda da congregação, e eles levarão sobre si a sua iniquidade: pelas vossas gerações estatuto perpetuo será; e no meio dos filhos d’Israel nenhuma herança herdarão.</p>
 <p><b>24.</b> Porque os dizimos dos filhos d’Israel, que oferecerem ao Senhor em oferta alçada, tenho dado por herança aos levitas: porquanto eu lhes disse: No meio dos filhos de Israel nenhuma herança herdarão.</p>
 <p><b>25.</b> E falou o Senhor a Moisés, dizendo:</p>
-<p><b>26.</b> Tambem falarás aos levitas, e dir-lhes-has: Quando receberdes os dizimos dos filhos de Israel, que eu d’eles vos tenho dado em vossa herança, d’eles oferecereis uma oferta alçada ao Senhor; os dizimos dos dizimos.</p>
+<p><b>26.</b> Também falaràs aos levitas, e dir-lhes-has: Quando receberdes os dizimos dos filhos de Israel, que eu d’eles vos tenho dado em vossa herança, d’eles oferecereis uma oferta alçada ao Senhor; os dizimos dos dizimos.</p>
 <p><b>27.</b> E contar-se-vos-ha a vossa oferta alçada, como grão da eira, e como plenitude do lagar.</p>
-<p><b>28.</b> Assim tambem oferecereis ao Senhor uma oferta alçada de todos os vossos dizimos, que receberdes dos filhos d’Israel, e d’eles dareis a oferta alçada do Senhor a Aarão, o sacerdote.</p>
+<p><b>28.</b> Assim também oferecereis ao Senhor uma oferta alçada de todos os vossos dizimos, que receberdes dos filhos d’Israel, e d’eles dareis a oferta alçada do Senhor a Aarão, o sacerdote.</p>
 <p><b>29.</b> De todos os vossos dons oferecereis toda a oferta alçada do Senhor: de tudo o melhor d’eles, a sua santa parte.</p>
 <p><b>30.</b> Dir-lhes-has pois: Quando oferecerdes o melhor d’eles, como novidade da eira, e como novidade do lagar, se contará aos levitas.</p>
 <p><b>31.</b> E o comereis em todo o logar, vós e a vossa casa, porque vosso galardão é pelo vosso ministério na tenda da congregação.</p>
-<p><b>32.</b> Pelo que não levareis sobre vós o pecado, quando d’eles oferecerdes o melhor: e não profanareis as coisas santas dos filhos de Israel, para que não morraes.</p>
+<p><b>32.</b> Pelo que não levareis sobre vós o pecado, quando d’eles oferecerdes o melhor: e não profanareis as coisas santas dos filhos de Israel, para que não morrais.</p>
 <h3>Números 19</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>2.</b> Este é o estatuto da lei, que o Senhor ordenou, dizendo: Dize aos filhos de Israel que te tragam uma bezerra ruiva sem defeito, que não tenha mancha, e sobre que não subiu jugo.</p>
 <p><b>3.</b> E a dareis a Eleazar, o sacerdote; e a tirará fora do arraial, e se degolará diante d’ele.</p>
 <p><b>4.</b> E Eleazar, o sacerdote, tomará do seu sangue com o seu dedo, e d’ele espargirá para a frente da tenda da congregação sete vezes.</p>
-<p><b>5.</b> Então queimará a bezerra perante os seus olhos; o seu coiro, e a sua carne, e o seu sangue, com o seu esterco se queimará.</p>
+<p><b>5.</b> Então queimará a bezerra perante os seus olhos; o seu couro, e a sua carne, e o seu sangue, com o seu esterco se queimará.</p>
 <p><b>6.</b> E o sacerdote tomará pau de cedro, e hissopo, e carmezim, e os lançará no meio do incendio da bezerra.</p>
 <p><b>7.</b> Então o sacerdote lavará os seus vestidos, e banhará a sua carne na água, e depois entrará no arraial, e o sacerdote será imundo até á tarde.</p>
-<p><b>8.</b> Tambem o que a queimou lavará os seus vestidos com água, e em água banhará a sua carne, e imundo será até á tarde.</p>
+<p><b>8.</b> Também o que a queimou lavará os seus vestidos com água, e em água banhará a sua carne, e imundo será até á tarde.</p>
 <p><b>9.</b> E um homem limpo ajuntará a cinza da bezerra, e a porá fora do arraial, n’um logar limpo, e estará ela em guarda para a congregação dos filhos d’Israel, para a água da separação: expiação é.</p>
 <p><b>10.</b> E o que apanhou a cinza da bezerra lavará os seus vestidos, e será imundo até á tarde: isto será por estatuto perpetuo aos filhos d’Israel e ao estrangeiro que peregrina no meio d’eles.</p>
 <p><b>11.</b> Aquele que tocar a algum morto, cadaver d’algum homem, imundo será sete dias.</p>
 <p><b>12.</b> Ao terceiro dia se purificará com ela, e ao setimo dia será limpo: mas, se ao terceiro dia se não purificar, não será limpo ao setimo dia.</p>
-<p><b>13.</b> Todo aquele que tocar a algum morto, cadaver d’algum homem, que estiver morto, e não se purificar, contamina o tabernáculo do Senhor: e aquela alma será extirpada d’Israel: porque a água da separação não foi espargida sobre ele, imundo será: está n’ele ainda a sua imundícia.</p>
+<p><b>13.</b> Todo aquele que tocar a algum morto, cadaver d’algum homem, que estiver morto, e não se purificar, contamina o tabernàculo do Senhor: e aquela alma será extirpada d’Israel: porque a água da separação não foi espargida sobre ele, imundo será: está n’ele ainda a sua imundícia.</p>
 <p><b>14.</b> Esta é a lei, quando morrer algum homem em alguma tenda: todo aquele que entrar n’aquela tenda, e todo aquele que estiver n’aquela tenda, será imundo sete dias.</p>
-<p><b>15.</b> Tambem todo o vaso aberto, sobre que não houver pano atado, será imundo.</p>
+<p><b>15.</b> Também todo o vaso aberto, sobre que não houver pano atado, será imundo.</p>
 <p><b>16.</b> E todo aquele que sobre a face do campo tocar a algum que fôr morto pela espada, ou outro morto, ou aos ossos d’algum homem, ou a uma sepultura, será imundo sete dias.</p>
 <p><b>17.</b> Para um imundo pois tomarão do pó da queima da expiação, e sobre ele porão água viva n’um vaso.</p>
-<p><b>18.</b> E um homem limpo tomará hissopo, e o molhará n’aquela água, e a espargirá sobre aquela tenda, e sobre todo o fato, e sobre as almas que ali estiverem: como tambem sobre aquele que tocar os ossos, ou a algum que foi morto, ou que faleceu, ou uma sepultura.</p>
+<p><b>18.</b> E um homem limpo tomará hissopo, e o molhará n’aquela água, e a espargirá sobre aquela tenda, e sobre todo o fato, e sobre as almas que ali estiverem: como também sobre aquele que tocar os ossos, ou a algum que foi morto, ou que faleceu, ou uma sepultura.</p>
 <p><b>19.</b> E o limpo ao terceiro e setimo dia espargirá sobre o imundo: e ao setimo dia o purificará; e lavará os seus vestidos, e se banhará na água, e á tarde será limpo.</p>
-<p><b>20.</b> Porém o que fôr imundo, e se não purificar, a tal alma do meio da congregação será extirpada; porquanto contaminou o santuário do Senhor: água de separação sobre ele não foi espargida; imundo é.</p>
+<p><b>20.</b> Porém o que fôr imundo, e se não purificar, a tal alma do meio da congregação será extirpada; porquanto contaminou o santuàrio do Senhor: água de separação sobre ele não foi espargida; imundo é.</p>
 <p><b>21.</b> Isto lhes será por estatuto perpetuo: e o que espargir a água da separação lavará os seus vestidos; e o que tocar a água da separação será imundo até á tarde.</p>
-<p><b>22.</b> E tudo o que tocar ao imundo tambem será imundo; e a alma que o tocar será imunda até á tarde.</p>
+<p><b>22.</b> E tudo o que tocar ao imundo também será imundo; e a alma que o tocar será imunda até á tarde.</p>
   `,
   43: `
 <h3>Números 20</h3>
@@ -4473,22 +4473,22 @@ window.BIBLE_READINGS = {
 <p><b>2.</b> E não havia água para a congregação: então se congregaram contra Moisés e contra Aarão.</p>
 <p><b>3.</b> E o povo contendeu com Moisés, e falaram, dizendo: Oxalá tivessemos expirado quando expiraram nossos irmãos perante o Senhor!</p>
 <p><b>4.</b> E porque trouxestes a congregação do Senhor a este deserto, para que morramos ali, nós e os nossos animais?</p>
-<p><b>5.</b> E porque nos fizestes subir do Egito, para nos trazer a este logar máu? logar não de semente, nem de figos, nem de vides, nem de romãs, nem d’água para beber.</p>
-<p><b>6.</b> Então Moisés e Aarão se foram de diante da congregação á porta da tenda da congregação, e se lançaram sobre os seus rostos: e a gloria do Senhor lhes apareceu.</p>
+<p><b>5.</b> E porque nos fizestes subir do Egito, para nos trazer a este logar màu? logar não de semente, nem de figos, nem de vides, nem de romãs, nem d’água para beber.</p>
+<p><b>6.</b> Então Moisés e Aarão se foram de diante da congregação à porta da tenda da congregação, e se lançaram sobre os seus rostos: e a gloria do Senhor lhes apareceu.</p>
 <p><b>7.</b> E o Senhor falou a Moisés, dizendo:</p>
-<p><b>8.</b> Toma a vara, e ajunta a congregação, tu e Aarão, teu irmão, e falae á rocha perante os seus olhos, e dará a sua água: assim lhes tirarás água da rocha, e darás a beber á congregação e aos seus animais.</p>
+<p><b>8.</b> Toma a vara, e ajunta a congregação, tu e Aarão, teu irmão, e falae á rocha perante os seus olhos, e dará a sua água: assim lhes tiraràs água da rocha, e daràs a beber à congregação e aos seus animais.</p>
 <p><b>9.</b> Então Moisés tomou a vara de diante do Senhor, como lhe tinha ordenado,</p>
 <p><b>10.</b> E Moisés e Aarão congregaram a congregação diante da rocha, e disse-lhes: Ouvi agora, rebeldes, porventura tiraremos água d’esta rocha para vós?</p>
 <p><b>11.</b> Então Moisés levantou a sua mão, e feriu a rocha duas vezes com a sua vara, e sairam muitas águas; e bebeu a congregação e os seus animais.</p>
 <p><b>12.</b> E o Senhor disse a Moisés e a Aarão: Porquanto não me crestes a mim, para me santificar diante dos filhos de Israel, por isso não metereis esta congregação na terra que lhes tenho dado.</p>
 <p><b>13.</b> Estas são as águas de Meribah, porque os filhos de Israel contenderam com o Senhor: e se santificou n’eles.</p>
 <p><b>14.</b> Depois Moisés desde Cades mandou mensageiros ao rei d’Edom, dizendo: Assim diz teu irmão Israel: sabes todo o trabalho que nos sobreveiu:</p>
-<p><b>15.</b> Como nossos pães desceram ao Egito, e nós no Egito habitámos muitos dias; e como os egípcios nos maltrataram, a nós e a nossos pães:</p>
-<p><b>16.</b> E clamámos ao Senhor, e ele ouviu a nossa voz, e mandou um anjo, e nos tirou do Egito: e eis que estamos em Cades, cidade na extremidade dos teus termos.</p>
+<p><b>15.</b> Como nossos pães desceram ao Egito, e nós no Egito habitàmos muitos dias; e como os egípcios nos maltrataram, a nós e a nossos pães:</p>
+<p><b>16.</b> E clamàmos ao Senhor, e ele ouviu a nossa voz, e mandou um anjo, e nos tirou do Egito: e eis que estamos em Cades, cidade na extremidade dos teus termos.</p>
 <p><b>17.</b> Deixa-nos pois passar pela tua terra; não passaremos pelo campo, nem pelas vinhas, nem beberemos a água dos poços: iremos pela estrada real; não nos desviaremos para a direita nem para a esquerda, até que passemos pelos teus termos.</p>
-<p><b>18.</b> Porém Edom lhe disse: Não passarás por mim, para que porventura eu não saia á espada ao teu encontro.</p>
+<p><b>18.</b> Porém Edom lhe disse: Não passaràs por mim, para que porventura eu não saia á espada ao teu encontro.</p>
 <p><b>19.</b> Então os filhos d’Israel lhe disseram: Subiremos pelo caminho egualado, e se eu e o meu gado bebermos das tuas águas, darei o preço d’elas: sem alguma outra coisa somente passarei a pé.</p>
-<p><b>20.</b> Porém ele disse: Não passarás. E saiu-lhe Edom ao encontro com muita gente, e com mão forte.</p>
+<p><b>20.</b> Porém ele disse: Não passaràs. E saiu-lhe Edom ao encontro com muita gente, e com mão forte.</p>
 <p><b>21.</b> Assim recusou Edom deixar passar a Israel pelo seu termo: pelo que Israel se desviou d’ele.</p>
 <p><b>22.</b> Então partiram de Cades: e os filhos de Israel, toda a congregação, vieram ao monte de Hor.</p>
 <p><b>23.</b> E falou o Senhor a Moisés e a Aarão no monte de Hor, nos termos da terra de Edom, dizendo:</p>
@@ -4523,16 +4523,16 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> Deixa-me passar pela tua terra; não nos desviaremos pelos campos nem pelas vinhas: as águas dos poços não beberemos: iremos pela estrada real até que passemos os teus termos.</p>
 <p><b>23.</b> Porem Sehon não deixou passar a Israel pelos seus termos; antes Sehon congregou todo o seu povo, e saiu ao encontro de Israel ao deserto, e veiu a Jazha, e pelejou contra Israel.</p>
 <p><b>24.</b> Mas Israel o feriu ao fio da espada, e tomou a sua terra em possessão, desde Arnon até Jabbok, até aos filhos de Ammon: porquanto o termo dos filhos de Ammon era firme.</p>
-<p><b>25.</b> Assim Israel tomou todas estas cidades: e Israel habitou em todas as cidades dos amorrheos, em Hesbon e em todas as suas aldeias.</p>
-<p><b>26.</b> Porque Hesbon era cidade de Sehon, rei dos amorrheos, e tinha pelejado contra o precedente rei dos moabitas, e tinha tomado da sua mão toda a sua terra até Arnon.</p>
-<p><b>27.</b> Pelo que dizem os que falam em proverbios: Vinde a Hesbon; edifique-se e fortifique-se a cidade de Sehon.</p>
-<p><b>28.</b> Porque fogo saiu de Hesbon, e uma chama da cidade de Sehon: e consumiu a Ar dos moabitas, e os senhores dos altos de Arnon.</p>
+<p><b>25.</b> Assim Israel tomou todas estas cidades: e Israel habitou em todas as cidades dos amorrheos, em Hesbom e em todas as suas aldeias.</p>
+<p><b>26.</b> Porque Hesbom era cidade de Sehon, rei dos amorrheos, e tinha pelejado contra o precedente rei dos moabitas, e tinha tomado da sua mão toda a sua terra até Arnon.</p>
+<p><b>27.</b> Pelo que dizem os que falam em proverbios: Vinde a Hesbom; edifique-se e fortifique-se a cidade de Sehon.</p>
+<p><b>28.</b> Porque fogo saiu de Hesbom, e uma chama da cidade de Sehon: e consumiu a Ar dos moabitas, e os senhores dos altos de Arnon.</p>
 <p><b>29.</b> Ai de ti, Moab! perdido és, povo de Chamoz! entregou seus filhos, que iam fugindo, e suas filhas, a ser captivos a Sehon, rei dos amorrheos.</p>
-<p><b>30.</b> E nós os derribámos: Hesbon perdida é até Dibon, e os assolámos até Nophah, que se estende até Medeba.</p>
+<p><b>30.</b> E nós os derribàmos: Hesbom perdida é até Dibon, e os assolàmos até Nophah, que se estende até Medeba.</p>
 <p><b>31.</b> Assim Israel habitou na terra dos amorrheos.</p>
 <p><b>32.</b> Depois mandou Moisés espiar a Jaezer, e tomaram as suas aldeias, e d’aquela possessão lançaram os amorrheos que estavam ali.</p>
 <p><b>33.</b> Então viraram-se, e subiram o caminho de Basan: e Og, rei de Basan, saiu contra eles, ele e todo o seu povo, á peleja em Edrei.</p>
-<p><b>34.</b> E disse o Senhor a Moisés: Não o temas, porque eu t’o tenho dado na tua mão, a ele, e a todo o seu povo, e a sua terra, e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbon.</p>
+<p><b>34.</b> E disse o Senhor a Moisés: Não o temas, porque eu t’o tenho dado na tua mão, a ele, e a todo o seu povo, e a sua terra, e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbom.</p>
 <p><b>35.</b> E de tal maneira o feriram, a ele e a seus filhos, e a todo o seu povo, que nenhum d’eles escapou: e tomaram a sua terra em possessão.</p>
 <h3>Números 22</h3>
 <p><b>1.</b> Depois partiram os filhos de Israel, e acamparam-se nas campinas de Moab, d’esta banda do Jordão de Jericó.</p>
@@ -4546,15 +4546,15 @@ window.BIBLE_READINGS = {
 <p><b>9.</b> E veiu Deus a Balaão, e disse: Quem são estes homens que estão contigo?</p>
 <p><b>10.</b> E Balaão disse a Deus: Balac, filho de Zippor, rei dos moabitas, m’os enviou, dizendo:</p>
 <p><b>11.</b> Eis que o povo que saiu do Egito cobriu a face da terra: vem agora, amaldiçoa-m’o; porventura poderei pelejar contra ele, e o lançarei fora.</p>
-<p><b>12.</b> Então disse Deus a Balaão: Não irás com eles, nem amaldiçoarás a este povo, porquanto bemdito é.</p>
+<p><b>12.</b> Então disse Deus a Balaão: Não iràs com eles, nem amaldiçoaràs a este povo, porquanto bemdito é.</p>
 <p><b>13.</b> Então Balaão levantou-se pela manhã, e disse aos príncipes de Balac: Ide á vossa terra, porque o Senhor recusa deixar-me ir comvosco.</p>
 <p><b>14.</b> E levantaram-se os príncipes dos moabitas, e vieram a Balac, e disseram: Balaão recusou vir comnosco.</p>
 <p><b>15.</b> Porém Balac proseguiu ainda em enviar mais príncipes, e mais honrados do que aqueles,</p>
 <p><b>16.</b> Os quais vieram a Balaão, e lhe disseram: Assim diz Balac, filho de Zippor: Rogo-te que não te demores em vir a mim,</p>
 <p><b>17.</b> Porque grandemente te honrarei, e farei tudo o que me disseres: vem pois, rogo-te, amaldiçoa-me este povo.</p>
 <p><b>18.</b> Então Balaão respondeu, e disse aos servos de Balac: Ainda que Balac me désse a sua casa cheia de prata e de ouro, eu não poderia traspassar o mandado do Senhor meu Deus, para fazer coisa pequena ou grande;</p>
-<p><b>19.</b> Agora, pois, rogo-vos que tambem aqui fiqueis esta noite, para que eu saiba o que o Senhor me falar mais.</p>
-<p><b>20.</b> Veiu pois o Senhor a Balaão, de noite, e disse-lhe: Se aqueles homens te vieram chamar, levanta-te, vae com eles; todavia, farás o que eu te disser.</p>
+<p><b>19.</b> Agora, pois, rogo-vos que também aqui fiqueis esta noite, para que eu saiba o que o Senhor me falar mais.</p>
+<p><b>20.</b> Veiu pois o Senhor a Balaão, de noite, e disse-lhe: Se aqueles homens te vieram chamar, levanta-te, vae com eles; todavia, faràs o que eu te disser.</p>
 <p><b>21.</b> Então Balaão levantou-se pela manhã, e albardou a sua jumenta, e foi-se com os príncipes de Moab.</p>
 <p><b>22.</b> E a ira de Deus acendeu-se, porque ele se ia: e o anjo do Senhor pôs-se-lhe no caminho por adversario: e ele ia caminhando, montado na sua jumenta, e dois de seus moços com ele.</p>
 <p><b>23.</b> Viu pois a jumenta o anjo do Senhor, que estava no caminho, com a sua espada desembainhada na mão; pelo que desviou-se a jumenta do caminho, e foi-se pelo campo: então Balaão espancou a jumenta para fazel-a tornar ao caminho.</p>
@@ -4569,7 +4569,7 @@ window.BIBLE_READINGS = {
 <p><b>32.</b> Então o anjo do Senhor lhe disse: Porque já três vezes espancaste a tua jumenta? Eis que eu sahi para ser teu adversario, porquanto o teu caminho é perverso diante de mim:</p>
 <p><b>33.</b> Porém a jumenta me viu, e já três vezes se desviou de diante de mim: se ela se não desviara de diante de mim, na verdade que eu agora te tivera matado, e a ela deixara com vida.</p>
 <p><b>34.</b> Então Balaão disse ao anjo do Senhor: Pequei, que não soube que estava n’este caminho para me opôr: e agora, se parece mal aos teus olhos, tornar-me-hei.</p>
-<p><b>35.</b> E disse o anjo do Senhor a Balaão: Vae-te com estes homens; mas somente a palavra que eu falar a ti esta falarás. Assim Balaão foi-se com os príncipes de Balac.</p>
+<p><b>35.</b> E disse o anjo do Senhor a Balaão: Vae-te com estes homens; mas somente a palavra que eu falar a ti esta falaràs. Assim Balaão foi-se com os príncipes de Balac.</p>
 <p><b>36.</b> Ouvindo pois Balac que Balaão vinha, saiu-lhe ao encontro até á cidade de Moab, que está no termo de Arnon, na extremidade do termo d’ele.</p>
 <p><b>37.</b> E Balac disse a Balaão: Porventura não enviei diligentemente a chamar-te? porque não vieste a mim? não posso eu na verdade honrar-te?</p>
 <p><b>38.</b> Então Balaão disse a Balac: Eis que eu tenho vindo a ti: porventura poderei eu agora de alguma fórma falar alguma coisa? a palavra que Deus puser na minha boca esta falarei.</p>
@@ -4589,7 +4589,7 @@ window.BIBLE_READINGS = {
 <p><b>10.</b> Quem contará o pó de Jacob e o numero da quarta parte de Israel? a minha alma morra da morte dos justos, e seja o meu fim como o seu.</p>
 <p><b>11.</b> Então disse Balac a Balaão: Que me fizeste? chamei-te para amaldiçoar os meus inimigos, mas eis que inteiramente os abençoaste.</p>
 <p><b>12.</b> E ele respondeu, e disse: Porventura não terei cuidado de falar o que o Senhor pôs na minha boca?</p>
-<p><b>13.</b> Então Balac lhe disse: Rogo-te que venhas comigo a outro logar, d’onde o verás; verás somente a ultima parte d’ele, mas a todo ele não verás: e amaldiçoa-m’o d’ali.</p>
+<p><b>13.</b> Então Balac lhe disse: Rogo-te que venhas comigo a outro logar, d’onde o veràs; veràs somente a ultima parte d’ele, mas a todo ele não veràs: e amaldiçoa-m’o d’ali.</p>
 <p><b>14.</b> Assim o tomou comsigo ao campo de Zophim, ao cume de Pisga: e edificou sete altares, e ofereceu um bezerro e um carneiro sobre cada altar.</p>
 <p><b>15.</b> Então disse a Balac: Fica aqui ao pé do teu holocausto, e eu irei ali ao seu encontro.</p>
 <p><b>16.</b> E, encontrando-se o Senhor com Balaão, pôs uma palavra na sua boca, e disse: Torna para Balac, e fala assim.</p>
@@ -4601,7 +4601,7 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> Deus os tirou do Egito; as suas forças são como as do unicornio.</p>
 <p><b>23.</b> Pois contra Jacob não vale encantamento, nem adivinhação contra Israel: n’este tempo se dirá de Jacob e d’Israel: Que coisas Deus tem obrado!</p>
 <p><b>24.</b> Eis que o povo se levantará como leoa, e se exalçará como leão: não se deitará até que coma a presa, e beba o sangue de mortos.</p>
-<p><b>25.</b> Então Balac disse a Balaão: Nem totalmente o amaldiçoarás, nem totalmente o abençoarás.</p>
+<p><b>25.</b> Então Balac disse a Balaão: Nem totalmente o amaldiçoaràs, nem totalmente o abençoaràs.</p>
 <p><b>26.</b> Porém Balaão respondeu, e disse a Balac: Não te falei eu, dizendo: Tudo o que o Senhor falar aquilo farei?</p>
 <p><b>27.</b> Disse mais Balac a Balaão: Ora vem, e te levarei a outro logar: porventura bem parecerá aos olhos de Deus que d’ali m’o amaldiçoes.</p>
 <p><b>28.</b> Então Balac levou Balaão comsigo ao cume de Peor, que olha para a banda do deserto.</p>
@@ -4621,20 +4621,20 @@ window.BIBLE_READINGS = {
 <p><b>9.</b> Encurvou-se, deitou-se como leão, e como leoa: quem o despertará? bemditos os que te abençoarem, e malditos os que te amaldiçoarem.</p>
 <p><b>10.</b> Então a ira de Balac se acendeu contra Balaão, e bateu ele as suas palmas: e Balac disse a Balaão: Para amaldiçoar os meus inimigos te tenho chamado; porém agora já três vezes os abençoaste inteiramente.</p>
 <p><b>11.</b> Agora pois foge para o ten logar: eu tinha dito que te honraria grandemente; mas eis que o Senhor te privou d’esta honra.</p>
-<p><b>12.</b> Então Balaão disse a Balac: Não falei eu tambem aos teus mensageiros, que me enviaste, dizendo:</p>
+<p><b>12.</b> Então Balaão disse a Balac: Não falei eu também aos teus mensageiros, que me enviaste, dizendo:</p>
 <p><b>13.</b> Ainda que Balac me désse a sua casa cheia de prata e ouro, não posso traspassar o mandado do Senhor, fazendo bem ou mal de meu proprio coração: o que o Senhor falar, isso falarei eu.</p>
 <p><b>14.</b> Agora pois eis que me vou ao meu povo: vem, avisar-te-hei do que este povo fará ao teu povo nos ultimos dias.</p>
 <p><b>15.</b> Então alçou a sua parabola, e disse: Fala Balaão, filho de Beor, e fala o homem d’olhos abertos;</p>
 <p><b>16.</b> Fala aquele que ouviu os ditos de Deus, e o que sabe a sciencia do Altissimo: o que viu a visão do Todo Poderoso, caido em extasis, e d’olhos abertos:</p>
 <p><b>17.</b> Vel-o-hei, mas não agora contemplal-o-hei mas não de perto: uma estrela procederá de Jacob, e um sceptro subirá de Israel, que ferirá os termos dos moabitas, e destruirá todos os filhos de Seth.</p>
-<p><b>18.</b> E Edom será uma possessão, e Seir tambem será uma possessão hereditaria para os seus inimigos: pois Israel fará proezas.</p>
+<p><b>18.</b> E Edom será uma possessão, e Seir também será uma possessão hereditaria para os seus inimigos: pois Israel fará proezas.</p>
 <p><b>19.</b> E dominará um de Jacob, e matará os que restam das cidades.</p>
 <p><b>20.</b> E vendo os amalequitas, alçou a sua parabola, e disse: Amalek é o primeiro das gentes; porém o seu fim será para perdição.</p>
 <p><b>21.</b> E vendo os quenitas, alçou a sua parabola, e disse: Firme está a tua habitação, e puseste o teu ninho na penha.</p>
 <p><b>22.</b> Todavia o quenita será consumido, até que Assur te leve por prisioneiro.</p>
 <p><b>23.</b> E, alçando ainda a sua parabola, disse: Ai, quem viverá, quando Deus fizer isto?</p>
-<p><b>24.</b> E as naus das costas de Chittim afligirão a Assur; tambem afligirão a Heber; e tambem ele será para perdição.</p>
-<p><b>25.</b> Então Balaão levantou-se, e foi-se, e voltou ao seu logar, e tambem Balac foi-se pelo seu caminho.</p>
+<p><b>24.</b> E as naus das costas de Chittim afligirão a Assur; também afligirão a Heber; e também ele será para perdição.</p>
+<p><b>25.</b> Então Balaão levantou-se, e foi-se, e voltou ao seu logar, e também Balac foi-se pelo seu caminho.</p>
 <h3>Números 25</h3>
 <p><b>1.</b> E Israel deteve-se em Sittim, e o povo começou a fornicar com as filhas dos moabitas.</p>
 <p><b>2.</b> E convidaram o povo aos sacrificios dos seus deuses; e o povo comeu, e inclinou-se aos seus deuses.</p>
@@ -4708,7 +4708,7 @@ window.BIBLE_READINGS = {
 <p><b>51.</b> Estes são os contados dos filhos d’Israel, seiscentos e um mil e setecentos e trinta.</p>
 <p><b>52.</b> E falou o Senhor a Moisés, dizendo:</p>
 <p><b>53.</b> A estes se repartirá a terra em herança, segundo o numero dos nomes.</p>
-<p><b>54.</b> Aos muitos multiplicarás a sua herança, e aos poucos diminuirás a sua herança: a cada qual se dará a sua herança, segundo os que foram d’eles contados.</p>
+<p><b>54.</b> Aos muitos multiplicaràs a sua herança, e aos poucos diminuiràs a sua herança: a cada qual se dará a sua herança, segundo os que foram d’eles contados.</p>
 <p><b>55.</b> Todavia a terra se repartirá por sortes: segundo os nomes das tribos de seus pães a herdarão.</p>
 <p><b>56.</b> Segundo sair a sorte, se repartirá a herança d’eles entre os muitos e poucos.</p>
 <p><b>57.</b> E estes são os que foram contados de Levi, segundo as suas famílias: de Gerson, a familia dos gersonitas; de Kohath, a familia dos kohathitas; de Merari, a familia dos meraritas.</p>
@@ -4724,18 +4724,18 @@ window.BIBLE_READINGS = {
   45: `
 <h3>Números 27</h3>
 <p><b>1.</b> E chegaram as filhas de Selofad, filho de Hepher, filho de Gilead, filho de Machir, filho de Manassés, entre as famílias de Manassés, filho de José: (e estes são os nomes de suas filhas: Machla, Noa, Hogla, Milca, e Tirza);</p>
-<p><b>2.</b> E puseram-se diante de Moisés, e diante de Eleazar, o sacerdote, e diante dos príncipes e de toda a congregação, á porta da tenda da congregação, dizendo:</p>
+<p><b>2.</b> E puseram-se diante de Moisés, e diante de Eleazar, o sacerdote, e diante dos príncipes e de toda a congregação, à porta da tenda da congregação, dizendo:</p>
 <p><b>3.</b> Nosso pae morreu no deserto, e não estava entre a congregação dos que se congregaram contra o Senhor na congregação de Coré: mas morreu no seu proprio pecado, e não teve filhos.</p>
 <p><b>4.</b> Porque se tiraria o nome de nosso pae do meio da sua familia, porquanto não teve filhos? Dá-nos possessão entre os irmãos de nosso pae.</p>
 <p><b>5.</b> E Moisés levou a sua causa perante o Senhor.</p>
 <p><b>6.</b> E falou o Senhor a Moisés, dizendo:</p>
-<p><b>7.</b> As filhas de Selofad falam rectamente: certamente lhes darás possessão de herança entre os irmãos de seu pae; e a herança de seu pae farás passar a elas.</p>
-<p><b>8.</b> E falarás aos filhos de Israel, dizendo: Quando alguem morrer, e não tiver filho, então fareis passar a sua herança a sua filha.</p>
+<p><b>7.</b> As filhas de Selofad falam rectamente: certamente lhes daràs possessão de herança entre os irmãos de seu pae; e a herança de seu pae faràs passar a elas.</p>
+<p><b>8.</b> E falaràs aos filhos de Israel, dizendo: Quando alguem morrer, e não tiver filho, então fareis passar a sua herança a sua filha.</p>
 <p><b>9.</b> E, se não tiver filha, então a sua herança dareis a seus irmãos.</p>
 <p><b>10.</b> Porém, se não tiver irmãos, então dareis a sua herança aos irmãos de seu pae.</p>
-<p><b>11.</b> Se tambem seu pae não tiver irmãos, então a sua herança dareis a seu parente, áquele que lhe fôr o mais chegado da sua familia, para que a possua: isto aos filhos de Israel será por estatuto de direito, como o Senhor ordenou a Moisés.</p>
+<p><b>11.</b> Se também seu pae não tiver irmãos, então a sua herança dareis a seu parente, áquele que lhe fôr o mais chegado da sua familia, para que a possua: isto aos filhos de Israel será por estatuto de direito, como o Senhor ordenou a Moisés.</p>
 <p><b>12.</b> Depois disse o Senhor a Moisés: Sobe a este monte de Abarim, e vê a terra que tenho dado aos filhos de Israel.</p>
-<p><b>13.</b> E, havendo-a visto, então serás recolhido aos teus povos, assim tu como foi recolhido teu irmão Aarão:</p>
+<p><b>13.</b> E, havendo-a visto, então seràs recolhido aos teus povos, assim tu como foi recolhido teu irmão Aarão:</p>
 <p><b>14.</b> Porquanto rebeldes fostes no deserto de Zin, na contenda da congregação, ao meu mandado de me santificar nas águas diante dos seus olhos: (estas são as águas de Meribah de Cades, no deserto de Zin.)</p>
 <p><b>15.</b> Então falou Moisés ao Senhor, dizendo:</p>
 <p><b>16.</b> O Senhor, Deus dos espiritos de toda a carne, ponha um homem sobre esta congregação,</p>
@@ -4750,19 +4750,19 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Dá ordem aos filhos de Israel, e dize-lhes: Da minha oferta, do meu manjar para as minhas ofertas queimadas, do meu cheiro suave, tereis cuidado, para m’as oferecer ao seu tempo determinado.</p>
 <p><b>3.</b> E dir-lhes-has: Esta é a oferta queimada que oferecereis ao Senhor: dois cordeiros d’um ano, sem mancha, cada dia, em continuo holocausto:</p>
-<p><b>4.</b> Um cordeiro sacrificarás pela manhã, e o outro cordeiro sacrificarás de tarde:</p>
+<p><b>4.</b> Um cordeiro sacrificaràs pela manhã, e o outro cordeiro sacrificaràs de tarde:</p>
 <p><b>5.</b> E a decima parte d’um epha de flor de farinha em oferta de manjares, misturada com a quarta parte d’um hin de azeite moido.</p>
 <p><b>6.</b> Este é o holocausto continuo, instituido no monte Sinai, em cheiro suave, oferta queimada ao Senhor.</p>
-<p><b>7.</b> E a sua libação será a quarta parte d’um hin para um cordeiro: no santuário oferecerás a libação de bebida forte ao Senhor.</p>
-<p><b>8.</b> E o outro cordeiro sacrificarás de tarde, como a oferta de manjares da manhã, e como a sua libação o aparelharás em oferta queimada de cheiro suave ao Senhor.</p>
-<p><b>9.</b> Porém no dia de sábado dois cordeiros d’um ano, sem mancha, e duas décimas de flor de farinha, misturada com azeite, em oferta de manjares, com a sua libação.</p>
-<p><b>10.</b> Holocausto é do sábado em cada sábado, além do holocausto continuo, e a sua libação.</p>
+<p><b>7.</b> E a sua libação será a quarta parte d’um hin para um cordeiro: no santuàrio ofereceràs a libação de bebida forte ao Senhor.</p>
+<p><b>8.</b> E o outro cordeiro sacrificaràs de tarde, como a oferta de manjares da manhã, e como a sua libação o aparelharàs em oferta queimada de cheiro suave ao Senhor.</p>
+<p><b>9.</b> Porém no dia de sàbado dois cordeiros d’um ano, sem mancha, e duas décimas de flor de farinha, misturada com azeite, em oferta de manjares, com a sua libação.</p>
+<p><b>10.</b> Holocausto é do sàbado em cada sàbado, além do holocausto continuo, e a sua libação.</p>
 <p><b>11.</b> E nos princípios dos vossos meses oferecereis, em holocausto ao Senhor, dois bezerros e um carneiro, sete cordeiros d’um ano, sem mancha;</p>
 <p><b>12.</b> E três décimas de flor de farinha misturada com azeite, em oferta de manjares, para um bezerro; e duas décimas de flor de farinha misturada com azeite, em oferta de manjares, para um carneiro.</p>
 <p><b>13.</b> E uma decima de flor de farinha misturada com azeite, em oferta de manjares, para um cordeiro: holocausto é de cheiro suave, oferta queimada ao Senhor.</p>
 <p><b>14.</b> E as suas libações serão a metade d’um hin de vinho para um bezerro, e a terça parte d’um hin para um carneiro, e a quarta parte d’um hin para um cordeiro: este é o holocausto da lua nova de cada mez, segundo os meses do ano.</p>
-<p><b>15.</b> Tambem um bode para expiação do pecado ao Senhor, além do holocausto continuo, com a sua libação se oferecerá.</p>
-<p><b>16.</b> Porém no mez primeiro, aos quatorze dias do mez, é a Páscoa do Senhor.</p>
+<p><b>15.</b> Também um bode para expiação do pecado ao Senhor, além do holocausto continuo, com a sua libação se oferecerá.</p>
+<p><b>16.</b> Porém no mez primeiro, aos quatorze dias do mez, é a Pàscoa do Senhor.</p>
 <p><b>17.</b> E aos quinze dias do mesmo mez haverá festa: sete dias se comerão pães asmos.</p>
 <p><b>18.</b> No primeiro dia haverá santa convocação: nenhuma obra servil fareis:</p>
 <p><b>19.</b> Mas oferecereis oferta queimada em holocausto ao Senhor, dois bezerros e um carneiro, e sete cordeiros d’um ano: servos-hão eles sem mancha.</p>
@@ -4824,12 +4824,12 @@ window.BIBLE_READINGS = {
 <h3>Números 30</h3>
 <p><b>1.</b> E falou Moisés aos Cabeças das tribos dos filhos d’Israel, dizendo: Esta é a palavra que o Senhor tem ordenado:</p>
 <p><b>2.</b> Quando um homem fizer voto ao Senhor, ou jurar juramento, ligando a sua alma com obrigação, não violará a sua palavra: segundo tudo o que saiu da sua boca, fará.</p>
-<p><b>3.</b> Tambem quando uma mulher fizer voto ao Senhor, e com obrigação se ligar em casa de seu pae na sua mocidade;</p>
+<p><b>3.</b> Também quando uma mulher fizer voto ao Senhor, e com obrigação se ligar em casa de seu pae na sua mocidade;</p>
 <p><b>4.</b> E seu pae ouvir o seu voto e a sua obrigação, com que ligou a sua alma; e seu pae se calar para com ela, todos os seus votos serão valiosos: e toda a obrigação com que ligou a sua alma, será valiosa.</p>
 <p><b>5.</b> Mas se seu pae lhe tolher no dia que tal ouvir, todos os seus votos e as suas obrigações, com que tiver ligado a sua alma, não serão valiosos: mas o Senhor lh’o perdoará, porquanto seu pae lh’os tolheu.</p>
 <p><b>6.</b> E se ela tiver marido, e fôr obrigada a alguns votos, ou á pronunciação dos seus beiços, com que tiver ligado a sua alma;</p>
 <p><b>7.</b> E seu marido o ouvir, e se calar para com ela no dia em que o ouvir, os seus votos serão valiosos: e as suas obrigações com que ligou a sua alma, serão valiosas.</p>
-<p><b>8.</b> Mas se seu marido lh’o tolher no dia em que o ouvir, e anular o seu voto a que estava obrigada, como tambem a pronunciação dos seus beiços, com que ligou a sua alma; o Senhor lh’o perdoará.</p>
+<p><b>8.</b> Mas se seu marido lh’o tolher no dia em que o ouvir, e anular o seu voto a que estava obrigada, como também a pronunciação dos seus beiços, com que ligou a sua alma; o Senhor lh’o perdoará.</p>
 <p><b>9.</b> No tocante ao voto da viuva, ou da repudiada; tudo com que ligar a sua alma, sobre ela será valioso.</p>
 <p><b>10.</b> Porém se fez voto na casa de seu marido, ou ligou a sua alma com obrigação de juramento;</p>
 <p><b>11.</b> E seu marido o ouviu, e se calou para com ela, e lh’o não tolheu; todos os seus votos serão valiosos; e toda a obrigação, com que ligou a sua alma, será valiosa.</p>
@@ -4840,35 +4840,35 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Estes são os estatutos que o Senhor ordenou a Moisés entre o marido e sua mulher; entre o pae e a sua filha, na sua mocidade, em casa de seu pae.</p>
 <h3>Números 31</h3>
 <p><b>1.</b> E falou o Senhor a Moisés, dizendo:</p>
-<p><b>2.</b> Vinga os filhos d’Israel dos midianitas: depois recolhido serás aos teus povos.</p>
+<p><b>2.</b> Vinga os filhos d’Israel dos midianitas: depois recolhido seràs aos teus povos.</p>
 <p><b>3.</b> Falou pois Moisés ao povo, dizendo: Armem-se alguns de vós para a guerra, e saiam contra os midianitas, para fazerem a vingança do Senhor nos midianitas.</p>
 <p><b>4.</b> Mil de cada tribu entre todas as tribos de Israel enviareis á guerra.</p>
 <p><b>5.</b> Assim foram dados dos milhares d’Israel mil de cada tribu: doze mil armados para a peleja.</p>
 <p><b>6.</b> E Moisés os mandou á guerra de cada tribu mil, a eles e a Fineias, filho d’Eleazar sacerdote, á guerra com os vasos santos, e com as trombetas do alarido na sua mão.</p>
 <p><b>7.</b> E pelejaram contra os midianitas, como o Senhor ordenara a Moisés: e mataram a todo o macho.</p>
-<p><b>8.</b> Mataram mais, além dos que já foram mortos, os reis dos midianitas, Evi, e a Requem, e a Zur, e a Hur, e a Reba, cinco reis dos midianitas: tambem a Balaão filho de Beor mataram á espada.</p>
-<p><b>9.</b> Porém os filhos d’Israel levaram presas as mulheres dos midianitas, e as suas crianças: tambem roubaram todos os seus animais, e todo o seu gado, e toda a sua fazenda.</p>
+<p><b>8.</b> Mataram mais, além dos que já foram mortos, os reis dos midianitas, Evi, e a Requem, e a Zur, e a Hur, e a Reba, cinco reis dos midianitas: também a Balaão filho de Beor mataram á espada.</p>
+<p><b>9.</b> Porém os filhos d’Israel levaram presas as mulheres dos midianitas, e as suas crianças: também roubaram todos os seus animais, e todo o seu gado, e toda a sua fazenda.</p>
 <p><b>10.</b> E queimaram a fogo todas as suas cidades com todas as suas habitações, e todos os seus acampamentos.</p>
 <p><b>11.</b> E tomaram todo o despojo e toda a presa d’homens e d’animais.</p>
-<p><b>12.</b> E trouxeram a Moisés e a Eleazar o sacerdote e á congregação dos filhos de Israel os captiveiros, e a presa, e o despojo para o arraial, nas campinas de Moab, que estão junto do Jordão de Jericó.</p>
-<p><b>13.</b> Porém Moisés e Eleazar, o sacerdote, e todos os maioraes da congregação sairam a recebel-os até fora do arraial.</p>
+<p><b>12.</b> E trouxeram a Moisés e a Eleazar o sacerdote e à congregação dos filhos de Israel os captiveiros, e a presa, e o despojo para o arraial, nas campinas de Moab, que estão junto do Jordão de Jericó.</p>
+<p><b>13.</b> Porém Moisés e Eleazar, o sacerdote, e todos os maiorais da congregação sairam a recebel-os até fora do arraial.</p>
 <p><b>14.</b> E indignou-se Moisés grandemente contra os oficiais do exercito, capitães dos milhares e capitães das centenas, que vinham do serviço d’aquela guerra.</p>
 <p><b>15.</b> E Moisés disse-lhes: Deixastes viver todas as mulheres?</p>
 <p><b>16.</b> Eis que estas foram as que por conselho de Balaão deram ocasião aos filhos de Israel de traspassar contra o Senhor, no negocio de Peor: pelo que aquela praga houve entre a congregação do Senhor.</p>
 <p><b>17.</b> Agora pois matae todo o macho entre as crianças; e matae toda a mulher, que conheceu algum homem, deitando-se com ele.</p>
 <p><b>18.</b> Porém todas as crianças fêmeas, que não conheceram algum homem deitando-se com ele, para vós deixae viver.</p>
 <p><b>19.</b> E vós alojae-vos sete dias fora do arraial: qualquer que tiver matado alguma pessoa, e qualquer que tiver tocado algum morto, ao terceiro dia, e ao setimo dia vos purificareis, a vós e a vossos captivos.</p>
-<p><b>20.</b> Tambem purificareis todo o vestido, e toda a obra de peles, e toda a obra de pelos de cabras, e todo o vaso de madeira.</p>
+<p><b>20.</b> Também purificareis todo o vestido, e toda a obra de peles, e toda a obra de pelos de cabras, e todo o vaso de madeira.</p>
 <p><b>21.</b> E disse Eleazar, o sacerdote, aos homens da guerra, que partiram á peleja: Este é o estatuto da lei que o Senhor ordenou a Moisés.</p>
 <p><b>22.</b> Comtudo o ouro, e a prata, o cobre, o ferro, o estanho, e o chumbo;</p>
 <p><b>23.</b> Toda a cousa que pode suportar o fogo, para que fique limpo: todavia se expiará com a água da separação: mas tudo que não pode suportar o fogo, o fareis passar pela água.</p>
-<p><b>24.</b> Tambem lavareis os vossos vestidos ao setimo dia, para que fiqueis limpos: e depois entrareis no arraial.</p>
+<p><b>24.</b> Também lavareis os vossos vestidos ao setimo dia, para que fiqueis limpos: e depois entrareis no arraial.</p>
 <p><b>25.</b> Falou mais o Senhor a Moisés dizendo:</p>
 <p><b>26.</b> Toma a soma da presa dos prisioneiros, de homens, e d’animais, tu e Eleazar, o sacerdote, e os Cabeças das casas dos pães da congregação;</p>
 <p><b>27.</b> E divide a presa em duas metades, entre os que acometeram a peleja, e sairam á guerra, e toda a congregação.</p>
 <p><b>28.</b> Então para o Senhor tomará o tributo dos homens de guerra, que sairam a esta guerra, de cada quinhentos uma alma, dos homens, e dos bois, e dos jumentos e das ovelhas.</p>
 <p><b>29.</b> Da sua ametade o tomareis, e o dareis ao sacerdote, Eleazar, para a oferta alçada do Senhor.</p>
-<p><b>30.</b> Mas da metade dos filhos de Israel tomarás de cada cinquenta um, dos homens, dos bois, dos jumentos, e das ovelhas, de todos os animais; e os darás aos levitas que teem cuidado da guarda do tabernáculo do Senhor.</p>
+<p><b>30.</b> Mas da metade dos filhos de Israel tomaràs de cada cinquenta um, dos homens, dos bois, dos jumentos, e das ovelhas, de todos os animais; e os daràs aos levitas que teem cuidado da guarda do tabernàculo do Senhor.</p>
 <p><b>31.</b> E fizeram Moisés e Eleazar, o sacerdote, como o Senhor ordenara a Moisés.</p>
 <p><b>32.</b> Foi pois a presa, o restante do despojo, que tomaram os homens de guerra, seiscentas e setenta e cinco mil ovelhas;</p>
 <p><b>33.</b> E setenta e dois mil bois;</p>
@@ -4885,7 +4885,7 @@ window.BIBLE_READINGS = {
 <p><b>44.</b> E dos bois trinta e seis mil;</p>
 <p><b>45.</b> E dos jumentos trinta mil e quinhentos;</p>
 <p><b>46.</b> E das almas humanas dezeseis mil),</p>
-<p><b>47.</b> D’esta metade dos filhos de Israel, Moisés tomou um de cada cinquenta, d’homens e d’animais, e os deu aos levitas, que tinham cuidado da guarda do tabernáculo do Senhor, como o Senhor ordenara a Moisés.</p>
+<p><b>47.</b> D’esta metade dos filhos de Israel, Moisés tomou um de cada cinquenta, d’homens e d’animais, e os deu aos levitas, que tinham cuidado da guarda do tabernàculo do Senhor, como o Senhor ordenara a Moisés.</p>
 <p><b>48.</b> Então chegaram-se a Moisés os capitães que estavam sobre os milhares do exercito, os tribunos e os centuriões;</p>
 <p><b>49.</b> E disseram a Moisés: Teus servos tomaram a soma dos homens de guerra que estiveram sob a nossa mão; e nenhum falta de nós.</p>
 <p><b>50.</b> Pelo que trouxemos uma oferta ao Senhor, cada um o que achou, vasos d’ouro, cadeias, ou manilhas, anéis, arrecadas, e colares, para fazer propiciação pelas nossas almas perante o Senhor.</p>
@@ -4895,12 +4895,12 @@ window.BIBLE_READINGS = {
 <p><b>54.</b> Tomaram pois Moisés e Eleazar o sacerdote o ouro dos tribunos e dos centuriões, e o trouxeram á tenda da congregação por lembrança para os filhos d’Israel perante o Senhor.</p>
 <h3>Números 32</h3>
 <p><b>1.</b> E os filhos de Ruben e os filhos de Gad tinham muito gado em grande multidão; e viram a terra de Jaezer, e a terra de Gilead, e eis que o logar era logar de gado.</p>
-<p><b>2.</b> Vieram pois os filhos de Gad e os filhos de Ruben, e falaram a Moisés e a Eleazar, o sacerdote, e aos maioraes da congregação, dizendo:</p>
-<p><b>3.</b> Ataroth, e Dibon, e Jaezer, e Nimra, e Hesbon, e Eleal, e Schebam, e Nebo, e Behon;</p>
+<p><b>2.</b> Vieram pois os filhos de Gad e os filhos de Ruben, e falaram a Moisés e a Eleazar, o sacerdote, e aos maiorais da congregação, dizendo:</p>
+<p><b>3.</b> Ataroth, e Dibon, e Jaezer, e Nimra, e Hesbom, e Eleal, e Schebam, e Nebo, e Behon;</p>
 <p><b>4.</b> A terra que o Senhor feriu diante da congregação de Israel, é terra de gado: e os teus servos teem gado.</p>
-<p><b>5.</b> Disseram mais: Se achámos graça aos teus olhos, dê-se esta terra aos teus servos em possessão; e não nos faças passar o Jordão.</p>
+<p><b>5.</b> Disseram mais: Se achàmos graça aos teus olhos, dê-se esta terra aos teus servos em possessão; e não nos faças passar o Jordão.</p>
 <p><b>6.</b> Porém Moisés disse aos filhos de Gad e aos filhos de Ruben: Irão vossos irmãos á peleja, e ficareis vós aqui?</p>
-<p><b>7.</b> Porque pois descorajaes o coração dos filhos d’Israel, para que não passem á terra que o Senhor lhes tem dado?</p>
+<p><b>7.</b> Porque pois descorajais o coração dos filhos d’Israel, para que não passem á terra que o Senhor lhes tem dado?</p>
 <p><b>8.</b> Assim fizeram vossos pães, quando os mandei de Cades-barnea, a ver esta terra.</p>
 <p><b>9.</b> Chegando eles até ao vale d’Escol, e vendo esta terra, descorajaram o coração dos filhos de Israel, para que não viessem á terra que o Senhor lhes tinha dado.</p>
 <p><b>10.</b> Então a ira do Senhor se acendeu n’aquele mesmo dia, e jurou, dizendo:</p>
@@ -4908,7 +4908,7 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Excepto Caleb, filho de Jefoné o kenezeo, e Josué filho de Nun, porquanto perseveraram em seguir ao Senhor.</p>
 <p><b>13.</b> Assim se acendeu a ira do Senhor contra Israel, e fêl-os andar errantes até que se consumiu toda aquela geração, que fizera mal aos olhos do Senhor.</p>
 <p><b>14.</b> E eis-que vós, uma multidão de homens pecadores, vos levantastes em logar de vossos pães, para ainda mais acrescentar o furor da ira do Senhor contra Israel.</p>
-<p><b>15.</b> Se vós vos virardes de seguil-o, tambem ele os deixará de novo no deserto, e destruireis a todo este povo.</p>
+<p><b>15.</b> Se vós vos virardes de seguil-o, também ele os deixará de novo no deserto, e destruireis a todo este povo.</p>
 <p><b>16.</b> Então chegaram-se a ele, e disseram: Edificaremos currais aqui para o nosso gado, e cidades para as nossas crianças;</p>
 <p><b>17.</b> Porém nós nos armaremos, apressando-nos diante dos d’Israel, até que os levemos ao seu logar: e ficarão as nossas crianças nas cidades fortes por causa dos moradores da terra.</p>
 <p><b>18.</b> Não voltaremos para nossas casas, até que os filhos d’Israel estejam de posse cada um da sua herança.</p>
@@ -4930,7 +4930,7 @@ window.BIBLE_READINGS = {
 <p><b>34.</b> E os filhos de Gad edificaram a Dibon, e Ataroth, e Aroer;</p>
 <p><b>35.</b> E Atroth-sophan, e Jaezer, e Jogbeha;</p>
 <p><b>36.</b> E Beth-nimra, e Bethharan, cidades fortes; e currais d’ovelhas.</p>
-<p><b>37.</b> E os filhos de Ruben edificaram a Hesbon, e Eleal, as e Quiriathaim;</p>
+<p><b>37.</b> E os filhos de Ruben edificaram a Hesbom, e Eleal, as e Quiriathaim;</p>
 <p><b>38.</b> E Nebo, e Baal-meon, mudando-lhes o nome, e Sibma: e os nomes das cidades que edificaram chamaram por outros nomes.</p>
 <p><b>39.</b> E os filhos de Machir, filho de Manassés, foram-se para Gilead, e a tomaram: e d’aquela possessão lançaram os amorrheos, que estavam n’ela.</p>
 <p><b>40.</b> Assim Moisés deu Gilead a Machir, filho de Manassés, o qual habitou n’ela.</p>
@@ -4941,7 +4941,7 @@ window.BIBLE_READINGS = {
 <h3>Números 33</h3>
 <p><b>1.</b> Estas são as jornadas dos filhos d’Israel, que sairam da terra do Egito, segundo os seus exercitos, pela mão de Moisés e Aarão.</p>
 <p><b>2.</b> E escreveu Moisés as suas saidas, segundo as suas partidas, conforme ao mandado do Senhor: e estas são as suas jornadas segundo as suas saidas.</p>
-<p><b>3.</b> Partiram pois de Rahmeses no mez primeiro, no dia quinze do primeiro mez; o seguinte dia da Páscoa sairam os filhos de Israel por alta mão aos olhos de todos os egípcios,</p>
+<p><b>3.</b> Partiram pois de Rahmeses no mez primeiro, no dia quinze do primeiro mez; o seguinte dia da Pàscoa sairam os filhos de Israel por alta mão aos olhos de todos os egípcios,</p>
 <p><b>4.</b> Enterrando os egípcios os que o Senhor tinha ferido entre eles, a todo o primogenito, e havendo o Senhor executado os seus juízos nos seus deuses.</p>
 <p><b>5.</b> Partidos pois os filhos de Israel de Rahmeses, acamparam-se em Succoth.</p>
 <p><b>6.</b> E partiram de Succoth, e acamparam-se em Etham, que está no fim do deserto.</p>
@@ -4990,7 +4990,7 @@ window.BIBLE_READINGS = {
 <p><b>49.</b> E acamparam-se junto ao Jordão, desde Beth-jesimoth até Abel-sitim, nas campinas dos moabitas.</p>
 <p><b>50.</b> E falou o Senhor a Moisés, nas campinas dos moabitas, junto ao Jordão de Jericó, dizendo:</p>
 <p><b>51.</b> Fala aos filhos d’Israel, e dize-lhes: Quando houverdes passado; o Jordão para a terra de Canaan,</p>
-<p><b>52.</b> Lançareis fora todos os moradores da terra diante de vós, e destruireis todas as suas pinturas: tambem destruireis todas as suas imagens de fundição, e desfareis todos os seus altos;</p>
+<p><b>52.</b> Lançareis fora todos os moradores da terra diante de vós, e destruireis todas as suas pinturas: também destruireis todas as suas imagens de fundição, e desfareis todos os seus altos;</p>
 <p><b>53.</b> E tomareis a terra em possessão, e n’ela habitareis: porquanto vos tenho dado esta terra, para possuil-a.</p>
 <p><b>54.</b> E por sortes herdareis a terra segundo as vossas famílias; aos muitos a herança multiplicareis, e aos poucos a herança diminuireis; onde a sorte sair a alguem, ali a terá: segundo as tribos de vossos pães tomareis as heranças.</p>
 <p><b>55.</b> Mas se não lançardes fora os moradores da terra de diante de vós, então os que deixardes ficar d’eles vos serão por espinhos nos vossos olhos, e por aguilhões nas vossas ilhargas, e apertar-vos-hão na terra em que habitardes.</p>
@@ -5007,9 +5007,9 @@ window.BIBLE_READINGS = {
 <p><b>9.</b> E este termo sairá até Ziphron, e as suas saidas serão em Hazar-enan: este vos será o termo do norte.</p>
 <p><b>10.</b> E por termo da banda do oriente vos marcareis de Hazar-enan até Sepham.</p>
 <p><b>11.</b> E este termo descerá desde Sepham até Ribla, para a banda do oriente de Ain: depois descerá este termo, e irá ao longo da borda do mar de Cinnereth para a banda do oriente.</p>
-<p><b>12.</b> Descerá tambem este termo ao longo do Jordão, e as suas saidas serão no mar salgado: esta vos será a terra, segundo os seus termos em roda.</p>
+<p><b>12.</b> Descerá também este termo ao longo do Jordão, e as suas saidas serão no mar salgado: esta vos será a terra, segundo os seus termos em roda.</p>
 <p><b>13.</b> E Moisés deu ordem aos filhos de Israel, dizendo: Esta é a terra que tomareis em sorte por herança, a qual o Senhor mandou dar ás nove tribos e á meia tribu.</p>
-<p><b>14.</b> Porque a tribu dos filhos dos rubenitas, segundo a casa de seus pães, e a tribu dos filhos dos gaditas, segundo a casa de seus pães, já receberam; tambem a meia tribu de Manassés recebeu a sua herança.</p>
+<p><b>14.</b> Porque a tribu dos filhos dos rubenitas, segundo a casa de seus pães, e a tribu dos filhos dos gaditas, segundo a casa de seus pães, já receberam; também a meia tribu de Manassés recebeu a sua herança.</p>
 <p><b>15.</b> Já duas tribos e meia tribu receberam a sua herança d’aquem do Jordão de Jericó, da banda do oriente ao nascente.</p>
 <p><b>16.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>17.</b> Estes são os nomes dos homens que vos repartirão a terra por herança: Eleazar, o sacerdote, e Josué, o filho de Nun.</p>
@@ -5018,7 +5018,7 @@ window.BIBLE_READINGS = {
 <p><b>20.</b> E, da tribu dos filhos de Simeão, Samuel, filho de Ammihud;</p>
 <p><b>21.</b> Da tribu de Benjamin, Elidad, filho de Chislon;</p>
 <p><b>22.</b> E, da tribu dos filhos de Dan, o principe Buci, filho de Jogli;</p>
-<p><b>23.</b> Dos filhos de José, da tribu dos filhos de Manassés, o principe Hanniel, filho de Ephod;</p>
+<p><b>23.</b> Dos filhos de José, da tribu dos filhos de Manassés, o principe Hanniel, filho de Éfode;</p>
 <p><b>24.</b> E, da tribu dos filhos de Efraim, o principe Quemuel, filho de Siphtan;</p>
 <p><b>25.</b> E, da tribu dos filhos de Zebulon, o principe Elizaphan, filho de Parnah;</p>
 <p><b>26.</b> E, da tribu dos filhos de Issacar, o principe Paltiel, filho de Assan;</p>
@@ -5027,7 +5027,7 @@ window.BIBLE_READINGS = {
 <p><b>29.</b> Estes são aqueles a quem o Senhor ordenou, que repartissem as heranças aos filhos de Israel na terra de Canaan.</p>
 <h3>Números 35</h3>
 <p><b>1.</b> E falou o Senhor a Moisés nas campinas dos moabitas, junto ao Jordão de Jericó, dizendo:</p>
-<p><b>2.</b> Dá ordem aos filhos de Israel que, da herança da sua possessão, dêem cidades aos levitas, em que habitem: e tambem aos levitas dareis arrabaldes ao redor d’elas.</p>
+<p><b>2.</b> Dá ordem aos filhos de Israel que, da herança da sua possessão, dêem cidades aos levitas, em que habitem: e também aos levitas dareis arrabaldes ao redor d’elas.</p>
 <p><b>3.</b> E terão estas cidades para habitalas: porém os seus arrabaldes serão para as suas bestas, e para a sua fazenda, e para todos os seus animais.</p>
 <p><b>4.</b> E os arrabaldes das cidades que dareis aos levitas, desde o muro da cidade e para fora, serão de mil covados em redor.</p>
 <p><b>5.</b> E de fora da cidade, da banda do oriente, medireis dois mil covados, e da banda do sul dois mil covados, e da banda do ocidente dois mil covados, e da banda do norte dois mil covados, e a cidade no meio: isto terão por arrabaldes das cidades.</p>
@@ -5045,7 +5045,7 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> Ou, se lhe atirar uma pedrada, de que possa morrer, e ela morrer, homicida é: certamente o homicida morrerá.</p>
 <p><b>18.</b> Ou, se a ferir com instrumento de pau que tiver na mão, de que possa morrer, e ela morrer, homicida é: certamente morrerá o homicida.</p>
 <p><b>19.</b> O vingador do sangue matará o homicida: encontrando-o, matal-o-ha.</p>
-<p><b>20.</b> Se tambem a empurrar com odio, ou com intento lançar contra ela alguma coisa, e morrer;</p>
+<p><b>20.</b> Se também a empurrar com odio, ou com intento lançar contra ela alguma coisa, e morrer;</p>
 <p><b>21.</b> Ou por inimizade a ferir com a sua mão, e morrer, certamente morrerá o feridor; homicida é: o vingador do sangue, encontrando o homicida, o matará.</p>
 <p><b>22.</b> Porém, se a empurrar de improviso, sem inimizade, ou contra ela lançar algum instrumento sem designio;</p>
 <p><b>23.</b> Ou, sobre ela fizer cair alguma pedra sem o ver, de que possa morrer, e ela morrer, e ele não era seu inimigo nem procurava o seu mal;</p>
@@ -5057,14 +5057,14 @@ window.BIBLE_READINGS = {
 <p><b>29.</b> E estas coisas vos serão por estatuto de direito a vossas gerações, em todas as vossas habitações.</p>
 <p><b>30.</b> Todo aquele que ferir a alguma pessoa, conforme ao dito das testemunhas, matarão o homicida: mas uma só testemunha não testemunhará contra algum, para que morra.</p>
 <p><b>31.</b> E não tomareis expiação pela vida o homicida, que culpado está de morte: antes certamente morrerá.</p>
-<p><b>32.</b> Tambem não tomareis expiação por aquele que se acolher á cidade do seu refugio, para tornar a habitar na terra, até a morte do sumo sacerdote.</p>
-<p><b>33.</b> Assim não profanareis a terra em que estaes; porque o sangue faz profanar a terra: e nenhuma expiação se fará pela terra por causa do sangue que se derramar n’ela, senão com o sangue d’aquele que o derramou.</p>
+<p><b>32.</b> Também não tomareis expiação por aquele que se acolher á cidade do seu refugio, para tornar a habitar na terra, até a morte do sumo sacerdote.</p>
+<p><b>33.</b> Assim não profanareis a terra em que estais; porque o sangue faz profanar a terra: e nenhuma expiação se fará pela terra por causa do sangue que se derramar n’ela, senão com o sangue d’aquele que o derramou.</p>
 <p><b>34.</b> Não contaminareis pois a terra na qual vós habitareis, no meio da qual eu habitarei: pois eu, o Senhor, habito no meio dos filhos d’Israel.</p>
 <h3>Números 36</h3>
-<p><b>1.</b> E chegaram os cabeças dos pães da geração dos filhos de Gilead, filho de Machir, filho de Manassés, das famílias dos filhos de José, e falaram diante de Moisés, e diante dos maioraes, cabeças dos pães dos filhos d’Israel,</p>
+<p><b>1.</b> E chegaram os cabeças dos pães da geração dos filhos de Gilead, filho de Machir, filho de Manassés, das famílias dos filhos de José, e falaram diante de Moisés, e diante dos maiorais, cabeças dos pães dos filhos d’Israel,</p>
 <p><b>2.</b> E disseram: O Senhor mandou dar esta terra a meu senhor por sorte, por herança aos filhos d’Israel: e a meu senhor foi ordenado pelo Senhor, que a herança do nosso irmão Selofad se désse a suas filhas.</p>
 <p><b>3.</b> E, casando-se elas com algum dos filhos das outras tribos dos filhos d’Israel, então a sua herança seria diminuida da herança de nossos pães, e acrescentada á herança da tribu de quem forem: assim se tiraria da sorte da nossa herança.</p>
-<p><b>4.</b> Vindo tambem o ano do jubileo dos filhos d’Israel, a sua herança se acrescentaria á herança da tribu d’aqueles com que se casarem: assim a sua herança será tirada da herança da tribu de nossos pães.</p>
+<p><b>4.</b> Vindo também o ano do jubileo dos filhos d’Israel, a sua herança se acrescentaria á herança da tribu d’aqueles com que se casarem: assim a sua herança será tirada da herança da tribu de nossos pães.</p>
 <p><b>5.</b> Então Moisés deu ordem aos filhos d’Israel, segundo o mandado do Senhor, dizendo: A tribu dos filhos de José fala bem.</p>
 <p><b>6.</b> Esta é a palavra que o Senhor mandou ácerca das filhas de Selofad, dizendo: Sejam por mulheres a quem bem parecer aos seus olhos, comtanto que se casem na familia da tribu de seu pae.</p>
 <p><b>7.</b> Assim a herança dos filhos d’Israel não passará de tribu em tribu: pois os filhos d’Israel se chegarão cada um á herança da tribu de seus pães.</p>
@@ -5080,9 +5080,9 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> Estas são as palavras que Moisés falou a todo o Israel d’áquem do Jordão, no deserto, na planicie defronte do Mar de Suph, entre Paran e Tophel, e Laban, e Hazeroth, e Dizahab.</p>
 <p><b>2.</b> Onze jornadas ha, desde Horeb, caminho da montanha de Seir, até Cades-barnea.</p>
 <p><b>3.</b> E sucedeu que, no ano quadragesimo, no mez undecimo, no primeiro dia do mez, Moisés falou aos filhos de Israel, conforme a tudo o que o Senhor lhe mandara ácerca d’eles,</p>
-<p><b>4.</b> Depois que feriu a Sehon, rei dos amorrheos, que habitava em Hesbon, e a Og, rei de Basan, que habitava em Astaroth, em Edrei.</p>
+<p><b>4.</b> Depois que feriu a Sehon, rei dos amorrheos, que habitava em Hesbom, e a Og, rei de Basan, que habitava em Astaroth, em Edrei.</p>
 <p><b>5.</b> D’áquem do Jordão, na terra de Moab, começou Moisés a declarar esta lei, dizendo:</p>
-<p><b>6.</b> O Senhor nosso Deus nos falou em Horeb, dizendo: Assás haveis estado n’este monte.</p>
+<p><b>6.</b> O Senhor nosso Deus nos falou em Horeb, dizendo: Assàs haveis estado n’este monte.</p>
 <p><b>7.</b> Virae-vos, e parti-vos, e ide á montanha dos amorrheos, e a todos os seus vizinhos, á planicie, e á montanha, e ao vale, e ao sul, e á ribeira do mar; á terra dos cananeus, e ao Libano, até ao grande rio, o rio Eufrates.</p>
 <p><b>8.</b> Vêdes aqui esta terra vol-a dei diante de vós: entrae e possui a terra que o Senhor jurou a vossos pães, Abrahão, Isaac, e Jacob, que a daria a eles e á sua semente depois d’eles.</p>
 <p><b>9.</b> E no mesmo tempo eu vos falei, dizendo: Eu não poderei levar-vos só.</p>
@@ -5095,7 +5095,7 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> E no mesmo tempo mandei a vossos juízes, dizendo: Ouvi a causa entre vossos irmãos, e julgae justamente entre o homem e seu irmão, e entre o estrangeiro que está com ele.</p>
 <p><b>17.</b> Não atentareis para pessoa alguma em juizo, ouvireis assim o pequeno como o grande: não temereis a face de ninguem, porque o juizo é de Deus; porém a causa que vos fôr difícil fareis vir a mim, e eu a ouvirei.</p>
 <p><b>18.</b> Assim n’aquele tempo vos ordenei todas as coisas que havieis de fazer.</p>
-<p><b>19.</b> Então partimos de Horeb, e caminhámos por todo aquele grande e tremendo deserto que vistes, pelo caminho das montanhas dos amorrheos, como o Senhor nosso Deus nos ordenara: e chegámos a Cades-barnea.</p>
+<p><b>19.</b> Então partimos de Horeb, e caminhàmos por todo aquele grande e tremendo deserto que vistes, pelo caminho das montanhas dos amorrheos, como o Senhor nosso Deus nos ordenara: e chegàmos a Cades-barnea.</p>
 <p><b>20.</b> Então eu vos disse: Chegados sois ás montanhas dos amorrheos, que o Senhor nosso Deus nos dará.</p>
 <p><b>21.</b> Eis aqui o Senhor teu Deus te deu esta terra diante de ti: sobe, possue-a, como te falou o Senhor Deus de teus pães: não temas, e não te assustes.</p>
 <p><b>22.</b> Então todos vós vos chegastes a mim, e dissestes: Mandemos homens adiante de nós, para que nos espiem a terra, e nos dêem resposta, por que caminho devemos subir a ela, e a que cidades devemos ir.</p>
@@ -5104,143 +5104,143 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> E tomaram do fruto da terra nas suas mãos, e nol-o trouxeram, e nos tornaram a dar resposta, e disseram: Boa é a terra que nos dá o Senhor nosso Deus.</p>
 <p><b>26.</b> Porém vós não quisestes subir: mas fostes rebeldes ao mandado do Senhor nosso Deus.</p>
 <p><b>27.</b> E murmurastes nas vossas tendas, e dissestes: Porquanto o Senhor nos aborrece, nos tirou da terra do Egito para nos entregar nas mãos dos amorrheos, para destruir-nos.</p>
-<p><b>28.</b> Para onde subiremos? nossos irmãos fizeram com que se derretesse o nosso coração, dizendo: Maior e mais alto é este povo do que nós, as cidades são grandes e fortificadas até aos céus; e tambem vimos ali filhos dos gigantes.</p>
-<p><b>29.</b> Então eu vos disse: Não vos espanteis, nem os temaes.</p>
+<p><b>28.</b> Para onde subiremos? nossos irmãos fizeram com que se derretesse o nosso coração, dizendo: Maior e mais alto é este povo do que nós, as cidades são grandes e fortificadas até aos céus; e também vimos ali filhos dos gigantes.</p>
+<p><b>29.</b> Então eu vos disse: Não vos espanteis, nem os temais.</p>
 <p><b>30.</b> O Senhor vosso Deus que vae adiante de vós, ele por vós pelejará, conforme a tudo o que fez comvosco, diante de vossos olhos, no Egito;</p>
-<p><b>31.</b> Como tambem no deserto, onde viste que o Senhor teu Deus n’ele te levou, como um homem leva seu filho, por todo o caminho que andastes, até chegardes a este logar.</p>
+<p><b>31.</b> Como também no deserto, onde viste que o Senhor teu Deus n’ele te levou, como um homem leva seu filho, por todo o caminho que andastes, até chegardes a este logar.</p>
 <p><b>32.</b> Mas nem por isso crestes ao Senhor vosso Deus,</p>
 <p><b>33.</b> Que foi adiante de vós por todo o caminho, para vos achar o logar onde vós deverieis acampar: de noite no fogo, para vos mostrar o caminho por onde havieis de andar, e de dia na nuvem.</p>
 <p><b>34.</b> Ouvindo pois o Senhor a voz das vossas palavras, indignou-se, e jurou, dizendo:</p>
 <p><b>35.</b> Nenhum dos homens d’esta maligna geração verá esta boa terra que jurei de dar a vossos pães,</p>
 <p><b>36.</b> Salvo Caleb, filho de Jefoné; ele a verá, e a terra que pisou darei a ele e a seus filhos: porquanto perseverou em seguir ao Senhor.</p>
-<p><b>37.</b> Tambem o Senhor se indignou contra mim por causa de vós, dizendo: Tambem tu lá não entrarás.</p>
+<p><b>37.</b> Também o Senhor se indignou contra mim por causa de vós, dizendo: Também tu lá não entraràs.</p>
 <p><b>38.</b> Josué, filho de Nun, que está em pé diante de ti, ele ali entrará: esforça-o, porque ele a fará herdar a Israel.</p>
 <p><b>39.</b> E vossos meninos, de que dissestes: Por presa serão: e vossos filhos, que hoje nem bem nem mal sabem, eles ali entrarão, e a eles, a darei, e eles a possuirão.</p>
 <p><b>40.</b> Porém vós virae-vos, e parti para o deserto, pelo caminho do Mar Vermelho.</p>
-<p><b>41.</b> Então respondestes, e me dissestes: Peccámos contra o Senhor: nós subiremos e pelejaremos, conforme a tudo o que nos ordenou o Senhor nosso Deus: e armastes-vos pois vós, cada um dos seus instrumentos de guerra, e estivestes prestes para subir á montanha.</p>
-<p><b>42.</b> E disse-me o Senhor: Dize-lhes: Não subaes nem pelejeis, pois não estou no meio de vós; para que não sejaes feridos diante de vossos inimigos.</p>
+<p><b>41.</b> Então respondestes, e me dissestes: Pecamos contra o Senhor: nós subiremos e pelejaremos, conforme a tudo o que nos ordenou o Senhor nosso Deus: e armastes-vos pois vós, cada um dos seus instrumentos de guerra, e estivestes prestes para subir á montanha.</p>
+<p><b>42.</b> E disse-me o Senhor: Dize-lhes: Não subais nem pelejeis, pois não estou no meio de vós; para que não sejais feridos diante de vossos inimigos.</p>
 <p><b>43.</b> Porém, falando-vos eu, não ouvistes: antes fostes rebeldes ao mandado do Senhor, e vos ensoberbecestes, e subistes á montanha.</p>
 <p><b>44.</b> E os amorrheos, que habitavam n’aquela montanha, vos sairam ao encontro; e perseguiram-vos como fazem as abelhas, e vos derrotaram desde Seir até Horma.</p>
 <p><b>45.</b> Tornando pois vós, e chorando perante o Senhor, o Senhor não ouviu a vossa voz, nem vos escutou.</p>
 <p><b>46.</b> Assim em Cades estivestes muitos dias, segundo os dias que ali estivestes.</p>
 <h3>Deuteronômio 2</h3>
-<p><b>1.</b> Depois virámo-nos, e caminhámos ao deserto, caminho do Mar Vermelho, como o Senhor me tinha dito, e muitos dias rodeámos a montanha de Seir.</p>
+<p><b>1.</b> Depois viràmo-nos, e caminhàmos ao deserto, caminho do Mar Vermelho, como o Senhor me tinha dito, e muitos dias rodeàmos a montanha de Seir.</p>
 <p><b>2.</b> Então o Senhor me falou, dizendo:</p>
-<p><b>3.</b> Assás tendes rodeado esta montanha: virae-vos para o norte.</p>
+<p><b>3.</b> Assàs tendes rodeado esta montanha: virae-vos para o norte.</p>
 <p><b>4.</b> E dá ordem ao povo, dizendo: Passareis pelos termos de vossos irmãos, os filhos de Esaú, que habitam em Seir: e eles terão medo de vós; porém guardae-vos bem,</p>
-<p><b>5.</b> Não vos entremetaes com eles, porque vos não darei da sua terra nem ainda a pisada da planta de um pé: porquanto a Esaú tenho dado a montanha de Seir por herança.</p>
-<p><b>6.</b> Comprareis d’eles, por dinheiro, comida para comerdes: e tambem água para beber d’eles comprareis por dinheiro.</p>
+<p><b>5.</b> Não vos entremetais com eles, porque vos não darei da sua terra nem ainda a pisada da planta de um pé: porquanto a Esaú tenho dado a montanha de Seir por herança.</p>
+<p><b>6.</b> Comprareis d’eles, por dinheiro, comida para comerdes: e também água para beber d’eles comprareis por dinheiro.</p>
 <p><b>7.</b> Pois o Senhor teu Deus te abençoou em toda a obra das tuas mãos; ele sabe que andas por este grande deserto: estes quarenta anos o Senhor teu Deus esteve contigo, coisa nenhuma te faltou.</p>
-<p><b>8.</b> Passando pois de nossos irmãos, os filhos de Esaú, que habitavam em Seir, desde o caminho da planicie de Elath e de Ezeon-geber, nos virámos e passámos o caminho do deserto de Moab.</p>
+<p><b>8.</b> Passando pois de nossos irmãos, os filhos de Esaú, que habitavam em Seir, desde o caminho da planicie de Elath e de Ezeon-geber, nos viràmos e passàmos o caminho do deserto de Moab.</p>
 <p><b>9.</b> Então o Senhor me disse: Não molestes a Moab, e não contendas com eles em peleja, porque te não darei herança da sua terra; porquanto tenho dado a Ar aos filhos de Lot por herança.</p>
 <p><b>10.</b> (Os emeos d’antes habitaram n’ela: um povo grande e numeroso, e alto como os gigantes;</p>
-<p><b>11.</b> Tambem estes foram contados por gigantes como os enaquins: e os moabitas os chamavam emeos.</p>
-<p><b>12.</b> D’antes os horeos tambem habitaram em Seir: porém os filhos de Esaú os lançaram fora, e os destruiram de diante de si, e habitaram no seu logar, assim como Israel fez á terra da sua herança, que o Senhor lhes tinha dado.)</p>
-<p><b>13.</b> Levantae-vos agora, e passae o ribeiro de Zered: assim passámos o ribeiro de Zered.</p>
-<p><b>14.</b> E os dias que caminhámos, desde Cades-barnea até que passámos o ribeiro de Zered, foram trinta e oito anos, até que toda aquela geração dos homens de guerra se consumiu do meio do arraial, como o Senhor lhes jurara.</p>
-<p><b>15.</b> Assim tambem foi contra eles a mão do Senhor, para os destruir do meio do arraial até os haver consumido.</p>
+<p><b>11.</b> Também estes foram contados por gigantes como os enaquins: e os moabitas os chamavam emeos.</p>
+<p><b>12.</b> D’antes os horeos também habitaram em Seir: porém os filhos de Esaú os lançaram fora, e os destruiram de diante de si, e habitaram no seu logar, assim como Israel fez á terra da sua herança, que o Senhor lhes tinha dado.)</p>
+<p><b>13.</b> Levantae-vos agora, e passae o ribeiro de Zered: assim passàmos o ribeiro de Zered.</p>
+<p><b>14.</b> E os dias que caminhàmos, desde Cades-barnea até que passàmos o ribeiro de Zered, foram trinta e oito anos, até que toda aquela geração dos homens de guerra se consumiu do meio do arraial, como o Senhor lhes jurara.</p>
+<p><b>15.</b> Assim também foi contra eles a mão do Senhor, para os destruir do meio do arraial até os haver consumido.</p>
 <p><b>16.</b> E sucedeu que, sendo já consumidos todos os homens de guerra, pela morte, do meio do arraial.</p>
 <p><b>17.</b> O Senhor me falou, dizendo:</p>
-<p><b>18.</b> Hoje passarás a Ar, pelos termos de Moab;</p>
-<p><b>19.</b> E te chegarás até defronte dos filhos de Ammon: não os molestes, e com eles não contendas: porque da terra dos filhos de Ammon te não darei herança, porquanto aos filhos de Lot a tenho dado por herança.</p>
-<p><b>20.</b> (Tambem esta foi contada por terra de gigantes; d’antes n’ela habitavam gigantes, e os amonitas os chamavam zamzumeos:</p>
+<p><b>18.</b> Hoje passaràs a Ar, pelos termos de Moab;</p>
+<p><b>19.</b> E te chegaràs até defronte dos filhos de Ammon: não os molestes, e com eles não contendas: porque da terra dos filhos de Ammon te não darei herança, porquanto aos filhos de Lot a tenho dado por herança.</p>
+<p><b>20.</b> (Também esta foi contada por terra de gigantes; d’antes n’ela habitavam gigantes, e os amonitas os chamavam zamzumeos:</p>
 <p><b>21.</b> Um povo grande, e numeroso, e alto, como os gigantes: e o Senhor os destruiu de diante de si, e eles os lançaram fora, e habitaram no seu logar;</p>
 <p><b>22.</b> Assim como fez com os filhos d’Esaú, que habitavam em Seir, de diante dos quais destruiu os horeos, e eles os lançaram fora, e habitaram no seu logar até este dia;</p>
-<p><b>23.</b> Tambem os caftoreos, que sairam de Caftor, destruiram os aveos, que habitavam em Kazerim até Gaza, e habitaram no seu logar).</p>
-<p><b>24.</b> Levantae-vos, parti e passae o ribeiro d’Arnon; eis-aqui na tua mão tenho dado a Sehon, amorrheo, rei de Hesbon, e a sua terra; começa a possuil-a, e contende com eles em peleja.</p>
+<p><b>23.</b> Também os caftoreos, que sairam de Caftor, destruiram os aveos, que habitavam em Kazerim até Gaza, e habitaram no seu logar).</p>
+<p><b>24.</b> Levantae-vos, parti e passae o ribeiro d’Arnon; eis-aqui na tua mão tenho dado a Sehon, amorrheo, rei de Hesbom, e a sua terra; começa a possuil-a, e contende com eles em peleja.</p>
 <p><b>25.</b> N’este dia começarei a pôr um terror e um temor de ti diante dos povos que estão debaixo de todo o céu: os que ouvirem a tua fama tremerão diante de ti e se angustiarão.</p>
-<p><b>26.</b> Então mandei mensageiros desde o deserto de Quedemoth a Sehon, rei de Hesbon, com palavras de paz, dizendo:</p>
+<p><b>26.</b> Então mandei mensageiros desde o deserto de Quedemoth a Sehon, rei de Hesbom, com palavras de paz, dizendo:</p>
 <p><b>27.</b> Deixa-me passar pela tua terra: somente pela estrada irei; não me desviarei para a direita nem para a esquerda.</p>
 <p><b>28.</b> A comida que eu coma vender-m’a-has por dinheiro, e dar-me-has por dinheiro a água que beba: tão somente deixa-me passar a pé;</p>
 <p><b>29.</b> Como fizeram comigo os filhos d’Esaú, que habitam em Seir, e os moabitas que habitam em Ar: até que eu passe o Jordão, a terra que o Senhor nosso Deus nos ha de dar.</p>
-<p><b>30.</b> Mas Sehon, rei de Hesbon, não nos quiz deixar passar por si, porquanto o Senhor teu Deus endurecera o seu espirito, e fizera obstinado o seu coração, por t’o dar na tua mão, como n’este dia se vê.</p>
+<p><b>30.</b> Mas Sehon, rei de Hesbom, não nos quiz deixar passar por si, porquanto o Senhor teu Deus endurecera o seu espirito, e fizera obstinado o seu coração, por t’o dar na tua mão, como n’este dia se vê.</p>
 <p><b>31.</b> E o Senhor me disse: Eis-aqui, tenho começado a dar-te Sehon, e a sua terra diante de ti: começa pois a possuil-a, para que herdes a sua terra.</p>
 <p><b>32.</b> E Sehon saiu-nos ao encontro, ele e todo o seu povo, á peleja, a Jahaz:</p>
 <p><b>33.</b> E o Senhor nosso Deus nol-o deu diante de nós, e o ferimos a ele, e a seus filhos, e a todo o seu povo.</p>
-<p><b>34.</b> E n’aquele tempo tomámos todas as suas cidades, e destruimos todas as cidades, homens, e mulheres e crianças: não deixámos a ninguem.</p>
-<p><b>35.</b> Somente tomámos em presa o gado para nós, e o despojo das cidades que tinhamos tomado.</p>
+<p><b>34.</b> E n’aquele tempo tomàmos todas as suas cidades, e destruimos todas as cidades, homens, e mulheres e crianças: não deixàmos a ninguem.</p>
+<p><b>35.</b> Somente tomàmos em presa o gado para nós, e o despojo das cidades que tinhamos tomado.</p>
 <p><b>36.</b> Desde Aroer, que está á borda do ribeiro d’Arnon, e a cidade que está junto ao ribeiro, até Gilead, nenhuma cidade houve que de nós escapasse: tudo isto o Senhor nosso Deus nos entregou diante de nós.</p>
 <p><b>37.</b> Somente á terra dos filhos de Ammon não chegaste: nem a toda a borda do ribeiro de Jabbok, nem ás cidades da montanha, nem a coisa alguma que nos prohibira o Senhor nosso Deus.</p>
 <h3>Deuteronômio 3</h3>
-<p><b>1.</b> Depois nós virámos e subimos o caminho de Basan: e Og rei de Basan, nos saiu ao encontro, ele e todo o seu povo, á peleja em Edrei.</p>
-<p><b>2.</b> Então o Senhor me disse: Não temas, porque a ele e a todo o seu povo, e a sua terra, tenho dado na tua mão: e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbon.</p>
-<p><b>3.</b> E tambem o Senhor nosso Deus nos deu na nossa mão a Og, rei de Basan, e a todo o seu povo: de maneira que o ferimos, até que ninguem lhe ficou de restante.</p>
-<p><b>4.</b> E n’aquele tempo tomámos todas as suas cidades: nenhuma cidade houve que lhes não tomassemos: sessenta cidades, toda a borda da terra d’Argob, o reino d’Og em Basan.</p>
+<p><b>1.</b> Depois nós viràmos e subimos o caminho de Basan: e Og rei de Basan, nos saiu ao encontro, ele e todo o seu povo, á peleja em Edrei.</p>
+<p><b>2.</b> Então o Senhor me disse: Não temas, porque a ele e a todo o seu povo, e a sua terra, tenho dado na tua mão: e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbom.</p>
+<p><b>3.</b> E também o Senhor nosso Deus nos deu na nossa mão a Og, rei de Basan, e a todo o seu povo: de maneira que o ferimos, até que ninguem lhe ficou de restante.</p>
+<p><b>4.</b> E n’aquele tempo tomàmos todas as suas cidades: nenhuma cidade houve que lhes não tomassemos: sessenta cidades, toda a borda da terra d’Argob, o reino d’Og em Basan.</p>
 <p><b>5.</b> Todas estas cidades eram fortificadas com altos muros, portas e ferrolhos: de mais d’outras muitas cidades sem muros.</p>
-<p><b>6.</b> E destruimol-as como fizemos a Sehon, rei de Hesbon, destruindo todas as cidades, homens, mulheres e crianças.</p>
-<p><b>7.</b> Porém todo o gado, e o despojo das cidades, tomámos para nós por presa.</p>
-<p><b>8.</b> Assim n’aquele tempo tomámos a terra da mão d’aqueles dois reis dos amorrheos, que estavam d’áquem do Jordão: desde o rio d’Arnon, até ao monte de Hermon;</p>
+<p><b>6.</b> E destruimol-as como fizemos a Sehon, rei de Hesbom, destruindo todas as cidades, homens, mulheres e crianças.</p>
+<p><b>7.</b> Porém todo o gado, e o despojo das cidades, tomàmos para nós por presa.</p>
+<p><b>8.</b> Assim n’aquele tempo tomàmos a terra da mão d’aqueles dois reis dos amorrheos, que estavam d’áquem do Jordão: desde o rio d’Arnon, até ao monte de Hermon;</p>
 <p><b>9.</b> (Os Sidonios a Hermon chamam Sirion; porém os amorrheos o chamam Senir);</p>
 <p><b>10.</b> Todas as cidades da terra plana, e todo o Gilead, e todo o Basan, até Salcha e Edrei, cidades do reino d’Og em Basan.</p>
 <p><b>11.</b> Porque só Og, o rei de Basan, ficou do resto dos gigantes; eis que o seu leito, um leito de ferro, não está porventura em Rabba dos filhos d’Ammon? de nove covados o seu comprimento, e de quatro covados a sua largura, pelo covado d’um homem.</p>
-<p><b>12.</b> Tomámos pois esta terra em possessão n’aquele tempo: desde Aroer, que está junto ao ribeiro d’Arnon, e a metade da montanha de Gilead, com as suas cidades, tenho dado aos rubenitas e gaditas.</p>
-<p><b>13.</b> E o resto de Gilead, como tambem todo o Basan, o reino d’Og, dei á meia tribu de Manassés; toda aquela borda da terra d’Argob, por todo o Basan, se chamava a terra dos gigantes.</p>
+<p><b>12.</b> Tomàmos pois esta terra em possessão n’aquele tempo: desde Aroer, que está junto ao ribeiro d’Arnon, e a metade da montanha de Gilead, com as suas cidades, tenho dado aos rubenitas e gaditas.</p>
+<p><b>13.</b> E o resto de Gilead, como também todo o Basan, o reino d’Og, dei á meia tribu de Manassés; toda aquela borda da terra d’Argob, por todo o Basan, se chamava a terra dos gigantes.</p>
 <p><b>14.</b> Jair, filho de Manassés, alcançou toda a borda da terra de Argob, até ao termo dos gesuritas, e maachatitas, e a chamou de seu nome, Basan-havot-jair até este dia.</p>
 <p><b>15.</b> E a Machir dei Gilead.</p>
 <p><b>16.</b> Mas aos rubenitas e gaditas dei desde Gilead até ao ribeiro d’Arnon, o meio do ribeiro, e o termo: e até ao ribeiro de Jabbok, o termo dos filhos d’Ammon.</p>
-<p><b>17.</b> Como tambem a campina, e o Jordão com o termo: desde Cinnereth até ao mar da campina, o Mar Salgado, abaixo d’Asdoth-pisga para o oriente.</p>
+<p><b>17.</b> Como também a campina, e o Jordão com o termo: desde Cinnereth até ao mar da campina, o Mar Salgado, abaixo d’Asdoth-pisga para o oriente.</p>
 <p><b>18.</b> E vos dei ordem mais no mesmo tempo, dizendo: O Senhor vosso Deus vos deu esta terra, para possuil-a: passae pois armados vós, todos os homens valentes, diante de vossos irmãos, os filhos d’Israel.</p>
 <p><b>19.</b> Tão somente vossas mulheres, e vossas crianças, e vosso gado (porque eu sei que tendes muito gado) ficarão nas vossas cidades, que já vos tenho dado,</p>
-<p><b>20.</b> Até que o Senhor dê descanço a vossos irmãos como a vós: para que eles herdem tambem a terra que o Senhor vosso Deus lhes ha de dar d’além do Jordão: então voltareis cada qual á sua herança que já vos tenho dado.</p>
-<p><b>21.</b> Tambem dei ordem a Josué no mesmo tempo, dizendo: Os teus olhos vêem tudo o que o Senhor vosso Deus tem feito a estes dois reis; assim fará o Senhor a todos os reinos, a que tu passarás.</p>
-<p><b>22.</b> Não os temaes: porque o Senhor vosso Deus é o que peleja por vós.</p>
-<p><b>23.</b> Tambem eu pedi graça ao Senhor no mesmo tempo, dizendo:</p>
+<p><b>20.</b> Até que o Senhor dê descanço a vossos irmãos como a vós: para que eles herdem também a terra que o Senhor vosso Deus lhes ha de dar d’além do Jordão: então voltareis cada qual á sua herança que já vos tenho dado.</p>
+<p><b>21.</b> Também dei ordem a Josué no mesmo tempo, dizendo: Os teus olhos vêem tudo o que o Senhor vosso Deus tem feito a estes dois reis; assim fará o Senhor a todos os reinos, a que tu passaràs.</p>
+<p><b>22.</b> Não os temais: porque o Senhor vosso Deus é o que peleja por vós.</p>
+<p><b>23.</b> Também eu pedi graça ao Senhor no mesmo tempo, dizendo:</p>
 <p><b>24.</b> Senhor JEHOVAH! já começaste a mostrar ao teu servo a tua grandeza e a tua forte mão: porque, que Deus ha nos céus e na terra, que possa obrar segundo as tuas obras, e segundo a tua fortaleza?</p>
 <p><b>25.</b> Rogo-te que me deixes passar, para que veja esta boa terra que está d’além do Jordão; esta boa montanha, e o Libano.</p>
 <p><b>26.</b> Porém o Senhor indignou-se muito contra mim por causa de vós, e não me ouviu; antes me disse: Baste-te; não me fales mais n’este negocio:</p>
-<p><b>27.</b> Sobe ao cume de Pisga, e levanta os teus olhos ao ocidente, e ao norte, e ao sul, e ao oriente, e vê com os teus olhos: porque não passarás este Jordão.</p>
+<p><b>27.</b> Sobe ao cume de Pisga, e levanta os teus olhos ao ocidente, e ao norte, e ao sul, e ao oriente, e vê com os teus olhos: porque não passaràs este Jordão.</p>
 <p><b>28.</b> Manda pois a Josué, e esforça-o, e conforta-o; porque ele passará diante d’este povo, e o fará possuir a terra que vires.</p>
-<p><b>29.</b> Assim ficámos n’este vale, defronte de Beth-peor.</p>
+<p><b>29.</b> Assim ficàmos n’este vale, defronte de Beth-peor.</p>
   `,
   49: `
 <h3>Deuteronômio 4</h3>
-<p><b>1.</b> Agora, pois, ó Israel, ouve os estatutos e os juízos que eu vos ensino, para os fazerdes: para que vivaes, e entreis, e possuaes a terra que o Senhor Deus de vossos pães vos dá.</p>
+<p><b>1.</b> Agora, pois, ó Israel, ouve os estatutos e os juízos que eu vos ensino, para os fazerdes: para que vivais, e entreis, e possuais a terra que o Senhor Deus de vossos pães vos dá.</p>
 <p><b>2.</b> Não acrescentareis á palavra que vos mando, nem diminuireis d’ela, para que guardeis os mandamentos do Senhor vosso Deus, que eu vos mando.</p>
 <p><b>3.</b> Os vossos olhos teem visto o que Deus fez por Baal-peor; pois a todo o homem que seguiu a Baal-peor o Senhor teu Deus consumiu do meio de ti.</p>
-<p><b>4.</b> Porém vós, que vos chegastes ao Senhor vosso Deus, hoje todos estaes vivos.</p>
-<p><b>5.</b> Vêdes aqui vos tenho ensinado estatutos e juízos, como me mandou o Senhor meu Deus: para que assim façaes no meio da terra a qual ides a herdar.</p>
+<p><b>4.</b> Porém vós, que vos chegastes ao Senhor vosso Deus, hoje todos estais vivos.</p>
+<p><b>5.</b> Vêdes aqui vos tenho ensinado estatutos e juízos, como me mandou o Senhor meu Deus: para que assim façais no meio da terra a qual ides a herdar.</p>
 <p><b>6.</b> Guardae-os pois, e fazei-os, porque esta será a vossa sabedoria e o vosso entendimento perante os olhos dos povos, que ouvirão todos estes estatutos, e dirão: Este grande povo só é gente sabia e entendida.</p>
 <p><b>7.</b> Porque, que gente ha tão grande, que tenha deuses tão chegados como o Senhor nosso Deus, todas as vezes que o chamamos?</p>
 <p><b>8.</b> E que gente ha tão grande, que tenha estatutos e juízos tão justos como toda esta lei que hoje dou perante vós?</p>
-<p><b>9.</b> Tão somente guarda-te a ti mesmo, e guarda bem a tua alma, que te não esqueças d’aquelas coisas que os teus olhos teem visto, e se não apartem do teu coração todos os dias da tua vida: e as farás saber a teus filhos, e aos filhos de teus filhos:</p>
+<p><b>9.</b> Tão somente guarda-te a ti mesmo, e guarda bem a tua alma, que te não esqueças d’aquelas coisas que os teus olhos teem visto, e se não apartem do teu coração todos os dias da tua vida: e as faràs saber a teus filhos, e aos filhos de teus filhos:</p>
 <p><b>10.</b> O dia em que estiveste perante o Senhor teu Deus em Horeb, quando o Senhor me disse: Ajunta-me este povo, e os farei ouvir as minhas palavras, e aprendel-as-hão, para me temerem todos os dias que na terra viverem, e as ensinarão a seus filhos;</p>
 <p><b>11.</b> E vós vos chegastes, e vos pusestes ao pé do monte: e o monte ardia em fogo até ao meio dos céus, e havia trevas, e nuvens e escuridão;</p>
 <p><b>12.</b> Então o Senhor vos falou do meio do fogo: a voz das palavras ouvistes; porém, além da voz, não vistes similhança nenhuma.</p>
-<p><b>13.</b> Então vos anunciou ele o seu concerto, que vos ordenou fazer, os dez mandamentos, e os escreveu em duas tábuas de pedra.</p>
-<p><b>14.</b> Tambem o Senhor me ordenou ao mesmo tempo que vos ensinasse estatutos e juízos, para que os fizesseis na terra a qual passaes a possuir.</p>
+<p><b>13.</b> Então vos anunciou ele o seu concerto, que vos ordenou fazer, os dez mandamentos, e os escreveu em duas tàbuas de pedra.</p>
+<p><b>14.</b> Também o Senhor me ordenou ao mesmo tempo que vos ensinasse estatutos e juízos, para que os fizesseis na terra a qual passais a possuir.</p>
 <p><b>15.</b> Guardae pois com diligencia as vossas almas, pois similhança nenhuma vistes no dia em que o Senhor vosso Deus em Horeb falou comvosco do meio do fogo;</p>
-<p><b>16.</b> Para que não vos corrompaes, e vos façaes alguma esculptura, similhança de imagem, figura de macho ou de femea;</p>
+<p><b>16.</b> Para que não vos corrompais, e vos façais alguma esculptura, similhança de imagem, figura de macho ou de femea;</p>
 <p><b>17.</b> Figura d’algum animal que haja na terra; figura d’alguma ave aligera que vôa pelos céus;</p>
 <p><b>18.</b> Figura d’algum animal que anda de rastos sobre a terra; figura d’algum peixe que esteja nas águas debaixo da terra;</p>
 <p><b>19.</b> Que não levantes os teus olhos aos céus e vejas o sol, e a lua, e as estrelas, todo o exercito dos céus; e sejas impelido a que te inclines perante eles, e sirvas áqueles que o Senhor teu Deus repartiu a todos os povos debaixo de todos os céus.</p>
-<p><b>20.</b> Mas o Senhor vos tomou, e vos tirou do forno de ferro do Egito, para que lhe sejaes por povo hereditario, como n’este dia se vê.</p>
-<p><b>21.</b> Tambem o Senhor se indignou contra mim por causa das vossas palavras, e jurou que eu não passaria o Jordão, e que não entraria na boa terra que o Senhor teu Deus te dará por herança.</p>
+<p><b>20.</b> Mas o Senhor vos tomou, e vos tirou do forno de ferro do Egito, para que lhe sejais por povo hereditario, como n’este dia se vê.</p>
+<p><b>21.</b> Também o Senhor se indignou contra mim por causa das vossas palavras, e jurou que eu não passaria o Jordão, e que não entraria na boa terra que o Senhor teu Deus te dará por herança.</p>
 <p><b>22.</b> Porque eu n’esta terra morrerei, não passarei o Jordão: porém vós o passareis, e possuireis aquela boa terra.</p>
-<p><b>23.</b> Guardae-vos de que vos esqueçaes do concerto do Senhor vosso Deus, que tem feito comvosco, e vos façaes esculptura alguma, imagem d’alguma coisa que o Senhor vosso Deus vos prohibiu.</p>
+<p><b>23.</b> Guardae-vos de que vos esqueçais do concerto do Senhor vosso Deus, que tem feito comvosco, e vos façais esculptura alguma, imagem d’alguma coisa que o Senhor vosso Deus vos prohibiu.</p>
 <p><b>24.</b> Porque o Senhor teu Deus é um fogo que consome, um Deus zeloso.</p>
 <p><b>25.</b> Quando pois gerardes filhos, e filhos de filhos, e vos envelhecerdes na terra, e vos corromperdes, e fizerdes alguma esculptura, similhança d’alguma coisa, e fizerdes mal aos olhos do Senhor, para o provocar á ira:</p>
-<p><b>26.</b> Hoje tomo por testemunhas contra vós o céu e a terra, que certamente perecereis depressa da terra, a qual passaes o Jordão a possuir: não prolongareis os vossos dias n’ela, antes sereis de todo destruidos.</p>
+<p><b>26.</b> Hoje tomo por testemunhas contra vós o céu e a terra, que certamente perecereis depressa da terra, a qual passais o Jordão a possuir: não prolongareis os vossos dias n’ela, antes sereis de todo destruidos.</p>
 <p><b>27.</b> E o Senhor vos espalhará entre os povos, e ficareis poucos em numero entre as gentes ás quais o Senhor vos conduzirá.</p>
 <p><b>28.</b> E ali servireis a deuses que são obra de mãos de homens, madeira e pedra, que não vêem nem ouvem, nem comem nem cheiram.</p>
-<p><b>29.</b> Então d’ali buscarás ao Senhor teu Deus, e o acharás, quando o buscares de todo o teu coração e de toda a tua alma.</p>
-<p><b>30.</b> Quando estiveres em angustia, e todas estas coisas te alcançarem, então no fim de dias te virarás ao Senhor teu Deus, e ouvirás a sua voz.</p>
+<p><b>29.</b> Então d’ali buscaràs ao Senhor teu Deus, e o acharàs, quando o buscares de todo o teu coração e de toda a tua alma.</p>
+<p><b>30.</b> Quando estiveres em angustia, e todas estas coisas te alcançarem, então no fim de dias te viraràs ao Senhor teu Deus, e ouviràs a sua voz.</p>
 <p><b>31.</b> Porquanto o Senhor teu Deus é Deus misericordioso; e não te desamparará, nem te destruirá, nem se esquecerá do concerto que jurou a teus pães.</p>
-<p><b>32.</b> Porque, pergunta agora aos tempos passados, que te precederam desde o dia em que Deus creou o homem sobre a terra, desde uma extremidade do céu até á outra, se sucedeu jámais coisa tão grande como esta, ou se se ouviu coisa como esta?</p>
+<p><b>32.</b> Porque, pergunta agora aos tempos passados, que te precederam desde o dia em que Deus creou o homem sobre a terra, desde uma extremidade do céu até á outra, se sucedeu jàmais coisa tão grande como esta, ou se se ouviu coisa como esta?</p>
 <p><b>33.</b> Ou se algum povo ouviu a voz de Deus falando do meio do fogo, como tu a ouviste, e ficou vivo?</p>
 <p><b>34.</b> Ou se um Deus intentou ir tomar para si um povo do meio de outro povo com provas, com sinais, e com milagres, e com peleja, e com mão forte, e com braço estendido, e com grandes espantos, conforme a tudo quanto o Senhor vosso Deus vos fez no Egito aos vossos olhos?</p>
 <p><b>35.</b> A ti te foi mostrado para que soubesses que o Senhor é Deus: nenhum outro ha senão ele.</p>
 <p><b>36.</b> Desde os céus te fez ouvir a sua voz, para te ensinar, e sobre a terra te mostrou o seu grande fogo, e ouviste as suas palavras do meio do fogo.</p>
 <p><b>37.</b> E, porquanto amava teus pães, e escolhera a sua semente depois d’eles, te tirou do Egito diante de si, com a sua grande força:</p>
 <p><b>38.</b> Para lançar fora de diante de ti gentes maiores e mais poderosas do que tu, para te introduzir n’ela, e te dar a sua terra por herança, como n’este dia se vê.</p>
-<p><b>39.</b> Pelo que hoje saberás, e reflectirás no teu coração, que só o Senhor é Deus em cima no céu, e em baixo na terra; nenhum outro ha.</p>
-<p><b>40.</b> E guardarás os teus estatutos e os seus mandamentos, que te ordeno hoje, para que bem te vá a ti, e a teus filhos depois de ti, e para que prolongues os dias na terra que o Senhor teu Deus te dá para todo o sempre.</p>
+<p><b>39.</b> Pelo que hoje saberàs, e reflectiràs no teu coração, que só o Senhor é Deus em cima no céu, e em baixo na terra; nenhum outro ha.</p>
+<p><b>40.</b> E guardaràs os teus estatutos e os seus mandamentos, que te ordeno hoje, para que bem te vá a ti, e a teus filhos depois de ti, e para que prolongues os dias na terra que o Senhor teu Deus te dá para todo o sempre.</p>
 <p><b>41.</b> Então Moisés separou três cidades d’áquem do Jordão, da banda do nascimento do sol;</p>
 <p><b>42.</b> Para que ali se acolhesse o homicida que de improviso matasse o seu proximo a quem d’antes não tivesse odio algum: e se acolhesse a uma d’estas cidades, e vivesse;</p>
 <p><b>43.</b> A Bezer, no deserto, na terra plana, para os rubenitas; e a Ramoth, em Gilead, para os gaditas; e a Golan, em Basan, para os manassitas.</p>
-<p><b>44.</b> Esta é pois a lei que Moisés propoz aos filhos de Israel.</p>
+<p><b>44.</b> Esta é pois a lei que Moisés propôs aos filhos de Israel.</p>
 <p><b>45.</b> Estes são os testemunhos, e os estatutos, e os juízos, que Moisés falou aos filhos de Israel, havendo saido do Egito;</p>
-<p><b>46.</b> D’aquem do Jordão, no vale defronte de Beth-peor, na terra de Sehon, rei dos amorrheos, que habitava em Hesbon: a quem feriu Moisés e os filhos de Israel, havendo eles saido do Egito.</p>
-<p><b>47.</b> E tomaram a sua terra em possessão, como tambem a terra de Og, rei de Basan, dois reis dos amorrheos, que estavam d’áquem do Jordão, da banda do nascimento do sol.</p>
+<p><b>46.</b> D’aquem do Jordão, no vale defronte de Beth-peor, na terra de Sehon, rei dos amorrheos, que habitava em Hesbom: a quem feriu Moisés e os filhos de Israel, havendo eles saido do Egito.</p>
+<p><b>47.</b> E tomaram a sua terra em possessão, como também a terra de Og, rei de Basan, dois reis dos amorrheos, que estavam d’áquem do Jordão, da banda do nascimento do sol.</p>
 <p><b>48.</b> Desde Aroer, que está á borda do ribeiro de Arnon, até ao monte de Sion, que é Hermon,</p>
 <p><b>49.</b> E toda a campina d’áquem do Jordão, da banda do oriente, até ao mar da campina, abaixo de Asdoth-pisga.</p>
 <h3>Deuteronômio 5</h3>
@@ -5250,99 +5250,99 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Cara a cara o Senhor falou comnosco no monte, do meio do fogo</p>
 <p><b>5.</b> (N’aquele tempo eu estava em pé entre o Senhor e vós, para vos notificar a palavra do Senhor: porque temestes o fogo, e não subistes ao monte), dizendo:</p>
 <p><b>6.</b> Eu sou o Senhor teu Deus, que te tirei da terra do Egito, da casa da servidão:</p>
-<p><b>7.</b> Não terás outros deuses diante de mim;</p>
-<p><b>8.</b> Não farás para ti imagem de esculptura, nem similhança alguma do que ha em cima no céu, nem em baixo na terra, nem nas águas debaixo da terra:</p>
-<p><b>9.</b> Não te encurvarás a elas, nem as servirás: porque Eu, o Senhor teu Deus, sou Deus zeloso, que visito a maldade dos pães sobre os filhos, até á terceira e quarta geração d’aqueles que me aborrecem,</p>
+<p><b>7.</b> Não teràs outros deuses diante de mim;</p>
+<p><b>8.</b> Não faràs para ti imagem de esculptura, nem similhança alguma do que ha em cima no céu, nem em baixo na terra, nem nas águas debaixo da terra:</p>
+<p><b>9.</b> Não te encurvaràs a elas, nem as serviràs: porque Eu, o Senhor teu Deus, sou Deus zeloso, que visito a maldade dos pães sobre os filhos, até á terceira e quarta geração d’aqueles que me aborrecem,</p>
 <p><b>10.</b> E faço misericordia em milhares aos que me amam, e guardam os meus mandamentos.</p>
-<p><b>11.</b> Não tomarás o nome do Senhor teu Deus em vão: porque o Senhor não terá por inocente ao que tomar o seu nome em vão;</p>
-<p><b>12.</b> Guarda o dia de sábado, para o santificar, como te ordenou o Senhor teu Deus.</p>
-<p><b>13.</b> Seis dias trabalharás, e farás toda a tua obra,</p>
-<p><b>14.</b> Mas o setimo dia é o sábado do Senhor teu Deus: não farás nenhuma obra n’ele, nem tu, nem teu filho, nem tua filha, nem o teu servo, nem a tua serva, nem o teu boi, nem o teu jumento, nem animal algum teu, nem o estrangeiro que está dentro de tuas portas: para que o teu servo e a tua serva descancem como tu:</p>
-<p><b>15.</b> Porque te lembrarás que foste servo na terra do Egito, e que o Senhor teu Deus te tirou d’ali com mão forte e braço estendido: pelo que o Senhor teu Deus te ordenou que guardasses o dia de sábado.</p>
+<p><b>11.</b> Não tomaràs o nome do Senhor teu Deus em vão: porque o Senhor não terá por inocente ao que tomar o seu nome em vão;</p>
+<p><b>12.</b> Guarda o dia de sàbado, para o santificar, como te ordenou o Senhor teu Deus.</p>
+<p><b>13.</b> Seis dias trabalharàs, e faràs toda a tua obra,</p>
+<p><b>14.</b> Mas o setimo dia é o sàbado do Senhor teu Deus: não faràs nenhuma obra n’ele, nem tu, nem teu filho, nem tua filha, nem o teu servo, nem a tua serva, nem o teu boi, nem o teu jumento, nem animal algum teu, nem o estrangeiro que está dentro de tuas portas: para que o teu servo e a tua serva descancem como tu:</p>
+<p><b>15.</b> Porque te lembraràs que foste servo na terra do Egito, e que o Senhor teu Deus te tirou d’ali com mão forte e braço estendido: pelo que o Senhor teu Deus te ordenou que guardasses o dia de sàbado.</p>
 <p><b>16.</b> Honra a teu pae e a tua mãe, como o Senhor teu Deus te ordenou, para que se prolonguem os teus dias, e para que te vá bem na terra que te dá o Senhor teu Deus.</p>
-<p><b>17.</b> Não matarás.</p>
-<p><b>18.</b> E não adulterarás.</p>
-<p><b>19.</b> E não furtarás.</p>
-<p><b>20.</b> E não dirás falso testemunho contra o teu proximo;</p>
-<p><b>21.</b> E não cobiçarás a mulher do teu proximo: e não desejarás a casa do teu proximo, nem o seu campo, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem coisa alguma do teu proximo.</p>
-<p><b>22.</b> Estas palavras falou o Senhor a toda a vossa congregação no monte do meio do fogo, da nuvem e da escuridade, com grande voz, e nada acrescentou: e as escreveu em duas tábuas de pedra, e a mim m’as deu.</p>
+<p><b>17.</b> Não mataràs.</p>
+<p><b>18.</b> E não adulteraràs.</p>
+<p><b>19.</b> E não furtaràs.</p>
+<p><b>20.</b> E não diràs falso testemunho contra o teu proximo;</p>
+<p><b>21.</b> E não cobiçaràs a mulher do teu proximo: e não desejaràs a casa do teu proximo, nem o seu campo, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem coisa alguma do teu proximo.</p>
+<p><b>22.</b> Estas palavras falou o Senhor a toda a vossa congregação no monte do meio do fogo, da nuvem e da escuridade, com grande voz, e nada acrescentou: e as escreveu em duas tàbuas de pedra, e a mim m’as deu.</p>
 <p><b>23.</b> E sucedeu que, ouvindo a voz do meio das trevas, e vendo o monte ardendo em fogo, vos achegastes a mim, todos os Cabeças das vossas tribos, e vossos anciãos;</p>
 <p><b>24.</b> E dissestes: Eis aqui o Senhor vosso Deus nos fez ver a sua gloria e a sua grandeza, e ouvimos a sua voz do meio do fogo: hoje vimos que Deus fala com o homem, e que o homem fica vivo.</p>
 <p><b>25.</b> Agora pois, porque morreriamos? pois este grande fogo nos consumiria: se ainda mais ouvissemos a voz do Senhor nosso Deus, morreriamos.</p>
 <p><b>26.</b> Porque, quem ha de toda a carne, que ouviu a voz do Deus vivente falando do meio do fogo, como nós, e ficou vivo?</p>
-<p><b>27.</b> Chega-te tu, e ouve tudo o que disser o Senhor nosso Deus: e tu nos dirás tudo o que te disser o Senhor nosso Deus, e o ouviremos, e o faremos.</p>
-<p><b>28.</b> Ouvindo pois o Senhor a voz das vossas palavras, quando me faláveis a mim, o Senhor me disse: Eu ouvi a voz das palavras d’este povo, que te disseram: em tudo falaram eles bem.</p>
+<p><b>27.</b> Chega-te tu, e ouve tudo o que disser o Senhor nosso Deus: e tu nos diràs tudo o que te disser o Senhor nosso Deus, e o ouviremos, e o faremos.</p>
+<p><b>28.</b> Ouvindo pois o Senhor a voz das vossas palavras, quando me falàveis a mim, o Senhor me disse: Eu ouvi a voz das palavras d’este povo, que te disseram: em tudo falaram eles bem.</p>
 <p><b>29.</b> Quem dera que eles tivessem tal coração que me temessem, e guardassem todos os meus mandamentos todos os dias! para que bem lhes fosse a eles e a seus filhos para sempre.</p>
 <p><b>30.</b> Vae, dize-lhes: Tornae-vos ás vossas tendas.</p>
 <p><b>31.</b> Porém tu está aqui comigo, para que eu a ti te diga todos os mandamentos, e estatutos, e juízos, que tu lhes has de ensinar que façam na terra que eu lhes darei para possuil-a.</p>
-<p><b>32.</b> Olhae pois que façaes como vos mandou o Senhor vosso Deus: não declinareis, nem para a direita nem para a esquerda.</p>
-<p><b>33.</b> Andareis em todo o caminho que vos manda o Senhor vosso Deus, para que vivaes e bem vos suceda, e prolongueis os dias na terra que haveis de possuir.</p>
+<p><b>32.</b> Olhae pois que façais como vos mandou o Senhor vosso Deus: não declinareis, nem para a direita nem para a esquerda.</p>
+<p><b>33.</b> Andareis em todo o caminho que vos manda o Senhor vosso Deus, para que vivais e bem vos suceda, e prolongueis os dias na terra que haveis de possuir.</p>
 <h3>Deuteronômio 6</h3>
-<p><b>1.</b> Estes, pois, são os mandamentos, os estatutos e os juízos que mandou o Senhor vosso Deus para se vos ensinar, para que os fizesseis na terra a que passaes a possuir;</p>
+<p><b>1.</b> Estes, pois, são os mandamentos, os estatutos e os juízos que mandou o Senhor vosso Deus para se vos ensinar, para que os fizesseis na terra a que passais a possuir;</p>
 <p><b>2.</b> Para que temas ao Senhor teu Deus, e guardes todos os seus estatutos e mandamentos, que eu te ordeno, tu, e teu filho, e o filho de teu filho, todos os dias da tua vida, e que teus dias sejam prolongados.</p>
 <p><b>3.</b> Ouve pois, ó Israel, e atenta que os guardes, para que bem te suceda, e muito te multipliques, como te disse o Senhor Deus de teus pães, na terra que mana leite e mel.</p>
 <p><b>4.</b> Ouve, Israel, o Senhor nosso Deus é o unico Senhor.</p>
-<p><b>5.</b> Amarás pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder.</p>
+<p><b>5.</b> Amaràs pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder.</p>
 <p><b>6.</b> E estas palavras, que hoje te ordeno, estarão no teu coração;</p>
-<p><b>7.</b> E as intimarás a teus filhos, e d’elas falarás assentado em tua casa, e andando pelo caminho, e deitando-te e levantando-te.</p>
-<p><b>8.</b> Tambem as atarás por signal na tua mão, e te serão por testeiras entre os teus olhos.</p>
-<p><b>9.</b> E as escreverás nos umbraes de tua casa, e nas tuas portas.</p>
+<p><b>7.</b> E as intimaràs a teus filhos, e d’elas falaràs assentado em tua casa, e andando pelo caminho, e deitando-te e levantando-te.</p>
+<p><b>8.</b> Também as ataràs por signal na tua mão, e te serão por testeiras entre os teus olhos.</p>
+<p><b>9.</b> E as escreveràs nos umbrais de tua casa, e nas tuas portas.</p>
 <p><b>10.</b> Havendo-te pois o Senhor teu Deus introduzido na terra que jurou a teus pães, Abrahão, Isaac e Jacob, te daria: grandes e boas cidades, que tu não edificaste,</p>
-<p><b>11.</b> E casas cheias de todo o bem, que tu não encheste, e poços cavados, que tu não cavaste, vinhas e olivaes, que tu não plantaste, e comeres, e te fartares,</p>
+<p><b>11.</b> E casas cheias de todo o bem, que tu não encheste, e poços cavados, que tu não cavaste, vinhas e olivais, que tu não plantaste, e comeres, e te fartares,</p>
 <p><b>12.</b> Guarda-te, e que te não esqueças do Senhor, que te tirou da terra do Egito, da casa da servidão.</p>
-<p><b>13.</b> O Senhor teu Deus temerás, e a ele servirás, e pelo seu nome jurarás.</p>
+<p><b>13.</b> O Senhor teu Deus temeràs, e a ele serviràs, e pelo seu nome juraràs.</p>
 <p><b>14.</b> Não seguireis outros deuses, os deuses dos povos que houver á roda de vós;</p>
 <p><b>15.</b> Porque o Senhor vosso Deus é um Deus zeloso no meio de ti, para que a ira do Senhor teu Deus se não acenda contra ti, e te destrua de sobre a face da terra.</p>
 <p><b>16.</b> Não tentareis o Senhor vosso Deus, como o tentaste em Massah.</p>
-<p><b>17.</b> Diligentemente guardareis os mandamentos do Senhor vosso Deus; como tambem os seus testemunhos, e seus estatutos, que te tem mandado.</p>
-<p><b>18.</b> E farás o recto e o bom aos olhos do Senhor: para que bem te suceda, e entres, e possuas a boa terra, sobre a qual o Senhor jurou a teus pães.</p>
+<p><b>17.</b> Diligentemente guardareis os mandamentos do Senhor vosso Deus; como também os seus testemunhos, e seus estatutos, que te tem mandado.</p>
+<p><b>18.</b> E faràs o recto e o bom aos olhos do Senhor: para que bem te suceda, e entres, e possuas a boa terra, sobre a qual o Senhor jurou a teus pães.</p>
 <p><b>19.</b> Para que lance fora a todos os teus inimigos de diante de ti, como o Senhor tem dito.</p>
 <p><b>20.</b> Quando teu filho te perguntar pelo tempo adiante, dizendo: Quais são os testemunhos, e estatutos e juízos que o Senhor nosso Deus vos ordenou?</p>
-<p><b>21.</b> Então dirás a teu filho: Eramos servos de Pharaó no Egito; porém o Senhor nos tirou com mão forte do Egito;</p>
+<p><b>21.</b> Então diràs a teu filho: Eramos servos de Pharaó no Egito; porém o Senhor nos tirou com mão forte do Egito;</p>
 <p><b>22.</b> E o Senhor deu sinais grandes, e nocivas maravilhas no Egito, a Pharaó e a toda a sua casa, aos nossos olhos;</p>
-<p><b>23.</b> E d’ali nos tirou, para nos levar, e nos dar a terra que jurára a nossos pães.</p>
+<p><b>23.</b> E d’ali nos tirou, para nos levar, e nos dar a terra que juràra a nossos pães.</p>
 <p><b>24.</b> E o Senhor nos ordenou que fizessemos todos estes estatutos, para temer ao Senhor nosso Deus, para o nosso perpetuo bem, para nos guardar em vida, como no dia d’hoje.</p>
 <p><b>25.</b> E será para nós justiça, quando tivermos cuidado de fazer todos estes mandamentos perante o Senhor nosso Deus, como nos tem ordenado.</p>
   `,
   50: `
 <h3>Deuteronômio 7</h3>
-<p><b>1.</b> Quando o Senhor teu Deus te tiver introduzido na terra, a qual vaes a possuir, e tiver lançado fora muitas gentes de diante de ti, os hetheos, e os girgaseos, e os amorrheos, e os cananeus, e os phereseos, e os heveos, e os jebuseos, sete gentes mais numerosas e mais poderosas do que tu;</p>
-<p><b>2.</b> E o Senhor teu Deus as tiver dado diante de ti, para as ferir, totalmente as destruirás; não farás com elas concerto, nem terás piedade d’elas;</p>
-<p><b>3.</b> Nem te aparentarás com elas: não darás tuas filhas a seus filhos, e não tomarás suas filhas para teus filhos;</p>
+<p><b>1.</b> Quando o Senhor teu Deus te tiver introduzido na terra, a qual vais a possuir, e tiver lançado fora muitas gentes de diante de ti, os hetheos, e os girgaseos, e os amorrheos, e os cananeus, e os phereseos, e os heveos, e os jebuseos, sete gentes mais numerosas e mais poderosas do que tu;</p>
+<p><b>2.</b> E o Senhor teu Deus as tiver dado diante de ti, para as ferir, totalmente as destruiràs; não faràs com elas concerto, nem teràs piedade d’elas;</p>
+<p><b>3.</b> Nem te aparentaràs com elas: não daràs tuas filhas a seus filhos, e não tomaràs suas filhas para teus filhos;</p>
 <p><b>4.</b> Pois fariam desviar teus filhos de mim, para que servissem a outros deuses; e a ira do Senhor se acenderia contra vós, e depressa vos consumiria.</p>
 <p><b>5.</b> Porém assim lhes fareis: Derrubareis os seus altares, quebrantareis as suas estatuas; e cortareis os seus bosques, e queimareis a fogo as suas imagens d’esculptura.</p>
 <p><b>6.</b> Porque povo santo és ao Senhor teu Deus: o Senhor teu Deus te escolheu, para que lhe fosses o seu povo proprio, de todos os povos que sobre a terra ha.</p>
 <p><b>7.</b> O Senhor não tomou prazer em vós, nem vos escolheu, porque a vossa multidão era mais do que a de todos os outros povos, pois vós ereis menos em numero do que todos os povos:</p>
-<p><b>8.</b> Mas porque o Senhor vos amava, e para guardar o juramento que jurára a vossos pães, o Senhor vos tirou com mão forte e vos resgatou da casa da servidão, da mão de Pharaó, rei do Egito.</p>
-<p><b>9.</b> Saberás pois que o Senhor teu Deus é Deus, o Deus fiel, que guarda o concerto e a misericordia até mil gerações aos que o amam e guardam os seus mandamentos;</p>
+<p><b>8.</b> Mas porque o Senhor vos amava, e para guardar o juramento que juràra a vossos pães, o Senhor vos tirou com mão forte e vos resgatou da casa da servidão, da mão de Pharaó, rei do Egito.</p>
+<p><b>9.</b> Saberàs pois que o Senhor teu Deus é Deus, o Deus fiel, que guarda o concerto e a misericordia até mil gerações aos que o amam e guardam os seus mandamentos;</p>
 <p><b>10.</b> E dá o pago em sua cara a qualquer dos que o aborrecem, fazendo-o perecer: não dilatará ao que o aborrece; em sua cara lh’o pagará.</p>
 <p><b>11.</b> Guarda pois os mandamentos, e os estatutos e os juízos que hoje te mando fazer.</p>
 <p><b>12.</b> Será pois que, se, ouvindo estes juízos, os guardardes e fizerdes, o Senhor teu Deus te guardará o concerto e a beneficencia que jurou a teus pães,</p>
 <p><b>13.</b> E amar-te-ha, e abençoar-te-ha, e te fará multiplicar, e abençoará o fruto do teu ventre, e o fruto da tua terra, o teu grão, e o teu mosto, e o teu azeite, e a criação das tuas vacas, e o rebanho do teu gado miudo, na terra que jurou a teus pães dar-te.</p>
-<p><b>14.</b> Bemdito serás mais do que todos os povos: nem macho nem femea entre ti haverá esteril, nem entre os teus animais.</p>
-<p><b>15.</b> E o Senhor de ti desviará toda a enfermidade: sobre ti não porá nenhuma das más doenças dos egípcios, que bem sabes, antes as porá sobre todos os que te aborrecem.</p>
-<p><b>16.</b> Pois consumirás a todos os povos que te der o Senhor teu Deus: o teu olho não os poupará: e não servirás a seus deuses, pois isto te seria por laço.</p>
+<p><b>14.</b> Bemdito seràs mais do que todos os povos: nem macho nem femea entre ti haverá esteril, nem entre os teus animais.</p>
+<p><b>15.</b> E o Senhor de ti desviará toda a enfermidade: sobre ti não porá nenhuma das màs doenças dos egípcios, que bem sabes, antes as porá sobre todos os que te aborrecem.</p>
+<p><b>16.</b> Pois consumiràs a todos os povos que te der o Senhor teu Deus: o teu olho não os poupará: e não serviràs a seus deuses, pois isto te seria por laço.</p>
 <p><b>17.</b> Se disseres no teu coração: Estas gentes são mais numerosas do que eu; como as poderei lançar fora?</p>
 <p><b>18.</b> D’elas não tenhas temor: não deixes de te lembrar do que o Senhor teu Deus fez a Pharaó e a todos os egípcios,</p>
 <p><b>19.</b> Das grandes provas a que viram os teus olhos, e dos sinais, e maravilhas, e mão forte, e braço estendido, com que o Senhor teu Deus te tirou: assim fará o Senhor teu Deus com todos os povos, diante dos quais tu temes.</p>
 <p><b>20.</b> E mais o Senhor teu Deus entre eles mandará vespões, até que pereçam os que ficarem, e se escondam de diante de ti.</p>
 <p><b>21.</b> Não te espantes diante d’eles: porque o Senhor teu Deus está no meio de ti, Deus grande e terrivel.</p>
-<p><b>22.</b> E o Senhor teu Deus lançará fora estas gentes pouco a pouco de diante de ti: não poderás destruil-as todas de prompto, para que as feras do campo se não multipliquem contra ti.</p>
+<p><b>22.</b> E o Senhor teu Deus lançará fora estas gentes pouco a pouco de diante de ti: não poderàs destruil-as todas de prompto, para que as feras do campo se não multipliquem contra ti.</p>
 <p><b>23.</b> E o Senhor t’as dará diante de ti, e as fará pasmar com grande pasmo, até que sejam destruidas.</p>
-<p><b>24.</b> Tambem os seus reis te entregará na mão, para que desfaças os seus nomes de debaixo dos céus: nenhum homem parará diante de ti, até que os destruas.</p>
-<p><b>25.</b> As imagens d’esculptura de seus deuses queimarás a fogo; a prata e o ouro que estão sobre elas não cobiçarás, nem os tomarás para ti, para que te não enlaces n’eles; pois abominação é ao Senhor teu Deus.</p>
-<p><b>26.</b> Não meterás pois abominação em tua casa, para que não sejas anathema, assim como ela: de todo a detestarás, e de todo a abominarás, porque anathema é.</p>
+<p><b>24.</b> Também os seus reis te entregará na mão, para que desfaças os seus nomes de debaixo dos céus: nenhum homem parará diante de ti, até que os destruas.</p>
+<p><b>25.</b> As imagens d’esculptura de seus deuses queimaràs a fogo; a prata e o ouro que estão sobre elas não cobiçaràs, nem os tomaràs para ti, para que te não enlaces n’eles; pois abominação é ao Senhor teu Deus.</p>
+<p><b>26.</b> Não meteràs pois abominação em tua casa, para que não sejas anathema, assim como ela: de todo a detestaràs, e de todo a abominaràs, porque anathema é.</p>
 <h3>Deuteronômio 8</h3>
-<p><b>1.</b> Todos os mandamentos que hoje vos ordeno guardareis para os fazer: para que vivaes, e vos multipliqueis, e entreis, e possuaes a terra que o Senhor jurou a vossos pães.</p>
-<p><b>2.</b> E te lembrarás de todo o caminho, pelo qual o Senhor teu Deus te guiou no deserto estes quarenta anos, para te humilhar, e te tentar, para saber o que estava no teu coração, se guardarias os seus mandamentos, ou não.</p>
+<p><b>1.</b> Todos os mandamentos que hoje vos ordeno guardareis para os fazer: para que vivais, e vos multipliqueis, e entreis, e possuais a terra que o Senhor jurou a vossos pães.</p>
+<p><b>2.</b> E te lembraràs de todo o caminho, pelo qual o Senhor teu Deus te guiou no deserto estes quarenta anos, para te humilhar, e te tentar, para saber o que estava no teu coração, se guardarias os seus mandamentos, ou não.</p>
 <p><b>3.</b> E te humilhou, e te deixou ter fome, e te sustentou com o maná, que tu não conheceste, nem teus pães o conheceram: para te dar a entender que o homem não viverá só de pão, mas que de tudo o que sae da boca do Senhor viverá o homem.</p>
 <p><b>4.</b> Nunca se envelheceu o teu vestido sobre ti, nem se inchou o teu pé estes quarenta anos.</p>
 <p><b>5.</b> Confessa pois no teu coração que, como um homem castiga a seu filho, assim te castiga o Senhor teu Deus.</p>
 <p><b>6.</b> E guarda os mandamentos do Senhor teu Deus, para o temer, e andar nos seus caminhos.</p>
 <p><b>7.</b> Porque o Senhor teu Deus te mete n’uma boa terra, terra de ribeiros d’águas, de fontes, e d’abysmos, que saem dos vales e das montanhas;</p>
 <p><b>8.</b> Terra de trigo e cevada, e de vides, e figueiras, e romeiras; terra de oliveiras, abundante de azeite e mel;</p>
-<p><b>9.</b> Terra em que comerás o pão sem escassez, e nada te faltará n’ela: terra cujas pedras são ferro, e de cujos montes tu cavarás o cobre.</p>
-<p><b>10.</b> Quando pois tiveres comido, e fores farto, louvarás ao Senhor teu Deus pela boa terra que te deu.</p>
+<p><b>9.</b> Terra em que comeràs o pão sem escassez, e nada te faltará n’ela: terra cujas pedras são ferro, e de cujos montes tu cavaràs o cobre.</p>
+<p><b>10.</b> Quando pois tiveres comido, e fores farto, louvaràs ao Senhor teu Deus pela boa terra que te deu.</p>
 <p><b>11.</b> Guarda-te que te esqueças do Senhor teu Deus, não guardando os seus mandamentos, e os seus juízos, e os seus estatutos que hoje te ordeno:</p>
 <p><b>12.</b> Para que, porventura, havendo tu comido e fores farto, e havendo edificado boas casas, e habitando-as,</p>
 <p><b>13.</b> E se tiverem augmentado as tuas vacas e as tuas ovelhas, e se acrescentar a prata e o ouro, e se multiplicar tudo quanto tens,</p>
@@ -5350,33 +5350,33 @@ window.BIBLE_READINGS = {
 <p><b>15.</b> Que te guiou por aquele grande e terrivel deserto de serpentes ardentes, e d’escorpiões, e de secura, em que não havia água; e tirou água para ti da rocha do seixal;</p>
 <p><b>16.</b> Que no deserto te sustentou com maná, que teus pães não conheceram; para te humilhar, e para te provar, para no teu fim te fazer bem;</p>
 <p><b>17.</b> E digas no teu coração: A minha força, e a fortaleza de meu braço, me adquiriu este poder.</p>
-<p><b>18.</b> Antes te lembrarás do Senhor teu Deus, que ele é o que te dá força para adquirires poder; para confirmar o seu concerto, que jurou a teus pães; como se vê n’este dia.</p>
+<p><b>18.</b> Antes te lembraràs do Senhor teu Deus, que ele é o que te dá força para adquirires poder; para confirmar o seu concerto, que jurou a teus pães; como se vê n’este dia.</p>
 <p><b>19.</b> Será porém que, se de qualquer sorte te esqueceres do Senhor teu Deus, e se ouvires outros deuses, e os servires, e te inclinares perante eles, hoje eu protesto contra vós que certamente perecereis.</p>
 <p><b>20.</b> Como as gentes que o Senhor destruiu diante de vós, assim vós perecereis: porquanto não querieis obedecer á voz do Senhor vosso Deus.</p>
 <h3>Deuteronômio 9</h3>
-<p><b>1.</b> Ouve, ó Israel, hoje passarás o Jordão, para entrar a possuir nações maiores e mais fortes do que tu; cidades grandes, e muradas até aos céus;</p>
+<p><b>1.</b> Ouve, ó Israel, hoje passaràs o Jordão, para entrar a possuir nações maiores e mais fortes do que tu; cidades grandes, e muradas até aos céus;</p>
 <p><b>2.</b> Um povo grande e alto, filhos de gigantes, que tu conheces, e de que já ouvistes: Quem pararia diante dos filhos dos gigantes?</p>
-<p><b>3.</b> Sabe pois hoje que o Senhor teu Deus, que passa diante de ti, é um fogo que consome, que os destruirá, e os derrubará de diante de ti: e tu os lançarás fora, e cedo os desfarás, como o Senhor te tem dito.</p>
+<p><b>3.</b> Sabe pois hoje que o Senhor teu Deus, que passa diante de ti, é um fogo que consome, que os destruirá, e os derrubará de diante de ti: e tu os lançaràs fora, e cedo os desfaràs, como o Senhor te tem dito.</p>
 <p><b>4.</b> Quando pois o Senhor teu Deus os lançar fora de diante de ti, não fales no teu coração, dizendo: Por causa da minha justiça é que o Senhor me trouxe a esta terra para a possuir: porque pela impiedade d’estas nações é que o Senhor as lança fora, diante de ti.</p>
 <p><b>5.</b> Não é por causa da tua justiça, nem pela rectidão do teu coração que entras a possuir a sua terra, mas pela impiedade d’estas nações o Senhor teu Deus as lança fora, de diante de ti; e para confirmar a palavra que o Senhor teu Deus jurou a teus pães, Abrahão, Isaac e Jacob.</p>
 <p><b>6.</b> Sabe pois que não é por causa da tua justiça que o Senhor teu Deus te dá esta boa terra para possuil-a, pois tu és povo obstinado.</p>
 <p><b>7.</b> Lembra-te, e não te esqueças, de que muito provocaste a ira ao Senhor teu Deus no deserto; desde o dia em que saistes do Egito, até que chegastes a esse logar, rebeldes fostes contra o Senhor;</p>
 <p><b>8.</b> Pois em Horeb tanto provocastes á ira o Senhor, que se acendeu contra vós para vos destruir.</p>
-<p><b>9.</b> Subindo eu ao monte a receber as tábuas de pedra, as tábuas do concerto que o Senhor fizera comvosco, então fiquei no monte quarenta dias e quarenta noites; pão não comi, e água não bebi;</p>
-<p><b>10.</b> E o Senhor me deu as duas tábuas de pedra, escritas com o dedo de Deus; e n’elas tinha escripto conforme a todas aquelas palavras que o Senhor tinha falado comvosco no monte, do meio do fogo, no dia da congregação.</p>
-<p><b>11.</b> Sucedeu pois que ao fim dos quarenta dias e quarenta noites, o Senhor me deu as duas tábuas de pedra, as tábuas do concerto.</p>
+<p><b>9.</b> Subindo eu ao monte a receber as tàbuas de pedra, as tàbuas do concerto que o Senhor fizera comvosco, então fiquei no monte quarenta dias e quarenta noites; pão não comi, e água não bebi;</p>
+<p><b>10.</b> E o Senhor me deu as duas tàbuas de pedra, escritas com o dedo de Deus; e n’elas tinha escrito conforme a todas aquelas palavras que o Senhor tinha falado comvosco no monte, do meio do fogo, no dia da congregação.</p>
+<p><b>11.</b> Sucedeu pois que ao fim dos quarenta dias e quarenta noites, o Senhor me deu as duas tàbuas de pedra, as tàbuas do concerto.</p>
 <p><b>12.</b> E o Senhor me disse: Levanta-te, desce depressa d’aqui, porque o teu povo, que tiraste do Egito, já se tem corrompido: cedo se desviaram do caminho que eu lhes tinha ordenado: imagem de fundição para si fizeram.</p>
 <p><b>13.</b> Falou-me mais o Senhor, dizendo: Attentei para este povo, e eis-que ele é povo obstinado:</p>
 <p><b>14.</b> Deixa-me que os destrua, e apague o seu nome de debaixo dos céus: e te faça a ti nação mais poderosa e mais numerosa do que esta.</p>
-<p><b>15.</b> Então virei-me, e desci do monte; e o monte ardia em fogo e as duas tábuas do concerto estavam em ambas as minhas mãos.</p>
+<p><b>15.</b> Então virei-me, e desci do monte; e o monte ardia em fogo e as duas tàbuas do concerto estavam em ambas as minhas mãos.</p>
 <p><b>16.</b> E olhei, e eis-que havieis pecado contra o Senhor vosso Deus; vós tinheis feito um bezerro de fundição: cedo vos desviastes do caminho que o Senhor vos ordenara.</p>
-<p><b>17.</b> Então peguei das duas tábuas, e as arrojei d’ambas as minhas mãos, e as quebrei aos vossos olhos.</p>
+<p><b>17.</b> Então peguei das duas tàbuas, e as arrojei d’ambas as minhas mãos, e as quebrei aos vossos olhos.</p>
 <p><b>18.</b> E me lancei perante o Senhor; como d’antes, quarenta dias e quarenta noites não comi pão e não bebi água, por causa de todo o vosso pecado que havieis pecado, fazendo mal aos olhos do Senhor, para o provocar á ira.</p>
 <p><b>19.</b> Porque temi por causa da ira e do furor, com que o Senhor tanto estava irado contra vós, para vos destruir: porém ainda por esta vez o Senhor me ouviu.</p>
-<p><b>20.</b> Tambem o Senhor se irou muito contra Aarão para o destruir; mas tambem orei por Aarão ao mesmo tempo.</p>
+<p><b>20.</b> Também o Senhor se irou muito contra Aarão para o destruir; mas também orei por Aarão ao mesmo tempo.</p>
 <p><b>21.</b> Porém eu tomei o vosso pecado, o bezerro que tinheis feito, e o queimei a fogo, e o pisei, moendo-o bem, até que se desfez em pó: e o seu pó lancei no ribeiro que descia do monte.</p>
-<p><b>22.</b> Tambem em Taberah, e em Massah, e em Quibroth-hataava provocastes muito a ira do Senhor.</p>
-<p><b>23.</b> Quando tambem o Senhor vos enviou desde Cades-barnea, dizendo: Subi, e possui a terra, que vos tenho dado: rebeldes fostes ao mandado do Senhor vosso Deus, e não o crestes, e não obedecestes á sua voz.</p>
+<p><b>22.</b> Também em Taberah, e em Massah, e em Quibroth-hataava provocastes muito a ira do Senhor.</p>
+<p><b>23.</b> Quando também o Senhor vos enviou desde Cades-barnea, dizendo: Subi, e possui a terra, que vos tenho dado: rebeldes fostes ao mandado do Senhor vosso Deus, e não o crestes, e não obedecestes á sua voz.</p>
 <p><b>24.</b> Rebeldes fostes contra o Senhor desde o dia em que vos conheci.</p>
 <p><b>25.</b> E prostrei-me perante o Senhor aqueles quarenta dias e quarenta noites em que estava prostrado; porquanto o Senhor dissera que vos queria destruir.</p>
 <p><b>26.</b> E eu orei ao Senhor, dizendo: Senhor Deus, não destruas o teu povo e a tua herança, que resgataste com a tua grandeza, que tiraste do Egito com mão forte.</p>
@@ -5386,11 +5386,11 @@ window.BIBLE_READINGS = {
   `,
   51: `
 <h3>Deuteronômio 10</h3>
-<p><b>1.</b> N’aquele mesmo tempo me disse o Senhor: Alisa duas tábuas de pedra, como as primeiras, e sobe a mim a este monte, e faze-te uma arca de madeira:</p>
-<p><b>2.</b> E n’aquelas tábuas escreverei as palavras que estavam nas primeiras tábuas que quebraste, e as porás na arca.</p>
-<p><b>3.</b> Assim, fiz uma arca de madeira de sitim, e alisei duas tábuas de pedra, como as primeiras: e subi ao monte com as duas tábuas na minha mão.</p>
-<p><b>4.</b> Então escreveu nas tábuas, conforme á primeira escriptura, os dez mandamentos, que o Senhor vos falara no dia da congregação, no monte, do meio do fogo: e o Senhor m’as deu a mim.</p>
-<p><b>5.</b> E virei-me, e desci do monte, e puz as tábuas na arca que fizera: e ali estão, como o Senhor me ordenou.</p>
+<p><b>1.</b> N’aquele mesmo tempo me disse o Senhor: Alisa duas tàbuas de pedra, como as primeiras, e sobe a mim a este monte, e faze-te uma arca de madeira:</p>
+<p><b>2.</b> E n’aquelas tàbuas escreverei as palavras que estavam nas primeiras tàbuas que quebraste, e as poràs na arca.</p>
+<p><b>3.</b> Assim, fiz uma arca de madeira de sitim, e alisei duas tàbuas de pedra, como as primeiras: e subi ao monte com as duas tàbuas na minha mão.</p>
+<p><b>4.</b> Então escreveu nas tàbuas, conforme á primeira escritura, os dez mandamentos, que o Senhor vos falara no dia da congregação, no monte, do meio do fogo: e o Senhor m’as deu a mim.</p>
+<p><b>5.</b> E virei-me, e desci do monte, e puz as tàbuas na arca que fizera: e ali estão, como o Senhor me ordenou.</p>
 <p><b>6.</b> E partiram os filhos de Israel de Beeroth-Bene-jaakan a Mosera: ali faleceu Aarão, e ali foi sepultado, e Eleazar, seu filho, administrou o sacerdocio em seu logar.</p>
 <p><b>7.</b> D’ali partiram a Gudgod, e de Gudgod a Jotbath, terra de ribeiros de águas.</p>
 <p><b>8.</b> No mesmo tempo o Senhor separou a tribu de Levi, para levar a arca do concerto do Senhor, para estar diante do Senhor, para o servir, e para abençoar em seu nome até ao dia de hoje.</p>
@@ -5401,44 +5401,44 @@ window.BIBLE_READINGS = {
 <p><b>13.</b> Para guardar os mandamentos do Senhor, e os seus estatutos, que hoje te ordeno, para o teu bem?</p>
 <p><b>14.</b> Eis que os céus e os céus dos céus são do Senhor teu Deus, a terra e tudo o que n’ela ha.</p>
 <p><b>15.</b> Tão somente o Senhor tomou prazer em teus pães para os amar: e a vós, semente d’eles, escolheu depois d’eles, de todos os povos, como n’este dia se vê.</p>
-<p><b>16.</b> Circumcidae pois o prepucio do vosso coração, e não mais endureçaes a vossa cerviz.</p>
+<p><b>16.</b> Circumcidae pois o prepucio do vosso coração, e não mais endureçais a vossa cerviz.</p>
 <p><b>17.</b> Pois o Senhor vosso Deus é o Deus dos deuses, e o Senhor dos senhores, o Deus grande, poderoso e terrivel, que não faz acepção de pessoas, nem aceita recompensas:</p>
 <p><b>18.</b> Que faz justiça ao órfão e á viuva, e ama o estrangeiro, dando-lhe pão e vestido.</p>
 <p><b>19.</b> Pelo que amareis o estrangeiro, pois fostes estrangeiros na terra do Egito.</p>
-<p><b>20.</b> Ao Senhor teu Deus temerás, a ele servirás, e a ele te chegarás, e pelo seu nome jurarás.</p>
+<p><b>20.</b> Ao Senhor teu Deus temeràs, a ele serviràs, e a ele te chegaràs, e pelo seu nome juraràs.</p>
 <p><b>21.</b> Ele é o teu louvor e o teu Deus, que te fez estas grandes e terriveis coisas que os teus olhos teem visto.</p>
 <p><b>22.</b> Com setenta almas teus pães desceram ao Egito; e agora o Senhor teu Deus te pôs como as estrelas dos céus em multidão.</p>
 <h3>Deuteronômio 11</h3>
-<p><b>1.</b> Amarás pois ao Senhor teu Deus, e guardarás a sua observancia, e os seus estatutos, e os seus juízos, e os seus mandamentos, todos os dias.</p>
+<p><b>1.</b> Amaràs pois ao Senhor teu Deus, e guardaràs a sua observancia, e os seus estatutos, e os seus juízos, e os seus mandamentos, todos os dias.</p>
 <p><b>2.</b> E hoje sabereis que falo, não com vossos filhos, que o não sabem, e não viram a instrucção do Senhor vosso Deus, a sua grandeza, a sua mão forte, e o seu braço estendido;</p>
 <p><b>3.</b> Nem tão pouco os seus sinais, nem os seus feitos, que fez no meio do Egito a Pharaó, rei do Egito, e a toda a sua terra;</p>
 <p><b>4.</b> Nem o que fez ao exercito dos egípcios, aos seus cavalos e aos seus carros, fazendo passar sobre eles as águas do Mar Vermelho quando vos perseguiam: e o Senhor os destruiu até ao dia de hoje;</p>
 <p><b>5.</b> Nem o que vos fez no deserto, até que chegastes a este logar;</p>
-<p><b>6.</b> E o que fez a Dathan e a Abiram, filhos de Eliab, filho de Ruben: como a terra abriu a sua boca e os tragou com as suas casas e com as suas tendas, como tambem tudo o que subsistia, e lhes pertencia, no meio de todo o Israel:</p>
+<p><b>6.</b> E o que fez a Dathan e a Abiram, filhos de Eliab, filho de Ruben: como a terra abriu a sua boca e os tragou com as suas casas e com as suas tendas, como também tudo o que subsistia, e lhes pertencia, no meio de todo o Israel:</p>
 <p><b>7.</b> Porquanto os vossos olhos são os que viram toda a grande obra que fez o Senhor.</p>
-<p><b>8.</b> Guardae pois todos os mandamentos que eu vos ordeno hoje, para que vos esforceis, e entreis, e possuaes a terra que passaes a possuir;</p>
+<p><b>8.</b> Guardae pois todos os mandamentos que eu vos ordeno hoje, para que vos esforceis, e entreis, e possuais a terra que passais a possuir;</p>
 <p><b>9.</b> E para que prolongueis os dias na terra que o Senhor jurou a vossos pães dal-a a eles e á sua semente, terra que mana leite e mel.</p>
 <p><b>10.</b> Porque a terra que entras a possuir não é como a terra do Egito, d’onde saistes, em que semeavas a tua semente, e a regavas com o teu pé, como a uma horta.</p>
-<p><b>11.</b> Mas a terra que passaes a possuir é terra de montes e de vales: da chuva dos céus beberá as águas:</p>
+<p><b>11.</b> Mas a terra que passais a possuir é terra de montes e de vales: da chuva dos céus beberá as águas:</p>
 <p><b>12.</b> Terra de que o Senhor teu Deus tem cuidado: os olhos do Senhor teu Deus estão sobre ela continuamente, desde o principio até ao fim do ano.</p>
 <p><b>13.</b> E será que, se diligentemente obedecerdes a meus mandamentos que hoje te ordeno, de amar ao Senhor teu Deus, e de o servir de todo o teu coração e de toda a tua alma,</p>
 <p><b>14.</b> Então darei a chuva da vossa terra a seu tempo, a temporã e a serodia, para que recolhas o teu grão, e o teu mosto e o teu azeite.</p>
-<p><b>15.</b> E darei herva no teu campo ás tuas bestas, e comerás, e fartar-te-has.</p>
-<p><b>16.</b> Guardae-vos, que o vosso coração não se engane, e vos desvieis, e sirvaes a outros deuses, e vos inclineis perante eles:</p>
-<p><b>17.</b> E a ira do Senhor se acenda contra vós, e feche ele os céus, e não haja água, e a terra não dê a sua novidade, e cedo pereçaes da boa terra que o Senhor vos dá.</p>
+<p><b>15.</b> E darei herva no teu campo ás tuas bestas, e comeràs, e fartar-te-has.</p>
+<p><b>16.</b> Guardae-vos, que o vosso coração não se engane, e vos desvieis, e sirvais a outros deuses, e vos inclineis perante eles:</p>
+<p><b>17.</b> E a ira do Senhor se acenda contra vós, e feche ele os céus, e não haja água, e a terra não dê a sua novidade, e cedo pereçais da boa terra que o Senhor vos dá.</p>
 <p><b>18.</b> Ponde pois estas minhas palavras no vosso coração e na vossa alma, e atae-as por signal na vossa mão, para que estejam por testeiras entre os vossos olhos,</p>
 <p><b>19.</b> E ensinae-as a vossos filhos, falando d’elas assentado em tua casa, e andando pelo caminho, e deitando-te, e levantando-te;</p>
-<p><b>20.</b> E escreve-as nos umbraes de tua casa, e nas tuas portas:</p>
+<p><b>20.</b> E escreve-as nos umbrais de tua casa, e nas tuas portas:</p>
 <p><b>21.</b> Para que se multipliquem os vossos dias e os dias de vossos filhos na terra que o Senhor jurou a vossos pães dar-lhes, como os dias dos céus sobre a terra.</p>
 <p><b>22.</b> Porque, se diligentemente guardardes todos estes mandamentos que vos ordeno para os guardardes, amando ao Senhor vosso Deus, andando em todos os seus caminhos, e a ele vos achegardes,</p>
-<p><b>23.</b> Tambem o Senhor de diante de vós lançará fora todas estas nações, e possuireis nações maiores e mais poderosas do que vós.</p>
+<p><b>23.</b> Também o Senhor de diante de vós lançará fora todas estas nações, e possuireis nações maiores e mais poderosas do que vós.</p>
 <p><b>24.</b> Todo o logar que pisar a planta do vosso pé será vosso: desde o deserto, e desde o Libano, desde o rio, o rio Eufrates, até ao mar ocidental, será o vosso termo.</p>
 <p><b>25.</b> Ninguem parará diante de vós: o Senhor vosso Deus porá sobre toda a terra que pisardes o vosso terror e o vosso temor, como já vos tem dito.</p>
 <p><b>26.</b> Eis que hoje eu ponho diante de vós a benção e a maldição:</p>
 <p><b>27.</b> A benção, quando ouvirdes os mandamentos do Senhor vosso Deus, que hoje vos mando;</p>
 <p><b>28.</b> Porém a maldição, se não ouvirdes os mandamentos do Senhor vosso Deus, e vos desviardes do caminho que hoje vos ordeno, para seguirdes outros deuses que não conhecestes.</p>
-<p><b>29.</b> E será que, havendo-te o Senhor teu Deus introduzido na terra, a que vaes para possuil-a, então pronunciarás a benção sobre o monte de Gerizim, e a maldição sobre o monte d’Ebal.</p>
-<p><b>30.</b> Porventura não estão eles d’aquem do Jordão, junto ao caminho do pôr do sol, na terra dos cananeus, que habitam na campina defronte do Gilgal, junto aos carvalhaes de Moreh?</p>
+<p><b>29.</b> E será que, havendo-te o Senhor teu Deus introduzido na terra, a que vais para possuil-a, então pronunciaràs a benção sobre o monte de Gerizim, e a maldição sobre o monte d’Ebal.</p>
+<p><b>30.</b> Porventura não estão eles d’aquem do Jordão, junto ao caminho do pôr do sol, na terra dos cananeus, que habitam na campina defronte do Gilgal, junto aos carvalhais de Moreh?</p>
 <p><b>31.</b> Porque passareis o Jordão para entrardes a possuir a terra, que vos dá o Senhor vosso Deus: e a possuireis, e n’ela habitareis.</p>
 <p><b>32.</b> Tende pois cuidado em fazer todos os estatutos e os juízos, que eu hoje vos proponho.</p>
 <h3>Deuteronômio 12</h3>
@@ -5455,43 +5455,43 @@ window.BIBLE_READINGS = {
 <p><b>11.</b> Então haverá um logar que escolherá o Senhor vosso Deus para ali fazer habitar o seu nome; ali trareis tudo o que vos ordeno; os vossos holocaustos, e os vossos sacrificios, e os vossos dizimos, e a oferta alçada da vossa mão, e toda a escolha dos vossos votos que votardes ao Senhor.</p>
 <p><b>12.</b> E vos alegrareis perante o Senhor vosso Deus, vós, e vossos filhos, e vossas filhas, e os vossos servos, e as vossas servas, e o levita que está dentro das vossas portas; pois comvosco não tem parte nem herança.</p>
 <p><b>13.</b> Guarda-te, que não ofereças os teus holocaustos em todo o logar que vires;</p>
-<p><b>14.</b> Mas no logar que o Senhor escolher n’uma das tuas tribos ali oferecerás os teus holocaustos, e ali farás tudo o que te ordeno.</p>
-<p><b>15.</b> Porém, conforme a todo o desejo da tua alma, degolarás e comerás carne segundo a benção do Senhor teu Deus, que te dá em todas as tuas portas: o imundo e o limpo d’ela comerá; como do corço e do veado:</p>
+<p><b>14.</b> Mas no logar que o Senhor escolher n’uma das tuas tribos ali ofereceràs os teus holocaustos, e ali faràs tudo o que te ordeno.</p>
+<p><b>15.</b> Porém, conforme a todo o desejo da tua alma, degolaràs e comeràs carne segundo a benção do Senhor teu Deus, que te dá em todas as tuas portas: o imundo e o limpo d’ela comerá; como do corço e do veado:</p>
 <p><b>16.</b> Tão somente o sangue não comereis: sobre a terra o derramareis como água.</p>
-<p><b>17.</b> Nas tuas portas não poderás comer o dizimo do teu grão, nem do teu mosto, nem do teu azeite, nem as primogenituras das tuas vacas, nem das tuas ovelhas; nem nenhum dos teus votos, que houveres votado, nem as tuas ofertas voluntarias, nem a oferta alçada da tua mão;</p>
-<p><b>18.</b> Mas o comerás perante o Senhor teu Deus, no logar que escolher o Senhor teu Deus, tu, e teu filho, e a tua filha, e o teu servo, e a tua serva, e o levita que está dentro das tuas portas: e perante o Senhor teu Deus te alegrarás em tudo em que puseres a tua mão.</p>
+<p><b>17.</b> Nas tuas portas não poderàs comer o dizimo do teu grão, nem do teu mosto, nem do teu azeite, nem as primogenituras das tuas vacas, nem das tuas ovelhas; nem nenhum dos teus votos, que houveres votado, nem as tuas ofertas voluntarias, nem a oferta alçada da tua mão;</p>
+<p><b>18.</b> Mas o comeràs perante o Senhor teu Deus, no logar que escolher o Senhor teu Deus, tu, e teu filho, e a tua filha, e o teu servo, e a tua serva, e o levita que está dentro das tuas portas: e perante o Senhor teu Deus te alegraràs em tudo em que puseres a tua mão.</p>
 <p><b>19.</b> Guarda-te, que não desampares ao levita todos os teus dias na terra.</p>
-<p><b>20.</b> Quando o Senhor teu Deus dilatar os teus termos como te disse, e disseres: Comerei carne; porquanto a tua alma tem desejo de comer carne; conforme a todo o desejo da tua alma, comerás carne.</p>
-<p><b>21.</b> Se estiver longe de ti o logar que o Senhor teu Deus escolher para ali pôr o seu nome, então degolarás das tuas vacas e tuas ovelhas, que o Senhor te tiver dado, como te tenho ordenado; e comerás dentro das tuas portas, conforme a todo o desejo da tua alma.</p>
-<p><b>22.</b> Porém, como se come o corço e o veado, assim comerás: o imundo e o limpo juntamente comerão d’eles.</p>
-<p><b>23.</b> Somente esforça-te para que não comas o sangue: pois o sangue é a vida: pelo que não comerás a vida com a carne:</p>
-<p><b>24.</b> Não o comerás: na terra o derramarás como água.</p>
-<p><b>25.</b> Não o comerás; para que bem te suceda a ti, e a teus filhos, depois de ti, quando fizeres o que fôr recto aos olhos do Senhor.</p>
-<p><b>26.</b> Porém as tuas coisas santas que tiveres, e os teus votos tomarás, e virás ao logar que o Senhor escolher.</p>
-<p><b>27.</b> E oferecerás os teus holocaustos, a carne e o sangue sobre o altar do Senhor teu Deus; e o sangue dos teus sacrificios se derramará sobre o altar do Senhor teu Deus; porém a carne comerás.</p>
+<p><b>20.</b> Quando o Senhor teu Deus dilatar os teus termos como te disse, e disseres: Comerei carne; porquanto a tua alma tem desejo de comer carne; conforme a todo o desejo da tua alma, comeràs carne.</p>
+<p><b>21.</b> Se estiver longe de ti o logar que o Senhor teu Deus escolher para ali pôr o seu nome, então degolaràs das tuas vacas e tuas ovelhas, que o Senhor te tiver dado, como te tenho ordenado; e comeràs dentro das tuas portas, conforme a todo o desejo da tua alma.</p>
+<p><b>22.</b> Porém, como se come o corço e o veado, assim comeràs: o imundo e o limpo juntamente comerão d’eles.</p>
+<p><b>23.</b> Somente esforça-te para que não comas o sangue: pois o sangue é a vida: pelo que não comeràs a vida com a carne:</p>
+<p><b>24.</b> Não o comeràs: na terra o derramaràs como água.</p>
+<p><b>25.</b> Não o comeràs; para que bem te suceda a ti, e a teus filhos, depois de ti, quando fizeres o que fôr recto aos olhos do Senhor.</p>
+<p><b>26.</b> Porém as tuas coisas santas que tiveres, e os teus votos tomaràs, e viràs ao logar que o Senhor escolher.</p>
+<p><b>27.</b> E ofereceràs os teus holocaustos, a carne e o sangue sobre o altar do Senhor teu Deus; e o sangue dos teus sacrificios se derramará sobre o altar do Senhor teu Deus; porém a carne comeràs.</p>
 <p><b>28.</b> Guarda e ouve todas estas palavras que te ordeno, para que bem te suceda a ti e a teus filhos depois de ti para sempre, quando fizeres o que fôr bom e recto aos olhos do Senhor teu Deus.</p>
-<p><b>29.</b> Quando o Senhor teu Deus desarraigar de diante de ti as nações, aonde vaes a possuil-as e as possuires e habitares na sua terra,</p>
-<p><b>30.</b> Guarda-te, que te não enlaces após elas, depois que forem destruidas diante de ti; e que não perguntes ácêrca dos seus deuses, dizendo: Assim como serviram estas nações os seus deuses, do mesmo modo tambem farei eu.</p>
-<p><b>31.</b> Assim não farás ao Senhor teu Deus: porque tudo o que é abominavel ao Senhor, o que aborrece, fizeram eles a seus deuses: pois até seus filhos e suas filhas queimaram com fogo aos seus deuses.</p>
-<p><b>32.</b> Tudo o que eu vos ordeno, observareis para fazer; nada lhe diminuirás.</p>
+<p><b>29.</b> Quando o Senhor teu Deus desarraigar de diante de ti as nações, aonde vais a possuil-as e as possuires e habitares na sua terra,</p>
+<p><b>30.</b> Guarda-te, que te não enlaces após elas, depois que forem destruidas diante de ti; e que não perguntes ácêrca dos seus deuses, dizendo: Assim como serviram estas nações os seus deuses, do mesmo modo também farei eu.</p>
+<p><b>31.</b> Assim não faràs ao Senhor teu Deus: porque tudo o que é abominavel ao Senhor, o que aborrece, fizeram eles a seus deuses: pois até seus filhos e suas filhas queimaram com fogo aos seus deuses.</p>
+<p><b>32.</b> Tudo o que eu vos ordeno, observareis para fazer; nada lhe diminuiràs.</p>
 <h3>Deuteronômio 13</h3>
 <p><b>1.</b> Quando profeta ou sonhador de sonhos se levantar no meio de ti, e te dér um signal ou prodigio,</p>
 <p><b>2.</b> E suceder o tal signal ou prodigio, de que te houver falado, dizendo: Vamos após outros deuses, que não conheceste, e sirvamol-os;</p>
-<p><b>3.</b> Não ouvirás as palavras d’aquele profeta ou sonhador de sonhos: porquanto o Senhor vosso Deus vos prova, para saber se amaes o Senhor vosso Deus com todo o vosso coração, e com toda a vossa alma.</p>
+<p><b>3.</b> Não ouviràs as palavras d’aquele profeta ou sonhador de sonhos: porquanto o Senhor vosso Deus vos prova, para saber se amais o Senhor vosso Deus com todo o vosso coração, e com toda a vossa alma.</p>
 <p><b>4.</b> Após o Senhor vosso Deus andareis, e a ele temereis, e os seus mandamentos guardareis, e a sua voz ouvireis, e a ele servireis, e a ele vos achegareis.</p>
-<p><b>5.</b> E aquele profeta ou sonhador de sonhos morrerá, pois falou rebeldia contra o Senhor vosso Deus, que vos tirou da terra do Egito, e vos resgatou da casa da servidão, para te empuxar do caminho que te ordenou o Senhor teu Deus, para andares n’ele: assim tirarás o mal do meio de ti.</p>
+<p><b>5.</b> E aquele profeta ou sonhador de sonhos morrerá, pois falou rebeldia contra o Senhor vosso Deus, que vos tirou da terra do Egito, e vos resgatou da casa da servidão, para te empuxar do caminho que te ordenou o Senhor teu Deus, para andares n’ele: assim tiraràs o mal do meio de ti.</p>
 <p><b>6.</b> Quando te incitar teu irmão, filho da tua mãe, ou teu filho, ou tua filha, ou a mulher do teu seio, ou teu amigo, que te é como a tua alma, dizendo-te em segredo: Vamos, e sirvamos a outros deuses que não conheceste, nem tu nem teus pães;</p>
 <p><b>7.</b> D’entre os deuses dos povos que estão em redor de vós, perto ou longe de ti, desde uma extremidade da terra até á outra extremidade;</p>
-<p><b>8.</b> Não consentirás com ele, nem o ouvirás; nem o teu olho o poupará, nem terás piedade d’ele, nem o esconderás;</p>
-<p><b>9.</b> Mas certamente o matarás; a tua mão será a primeira contra ele, para o matar; e depois a mão de todo o povo.</p>
-<p><b>10.</b> E com pedras o apedrejarás, até que morra, pois te procurou empuxar do Senhor teu Deus, que te tirou da terra do Egito, da casa da servidão;</p>
+<p><b>8.</b> Não consentiràs com ele, nem o ouviràs; nem o teu olho o poupará, nem teràs piedade d’ele, nem o esconderàs;</p>
+<p><b>9.</b> Mas certamente o mataràs; a tua mão será a primeira contra ele, para o matar; e depois a mão de todo o povo.</p>
+<p><b>10.</b> E com pedras o apedrejaràs, até que morra, pois te procurou empuxar do Senhor teu Deus, que te tirou da terra do Egito, da casa da servidão;</p>
 <p><b>11.</b> Para que todo o Israel o ouça e o tema, e não torne a fazer segundo esta coisa má no meio de ti.</p>
 <p><b>12.</b> Quando ouvires dizer de alguma das tuas cidades que o Senhor teu Deus te dá, para ali habitar;</p>
 <p><b>13.</b> Uns homens, filhos de Belial, sairam do meio de ti, que incitaram os moradores da sua cidade, dizendo: Vamos, e sirvamos a outros deuses que não conhecestes;</p>
-<p><b>14.</b> Então inquirirás e informar-te-has, e com diligencia perguntarás; e eis que, sendo este negocio verdade, e certo que se fez uma tal abominação no meio de ti;</p>
-<p><b>15.</b> Então certamente ferirás ao fio da espada os moradores d’aquela cidade, destruindo ao fio da espada a ela e a tudo o que n’ela houver, até aos animais.</p>
-<p><b>16.</b> E ajuntarás todo o seu despojo no meio da sua praça; e a cidade e todo o seu despojo queimarás totalmente para o Senhor teu Deus, e será montão perpetuo, nunca mais se edificará.</p>
-<p><b>17.</b> Tambem nada se pegará á tua mão do anathema, para que o Senhor se aparte do ardor da sua ira, e te faça misericordia, e tenha piedade de ti, e te multiplique, como jurou a teus pães;</p>
+<p><b>14.</b> Então inquiriràs e informar-te-has, e com diligencia perguntaràs; e eis que, sendo este negocio verdade, e certo que se fez uma tal abominação no meio de ti;</p>
+<p><b>15.</b> Então certamente feriràs ao fio da espada os moradores d’aquela cidade, destruindo ao fio da espada a ela e a tudo o que n’ela houver, até aos animais.</p>
+<p><b>16.</b> E ajuntaràs todo o seu despojo no meio da sua praça; e a cidade e todo o seu despojo queimaràs totalmente para o Senhor teu Deus, e será montão perpetuo, nunca mais se edificará.</p>
+<p><b>17.</b> Também nada se pegará á tua mão do anathema, para que o Senhor se aparte do ardor da sua ira, e te faça misericordia, e tenha piedade de ti, e te multiplique, como jurou a teus pães;</p>
 <p><b>18.</b> Quando ouvires a voz do Senhor teu Deus, para guardar todos os seus mandamentos, que hoje te ordeno; para fazer o que fôr recto aos olhos do Senhor teu Deus.</p>
   `,
   52: `
@@ -5512,87 +5512,87 @@ window.BIBLE_READINGS = {
 <p><b>14.</b> E todo o corvo, segundo a sua especie,</p>
 <p><b>15.</b> E o abestruz, e o mocho, e o cuco, e o gavião, segundo a sua especie,</p>
 <p><b>16.</b> E o bufo, e a coruja, e a gralha.</p>
-<p><b>17.</b> E o cysne, e o pelicano, e o corvo marinho,</p>
+<p><b>17.</b> E o cisne, e o pelicano, e o corvo marinho,</p>
 <p><b>18.</b> E a cegonha, e a garça, segundo a sua especie, e a poupa, e o morcego.</p>
-<p><b>19.</b> Tambem todo o reptil que vôa, vos será imundo: não se comerá.</p>
+<p><b>19.</b> Também todo o reptil que vôa, vos será imundo: não se comerá.</p>
 <p><b>20.</b> Toda a ave limpa comereis.</p>
-<p><b>21.</b> Não comereis nenhum animal morto; ao estrangeiro, que está dentro das tuas portas, o darás a comer, ou o venderás ao estranho, porquanto és povo santo ao Senhor teu Deus. Não cozerás o cabrito com o leite da sua mãe.</p>
-<p><b>22.</b> Certamente darás os dizimos de toda a novidade da tua semente, que cada ano se recolher do campo.</p>
+<p><b>21.</b> Não comereis nenhum animal morto; ao estrangeiro, que está dentro das tuas portas, o daràs a comer, ou o venderàs ao estranho, porquanto és povo santo ao Senhor teu Deus. Não cozeràs o cabrito com o leite da sua mãe.</p>
+<p><b>22.</b> Certamente daràs os dizimos de toda a novidade da tua semente, que cada ano se recolher do campo.</p>
 <p><b>23.</b> E, perante o Senhor teu Deus, no logar que escolher para ali fazer habitar o seu nome, comereis os dizimos do teu grão, do teu mosto e do teu azeite, e os primogênitos das tuas vacas e das tuas ovelhas: para que aprendas a temer ao Senhor teu Deus todos os dias.</p>
 <p><b>24.</b> E quando o caminho te fôr tão comprido que os não possas levar, por estar longe de ti o logar que escolher o Senhor teu Deus para ali pôr o seu nome, quando o Senhor teu Deus te tiver abençoado;</p>
 <p><b>25.</b> Então vende-os, e ata o dinheiro na tua mão, e vae ao logar que escolher o Senhor teu Deus;</p>
-<p><b>26.</b> E aquele dinheiro darás por tudo o que deseja a tua alma, por vacas, e por ovelhas, e por vinho, e por bebida forte, e por tudo o que te pedir a tua alma: come-o ali perante o Senhor teu Deus, e alegra-te, tu e a tua casa;</p>
-<p><b>27.</b> Porém não desampararás o levita que está dentro dos tuas portas; pois não tem parte nem herança contigo.</p>
-<p><b>28.</b> Ao fim de três anos tirarás todos os dizimos da tua novidade no mesmo ano, e os recolherás nas tuas portas:</p>
+<p><b>26.</b> E aquele dinheiro daràs por tudo o que deseja a tua alma, por vacas, e por ovelhas, e por vinho, e por bebida forte, e por tudo o que te pedir a tua alma: come-o ali perante o Senhor teu Deus, e alegra-te, tu e a tua casa;</p>
+<p><b>27.</b> Porém não desampararàs o levita que está dentro dos tuas portas; pois não tem parte nem herança contigo.</p>
+<p><b>28.</b> Ao fim de três anos tiraràs todos os dizimos da tua novidade no mesmo ano, e os recolheràs nas tuas portas:</p>
 <p><b>29.</b> Então virá o levita (pois nem parte nem herança tem contigo), e o estrangeiro, e o órfão, e a viuva, que estão dentro das tuas portas, e comerão, e fartar-se-hão: para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos, que fizeres.</p>
 <h3>Deuteronômio 15</h3>
-<p><b>1.</b> Ao fim dos sete anos farás remissão.</p>
+<p><b>1.</b> Ao fim dos sete anos faràs remissão.</p>
 <p><b>2.</b> Este pois é o modo da remissão: que todo o credor, que emprestou ao seu proximo uma coisa, permitirá: não a exigirá do seu proximo ou do seu irmão, pois a remissão do Senhor é apregoada.</p>
-<p><b>3.</b> Do estranho a exigirás; mas o que tiveres em poder de teu irmão a tua mão o permitirá:</p>
+<p><b>3.</b> Do estranho a exigiràs; mas o que tiveres em poder de teu irmão a tua mão o permitirá:</p>
 <p><b>4.</b> Somente para que entre ti não haja pobre: pois o Senhor abundantemente te abençoará na terra que o Senhor teu Deus te dará por herança, para possuil-a.</p>
 <p><b>5.</b> Se somente ouvires diligentemente a voz do Senhor teu Deus para cuidares em fazer todos estes mandamentos que hoje te ordeno:</p>
-<p><b>6.</b> Porque o Senhor teu Deus te abençoará, como te tem dito: assim, emprestarás a muitas nações, mas não tomarás emprestimos: e dominarás sobre muitas nações, mas elas não dominarão sobre ti.</p>
-<p><b>7.</b> Quando entre ti houver algum pobre de teus irmãos, em alguma das tuas portas, na tua terra que o Senhor teu Deus te dá, não endurecerás o teu coração, nem fecharás a tua mão a teu irmão que fôr pobre;</p>
-<p><b>8.</b> Antes lhe abrirás de todo a tua mão, e livremente lhe emprestarás o que lhe falta, quanto baste para a sua necessidade.</p>
+<p><b>6.</b> Porque o Senhor teu Deus te abençoará, como te tem dito: assim, emprestaràs a muitas nações, mas não tomaràs emprestimos: e dominaràs sobre muitas nações, mas elas não dominarão sobre ti.</p>
+<p><b>7.</b> Quando entre ti houver algum pobre de teus irmãos, em alguma das tuas portas, na tua terra que o Senhor teu Deus te dá, não endureceràs o teu coração, nem fecharàs a tua mão a teu irmão que fôr pobre;</p>
+<p><b>8.</b> Antes lhe abriràs de todo a tua mão, e livremente lhe emprestaràs o que lhe falta, quanto baste para a sua necessidade.</p>
 <p><b>9.</b> Guarda-te, que não haja palavra de Belial no teu coração, dizendo: Vae-se aproximando o setimo ano, o ano da remissão: e que o teu olho seja maligno para com teu irmão pobre, e não lhe dês nada; e que ele clame contra ti ao Senhor, e que haja em ti pecado.</p>
-<p><b>10.</b> Livremente lhe darás e que o teu coração não seja maligno, quando lhe déres: pois por esta causa te abençoará o Senhor teu Deus em toda a tua obra, e em tudo no que puseres a tua mão.</p>
-<p><b>11.</b> Pois nunca cessará o pobre do meio da terra: pelo que te ordeno, dizendo: Livremente abrirás a tua mão para o teu irmão, para o teu necessitado, e para o teu pobre na tua terra.</p>
-<p><b>12.</b> Quando teu irmão hebreo ou irmã hebrea se vender a ti, seis anos te servirá, mas no setimo ano o despedirás forro de ti.</p>
-<p><b>13.</b> E, quando o despedires de ti forro, não o despedirás vazio.</p>
-<p><b>14.</b> Liberalmente o fornecerás do teu rebanho, e da tua eira, e do teu lagar: d’aquilo com que o Senhor teu Deus te tiver abençoado lhe darás.</p>
+<p><b>10.</b> Livremente lhe daràs e que o teu coração não seja maligno, quando lhe déres: pois por esta causa te abençoará o Senhor teu Deus em toda a tua obra, e em tudo no que puseres a tua mão.</p>
+<p><b>11.</b> Pois nunca cessará o pobre do meio da terra: pelo que te ordeno, dizendo: Livremente abriràs a tua mão para o teu irmão, para o teu necessitado, e para o teu pobre na tua terra.</p>
+<p><b>12.</b> Quando teu irmão hebreo ou irmã hebrea se vender a ti, seis anos te servirá, mas no setimo ano o despediràs forro de ti.</p>
+<p><b>13.</b> E, quando o despedires de ti forro, não o despediràs vazio.</p>
+<p><b>14.</b> Liberalmente o forneceràs do teu rebanho, e da tua eira, e do teu lagar: d’aquilo com que o Senhor teu Deus te tiver abençoado lhe daràs.</p>
 <p><b>15.</b> E lembrar-te-has de que foste servo na terra do Egito, e de que o Senhor teu Deus te resgatou: pelo que te ordeno hoje esta coisa.</p>
 <p><b>16.</b> Porém será que, dizendo-te ele: Não sairei de ti; porquanto te ama a ti e a tua casa, por estar bem contigo;</p>
-<p><b>17.</b> Então tomarás uma sovela, e lhe furarás a orelha, á porta, e teu servo será para sempre: e tambem assim farás á tua serva.</p>
+<p><b>17.</b> Então tomaràs uma sovela, e lhe furaràs a orelha, à porta, e teu servo será para sempre: e também assim faràs á tua serva.</p>
 <p><b>18.</b> Não seja aos teus olhos coisa dura, quando o despedires forro de ti; pois seis anos te serviu em dobro do salario do jornaleiro: assim o Senhor teu Deus te abençoará em tudo o que fizeres.</p>
-<p><b>19.</b> Todo o primogenito que nascer entre as tuas vacas e entre as tuas ovelhas, o macho santificarás ao Senhor teu Deus: com primogenito do teu boi não trabalharás, nem tosquiarás o primogenito das tuas ovelhas.</p>
-<p><b>20.</b> Perante o Senhor teu Deus os comerás de ano em ano, no logar que o Senhor escolher, tu e a tua casa.</p>
-<p><b>21.</b> Porém, havendo n’ele algum defeito, se fôr coxo, ou cego, ou tiver qualquer defeito, não o sacrificarás ao Senhor teu Deus.</p>
-<p><b>22.</b> Nas tuas portas o comerás: o imundo e o limpo o comerão juntamente, como da corça ou do veado.</p>
-<p><b>23.</b> Somente o seu sangue não comerás: sobre a terra o derramarás como água.</p>
+<p><b>19.</b> Todo o primogenito que nascer entre as tuas vacas e entre as tuas ovelhas, o macho santificaràs ao Senhor teu Deus: com primogenito do teu boi não trabalharàs, nem tosquiaràs o primogenito das tuas ovelhas.</p>
+<p><b>20.</b> Perante o Senhor teu Deus os comeràs de ano em ano, no logar que o Senhor escolher, tu e a tua casa.</p>
+<p><b>21.</b> Porém, havendo n’ele algum defeito, se fôr coxo, ou cego, ou tiver qualquer defeito, não o sacrificaràs ao Senhor teu Deus.</p>
+<p><b>22.</b> Nas tuas portas o comeràs: o imundo e o limpo o comerão juntamente, como da corça ou do veado.</p>
+<p><b>23.</b> Somente o seu sangue não comeràs: sobre a terra o derramaràs como água.</p>
 <h3>Deuteronômio 16</h3>
-<p><b>1.</b> Guarda o mez d’Abib, e celebra a Páscoa ao Senhor teu Deus: porque no mez d’Abib o Senhor teu Deus te tirou do Egito, de noite.</p>
-<p><b>2.</b> Então sacrificarás a Páscoa ao Senhor teu Deus, ovelhas e vacas, no logar que o Senhor escolher para ali fazer habitar o seu nome.</p>
-<p><b>3.</b> N’ela não comerás levedado: sete dias n’ela comerás pães asmos, pão d’aflição (porquanto apressadamente saiste da terra do Egito), para que te lembres do dia da tua saida da terra do Egito, todos os dias da tua vida.</p>
-<p><b>4.</b> Levedado não aparecerá contigo por sete dias em todos os teus termos: tambem da carne que matares á tarde, no primeiro dia, nada ficará até á manhã.</p>
-<p><b>5.</b> Não poderás sacrificar a Páscoa em nenhuma das tuas portas que te dá o Senhor teu Deus;</p>
-<p><b>6.</b> Senão no logar que escolher o Senhor teu Deus, para fazer habitar o seu nome, ali sacrificarás a Páscoa á tarde, ao pôr do sol, ao tempo determinado da tua saida do Egito.</p>
-<p><b>7.</b> Então a cozerás, e comerás no logar que escolher o Senhor teu Deus; depois virás pela manhã, e irás ás tuas tendas.</p>
-<p><b>8.</b> Seis dias comerás pães asmos e no setimo dia é solemnidade ao Senhor teu Deus: nenhuma obra farás.</p>
-<p><b>9.</b> Sete semanas contarás; desde que a foice começar na seara começarás a contar as sete semanas.</p>
-<p><b>10.</b> Depois celebrarás a festa das semanas ao Senhor teu Deus; o que déres será tributo voluntario da tua mão, segundo o Senhor teu Deus te tiver abençoado.</p>
-<p><b>11.</b> E te alegrarás perante o Senhor teu Deus, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita que está dentro das tuas portas, e o estrangeiro, e o órfão, e a viuva, que estão no meio de ti, no logar que escolher o Senhor teu Deus para ali fazer habitar o seu nome.</p>
-<p><b>12.</b> E lembrar-te-has de que foste servo no Egito: e guardarás estes estatutos, e os farás.</p>
-<p><b>13.</b> A festa dos tabernáculos guardarás sete dias, quando colheres da tua eira e do teu lagar.</p>
-<p><b>14.</b> E na tua festa te alegrarás, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita, e o estrangeiro, e o órfão, e a viuva, que estão das tuas portas para dentro.</p>
-<p><b>15.</b> Sete dias celebrarás a festa ao Senhor teu Deus, no logar que o Senhor escolher: porque o Senhor teu Deus te ha de abençoar em toda a tua colheita, e em toda a obra das tuas mãos; pelo que te alegrarás certamente.</p>
-<p><b>16.</b> Três vezes no ano todo o macho entre ti aparecerá perante o Senhor teu Deus, no logar que escolher, na festa dos pães asmos, e na festa das semanas, e na festa dos tabernáculos; porém não aparecerá vazio perante o Senhor:</p>
+<p><b>1.</b> Guarda o mez d’Abib, e celebra a Pàscoa ao Senhor teu Deus: porque no mez d’Abib o Senhor teu Deus te tirou do Egito, de noite.</p>
+<p><b>2.</b> Então sacrificaràs a Pàscoa ao Senhor teu Deus, ovelhas e vacas, no logar que o Senhor escolher para ali fazer habitar o seu nome.</p>
+<p><b>3.</b> N’ela não comeràs levedado: sete dias n’ela comeràs pães asmos, pão d’aflição (porquanto apressadamente saiste da terra do Egito), para que te lembres do dia da tua saida da terra do Egito, todos os dias da tua vida.</p>
+<p><b>4.</b> Levedado não aparecerá contigo por sete dias em todos os teus termos: também da carne que matares á tarde, no primeiro dia, nada ficará até á manhã.</p>
+<p><b>5.</b> Não poderàs sacrificar a Pàscoa em nenhuma das tuas portas que te dá o Senhor teu Deus;</p>
+<p><b>6.</b> Senão no logar que escolher o Senhor teu Deus, para fazer habitar o seu nome, ali sacrificaràs a Pàscoa á tarde, ao pôr do sol, ao tempo determinado da tua saida do Egito.</p>
+<p><b>7.</b> Então a cozeràs, e comeràs no logar que escolher o Senhor teu Deus; depois viràs pela manhã, e iràs ás tuas tendas.</p>
+<p><b>8.</b> Seis dias comeràs pães asmos e no setimo dia é solemnidade ao Senhor teu Deus: nenhuma obra faràs.</p>
+<p><b>9.</b> Sete semanas contaràs; desde que a foice começar na seara começaràs a contar as sete semanas.</p>
+<p><b>10.</b> Depois celebraràs a festa das semanas ao Senhor teu Deus; o que déres será tributo voluntario da tua mão, segundo o Senhor teu Deus te tiver abençoado.</p>
+<p><b>11.</b> E te alegraràs perante o Senhor teu Deus, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita que está dentro das tuas portas, e o estrangeiro, e o órfão, e a viuva, que estão no meio de ti, no logar que escolher o Senhor teu Deus para ali fazer habitar o seu nome.</p>
+<p><b>12.</b> E lembrar-te-has de que foste servo no Egito: e guardaràs estes estatutos, e os faràs.</p>
+<p><b>13.</b> A festa dos tabernàculos guardaràs sete dias, quando colheres da tua eira e do teu lagar.</p>
+<p><b>14.</b> E na tua festa te alegraràs, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita, e o estrangeiro, e o órfão, e a viuva, que estão das tuas portas para dentro.</p>
+<p><b>15.</b> Sete dias celebraràs a festa ao Senhor teu Deus, no logar que o Senhor escolher: porque o Senhor teu Deus te ha de abençoar em toda a tua colheita, e em toda a obra das tuas mãos; pelo que te alegraràs certamente.</p>
+<p><b>16.</b> Três vezes no ano todo o macho entre ti aparecerá perante o Senhor teu Deus, no logar que escolher, na festa dos pães asmos, e na festa das semanas, e na festa dos tabernàculos; porém não aparecerá vazio perante o Senhor:</p>
 <p><b>17.</b> Cada qual, conforme ao dom da sua mão, conforme á benção do Senhor teu Deus, que te tiver dado.</p>
-<p><b>18.</b> Juízes e oficiais porás em todas as tuas portas que o Senhor teu Deus te der entre as tuas tribos, para que julguem o povo com juizo de justiça.</p>
-<p><b>19.</b> Não torcerás o juizo, não farás acepção de pessoas, nem tomarás peitas; porquanto a peita cega os olhos dos sabios, e perverte as palavras dos justos.</p>
-<p><b>20.</b> A justiça, a justiça seguirás; para que vivas, e possuas a terra que te dará o Senhor teu Deus.</p>
-<p><b>21.</b> Não plantarás nenhum bosque d’árvores junto ao altar do Senhor teu Deus, que fizeres para ti,</p>
-<p><b>22.</b> Nem levantarás estatua, a qual aborrece o Senhor teu Deus.</p>
+<p><b>18.</b> Juízes e oficiais poràs em todas as tuas portas que o Senhor teu Deus te der entre as tuas tribos, para que julguem o povo com juizo de justiça.</p>
+<p><b>19.</b> Não torceràs o juizo, não faràs acepção de pessoas, nem tomaràs peitas; porquanto a peita cega os olhos dos sabios, e perverte as palavras dos justos.</p>
+<p><b>20.</b> A justiça, a justiça seguiràs; para que vivas, e possuas a terra que te dará o Senhor teu Deus.</p>
+<p><b>21.</b> Não plantaràs nenhum bosque d’árvores junto ao altar do Senhor teu Deus, que fizeres para ti,</p>
+<p><b>22.</b> Nem levantaràs estatua, a qual aborrece o Senhor teu Deus.</p>
   `,
   53: `
 <h3>Deuteronômio 17</h3>
-<p><b>1.</b> Não sacrificarás ao Senhor teu Deus, boi ou gado miudo em que haja defeito ou alguma coisa má; pois abominação é ao Senhor teu Deus.</p>
+<p><b>1.</b> Não sacrificaràs ao Senhor teu Deus, boi ou gado miudo em que haja defeito ou alguma coisa má; pois abominação é ao Senhor teu Deus.</p>
 <p><b>2.</b> Quando no meio de ti, em alguma das tuas portas que te dá o Senhor teu Deus, se achar algum homem ou mulher que fizer mal aos olhos do Senhor teu Deus, traspassando o seu concerto,</p>
 <p><b>3.</b> Que se fôr, e servir a outros deuses, e se encurvar a eles, ou ao sol, ou á lua, ou a todo o exercito do céu; o que eu não ordenei;</p>
-<p><b>4.</b> E te fôr denunciado, e o ouvires; então bem o inquirirás: e eis que, sendo verdade, e certo que se fez tal abominação em Israel.</p>
-<p><b>5.</b> Então tirarás o homem ou a mulher que fez este maleficio, ás tuas portas, sim, o tal homem ou mulher: e os apedrejarás com pedras, até que morram.</p>
+<p><b>4.</b> E te fôr denunciado, e o ouvires; então bem o inquiriràs: e eis que, sendo verdade, e certo que se fez tal abominação em Israel.</p>
+<p><b>5.</b> Então tiraràs o homem ou a mulher que fez este maleficio, ás tuas portas, sim, o tal homem ou mulher: e os apedrejaràs com pedras, até que morram.</p>
 <p><b>6.</b> Por boca de duas testemunhas, ou três testemunhas, será morto o que houver de morrer: por boca d’uma só testemunha não morrerá.</p>
-<p><b>7.</b> A mão das testemunhas será primeiro contra ele, para matal-o; e depois a mão de todo o povo: assim tirarás o mal do meio de ti.</p>
-<p><b>8.</b> Quando alguma coisa te fôr dificultosa em juizo, entre sangue e sangue, entre demanda e demanda, entre ferida e ferida, em negocios de pendencias nas tuas portas, então te levantarás, e subirás ao logar que escolher o Senhor teu Deus;</p>
-<p><b>9.</b> E virás aos sacerdotes levitas, e ao juiz que houver n’aqueles dias, e inquirirás, e te anunciarão a palavra que fôr do juizo.</p>
-<p><b>10.</b> E farás conforme ao mandado da palavra que te anunciarão do logar que escolher o Senhor; e terás cuidado de fazer conforme a tudo o que te ensinarem.</p>
-<p><b>11.</b> Conforme ao mandado da lei que te ensinarem, e conforme ao juizo que te disserem, farás: da palavra que te anunciarem te não desviarás, nem para a direita nem para a esquerda.</p>
-<p><b>12.</b> O homem pois que se houver soberbamente, não dando ouvidos ao sacerdote, que está ali para servir ao Senhor teu Deus, nem ao juiz, o tal homem morrerá: e tirarás o mal de Israel:</p>
+<p><b>7.</b> A mão das testemunhas será primeiro contra ele, para matal-o; e depois a mão de todo o povo: assim tiraràs o mal do meio de ti.</p>
+<p><b>8.</b> Quando alguma coisa te fôr dificultosa em juizo, entre sangue e sangue, entre demanda e demanda, entre ferida e ferida, em negocios de pendencias nas tuas portas, então te levantaràs, e subiràs ao logar que escolher o Senhor teu Deus;</p>
+<p><b>9.</b> E viràs aos sacerdotes levitas, e ao juiz que houver n’aqueles dias, e inquiriràs, e te anunciarão a palavra que fôr do juizo.</p>
+<p><b>10.</b> E faràs conforme ao mandado da palavra que te anunciarão do logar que escolher o Senhor; e teràs cuidado de fazer conforme a tudo o que te ensinarem.</p>
+<p><b>11.</b> Conforme ao mandado da lei que te ensinarem, e conforme ao juizo que te disserem, faràs: da palavra que te anunciarem te não desviaràs, nem para a direita nem para a esquerda.</p>
+<p><b>12.</b> O homem pois que se houver soberbamente, não dando ouvidos ao sacerdote, que está ali para servir ao Senhor teu Deus, nem ao juiz, o tal homem morrerá: e tiraràs o mal de Israel:</p>
 <p><b>13.</b> Para que todo o povo o ouça, e tema, e nunca mais se ensoberbeça.</p>
 <p><b>14.</b> Quando entrares na terra, que te dá o Senhor teu Deus, e a possuires, e n’ela habitares, e disseres: Porei sobre mim um rei, assim como teem todas as gentes que estão em redor de mim:</p>
-<p><b>15.</b> Porás certamente sobre ti como rei aquele que escolher o Senhor teu Deus: d’entre teus irmãos porás rei sobre ti: não poderás pôr homem estranho sobre ti, que não seja de teus irmãos.</p>
+<p><b>15.</b> Poràs certamente sobre ti como rei aquele que escolher o Senhor teu Deus: d’entre teus irmãos poràs rei sobre ti: não poderàs pôr homem estranho sobre ti, que não seja de teus irmãos.</p>
 <p><b>16.</b> Porém não multiplicará para si cavalos, nem fará voltar o povo ao Egito, para multiplicar cavalos; pois o Senhor vos tem dito: Nunca mais voltareis por este caminho.</p>
 <p><b>17.</b> Tão pouco para si multiplicará mulheres, para que o seu coração se não desvie: nem prata nem ouro multiplicará muito para si.</p>
-<p><b>18.</b> Será tambem que, quando se assentar sobre o trono do seu reino, então escreverá para si um traslado d’esta lei n’um livro, do que está diante dos sacerdotes levitas.</p>
+<p><b>18.</b> Será também que, quando se assentar sobre o trono do seu reino, então escreverá para si um traslado d’esta lei n’um livro, do que está diante dos sacerdotes levitas.</p>
 <p><b>19.</b> E o terá comsigo, e n’ele lerá todos os dias da sua vida; para que aprenda a temer ao Senhor seu Deus, para guardar todas as palavras d’esta lei, e estes estatutos, para fazel-os;</p>
 <p><b>20.</b> Para que o seu coração não se levante sobre os seus irmãos, e não se aparte do mandamento, nem para a direita nem para a esquerda: para que prolongue os dias no seu reino, ele e seus filhos no meio de Israel.</p>
 <h3>Deuteronômio 18</h3>
@@ -5602,13 +5602,13 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Dar-lhe-has as primícias do teu grão, do teu mosto e do teu azeite, e as primícias da tosquia das tuas ovelhas.</p>
 <p><b>5.</b> Porque o Senhor teu Deus o escolheu de todas as tuas tribos, para que assista a servir no nome do Senhor, ele e seus filhos, todos os dias.</p>
 <p><b>6.</b> E, quando vier um levita de alguma das tuas portas, de todo o Israel, onde habitar, e vier com todo o desejo da sua alma ao logar que o Senhor escolheu,</p>
-<p><b>7.</b> E servir no nome do Senhor seu Deus, como tambem todos os seus irmãos, os levitas, que assistem ali perante o Senhor;</p>
+<p><b>7.</b> E servir no nome do Senhor seu Deus, como também todos os seus irmãos, os levitas, que assistem ali perante o Senhor;</p>
 <p><b>8.</b> Egual porção comerão, além das suas vendas paternas.</p>
-<p><b>9.</b> Quando entrares na terra que o Senhor teu Deus te dér, não aprenderás a fazer conforme as abominações d’aquelas nações.</p>
+<p><b>9.</b> Quando entrares na terra que o Senhor teu Deus te dér, não aprenderàs a fazer conforme as abominações d’aquelas nações.</p>
 <p><b>10.</b> Entre ti se não achará quem faça passar pelo fogo a seu filho ou a sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro;</p>
 <p><b>11.</b> Nem encantador de encantamentos, nem quem pergunte a um espirito adivinhante, nem magico, nem quem pergunte aos mortos:</p>
 <p><b>12.</b> Pois todo aquele que faz tal coisa é abominação ao Senhor; e por estas abominações o Senhor teu Deus as lança fora de diante d’ele.</p>
-<p><b>13.</b> Perfeito serás, como o Senhor teu Deus.</p>
+<p><b>13.</b> Perfeito seràs, como o Senhor teu Deus.</p>
 <p><b>14.</b> Porque estas nações, que has de possuir, ouvem os prognosticadores e os adivinhadores: porém a ti o Senhor teu Deus não permitiu tal coisa.</p>
 <p><b>15.</b> O Senhor teu Deus te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis;</p>
 <p><b>16.</b> Conforme a tudo o que pediste ao Senhor teu Deus em Horeb, no dia da congregação, dizendo: Não ouvirei mais a voz do Senhor meu Deus, nem mais verei este grande fogo, para que não morra.</p>
@@ -5620,49 +5620,49 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> Quando o tal profeta falar em nome do Senhor, e tal palavra se não cumprir, nem suceder assim; esta é palavra que o Senhor não falou: com soberba a falou o tal profeta: não tenhas temor d’ele.</p>
 <h3>Deuteronômio 19</h3>
 <p><b>1.</b> Quando o Senhor teu Deus desarraigar as nações cuja terra te dará o Senhor teu Deus, e tu as possuires, e morares nas suas cidades e nas suas casas;</p>
-<p><b>2.</b> Três cidades separarás no meio da tua terra que te dará o Senhor teu Deus para a possuir.</p>
-<p><b>3.</b> Preparar-te-has o caminho; e os termos da tua terra, que te fará possuir o Senhor teu Deus, partirás em três: e isto será para que todo o homicida se acolha ali.</p>
+<p><b>2.</b> Três cidades separaràs no meio da tua terra que te dará o Senhor teu Deus para a possuir.</p>
+<p><b>3.</b> Preparar-te-has o caminho; e os termos da tua terra, que te fará possuir o Senhor teu Deus, partiràs em três: e isto será para que todo o homicida se acolha ali.</p>
 <p><b>4.</b> E este é o caso tocante ao homicida, que se acolher ali, para que viva: aquele que por erro ferir o seu proximo, a quem não aborrecia d’antes:</p>
 <p><b>5.</b> Como aquele que entrar com o seu proximo no bosque, para cortar lenha, e, pondo força na sua mão com o machado para cortar a arvore, o ferro saltar do cabo e ferir o seu proximo, e morrer, o tal se acolherá a uma d’estas cidades, e viverá:</p>
 <p><b>6.</b> Para que o vingador do sangue não vá após o homicida, quando se esquentar o seu coração, e o alcançar, por ser comprido o caminho, e lhe tire a vida; porque não é culpado de morte, pois o não aborrecia d’antes.</p>
-<p><b>7.</b> Portanto te dou ordem, dizendo: Três cidades separarás.</p>
+<p><b>7.</b> Portanto te dou ordem, dizendo: Três cidades separaràs.</p>
 <p><b>8.</b> E, se o Senhor teu Deus dilatar os teus termos, como jurou a teus pães, e te dér toda a terra que disse daria a teus pães</p>
-<p><b>9.</b> (Quando guardares todos estes mandamentos, que hoje te ordeno, para fazel-os, amando ao Senhor teu Deus e andando nos seus caminhos todos os dias), então acrescentarás outras três cidades além d’estas três.</p>
+<p><b>9.</b> (Quando guardares todos estes mandamentos, que hoje te ordeno, para fazel-os, amando ao Senhor teu Deus e andando nos seus caminhos todos os dias), então acrescentaràs outras três cidades além d’estas três.</p>
 <p><b>10.</b> Para que o sangue inocente se não derrame no meio da tua terra, que o Senhor teu Deus te dá por herança, e haja sangue sobre ti.</p>
 <p><b>11.</b> Mas, havendo alguem que aborrece a seu proximo, e lhe arma ciladas, e se levanta contra ele, e o fere na vida, que morra, e se acolhe a alguma d’estas cidades,</p>
 <p><b>12.</b> Então os anciãos da sua cidade mandarão, e d’ali o tirarão, e o entregarão na mão do vingador do sangue, para que morra.</p>
-<p><b>13.</b> O teu olho o não poupará; antes tirarás o sangue inocente de Israel, para que bem te suceda.</p>
+<p><b>13.</b> O teu olho o não poupará; antes tiraràs o sangue inocente de Israel, para que bem te suceda.</p>
 <p><b>14.</b> Não mudes o limite do teu proximo, que limitaram os antigos na tua herança, que possuires na terra, que te dá o Senhor teu Deus para a possuires.</p>
 <p><b>15.</b> Uma só testemunha contra ninguem se levantará por qualquer iniquidade, ou por qualquer pecado, seja qual fôr o pecado que pecasse: pela boca de duas testemunhas, ou pela boca de três testemunhas, se estabelecerá o negocio.</p>
 <p><b>16.</b> Quando se levantar testemunha falsa contra alguem, para testificar contra ele ácerca de desvio,</p>
 <p><b>17.</b> Então aqueles dois homens, que tiverem a demanda, se apresentarão perante o Senhor, diante dos sacerdotes e dos juízes que houver n’aqueles dias;</p>
 <p><b>18.</b> E os juízes bem inquirirão; e eis que, sendo a testemunha falsa testemunha, que testificou falsidade contra seu irmão,</p>
-<p><b>19.</b> Far-lhe-heis como cuidou fazer a seu irmão: e assim tirarás o mal do meio de ti.</p>
+<p><b>19.</b> Far-lhe-heis como cuidou fazer a seu irmão: e assim tiraràs o mal do meio de ti.</p>
 <p><b>20.</b> Para que os que ficarem o ouçam e temam, e nunca mais tornem a fazer tal mal no meio de ti.</p>
 <p><b>21.</b> O teu olho não poupará: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.</p>
   `,
   54: `
 <h3>Deuteronômio 20</h3>
-<p><b>1.</b> Quando saires á peleja contra teus inimigos, e vires cavalos, e carros, e povo maior em numero do que tu, d’eles não terás temor; pois o Senhor teu Deus, que te tirou da terra do Egito, está contigo.</p>
+<p><b>1.</b> Quando saires á peleja contra teus inimigos, e vires cavalos, e carros, e povo maior em numero do que tu, d’eles não teràs temor; pois o Senhor teu Deus, que te tirou da terra do Egito, está contigo.</p>
 <p><b>2.</b> E será que, quando vos achegardes á peleja, o sacerdote se adiantará, e falará ao povo,</p>
-<p><b>3.</b> E dir-lhe-ha: Ouve, ó Israel, hoje vos achegaes á peleja contra os vossos inimigos: que se não amoleça o vosso coração; não temaes nem tremaes, nem vos aterroriseis diante d’eles,</p>
+<p><b>3.</b> E dir-lhe-ha: Ouve, ó Israel, hoje vos achegais á peleja contra os vossos inimigos: que se não amoleça o vosso coração; não temais nem tremais, nem vos aterroriseis diante d’eles,</p>
 <p><b>4.</b> Pois o Senhor vosso Deus é o que vae comvosco, a pelejar contra os vossos inimigos, para salvar-vos.</p>
 <p><b>5.</b> Então os oficiais falarão ao povo, dizendo: Qual é o homem que edificou casa nova e ainda a não consagrou? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro a consagre.</p>
 <p><b>6.</b> E qual é o homem que plantou uma vinha e ainda não logrou fruto d’ela? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro o logre.</p>
 <p><b>7.</b> E qual é o homem que está desposado com alguma mulher e ainda a não recebeu? vá, e torne-se á sua casa, para que porventura não morra na peleja e algum outro homem a receba.</p>
 <p><b>8.</b> E continuarão os oficiais a falar ao povo, dizendo: Qual é o homem medroso e de coração timido? vá, e torne-se á sua casa, para que o coração de seus irmãos se não derreta como o seu coração.</p>
-<p><b>9.</b> E será que, quando os oficiais acabarem de falar ao povo, então ordenarão os maioraes dos exercitos na dianteira do povo.</p>
+<p><b>9.</b> E será que, quando os oficiais acabarem de falar ao povo, então ordenarão os maiorais dos exercitos na dianteira do povo.</p>
 <p><b>10.</b> Quando te achegares a alguma cidade a combatel-a, apregoar-lhe-has a paz.</p>
 <p><b>11.</b> E será que, se te responder em paz, e te abrir, todo o povo que se achar n’ela te será tributario e te servirá.</p>
-<p><b>12.</b> Porém, se ela não fizer paz contigo, mas antes te fizer guerra, então a sitiarás.</p>
-<p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver n’ela passarás ao fio da espada,</p>
-<p><b>14.</b> Salvo somente as mulheres, e as crianças, e os animais; e tudo o que houver na cidade, todo o seu despojo, tomarás para ti; e comerás o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
-<p><b>15.</b> Assim farás a todas as cidades que estiverem mui longe de ti, que não forem das cidades d’estas nações.</p>
-<p><b>16.</b> Porém, das cidades d’estas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem folego deixarás com vida;</p>
+<p><b>12.</b> Porém, se ela não fizer paz contigo, mas antes te fizer guerra, então a sitiaràs.</p>
+<p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver n’ela passaràs ao fio da espada,</p>
+<p><b>14.</b> Salvo somente as mulheres, e as crianças, e os animais; e tudo o que houver na cidade, todo o seu despojo, tomaràs para ti; e comeràs o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
+<p><b>15.</b> Assim faràs a todas as cidades que estiverem mui longe de ti, que não forem das cidades d’estas nações.</p>
+<p><b>16.</b> Porém, das cidades d’estas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem folego deixaràs com vida;</p>
 <p><b>17.</b> Antes destruil-as-has totalmente: aos hetheos, e aos amorrheos, e aos cananeus, e aos pherezeos, e aos heveos, e aos jebuseos, como te ordenou o Senhor teu Deus.</p>
 <p><b>18.</b> Para que vos não ensinem a fazer conforme a todas as suas abominações, que fizeram a seus deuses, e pequeis contra o Senhor vosso Deus.</p>
-<p><b>19.</b> Quando sitiares uma cidade por muitos dias, pelejando contra ela para a tomar, não destruirás o seu arvoredo, metendo n’ele o machado, porque d’ele comerás: pelo que o não cortarás (pois o arvoredo do campo é o mantimento do homem), para que sirva de tranqueira diante de ti.</p>
-<p><b>20.</b> Mas as árvores que souberes que não são árvores de comer, destruil-as-has e cortal-as-has: e contra a cidade que guerrear contra ti edificarás tranqueiras, até que esta seja derribada.</p>
+<p><b>19.</b> Quando sitiares uma cidade por muitos dias, pelejando contra ela para a tomar, não destruiràs o seu arvoredo, metendo n’ele o machado, porque d’ele comeràs: pelo que o não cortaràs (pois o arvoredo do campo é o mantimento do homem), para que sirva de tranqueira diante de ti.</p>
+<p><b>20.</b> Mas as árvores que souberes que não são árvores de comer, destruil-as-has e cortal-as-has: e contra a cidade que guerrear contra ti edificaràs tranqueiras, até que esta seja derribada.</p>
 <h3>Deuteronômio 21</h3>
 <p><b>1.</b> Quando na terra que te dér o Senhor teu Deus para possuil-a se achar algum morto, caido no campo, sem que se saiba quem o matou,</p>
 <p><b>2.</b> Então sairão os teus anciãos e os teus juízes, e medirão o espaço até ás cidades que estiverem em redor do morto;</p>
@@ -5672,48 +5672,48 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E todos os anciãos da mesma cidade, mais chegados ao morto, lavarão as suas mãos sobre a bezerra degolada no vale;</p>
 <p><b>7.</b> E protestarão, e dirão: As nossas mãos não derramaram este sangue, e os nossos olhos o não viram.</p>
 <p><b>8.</b> Sê propicio ao teu povo Israel, que tu, ó Senhor, resgataste, e não ponhas o sangue inocente no meio do teu povo Israel. E aquele sangue lhes será expiado.</p>
-<p><b>9.</b> Assim tirarás o sangue inocente do meio de ti: pois farás o que é recto aos olhos do Senhor.</p>
+<p><b>9.</b> Assim tiraràs o sangue inocente do meio de ti: pois faràs o que é recto aos olhos do Senhor.</p>
 <p><b>10.</b> Quando saires á peleja contra os teus inimigos, e o Senhor teu Deus os entregar nas tuas mãos, e tu d’eles levares prisioneiros,</p>
 <p><b>11.</b> E tu entre os presos vires uma mulher formosa á vista, e a cobiçares, e a tomares por mulher,</p>
-<p><b>12.</b> Então a trarás para a tua casa: e ela se rapará a cabeça e cortará as suas unhas,</p>
-<p><b>13.</b> E despirá o vestido do seu captiveiro, e se assentará na tua casa, e chorará a seu pae e a sua mãe um mez inteiro: e depois entrarás a ela, e tu serás seu marido e ela tua mulher.</p>
-<p><b>14.</b> E será que, se te não contentares d’ela, a deixarás ir á sua vontade; mas de sorte nenhuma a venderás por dinheiro, nem com ela mercadejarás, pois a tens humilhado.</p>
+<p><b>12.</b> Então a traràs para a tua casa: e ela se rapará a cabeça e cortará as suas unhas,</p>
+<p><b>13.</b> E despirá o vestido do seu captiveiro, e se assentará na tua casa, e chorará a seu pae e a sua mãe um mez inteiro: e depois entraràs a ela, e tu seràs seu marido e ela tua mulher.</p>
+<p><b>14.</b> E será que, se te não contentares d’ela, a deixaràs ir á sua vontade; mas de sorte nenhuma a venderàs por dinheiro, nem com ela mercadejaràs, pois a tens humilhado.</p>
 <p><b>15.</b> Quando um homem tiver duas mulheres, uma a quem ama e outra a quem aborrece, e a amada e a aborrecida lhe parirem filhos, e o filho primogenito fôr da aborrecida,</p>
 <p><b>16.</b> Será que, no dia em que fizer herdar a seus filhos o que tiver, não poderá dar a primogenitura ao filho da amada, adiante do filho da aborrecida, que é o primogenito.</p>
 <p><b>17.</b> Mas o filho da aborrecida reconhecerá por primogenito, dando-lhe dobrada porção de tudo quanto tiver: porquanto aquele é o principio da sua força, o direito da primogenitura seu é.</p>
 <p><b>18.</b> Quando alguem tiver um filho contumaz e rebelde, que não obedecer á voz de seu pae e á voz de sua mãe, e, castigando-o eles, lhes não dér ouvidos,</p>
-<p><b>19.</b> Então seu pae e sua mãe pegarão n’ele, e o levarão aos anciãos da sua cidade, e á porta do seu logar;</p>
+<p><b>19.</b> Então seu pae e sua mãe pegarão n’ele, e o levarão aos anciãos da sua cidade, e à porta do seu logar;</p>
 <p><b>20.</b> E dirão aos anciãos da cidade: Este nosso filho é rebelde e contumaz, não dá ouvidos á nossa voz: é um comilão e beberrão.</p>
-<p><b>21.</b> Então todos os homens da sua cidade o apedrejarão com pedras, até que morra; e tirarás o mal do meio de ti, para que todo o Israel o ouça, e tema.</p>
-<p><b>22.</b> Quando tambem em alguem houver pecado, digno do juizo de morte, e haja de morrer, e o pendurares n’um madeiro,</p>
-<p><b>23.</b> O seu cadaver não permanecerá no madeiro, mas certamente o enterrarás no mesmo dia: porquanto o pendurado é maldito de Deus: assim não contaminarás a tua terra, que o Senhor teu Deus te dá em herança.</p>
+<p><b>21.</b> Então todos os homens da sua cidade o apedrejarão com pedras, até que morra; e tiraràs o mal do meio de ti, para que todo o Israel o ouça, e tema.</p>
+<p><b>22.</b> Quando também em alguem houver pecado, digno do juizo de morte, e haja de morrer, e o pendurares n’um madeiro,</p>
+<p><b>23.</b> O seu cadaver não permanecerá no madeiro, mas certamente o enterraràs no mesmo dia: porquanto o pendurado é maldito de Deus: assim não contaminaràs a tua terra, que o Senhor teu Deus te dá em herança.</p>
 <h3>Deuteronômio 22</h3>
-<p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderás d’eles: restituil-os-has sem falta a teu irmão.</p>
-<p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhel-os-has na tua casa, para que fiquem contigo, até que teu irmão os busque, e tu lh’os tornarás a dar.</p>
-<p><b>3.</b> Assim tambem farás com o seu jumento, e assim farás com os seus vestidos; assim farás tambem com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderás esconder.</p>
-<p><b>4.</b> O jumento de teu irmão, ou o seu boi, não verás caidos no caminho, e d’eles te esconderás: com ele os levantarás sem falta.</p>
+<p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderàs d’eles: restituil-os-has sem falta a teu irmão.</p>
+<p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhel-os-has na tua casa, para que fiquem contigo, até que teu irmão os busque, e tu lh’os tornaràs a dar.</p>
+<p><b>3.</b> Assim também faràs com o seu jumento, e assim faràs com os seus vestidos; assim faràs também com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderàs esconder.</p>
+<p><b>4.</b> O jumento de teu irmão, ou o seu boi, não veràs caidos no caminho, e d’eles te esconderàs: com ele os levantaràs sem falta.</p>
 <p><b>5.</b> Não haverá trajo de homem na mulher, e não vestirá o homem vestido de mulher: porque, qualquer que faz isto, abominação é ao Senhor teu Deus.</p>
-<p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma arvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomarás a mãe com os filhos;</p>
-<p><b>7.</b> Deixarás ir livremente a mãe, e os filhos tomarás para ti; para que bem te vá, e para que te prolongue os dias.</p>
-<p><b>8.</b> Quando edificares uma casa nova, farás no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguem d’alguma maneira cair d’ela.</p>
-<p><b>9.</b> Não semearás a tua vinha de diferentes especies de semente, para que se não profane o fruto da semente que semeares, e a novidade da vinha.</p>
-<p><b>10.</b> Com boi e com jumento juntamente não lavrarás.</p>
-<p><b>11.</b> Não te vestirás de diversos estofos de lã e linho juntamente.</p>
-<p><b>12.</b> Franjas porás nas quatro bordas da tua manta, com que te cobrires.</p>
+<p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma arvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomaràs a mãe com os filhos;</p>
+<p><b>7.</b> Deixaràs ir livremente a mãe, e os filhos tomaràs para ti; para que bem te vá, e para que te prolongue os dias.</p>
+<p><b>8.</b> Quando edificares uma casa nova, faràs no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguem d’alguma maneira cair d’ela.</p>
+<p><b>9.</b> Não semearàs a tua vinha de diferentes especies de semente, para que se não profane o fruto da semente que semeares, e a novidade da vinha.</p>
+<p><b>10.</b> Com boi e com jumento juntamente não lavraràs.</p>
+<p><b>11.</b> Não te vestiràs de diversos estofos de lã e linho juntamente.</p>
+<p><b>12.</b> Franjas poràs nas quatro bordas da tua manta, com que te cobrires.</p>
 <p><b>13.</b> Quando um homem tomar mulher e, entrando a ela, a aborrecer,</p>
 <p><b>14.</b> E lhe imputar coisas escandalosas, e contra ela divulgar má fama, dizendo: Tomei esta mulher, e me cheguei a ela, porém não a achei virgem;</p>
-<p><b>15.</b> Então o pae da moça e sua mãe tomarão os sinais da virgindade da moça, e leval-os-hão para fora aos anciãos da cidade á porta;</p>
+<p><b>15.</b> Então o pae da moça e sua mãe tomarão os sinais da virgindade da moça, e leval-os-hão para fora aos anciãos da cidade à porta;</p>
 <p><b>16.</b> E o pae da moça dirá aos anciãos; Eu dei minha filha por mulher a este homem, porém ele a aborreceu;</p>
 <p><b>17.</b> E eis que lhe imputou coisas escandalosas, dizendo: Não achei virgem tua filha: porém eis aqui os sinais da virgindade de minha filha. E estenderão o lençol diante dos anciãos da cidade.</p>
 <p><b>18.</b> Então os anciãos da mesma cidade tomarão aquele homem, e o castigarão,</p>
 <p><b>19.</b> E o condemnarão em cem siclos de prata, e os darão ao pae da moça; porquanto divulgou má fama sobre uma virgem de Israel. E lhe será por mulher, em todos os seus dias não a poderá despedir.</p>
 <p><b>20.</b> Porém se este negocio fôr verdade, que a virgindade se não achou na moça,</p>
-<p><b>21.</b> Então tirarão a moça á porta da casa de seu pae, e os homens da sua cidade a apedrejarão com pedras, até que morra; pois fez loucura em Israel, fornicando na casa de seu pae: assim tirarás o mal do meio de ti.</p>
-<p><b>22.</b> Quando um homem fôr achado deitado com mulher casada com marido, então ambos morrerão, o homem que se deitou com a mulher, e a mulher: assim tirarás o mal d’Israel.</p>
+<p><b>21.</b> Então tirarão a moça à porta da casa de seu pae, e os homens da sua cidade a apedrejarão com pedras, até que morra; pois fez loucura em Israel, fornicando na casa de seu pae: assim tiraràs o mal do meio de ti.</p>
+<p><b>22.</b> Quando um homem fôr achado deitado com mulher casada com marido, então ambos morrerão, o homem que se deitou com a mulher, e a mulher: assim tiraràs o mal d’Israel.</p>
 <p><b>23.</b> Quando houver moça virgem, desposada com algum homem, e um homem a achar na cidade, e se deitar com ela,</p>
-<p><b>24.</b> Então tirareis ambos á porta d’aquela cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu proximo: assim tirarás o mal do meio de ti.</p>
+<p><b>24.</b> Então tirareis ambos à porta d’aquela cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu proximo: assim tiraràs o mal do meio de ti.</p>
 <p><b>25.</b> E se algum homem no campo achar uma moça desposada, e o homem a forçar, e se deitar com ela, então morrera só o homem que se deitou com ela;</p>
-<p><b>26.</b> Porém á moça não farás nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu proximo, e lhe tira a vida, assim é este negocio.</p>
+<p><b>26.</b> Porém á moça não faràs nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu proximo, e lhe tira a vida, assim é este negocio.</p>
 <p><b>27.</b> Pois a achou no campo: a moça desposada gritou, e não houve quem a livrasse.</p>
 <p><b>28.</b> Quando um homem achar uma moça virgem, que não fôr desposada, e pegar n’ela, e se deitar com ela, e forem apanhados,</p>
 <p><b>29.</b> Então o homem que se deitou com ela dará ao pae da moça cinquenta siclos de prata: e porquanto a humilhou, lhe será por mulher; não a poderá despedir em todos os seus dias.</p>
@@ -5726,102 +5726,102 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Nenhum amonita nem moabita entrará na congregação do Senhor: nem ainda a sua decima geração entrará na congregação do Senhor eternamente.</p>
 <p><b>4.</b> Porquanto não sairam com pão e água, a receber-vos no caminho, quando saíeis do Egito; e porquanto alugou contra ti a Balaão, filho de Beor, de Pethor, de Mesopotamia, para te amaldiçoar.</p>
 <p><b>5.</b> Porém o Senhor teu Deus não quiz ouvir Balaão: antes o Senhor teu Deus trocou em benção a maldição; porquanto o Senhor teu Deus te amava.</p>
-<p><b>6.</b> Não lhes procurarás nem paz nem bem em todos os teus dias para sempre.</p>
-<p><b>7.</b> Não abominarás o edumeo, pois é teu irmão: nem abominarás o egípcio; pois estrangeiro foste na sua terra.</p>
+<p><b>6.</b> Não lhes procuraràs nem paz nem bem em todos os teus dias para sempre.</p>
+<p><b>7.</b> Não abominaràs o edumeo, pois é teu irmão: nem abominaràs o egípcio; pois estrangeiro foste na sua terra.</p>
 <p><b>8.</b> Os filhos que lhes nascerem na terceira geração, cada um d’eles entrará na congregação do Senhor.</p>
-<p><b>9.</b> Quando o exercito sair contra os teus inimigos, então te guardarás de toda a coisa má.</p>
+<p><b>9.</b> Quando o exercito sair contra os teus inimigos, então te guardaràs de toda a coisa má.</p>
 <p><b>10.</b> Quando entre ti houver algum que por algum acidente de noite não estiver limpo, sairá fora do exercito; não entrará no meio do exercito.</p>
 <p><b>11.</b> Porém será que, declinando a tarde, se lavará em água; e, em se pondo o sol, entrará no meio do arraial.</p>
-<p><b>12.</b> Tambem terás um logar fora do arraial; e ali sairás fora.</p>
-<p><b>13.</b> E entre as tuas armas terás uma pá; e será que, quando estiveres assentado fora, então com ela cavarás, e, virando-te, cobrirás aquilo que saiu de ti.</p>
+<p><b>12.</b> Também teràs um logar fora do arraial; e ali sairàs fora.</p>
+<p><b>13.</b> E entre as tuas armas teràs uma pá; e será que, quando estiveres assentado fora, então com ela cavaràs, e, virando-te, cobriràs aquilo que saiu de ti.</p>
 <p><b>14.</b> Porquanto o Senhor teu Deus anda no meio do teu arraial, para te livrar, e entregar os teus inimigos diante de ti: pelo que o teu arraial será santo: para que ele não veja coisa feia em ti, e se torne atraz de ti.</p>
-<p><b>15.</b> Não entregarás a seu senhor o servo que se acolher a ti de seu senhor;</p>
-<p><b>16.</b> Contigo ficará no meio de ti, no logar que escolher em alguma das tuas portas, onde lhe estiver bem: não o oprimirás.</p>
+<p><b>15.</b> Não entregaràs a seu senhor o servo que se acolher a ti de seu senhor;</p>
+<p><b>16.</b> Contigo ficará no meio de ti, no logar que escolher em alguma das tuas portas, onde lhe estiver bem: não o oprimiràs.</p>
 <p><b>17.</b> Não haverá rameira d’entre as filhas d’Israel; nem haverá sodomita d’entre os filhos d’Israel.</p>
-<p><b>18.</b> Não trarás salario de rameira nem preço de cão á casa do Senhor teu Deus por qualquer voto: porque estes ambos são egualmente abominação ao Senhor teu Deus.</p>
-<p><b>19.</b> A teu irmão não emprestarás á usura, nem á usura de dinheiro, nem á usura de comida, nem á usura de qualquer coisa que se empreste á usura.</p>
-<p><b>20.</b> Ao estranho emprestarás á usura, porém a teu irmão não emprestarás á usura: para que o Senhor teu Deus te abençoe em tudo no que puseres a tua mão, na terra a qual vaes a possuir.</p>
-<p><b>21.</b> Quando votares algum voto ao Senhor teu Deus, não tardarás em pagal-o; porque o Senhor teu Deus certamente o requererá de ti, e em ti haverá pecado.</p>
+<p><b>18.</b> Não traràs salario de rameira nem preço de cão á casa do Senhor teu Deus por qualquer voto: porque estes ambos são egualmente abominação ao Senhor teu Deus.</p>
+<p><b>19.</b> A teu irmão não emprestaràs á usura, nem á usura de dinheiro, nem á usura de comida, nem á usura de qualquer coisa que se empreste á usura.</p>
+<p><b>20.</b> Ao estranho emprestaràs á usura, porém a teu irmão não emprestaràs á usura: para que o Senhor teu Deus te abençoe em tudo no que puseres a tua mão, na terra a qual vais a possuir.</p>
+<p><b>21.</b> Quando votares algum voto ao Senhor teu Deus, não tardaràs em pagal-o; porque o Senhor teu Deus certamente o requererá de ti, e em ti haverá pecado.</p>
 <p><b>22.</b> Porém, abstendo-te de votar, não haverá pecado em ti.</p>
-<p><b>23.</b> O que saiu da tua boca guardarás, e o farás; trazendo a oferta voluntaria, assim como votaste ao Senhor teu Deus, o que declaraste pela tua boca.</p>
-<p><b>24.</b> Quando entrares na vinha do teu proximo, comerás uvas conforme ao teu desejo até te fartares, porém não as porás no teu vaso.</p>
-<p><b>25.</b> Quando entrares na seara do teu proximo, com a tua mão arrancarás as espigas; porém não meterás a foice na seara do teu proximo.</p>
+<p><b>23.</b> O que saiu da tua boca guardaràs, e o faràs; trazendo a oferta voluntaria, assim como votaste ao Senhor teu Deus, o que declaraste pela tua boca.</p>
+<p><b>24.</b> Quando entrares na vinha do teu proximo, comeràs uvas conforme ao teu desejo até te fartares, porém não as poràs no teu vaso.</p>
+<p><b>25.</b> Quando entrares na seara do teu proximo, com a tua mão arrancaràs as espigas; porém não meteràs a foice na seara do teu proximo.</p>
 <h3>Deuteronômio 24</h3>
-<p><b>1.</b> Quando um homem tomar uma mulher, e se casar com ela, então será que, se não achar graça em seus olhos, por n’ela achar coisa feia, ele lhe fará escripto de repudio, e lh’o dará na sua mão, e a despedirá da sua casa.</p>
+<p><b>1.</b> Quando um homem tomar uma mulher, e se casar com ela, então será que, se não achar graça em seus olhos, por n’ela achar coisa feia, ele lhe fará escrito de repudio, e lh’o dará na sua mão, e a despedirá da sua casa.</p>
 <p><b>2.</b> Se, pois, saindo da sua casa, fôr, e se casar com outro homem,</p>
-<p><b>3.</b> E este ultimo homem a aborrecer, e lhe fizer escripto de repudio, e lh’o dér na sua mão, e a despedir da sua casa, ou se este ultimo homem, que a tomou para si por mulher, vier a morrer,</p>
-<p><b>4.</b> Então seu primeiro marido, que a despediu, não poderá tornar a tomal-a, para que seja sua mulher, depois que foi contaminada: pois é abominação perante o Senhor; assim não farás pecar a terra que o Senhor teu Deus te dá por herança.</p>
+<p><b>3.</b> E este ultimo homem a aborrecer, e lhe fizer escrito de repudio, e lh’o dér na sua mão, e a despedir da sua casa, ou se este ultimo homem, que a tomou para si por mulher, vier a morrer,</p>
+<p><b>4.</b> Então seu primeiro marido, que a despediu, não poderá tornar a tomal-a, para que seja sua mulher, depois que foi contaminada: pois é abominação perante o Senhor; assim não faràs pecar a terra que o Senhor teu Deus te dá por herança.</p>
 <p><b>5.</b> Quando algum homem tomar uma mulher nova não sairá á guerra, nem se lhe imporá carga alguma; por um ano inteiro ficará livre na sua casa, e alegrará a sua mulher, que tomou.</p>
 <p><b>6.</b> Não se tomarão em penhor as mós ambas, nem a mó de cima nem a de baixo; pois se penhoraria assim a vida.</p>
-<p><b>7.</b> Quando se achar alguem que furtar um d’entre os seus irmãos, dos filhos d’Israel, e com ele ganhar, e o vender, o tal ladrão morrerá, e tirarás o mal do meio de ti.</p>
-<p><b>8.</b> Guarda-te da praga da lepra, que tenhas grande cuidado de fazer conforme a tudo o que te ensinarem os sacerdotes levitas; como lhes tenho ordenado, terás cuidado de o fazer.</p>
+<p><b>7.</b> Quando se achar alguem que furtar um d’entre os seus irmãos, dos filhos d’Israel, e com ele ganhar, e o vender, o tal ladrão morrerá, e tiraràs o mal do meio de ti.</p>
+<p><b>8.</b> Guarda-te da praga da lepra, que tenhas grande cuidado de fazer conforme a tudo o que te ensinarem os sacerdotes levitas; como lhes tenho ordenado, teràs cuidado de o fazer.</p>
 <p><b>9.</b> Lembra-te do que o Senhor teu Deus fez a Miriam no caminho, quando saiste do Egito.</p>
-<p><b>10.</b> Quando emprestares alguma coisa ao teu proximo, não entrarás em sua casa, para lhe tirar o penhor.</p>
-<p><b>11.</b> Fora estarás; e o homem, a quem emprestaste, te trará fora o penhor.</p>
-<p><b>12.</b> Porém, se fôr homem pobre, te não deitarás com o seu penhor.</p>
-<p><b>13.</b> Em se pondo o sol, certamente lhe restituirás o penhor; para que durma na sua roupa, e te abençoe: e isto te será justiça diante do Senhor teu Deus.</p>
-<p><b>14.</b> Não oprimirás o jornaleiro pobre e necessitado de teus irmãos, ou de teus estrangeiros, que estão na tua terra e nas tuas portas.</p>
-<p><b>15.</b> No seu dia lhe darás o seu jornal, e o sol se não porá sobre isso: porquanto pobre é, e sua alma se atém a isso: para que não clame contra ti ao Senhor, e haja em ti pecado.</p>
+<p><b>10.</b> Quando emprestares alguma coisa ao teu proximo, não entraràs em sua casa, para lhe tirar o penhor.</p>
+<p><b>11.</b> Fora estaràs; e o homem, a quem emprestaste, te trará fora o penhor.</p>
+<p><b>12.</b> Porém, se fôr homem pobre, te não deitaràs com o seu penhor.</p>
+<p><b>13.</b> Em se pondo o sol, certamente lhe restituiràs o penhor; para que durma na sua roupa, e te abençoe: e isto te será justiça diante do Senhor teu Deus.</p>
+<p><b>14.</b> Não oprimiràs o jornaleiro pobre e necessitado de teus irmãos, ou de teus estrangeiros, que estão na tua terra e nas tuas portas.</p>
+<p><b>15.</b> No seu dia lhe daràs o seu jornal, e o sol se não porá sobre isso: porquanto pobre é, e sua alma se atém a isso: para que não clame contra ti ao Senhor, e haja em ti pecado.</p>
 <p><b>16.</b> Os pães não morrerão pelos filhos, nem os filhos pelos pães: cada qual morrerá pelo seu pecado.</p>
-<p><b>17.</b> Não perverterás o direito do estrangeiro e do órfão; nem tomarás em penhor a roupa da viuva.</p>
+<p><b>17.</b> Não perverteràs o direito do estrangeiro e do órfão; nem tomaràs em penhor a roupa da viuva.</p>
 <p><b>18.</b> Mas lembrar-te-has de que foste servo no Egito, e de que o Senhor te livrou d’ali: pelo que te ordeno que faças isto.</p>
-<p><b>19.</b> Quando no teu campo segares a tua sega, e esqueceres uma gavela no campo, não tornarás a tomal-a; para o estrangeiro, para o órfão, e para a viuva será; para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos.</p>
-<p><b>20.</b> Quando sacudires a tua oliveira, não tornarás atraz de ti a sacudir os ramos: para o estrangeiro, para o órfão, e para a viuva será.</p>
-<p><b>21.</b> Quando vindimares a tua vinha, não tornarás atraz de ti a rabiscal-a: para o estrangeiro, para o órfão, e para a viuva será.</p>
+<p><b>19.</b> Quando no teu campo segares a tua sega, e esqueceres uma gavela no campo, não tornaràs a tomal-a; para o estrangeiro, para o órfão, e para a viuva será; para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos.</p>
+<p><b>20.</b> Quando sacudires a tua oliveira, não tornaràs atraz de ti a sacudir os ramos: para o estrangeiro, para o órfão, e para a viuva será.</p>
+<p><b>21.</b> Quando vindimares a tua vinha, não tornaràs atraz de ti a rabiscal-a: para o estrangeiro, para o órfão, e para a viuva será.</p>
 <p><b>22.</b> E lembrar-te-has de que foste servo na terra do Egito: pelo que te ordeno que faças isto.</p>
 <h3>Deuteronômio 25</h3>
 <p><b>1.</b> Quando houver contenda entre alguns, e vierem ao juizo, para que os julguem, ao justo justificarão, e ao injusto condemnarão.</p>
 <p><b>2.</b> E será que, se o injusto merecer açoites, o juiz o fará deitar, e o fará açoitar diante de si, quanto bastar pela sua injustiça, por certa conta.</p>
 <p><b>3.</b> Quarenta açoites lhe fará dar, não mais; para que, porventura, se lhe fizer dar mais açoites do que estes, teu irmão não fique envilecido aos teus olhos.</p>
-<p><b>4.</b> Não atarás a boca ao boi, quando trilhar.</p>
+<p><b>4.</b> Não ataràs a boca ao boi, quando trilhar.</p>
 <p><b>5.</b> Quando alguns irmãos morarem juntos, e algum d’eles morrer, e não tiver filho, então a mulher do defunto não se casará com homem estranho de fora; seu cunhado entrará a ela, e a tomará por mulher, e fará a obrigação de cunhado para com ela.</p>
 <p><b>6.</b> E será que o primogenito que ela parir estará em nome de seu irmão defunto; para que o seu nome se não apague em Israel.</p>
-<p><b>7.</b> Porém, se o tal homem não quizer tomar sua cunhada, subirá então sua cunhada á porta dos anciãos, e dirá: Meu cunhado recusa suscitar a seu irmão nome em Israel; não quer fazer para comigo o dever de cunhado.</p>
+<p><b>7.</b> Porém, se o tal homem não quizer tomar sua cunhada, subirá então sua cunhada à porta dos anciãos, e dirá: Meu cunhado recusa suscitar a seu irmão nome em Israel; não quer fazer para comigo o dever de cunhado.</p>
 <p><b>8.</b> Então os anciãos da sua cidade o chamarão, e com ele falarão: e, se ele ficar n’isto, e disser; Não quero tomal-a;</p>
 <p><b>9.</b> Então sua cunhada se chegará a ele aos olhos dos anciãos; e lhe descalçará o sapato do pé, e lhe cuspirá no rosto, e protestará, e dirá: Assim se fará ao homem que não edificar a casa de seu irmão:</p>
 <p><b>10.</b> E o seu nome se chamará em Israel: A casa do descalçado.</p>
 <p><b>11.</b> Quando pelejarem dois homens, um contra o outro, e a mulher d’um chegar para livrar a seu marido da mão do que o fere, e ela estender a sua mão, e lhe pegar pelas suas vergonhas,</p>
 <p><b>12.</b> Então cortar-lhe-has a mão: não a poupará o teu olho.</p>
-<p><b>13.</b> Na tua bolsa não terás diversos pesos, um grande e um pequeno.</p>
-<p><b>14.</b> Na tua casa não terás duas sortes d’epha, uma grande e uma pequena.</p>
-<p><b>15.</b> Peso inteiro e justo terás; epha inteira e justa terás; para que se prolonguem os teus dias na terra que te dará o Senhor teu Deus.</p>
+<p><b>13.</b> Na tua bolsa não teràs diversos pesos, um grande e um pequeno.</p>
+<p><b>14.</b> Na tua casa não teràs duas sortes d’epha, uma grande e uma pequena.</p>
+<p><b>15.</b> Peso inteiro e justo teràs; epha inteira e justa teràs; para que se prolonguem os teus dias na terra que te dará o Senhor teu Deus.</p>
 <p><b>16.</b> Porque abominação é ao Senhor teu Deus todo aquele que faz isto, todo aquele que fizer injustiça.</p>
 <p><b>17.</b> Lembra-te do que te fez Amalek no caminho, quando saieis do Egito;</p>
 <p><b>18.</b> Como te saiu ao encontro no caminho, e te derribou na rectaguarda todos os fracos que iam após ti, estando tu cançado e afadigado; e não temeu a Deus.</p>
-<p><b>19.</b> Será pois que, quando o Senhor teu Deus te tiver dado repouso de todos os teus inimigos em redor, na terra que o Senhor teu Deus te dará por herança, para possuil-a, então apagarás a memoria de Amalek de debaixo do céu: não te esqueças.</p>
+<p><b>19.</b> Será pois que, quando o Senhor teu Deus te tiver dado repouso de todos os teus inimigos em redor, na terra que o Senhor teu Deus te dará por herança, para possuil-a, então apagaràs a memoria de Amalek de debaixo do céu: não te esqueças.</p>
 <h3>Deuteronômio 26</h3>
 <p><b>1.</b> E será que, quando entrares na terra que o Senhor teu Deus te dér por herança, e a possuires, e n’ela habitares,</p>
-<p><b>2.</b> Então tomarás das primícias de todos os frutos da terra, que trouxeres da tua terra, que te dá o Senhor teu Deus, e as porás n’um cesto, e irás ao logar que escolher o Senhor teu Deus, para ali fazer habitar o seu nome.</p>
-<p><b>3.</b> E virás ao sacerdote, que n’aqueles dias fôr, e dir-lhe-has: Hoje declaro perante o Senhor teu Deus que entrei na terra que o Senhor jurou a nossos pães dar-nos.</p>
+<p><b>2.</b> Então tomaràs das primícias de todos os frutos da terra, que trouxeres da tua terra, que te dá o Senhor teu Deus, e as poràs n’um cesto, e iràs ao logar que escolher o Senhor teu Deus, para ali fazer habitar o seu nome.</p>
+<p><b>3.</b> E viràs ao sacerdote, que n’aqueles dias fôr, e dir-lhe-has: Hoje declaro perante o Senhor teu Deus que entrei na terra que o Senhor jurou a nossos pães dar-nos.</p>
 <p><b>4.</b> E o sacerdote tomará o cesto da tua mão, e o porá diante do altar do Senhor teu Deus.</p>
-<p><b>5.</b> Então protestarás perante o Senhor teu Deus, e dirás: Syro miseravel foi meu pae, e desceu ao Egito, e ali peregrinou com pouca gente: porém ali cresceu até vir a ser nação grande, poderosa e numerosa.</p>
+<p><b>5.</b> Então protestaràs perante o Senhor teu Deus, e diràs: Syro miseravel foi meu pae, e desceu ao Egito, e ali peregrinou com pouca gente: porém ali cresceu até vir a ser nação grande, poderosa e numerosa.</p>
 <p><b>6.</b> Mas os egípcios nos maltrataram e nos afligiram, e sobre nós puseram uma dura servidão.</p>
-<p><b>7.</b> Então clamámos ao Senhor Deus de nossos pães; e o Senhor ouviu a nossa voz, e atentou para a nossa miseria, e para o nosso trabalho, e para a nossa opressão.</p>
+<p><b>7.</b> Então clamàmos ao Senhor Deus de nossos pães; e o Senhor ouviu a nossa voz, e atentou para a nossa miseria, e para o nosso trabalho, e para a nossa opressão.</p>
 <p><b>8.</b> E o Senhor nos tirou do Egito com mão forte, e com braço estendido, e com grande espanto, e com sinais, e com milagres;</p>
 <p><b>9.</b> E nos trouxe a este logar, e nos deu esta terra, terra que mana leite e mel.</p>
-<p><b>10.</b> E eis que agora eu trouxe as primícias dos frutos da terra que tu, ó Senhor, me déste. Então as porás perante o Senhor teu Deus, e te inclinarás perante o Senhor teu Deus.</p>
-<p><b>11.</b> E te alegrarás por todo o bem que o Senhor teu Deus te tem dado a ti e á tua casa, tu e o levita, e o estrangeiro que está no meio de ti.</p>
-<p><b>12.</b> Quando acabares de dizimar todos os dizimos da tua novidade no ano terceiro, que é o ano dos dizimos, então a darás ao levita, ao estrangeiro, ao órfão e á viuva, para que comam dentro das tuas portas, e se fartem:</p>
-<p><b>13.</b> E dirás perante o Senhor teu Deus: Tirei o que é consagrado de minha casa, e dei tambem ao levita, e ao estrangeiro, e ao órfão e á viuva, conforme a todos os teus mandamentos que me tens ordenado: nada traspassei dos teus mandamentos, nem d’eles me esqueci.</p>
+<p><b>10.</b> E eis que agora eu trouxe as primícias dos frutos da terra que tu, ó Senhor, me déste. Então as poràs perante o Senhor teu Deus, e te inclinaràs perante o Senhor teu Deus.</p>
+<p><b>11.</b> E te alegraràs por todo o bem que o Senhor teu Deus te tem dado a ti e á tua casa, tu e o levita, e o estrangeiro que está no meio de ti.</p>
+<p><b>12.</b> Quando acabares de dizimar todos os dizimos da tua novidade no ano terceiro, que é o ano dos dizimos, então a daràs ao levita, ao estrangeiro, ao órfão e á viuva, para que comam dentro das tuas portas, e se fartem:</p>
+<p><b>13.</b> E diràs perante o Senhor teu Deus: Tirei o que é consagrado de minha casa, e dei também ao levita, e ao estrangeiro, e ao órfão e á viuva, conforme a todos os teus mandamentos que me tens ordenado: nada traspassei dos teus mandamentos, nem d’eles me esqueci.</p>
 <p><b>14.</b> D’ele não comi na minha tristeza, nem d’ele nada tirei para imundícia, nem d’ele dei para algum morto: obedeci á voz do Senhor meu Deus; conforme a tudo o que me ordenaste, tenho feito.</p>
 <p><b>15.</b> Olha desde a tua santa habitação, desde o céu, e abençoa o teu povo, a Israel, e a terra que nos déste, como juraste a nossos pães, terra que mana leite e mel.</p>
 <p><b>16.</b> N’este dia o Senhor teu Deus te manda fazer estes estatutos e juízos: guarda-os pois, e faze-os com todo o teu coração e com toda a tua alma.</p>
-<p><b>17.</b> Hoje fizeste dizer ao Senhor que te será por Deus, e que andarás nos seus caminhos, e guardarás os seus estatutos, e os seus mandamentos, e os seus juízos, e darás ouvidos á sua voz.</p>
-<p><b>18.</b> E o Senhor hoje te fez dizer que lhe serás por povo seu proprio, como te tem dito, e que guardarás todos os seus mandamentos.</p>
+<p><b>17.</b> Hoje fizeste dizer ao Senhor que te será por Deus, e que andaràs nos seus caminhos, e guardaràs os seus estatutos, e os seus mandamentos, e os seus juízos, e daràs ouvidos á sua voz.</p>
+<p><b>18.</b> E o Senhor hoje te fez dizer que lhe seràs por povo seu proprio, como te tem dito, e que guardaràs todos os seus mandamentos.</p>
 <p><b>19.</b> Para assim te exaltar sobre todas as nações que fez, para louvor, e para fama, e para gloria, e para que sejas um povo santo ao Senhor teu Deus, como tem dito.</p>
   `,
   56: `
 <h3>Deuteronômio 27</h3>
 <p><b>1.</b> E deram ordem, Moisés e os anciãos, ao povo de Israel, dizendo: Guardae todos estes mandamentos que hoje vos ordeno:</p>
-<p><b>2.</b> Será pois que, no dia em que passares o Jordão á terra que te dér o Senhor teu Deus, levantar-te-has umas pedras grandes, e as caiarás com cal.</p>
-<p><b>3.</b> E, havendo-o passado, escreverás n’elas todas as palavras d’esta lei, para entrares na terra que te dér o Senhor teu Deus, terra que mana leite e mel, como te disse o Senhor Deus de teus pães.</p>
-<p><b>4.</b> Será pois que, quando houveres passado o Jordão, levantareis estas pedras, que hoje vos ordeno, no monte Ebal, e as caiarás com cal.</p>
-<p><b>5.</b> E ali edificarás um altar ao Senhor teu Deus, um altar de pedras; não alçarás ferro sobre elas.</p>
-<p><b>6.</b> De pedras inteiras edificarás o altar do Senhor teu Deus: e sobre ele oferecerás holocaustos ao Senhor teu Deus.</p>
-<p><b>7.</b> Tambem sacrificarás ofertas pacificas, e ali comerás perante o Senhor teu Deus, e te alegrarás.</p>
-<p><b>8.</b> E n’estas pedras escreverás todas as palavras d’esta lei, exprimindo-as bem.</p>
+<p><b>2.</b> Será pois que, no dia em que passares o Jordão á terra que te dér o Senhor teu Deus, levantar-te-has umas pedras grandes, e as caiaràs com cal.</p>
+<p><b>3.</b> E, havendo-o passado, escreveràs n’elas todas as palavras d’esta lei, para entrares na terra que te dér o Senhor teu Deus, terra que mana leite e mel, como te disse o Senhor Deus de teus pães.</p>
+<p><b>4.</b> Será pois que, quando houveres passado o Jordão, levantareis estas pedras, que hoje vos ordeno, no monte Ebal, e as caiaràs com cal.</p>
+<p><b>5.</b> E ali edificaràs um altar ao Senhor teu Deus, um altar de pedras; não alçaràs ferro sobre elas.</p>
+<p><b>6.</b> De pedras inteiras edificaràs o altar do Senhor teu Deus: e sobre ele ofereceràs holocaustos ao Senhor teu Deus.</p>
+<p><b>7.</b> Também sacrificaràs ofertas pacificas, e ali comeràs perante o Senhor teu Deus, e te alegraràs.</p>
+<p><b>8.</b> E n’estas pedras escreveràs todas as palavras d’esta lei, exprimindo-as bem.</p>
 <p><b>9.</b> Falou mais Moisés, juntamente com os sacerdotes levitas, a todo o Israel, dizendo: Escuta e ouve, ó Israel! n’este dia vieste a ser por povo ao Senhor teu Deus.</p>
-<p><b>10.</b> Portanto obedecerás á voz do Senhor teu Deus, e farás os seus mandamentos e os seus estatutos que hoje te ordeno.</p>
+<p><b>10.</b> Portanto obedeceràs á voz do Senhor teu Deus, e faràs os seus mandamentos e os seus estatutos que hoje te ordeno.</p>
 <p><b>11.</b> E Moisés deu ordem n’aquele dia ao povo, dizendo:</p>
 <p><b>12.</b> Quando houverdes passado o Jordão, estes estarão sobre o monte Gerizim, para abençoarem o povo: Simeão, e Levi, e Judah, e Issacar, e José, e Benjamin;</p>
 <p><b>13.</b> E estes estarão para amaldiçoar sobre o monte Ebal: Ruben, Gad, e Aser, e Zebulon, Dan e Naftali.</p>
@@ -5841,72 +5841,72 @@ window.BIBLE_READINGS = {
 <h3>Deuteronômio 28</h3>
 <p><b>1.</b> E será que, se ouvires a voz do Senhor teu Deus, tendo cuidado de guardar todos os seus mandamentos que eu te ordeno hoje, o Senhor teu Deus te exaltará sobre todas as nações da terra.</p>
 <p><b>2.</b> E todas estas bençãos virão sobre ti e te alcançarão, quando ouvires a voz do Senhor teu Deus:</p>
-<p><b>3.</b> Bemdito serás tu na cidade, e bemdito serás no campo.</p>
+<p><b>3.</b> Bemdito seràs tu na cidade, e bemdito seràs no campo.</p>
 <p><b>4.</b> Bemdito o fruto do teu ventre, e o fruto da tua terra, e o fruto dos teus animais; e a criação das tuas vacas, e os rebanhos das tuas ovelhas.</p>
 <p><b>5.</b> Bemdito o teu cesto e a tua amassadeira;</p>
-<p><b>6.</b> Bemdito serás ao entrares, e bemdito serás ao saires.</p>
+<p><b>6.</b> Bemdito seràs ao entrares, e bemdito seràs ao saires.</p>
 <p><b>7.</b> O Senhor entregará os teus inimigos, que se levantarem contra ti, feridos diante de ti: por um caminho sairão contra ti, mas por sete caminhos fugirão diante de ti.</p>
 <p><b>8.</b> O Senhor mandará a benção, que esteja contigo nos teus celeiros, e em tudo o que puseres a tua mão: e te abençoará na terra que te der o Senhor teu Deus.</p>
 <p><b>9.</b> O Senhor te confirmará para si por povo santo, como te tem jurado, quando guardares os mandamentos do Senhor teu Deus, e andares nos seus caminhos.</p>
 <p><b>10.</b> E todos os povos da terra verão que é chamado sobre ti o nome do Senhor, e terão temor de ti.</p>
 <p><b>11.</b> E o Senhor te fará abundar de bem no fruto do teu ventre, e no fruto dos teus animais, e no fruto da tua terra, sobre a terra que o Senhor jurou a teus pães te dar.</p>
-<p><b>12.</b> O Senhor te abrirá o seu bom tesouro, o céu, para dar chuva á tua terra no seu tempo, e para abençoar toda a obra das tuas mãos; e emprestarás a muitas gentes, porém tu não tomarás emprestado.</p>
-<p><b>13.</b> E o Senhor te porá por cabeça, e não por cauda; e só estarás em cima, e não debaixo, quando obedeceres aos mandamentos do Senhor teu Deus, que hoje te ordeno, para os guardar e fazer.</p>
-<p><b>14.</b> E não te desviarás de todas as palavras que hoje te ordeno, nem para a direita nem para a esquerda, para andares após outros deuses, para os servires.</p>
+<p><b>12.</b> O Senhor te abrirá o seu bom tesouro, o céu, para dar chuva á tua terra no seu tempo, e para abençoar toda a obra das tuas mãos; e emprestaràs a muitas gentes, porém tu não tomaràs emprestado.</p>
+<p><b>13.</b> E o Senhor te porá por cabeça, e não por cauda; e só estaràs em cima, e não debaixo, quando obedeceres aos mandamentos do Senhor teu Deus, que hoje te ordeno, para os guardar e fazer.</p>
+<p><b>14.</b> E não te desviaràs de todas as palavras que hoje te ordeno, nem para a direita nem para a esquerda, para andares após outros deuses, para os servires.</p>
 <p><b>15.</b> Será porém que, se não deres ouvidos á voz do Senhor teu Deus, para não cuidares em fazer todos os seus mandamentos e os seus estatutos, que hoje te ordeno, então sobre ti virão todas estas maldições, e te alcançarão:</p>
-<p><b>16.</b> Maldito serás tu na cidade, e maldito serás no campo.</p>
+<p><b>16.</b> Maldito seràs tu na cidade, e maldito seràs no campo.</p>
 <p><b>17.</b> Maldito o teu cesto e a tua amassadeira;</p>
 <p><b>18.</b> Maldito o fruto do teu ventre, e o fruto da tua terra, e a criação das tuas vacas, e os rebanhos das tuas ovelhas.</p>
-<p><b>19.</b> Maldito serás ao entrares, e maldito serás ao saires.</p>
+<p><b>19.</b> Maldito seràs ao entrares, e maldito seràs ao saires.</p>
 <p><b>20.</b> O Senhor mandará sobre ti a maldição; a turbação e a perdição em tudo em que puseres a tua mão para fazer; até que sejas destruido, e até que repentinamente pereças, por causa da maldade das tuas obras, com que me deixaste.</p>
 <p><b>21.</b> O Senhor te fará pegar a pestilencia, até que te consuma da terra a que passas a possuir.</p>
 <p><b>22.</b> O Senhor te ferirá com a tisica e com a febre, e com a quentura, e com o ardor, e com a secura, e com corrupção de sementeiras e com ferrugem; e te perseguirão até que pereças.</p>
 <p><b>23.</b> E os teus céus que estão sobre a cabeça, serão de bronze; e a terra que está debaixo de ti, será de ferro.</p>
 <p><b>24.</b> O Senhor por chuva da tua terra te dará pó e poeira; dos céus descerá sobre ti, até que pereças.</p>
-<p><b>25.</b> O Senhor te fará cair diante dos teus inimigos; por um caminho sairás contra eles, e por sete caminhos fugirás diante d’eles, e serás espalhado por todos os reinos da terra.</p>
+<p><b>25.</b> O Senhor te fará cair diante dos teus inimigos; por um caminho sairàs contra eles, e por sete caminhos fugiràs diante d’eles, e seràs espalhado por todos os reinos da terra.</p>
 <p><b>26.</b> E o teu cadaver será por comida a todas as aves dos céus, e aos animais da terra: e ninguem os espantará.</p>
 <p><b>27.</b> O Senhor te ferirá com as úlceras do Egito, com hemorrhoidas, e com sarna, e com coceira, de que não possas curar-te;</p>
 <p><b>28.</b> O Senhor te ferirá com loucura, e com cegueira, e com pasmo do coração:</p>
-<p><b>29.</b> E apalparás ao meio dia, como o cego apalpa na escuridade, e não prosperarás nos teus caminhos: porém somente serás oprimido e roubado todos os dias, e não haverá quem te salve.</p>
-<p><b>30.</b> Desposar-te-has com uma mulher, porém outro homem dormirá com ela; edificarás uma casa, porém não morarás n’ela; plantarás uma vinha, porém não lograrás o seu fruto.</p>
-<p><b>31.</b> O teu boi será morto aos teus olhos, porém d’ele não comerás: o teu jumento será roubado diante de ti, e não voltará a ti: as tuas ovelhas serão dadas aos teus inimigos, e não haverá quem te salve.</p>
+<p><b>29.</b> E apalparàs ao meio dia, como o cego apalpa na escuridade, e não prosperaràs nos teus caminhos: porém somente seràs oprimido e roubado todos os dias, e não haverá quem te salve.</p>
+<p><b>30.</b> Desposar-te-has com uma mulher, porém outro homem dormirá com ela; edificaràs uma casa, porém não moraràs n’ela; plantaràs uma vinha, porém não lograràs o seu fruto.</p>
+<p><b>31.</b> O teu boi será morto aos teus olhos, porém d’ele não comeràs: o teu jumento será roubado diante de ti, e não voltará a ti: as tuas ovelhas serão dadas aos teus inimigos, e não haverá quem te salve.</p>
 <p><b>32.</b> Teus filhos e tuas filhas serão dados a outro povo, os teus olhos o verão, e após d’eles desfalecerão todo o dia; porém não haverá poder na tua mão.</p>
-<p><b>33.</b> O fruto da tua terra e todo o teu trabalho comerá um povo que nunca conheceste: e tu serás oprimido e quebrantado todos os dias.</p>
-<p><b>34.</b> E serás louco pelo que verás com os teus olhos.</p>
+<p><b>33.</b> O fruto da tua terra e todo o teu trabalho comerá um povo que nunca conheceste: e tu seràs oprimido e quebrantado todos os dias.</p>
+<p><b>34.</b> E seràs louco pelo que veràs com os teus olhos.</p>
 <p><b>35.</b> O Senhor te ferirá com úlceras malignas nos joelhos e nas pernas, de que não possas sarar, desde a planta do teu pé até ao alto da cabeça.</p>
-<p><b>36.</b> O Senhor te levará a ti e a teu rei, que tiveres posto sobre ti, a uma gente que não conheceste, nem tu nem teus pães; e ali servirás a outros deuses, ao pau e á pedra.</p>
-<p><b>37.</b> E serás por pasmo, por ditado, e por fabula entre todos os povos a que o Senhor te levará.</p>
-<p><b>38.</b> Lançarás muita semente ao campo; porém colherás pouco, porque o gafanhoto a consumirá.</p>
-<p><b>39.</b> Plantarás vinhas, e cultivarás; porém não beberás vinho, nem colherás as uvas; porque o bicho as colherá.</p>
-<p><b>40.</b> Em todos os termos terás oliveiras; porém não te ungirás com azeite; porque a azeitona cairá da tua oliveira.</p>
-<p><b>41.</b> Filhos e filhas gerarás; porém não serão para ti; porque irão em captiveiro.</p>
+<p><b>36.</b> O Senhor te levará a ti e a teu rei, que tiveres posto sobre ti, a uma gente que não conheceste, nem tu nem teus pães; e ali serviràs a outros deuses, ao pau e á pedra.</p>
+<p><b>37.</b> E seràs por pasmo, por ditado, e por fabula entre todos os povos a que o Senhor te levará.</p>
+<p><b>38.</b> Lançaràs muita semente ao campo; porém colheràs pouco, porque o gafanhoto a consumirá.</p>
+<p><b>39.</b> Plantaràs vinhas, e cultivaràs; porém não beberàs vinho, nem colheràs as uvas; porque o bicho as colherá.</p>
+<p><b>40.</b> Em todos os termos teràs oliveiras; porém não te ungiràs com azeite; porque a azeitona cairá da tua oliveira.</p>
+<p><b>41.</b> Filhos e filhas geraràs; porém não serão para ti; porque irão em captiveiro.</p>
 <p><b>42.</b> Todo o teu arvoredo e o fruto da tua terra consumirá a lagarta.</p>
-<p><b>43.</b> O estrangeiro, que está no meio de ti, se elevará muito sobre ti, e tu mui baixo descerás;</p>
-<p><b>44.</b> Ele te emprestará a ti, porém tu não lhe emprestarás a ele: ele será por cabeça, e tu serás por cauda.</p>
-<p><b>45.</b> E todas estas maldições virão sobre ti, e te perseguirão, e te alcançarão, até que sejas destruido: porquanto não haverás dado ouvidos á voz do Senhor teu Deus, para guardar os seus mandamentos, e o seus estatutos, que te tem ordenado:</p>
-<p><b>46.</b> E serão entre ti por signal e por maravilha, como tambem entre a tua semente para sempre.</p>
-<p><b>47.</b> Porquanto não haverás servido ao Senhor teu Deus com alegria e bondade de coração, pela abundancia de tudo.</p>
-<p><b>48.</b> Assim servirás aos teus inimigos, que o Senhor enviará contra ti, com fome, e com sede, e com nudez, e com falta de tudo: e sobre o teu pescoço porá um jugo de ferro, até que te tenha destruido.</p>
-<p><b>49.</b> O Senhor levantará contra ti uma nação de longe, da extremidade da terra, que vôa como a aguia, nação cuja lingua não entenderás;</p>
+<p><b>43.</b> O estrangeiro, que está no meio de ti, se elevará muito sobre ti, e tu mui baixo desceràs;</p>
+<p><b>44.</b> Ele te emprestará a ti, porém tu não lhe emprestaràs a ele: ele será por cabeça, e tu seràs por cauda.</p>
+<p><b>45.</b> E todas estas maldições virão sobre ti, e te perseguirão, e te alcançarão, até que sejas destruido: porquanto não haveràs dado ouvidos á voz do Senhor teu Deus, para guardar os seus mandamentos, e o seus estatutos, que te tem ordenado:</p>
+<p><b>46.</b> E serão entre ti por signal e por maravilha, como também entre a tua semente para sempre.</p>
+<p><b>47.</b> Porquanto não haveràs servido ao Senhor teu Deus com alegria e bondade de coração, pela abundancia de tudo.</p>
+<p><b>48.</b> Assim serviràs aos teus inimigos, que o Senhor enviará contra ti, com fome, e com sede, e com nudez, e com falta de tudo: e sobre o teu pescoço porá um jugo de ferro, até que te tenha destruido.</p>
+<p><b>49.</b> O Senhor levantará contra ti uma nação de longe, da extremidade da terra, que vôa como a aguia, nação cuja lingua não entenderàs;</p>
 <p><b>50.</b> Nação feroz de rosto, que não atentará para o rosto do velho, nem se apiedará do moço;</p>
 <p><b>51.</b> E comerá o fruto dos teus animais, e o fruto da tua terra, até que sejas destruido; e não te deixará grão mosto, nem azeite, creação das tuas vacas, nem rebanhos das tuas ovelhas, até que te tenha consumido;</p>
 <p><b>52.</b> E te angustiará em todas as tuas portas, até que venham a cair os teus altos e fortes muros, em que confiavas em toda a tua terra; e te angustiará até em todas as tuas portas, em toda a tua terra que te tem dado o Senhor teu Deus:</p>
-<p><b>53.</b> E comerás o fruto do teu ventre, a carne de teus filhos e de tuas filhas, que te der o Senhor teu Deus, no cerco e no aperto com que os teus inimigos te apertarão.</p>
+<p><b>53.</b> E comeràs o fruto do teu ventre, a carne de teus filhos e de tuas filhas, que te der o Senhor teu Deus, no cerco e no aperto com que os teus inimigos te apertarão.</p>
 <p><b>54.</b> Quanto ao homem mais mimoso e mui delicado entre ti, o seu olho será maligno contra o seu irmão, e contra a mulher de seu regaço, e contra os demais de seus filhos que ainda lhe ficarem;</p>
 <p><b>55.</b> De sorte que não dará a nenhum d’eles da carne de seus filhos, que ele comer; porquanto nada lhe ficou de resto no cerco e no aperto com que o teu inimigo te apertará em todas as tuas portas.</p>
 <p><b>56.</b> E quanto á mulher mais mimosa e delicada entre ti, que de mimo e delicadeza nunca tentou pôr a planta de seu pé sobre a terra, será maligno o seu olho contra o homem de seu regaço, e contra seu filho, e contra sua filha;</p>
-<p><b>57.</b> E isto por causa de suas páreas, que sairem d’entre os seus pés, e por causa de seus filhos que parir; porque os comerá ás escondidas pela falta de tudo, no cerco e no aperto com que o teu inimigo te apertará nas tuas portas.</p>
+<p><b>57.</b> E isto por causa de suas pàreas, que sairem d’entre os seus pés, e por causa de seus filhos que parir; porque os comerá ás escondidas pela falta de tudo, no cerco e no aperto com que o teu inimigo te apertará nas tuas portas.</p>
 <p><b>58.</b> Se não tiveres cuidado de guardar todas as palavras d’esta lei, que estão escritas n’este livro, para temeres este nome glorioso e terrivel, o Senhor teu Deus,</p>
-<p><b>59.</b> Então o Senhor fará maravilhosas as tuas pragas, e as pragas de tua semente, grandes e certas pragas, e enfermidades más e certas;</p>
+<p><b>59.</b> Então o Senhor fará maravilhosas as tuas pragas, e as pragas de tua semente, grandes e certas pragas, e enfermidades màs e certas;</p>
 <p><b>60.</b> E fará tornar sobre ti todos os males do Egito, de que tu tiveste temor, e se apegarão a ti.</p>
-<p><b>61.</b> Tambem o Senhor fará vir sobre ti toda a enfermidade e toda a praga, que não está escripta no livro d’esta lei, até que sejas destruido.</p>
+<p><b>61.</b> Também o Senhor fará vir sobre ti toda a enfermidade e toda a praga, que não está escrita no livro d’esta lei, até que sejas destruido.</p>
 <p><b>62.</b> E ficareis poucos homens, em logar de haverem sido como as estrelas dos céus em multidão: porquanto não déstes ouvidos á voz do Senhor teu Deus.</p>
 <p><b>63.</b> E será que, assim como o Senhor se deleitava em vós, em fazer-vos bem e multiplicar-vos, assim o Senhor se deleitara em vós, em destruir-vos e consumir-vos; e desarreigados sereis da terra a qual tu passas a possuir.</p>
-<p><b>64.</b> E o Senhor vos espalhará entre todos os povos, desde uma extremidade da terra até á outra extremidade da terra: e ali servirás a outros deuses que não conheceste, nem tu nem teus pães: ao pau e á pedra.</p>
-<p><b>65.</b> E nem ainda entre as mesmas gentes descançarás, nem a planta de teu pé terá repouso: porquanto o Senhor ali te dará coração tremente, e desfalecimento dos olhos, e desmaio da alma.</p>
-<p><b>66.</b> E a tua vida como em suspenso estará diante de ti; e estremecerás de noite e de dia, e não crerás na tua propria vida.</p>
-<p><b>67.</b> Pela manhã dirás: Ah! quem me déra ver a noite! E á tarde dirás: Ah! quem me déra ver a manhã! pelo pasmo de teu coração, com que pasmarás, e pelo que verás com os teus olhos.</p>
-<p><b>68.</b> E o Senhor te fará voltar ao Egito em navios, pelo caminho de que te tenho dito: Nunca jámais o verás: e ali sereis vendidos por servos e por servas aos vossos inimigos; mas não haverá quem vos compre.</p>
+<p><b>64.</b> E o Senhor vos espalhará entre todos os povos, desde uma extremidade da terra até á outra extremidade da terra: e ali serviràs a outros deuses que não conheceste, nem tu nem teus pães: ao pau e á pedra.</p>
+<p><b>65.</b> E nem ainda entre as mesmas gentes descançaràs, nem a planta de teu pé terá repouso: porquanto o Senhor ali te dará coração tremente, e desfalecimento dos olhos, e desmaio da alma.</p>
+<p><b>66.</b> E a tua vida como em suspenso estará diante de ti; e estremeceràs de noite e de dia, e não creràs na tua propria vida.</p>
+<p><b>67.</b> Pela manhã diràs: Ah! quem me déra ver a noite! E á tarde diràs: Ah! quem me déra ver a manhã! pelo pasmo de teu coração, com que pasmaràs, e pelo que veràs com os teus olhos.</p>
+<p><b>68.</b> E o Senhor te fará voltar ao Egito em navios, pelo caminho de que te tenho dito: Nunca jàmais o veràs: e ali sereis vendidos por servos e por servas aos vossos inimigos; mas não haverá quem vos compre.</p>
 <h3>Deuteronômio 29</h3>
 <p><b>1.</b> Estas são as palavras do concerto que o Senhor ordenou a Moisés na terra de Moab, que fizesse com os filhos de Israel, além do concerto que fizera com eles em Horeb.</p>
 <p><b>2.</b> E chamou Moisés a todo o Israel, e disse-lhes: Tendes visto tudo quanto o Senhor fez na terra do Egito, perante vossos olhos, a Pharaó, e a todos os seus servos, e a toda a sua terra:</p>
@@ -5914,27 +5914,27 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Porém não vos tem dado o Senhor um coração para entender, nem olhos para ver, nem ouvidos para ouvir, até ao dia de hoje.</p>
 <p><b>5.</b> E quarenta anos vos fiz andar pelo deserto: não se envelheceram sobre vós os vossos vestidos, e nem se envelheceu no teu pé o teu sapato.</p>
 <p><b>6.</b> Pão não comestes, e vinho e bebida forte não bebestes: para que soubesseis que eu sou o Senhor vosso Deus.</p>
-<p><b>7.</b> Vindo vós pois a este logar, Sehon, rei de Hesbon, e Og, rei de Basan, nos sairam ao encontro, á peleja, e nós os ferimos:</p>
-<p><b>8.</b> E tomámos a sua terra, e a démos por herança aos rubenitas, e aos gaditas, e á meia tribu dos manassitas.</p>
+<p><b>7.</b> Vindo vós pois a este logar, Sehon, rei de Hesbom, e Og, rei de Basan, nos sairam ao encontro, á peleja, e nós os ferimos:</p>
+<p><b>8.</b> E tomàmos a sua terra, e a démos por herança aos rubenitas, e aos gaditas, e á meia tribu dos manassitas.</p>
 <p><b>9.</b> Guardae pois as palavras d’este concerto, e fazei-as, para que prospereis em tudo quanto fizerdes.</p>
-<p><b>10.</b> Vós todos estaes hoje perante o Senhor vosso Deus: os Cabeças de vossas tribos, vossos anciãos, e os vossos oficiais, todo o homem de Israel;</p>
+<p><b>10.</b> Vós todos estais hoje perante o Senhor vosso Deus: os Cabeças de vossas tribos, vossos anciãos, e os vossos oficiais, todo o homem de Israel;</p>
 <p><b>11.</b> Os vossos meninos, as vossas mulheres, e o estrangeiro que está no meio do teu arraial; desde o rachador da tua lenha até ao tirador da tua água;</p>
 <p><b>12.</b> Para que entres no concerto do Senhor teu Deus, e no seu juramento que o Senhor teu Deus hoje faz contigo;</p>
 <p><b>13.</b> Para que hoje te confirme a si por povo, e ele te seja a ti por Deus, como te tem dito, e como jurou a teus pães, Abrahão, Isaac e Jacob.</p>
 <p><b>14.</b> E não somente comvosco faço este concerto e este juramento,</p>
 <p><b>15.</b> Mas com aquele que hoje está aqui em pé comnosco perante o Senhor nosso Deus, e com aquele que hoje não está aqui comnosco.</p>
-<p><b>16.</b> Porque vós sabeis como habitámos na terra do Egito, e como passámos pelo meio das nações pelas quais passastes;</p>
+<p><b>16.</b> Porque vós sabeis como habitàmos na terra do Egito, e como passàmos pelo meio das nações pelas quais passastes;</p>
 <p><b>17.</b> E vistes as suas abominações, e os seus ídolos, o pau e a pedra, a prata e o ouro que havia entre eles.</p>
 <p><b>18.</b> Para que entre vós não haja homem, nem mulher, nem familia, nem tribu, cujo coração hoje se desvie do Senhor nosso Deus, para que vá servir aos deuses d’estas nações; para que entre vós não haja raiz que dê fel e absintho;</p>
 <p><b>19.</b> E aconteça que, ouvindo as palavras d’esta maldição, se abençôe no seu coração, dizendo: Terei paz, ainda que ande conforme ao bom parecer do meu coração; para acrescentar á sêde a bebedice.</p>
-<p><b>20.</b> O Senhor não lhe quererá perdoar; mas então fumegará a ira do Senhor e o seu zelo sobre o tal homem, e toda a maldição escripta n’este livro jazerá sobre ele; e o Senhor apagará o seu nome de debaixo do céu.</p>
-<p><b>21.</b> E o Senhor o separará para mal de todas as tribos de Israel, conforme a todas as maldições do concerto escripto no livro d’esta lei.</p>
+<p><b>20.</b> O Senhor não lhe quererá perdoar; mas então fumegará a ira do Senhor e o seu zelo sobre o tal homem, e toda a maldição escrita n’este livro jazerá sobre ele; e o Senhor apagará o seu nome de debaixo do céu.</p>
+<p><b>21.</b> E o Senhor o separará para mal de todas as tribos de Israel, conforme a todas as maldições do concerto escrito no livro d’esta lei.</p>
 <p><b>22.</b> Então dirá a geração vindoura, os vossos filhos, que se levantarem depois de vós, e o estranho que virá de terras remotas, vendo as pragas d’esta terra, e as suas doenças, com que o Senhor a terá afligido;</p>
 <p><b>23.</b> E toda a sua terra abrazada com enxofre e sal, de sorte que não será semeada, e nada produzirá, nem n’ela crescerá herva alguma: assim como foi a destruição de Sodoma e de Gomorrha, de Adama e de Zeboim, que o Senhor destruiu na sua ira e no seu furor.</p>
 <p><b>24.</b> E todas as nações dirão: Porque fez o Senhor assim com esta terra? qual foi a causa do furor d’esta tão grande ira?</p>
 <p><b>25.</b> Então se dirá: Porquanto deixaram o concerto do Senhor, o Deus de seus pães, que com eles tinha feito, quando os tirou do Egito.</p>
 <p><b>26.</b> E eles foram-se, e serviram a outros deuses, e se inclinaram diante d’eles; deuses que os não conheceram, e nenhum dos quais ele lhes tinha dado.</p>
-<p><b>27.</b> Pelo que a ira do Senhor se acendeu contra esta terra, para trazer sobre ela toda a maldição que está escripta n’este livro.</p>
+<p><b>27.</b> Pelo que a ira do Senhor se acendeu contra esta terra, para trazer sobre ela toda a maldição que está escrita n’este livro.</p>
 <p><b>28.</b> E o Senhor os tirou da sua terra com ira, e com indignação, e com grande furor, e os lançou em outra terra, como n’este dia se vê.</p>
 <p><b>29.</b> As coisas encobertas são para o Senhor nosso Deus; porém as reveladas são para nós e para nossos filhos para sempre, para fazer todas as palavras d’esta lei.</p>
   `,
@@ -5944,10 +5944,10 @@ window.BIBLE_READINGS = {
 <p><b>2.</b> E te converteres ao Senhor teu Deus, e deres ouvidos á sua voz, conforme a tudo o que eu te ordeno hoje, tu e teus filhos, com todo o teu coração, e com toda a tua alma;</p>
 <p><b>3.</b> Então o Senhor teu Deus te fará voltar do teu captiveiro, e se apiedará de ti; e tornará a ajuntar-te d’entre todas as nações entre as quais te espalhou o Senhor teu Deus.</p>
 <p><b>4.</b> Ainda que os teus desterrados estejam para a extremidade do céu, desde ali te ajuntará o Senhor teu Deus, e te tomará d’ali;</p>
-<p><b>5.</b> E o Senhor teu Deus te trará á terra que teus pães possuiram, e a possuirás; e te fará bem, e te multiplicará mais do que a teus pães.</p>
+<p><b>5.</b> E o Senhor teu Deus te trará á terra que teus pães possuiram, e a possuiràs; e te fará bem, e te multiplicará mais do que a teus pães.</p>
 <p><b>6.</b> E o Senhor teu Deus circumcidará o teu coração, e o coração de tua semente; para amares ao Senhor teu Deus com todo o coração, e com toda a tua alma, para que vivas.</p>
 <p><b>7.</b> E o Senhor teu Deus porá todas estas maldições sobre os teus inimigos, e sobre os teus aborrecedores, que te perseguiram.</p>
-<p><b>8.</b> Converter-te-has pois, e darás ouvidos á voz do Senhor; farás todos os seus mandamentos que hoje te ordeno.</p>
+<p><b>8.</b> Converter-te-has pois, e daràs ouvidos á voz do Senhor; faràs todos os seus mandamentos que hoje te ordeno.</p>
 <p><b>9.</b> E o Senhor teu Deus te fará abundar em toda a obra das tuas mãos, no fruto do teu ventre, e no fruto dos teus animais, e no fruto da tua terra para bem; porquanto o Senhor tornará a alegrar-se em ti para bem, como se alegrou em teus pães;</p>
 <p><b>10.</b> Quando deres ouvidos á voz do Senhor teu Deus, guardando os seus mandamentos e os seus estatutos, escritos n’este livro da lei, quando te converteres ao Senhor teu Deus com todo o teu coração, e com toda a tua alma.</p>
 <p><b>11.</b> Porque este mandamento, que hoje te ordeno, te não é encoberto, e tão pouco está longe de ti.</p>
@@ -5957,33 +5957,33 @@ window.BIBLE_READINGS = {
 <p><b>15.</b> Vês aqui, hoje te tenho proposto a vida e o bem, e a morte e o mal;</p>
 <p><b>16.</b> Porquanto te ordeno hoje que ames ao Senhor teu Deus, que andes nos seus caminhos, e que guardes os seus mandamentos, e os seus estatutos, e os seus juízos, para que vivas, e te multipliques, e o Senhor teu Deus te abençoe na terra a qual entras a possuir.</p>
 <p><b>17.</b> Porém se o teu coração se desviar, e não quiseres dar ouvidos, e fores seduzido para te inclinar a outros deuses, e os servires,</p>
-<p><b>18.</b> Então eu vos denuncio hoje que, certamente, perecereis: não prolongareis os dias na terra a que vaes, passando o Jordão, para que, entrando n’ela, a possuas;</p>
+<p><b>18.</b> Então eu vos denuncio hoje que, certamente, perecereis: não prolongareis os dias na terra a que vais, passando o Jordão, para que, entrando n’ela, a possuas;</p>
 <p><b>19.</b> Os céus e a terra tomo hoje por testemunhas contra vós, que te tenho proposto a vida e a morte, a benção e a maldição: escolhe pois a vida, para que vivas, tu e a tua semente,</p>
 <p><b>20.</b> Amando ao Senhor teu Deus, dando ouvidos á sua voz, e te achegando a ele: pois ele é a tua vida, e a longura dos teus dias; para que fiques na terra que o Senhor jurou a teus pães, a Abrahão, a Isaac, e a Jacob, que lhes havia de dar.</p>
 <h3>Deuteronômio 31</h3>
 <p><b>1.</b> Depois foi Moisés, e falou estas palavras a todo o Israel;</p>
-<p><b>2.</b> E disse-lhes: Da edade de cento e vinte anos sou eu hoje: já não poderei mais sair e entrar: além d’isto, o Senhor me disse: Não passarás o Jordão.</p>
+<p><b>2.</b> E disse-lhes: Da edade de cento e vinte anos sou eu hoje: já não poderei mais sair e entrar: além d’isto, o Senhor me disse: Não passaràs o Jordão.</p>
 <p><b>3.</b> O Senhor teu Deus passará diante de ti; ele destruirá estas nações diante de ti, para que as possuas: Josué passará diante de ti, como o Senhor tem dito.</p>
 <p><b>4.</b> E o Senhor lhes fará como fez a Sehon e a Og, reis dos amorrheos, e á sua terra, os quais destruiu.</p>
 <p><b>5.</b> Quando pois o Senhor vol-os der diante de vós, então com eles fareis conforme a todo o mandamento que vos tenho ordenado.</p>
-<p><b>6.</b> Esforçae-vos, e animae-vos; não temaes, nem vos espanteis diante d’eles: porque o Senhor teu Deus é o que vae contigo: não te deixará nem te desamparará.</p>
-<p><b>7.</b> E chamou Moisés a Josué, e lhe disse aos olhos de todo o Israel: Esforça-te e anima-te; porque com este povo entrarás na terra que o Senhor jurou a teus pães lhes dar; e tu os farás herdal-a.</p>
+<p><b>6.</b> Esforçae-vos, e animae-vos; não temais, nem vos espanteis diante d’eles: porque o Senhor teu Deus é o que vae contigo: não te deixará nem te desamparará.</p>
+<p><b>7.</b> E chamou Moisés a Josué, e lhe disse aos olhos de todo o Israel: Esforça-te e anima-te; porque com este povo entraràs na terra que o Senhor jurou a teus pães lhes dar; e tu os faràs herdal-a.</p>
 <p><b>8.</b> O Senhor pois é aquele que vae diante de ti; ele será contigo, não te deixará, nem te desamparará; não temas, nem te espantes.</p>
 <p><b>9.</b> E Moisés escreveu esta lei, e a deu aos sacerdotes, filhos de Levi, que levavam a arca do concerto do Senhor, e a todos os anciãos d’Israel.</p>
-<p><b>10.</b> E deu-lhes ordem Moisés, dizendo: Ao fim de cada sete anos, no tempo determinado do ano da remissão, na festa dos tabernáculos,</p>
-<p><b>11.</b> Quando todo o Israel vier a comparecer perante o Senhor teu Deus, no logar que ele escolher, lerás esta lei diante de todo o Israel aos seus ouvidos.</p>
+<p><b>10.</b> E deu-lhes ordem Moisés, dizendo: Ao fim de cada sete anos, no tempo determinado do ano da remissão, na festa dos tabernàculos,</p>
+<p><b>11.</b> Quando todo o Israel vier a comparecer perante o Senhor teu Deus, no logar que ele escolher, leràs esta lei diante de todo o Israel aos seus ouvidos.</p>
 <p><b>12.</b> Ajunta o povo, homens, e mulheres, e meninos, e os teus estrangeiros que estão dentro das tuas portas, para que ouçam, e aprendam e temam ao Senhor vosso Deus, e tenham cuidado de fazer todas as palavras d’esta lei;</p>
 <p><b>13.</b> E que seus filhos, que a não souberem, ouçam, e aprendam a temer ao Senhor vosso Deus, todos os dias que viverdes sobre a terra a qual ides, passando o Jordão, a possuir.</p>
 <p><b>14.</b> E disse o Senhor a Moisés: Eis-que os teus dias são chegados, para que morras; chama a Josué, e ponde-vos na tenda da congregação, para que eu lhe dê ordem. Assim foi Moisés e Josué, e se puzeram na tenda da congregação.</p>
 <p><b>15.</b> Então o Senhor apareceu na tenda, na columna de nuvem; e a columna de nuvem estava sobre a porta da tenda.</p>
-<p><b>16.</b> E disse o Senhor a Moisés: Eis que dormirás com teus pães: e este povo se levantará, e fornicará em seguimento dos deuses dos estranhos da terra, para o meio dos quais vae, e me deixará, e anulará o meu concerto que tenho feito com ele.</p>
+<p><b>16.</b> E disse o Senhor a Moisés: Eis que dormiràs com teus pães: e este povo se levantará, e fornicará em seguimento dos deuses dos estranhos da terra, para o meio dos quais vae, e me deixará, e anulará o meu concerto que tenho feito com ele.</p>
 <p><b>17.</b> Assim se acenderá a minha ira n’aquele dia contra ele, e desamparal-o-hei, e esconderei o meu rosto d’eles, para que sejam devorados: e tantos males e angustias o alcançarão, que dirá n’aquele dia: Não me alcançaram estes males, porquanto o meu Deus não está no meio de mim?</p>
 <p><b>18.</b> Esconderei pois totalmente o meu rosto n’aquele dia, por todo o mal que tiver feito, por se haver tornado a outros deuses.</p>
 <p><b>19.</b> Agora pois escrevei-vos este cantico, e ensinae-o aos filhos d’Israel: ponde-o na sua boca, para que este cantico me seja por testemunha contra os filhos d’Israel.</p>
 <p><b>20.</b> Porque o meterei na terra que jurei a seus pães, que mana leite e mel; e comerá, e se fartará, e se engordará: então se tornará a outros deuses, e os servirá, e me irritarão, e anularão o meu concerto.</p>
 <p><b>21.</b> E será que, quando o alcançarem muitos males e angustias, então este cantico responderá contra ele por testemunha, pois não será esquecido da boca de sua semente; porquanto conheço a sua boa imaginação, o que ele faz hoje, antes que o meta na terra que tenho jurado.</p>
 <p><b>22.</b> Assim Moisés escreveu este cantico n’aquele dia, e o ensinou aos filhos d’Israel.</p>
-<p><b>23.</b> E ordenou a Josué, filho de Nun, e disse: Esforça-te e anima-te; porque tu meterás os filhos d’Israel na terra que lhes jurei; e eu serei contigo.</p>
+<p><b>23.</b> E ordenou a Josué, filho de Nun, e disse: Esforça-te e anima-te; porque tu meteràs os filhos d’Israel na terra que lhes jurei; e eu serei contigo.</p>
 <p><b>24.</b> E aconteceu que, acabando Moisés de escrever as palavras d’esta lei n’um livro, até de todo as acabar,</p>
 <p><b>25.</b> Deu ordem Moisés aos levitas que levavam a arca do concerto do Senhor, dizendo:</p>
 <p><b>26.</b> Tomae este livro da lei, e ponde-o ao lado da arca do concerto do Senhor vosso Deus, para que ali esteja por testemunha contra ti.</p>
@@ -5997,7 +5997,7 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Porque apregoarei o nome do Senhor: dae grandeza a nosso Deus.</p>
 <p><b>4.</b> Ele é a Rocha, cuja obra é perfeita, porque todos os seus caminhos juizo são: Deus é a verdade, e não ha n’ele injustiça; justo e recto é.</p>
 <p><b>5.</b> Corromperam-se contra ele, seus filhos eles não são, a sua mancha é d’eles: geração perversa e torcida é.</p>
-<p><b>6.</b> Recompensaes assim ao Senhor, povo louco e ignorante? não é ele teu Pae, que te adquiriu, te fez e te estabeleceu?</p>
+<p><b>6.</b> Recompensais assim ao Senhor, povo louco e ignorante? não é ele teu Pae, que te adquiriu, te fez e te estabeleceu?</p>
 <p><b>7.</b> Lembra-te dos dias da antiguidade, atentae para os anos de muitas gerações: pergunta a teu pae, e ele te informará, aos teus anciãos, e eles t’o dirão.</p>
 <p><b>8.</b> Quando o Altissimo distribuia as heranças ás nações, quando dividia os filhos de Adão uns dos outros, os termos dos povos tem posto, conforme ao numero dos filhos d’Israel.</p>
 <p><b>9.</b> Porque a porção do Senhor é o seu povo; Jacob é a corda da sua herança.</p>
@@ -6038,12 +6038,12 @@ window.BIBLE_READINGS = {
 <p><b>44.</b> E veiu Moisés, e falou todas palavras d’este cantico aos ouvidos do povo, ele e Hosea, filho de Nun.</p>
 <p><b>45.</b> E, acabando Moisés de falar todas estas palavras a todo o Israel,</p>
 <p><b>46.</b> Disse-lhes: Aplicai o vosso coração a todas as palavras que hoje testifico entre vós, para que as recomendeis a vossos filhos, para que tenham cuidado de fazerem todas as palavras d’esta lei.</p>
-<p><b>47.</b> Porque esta palavra não vos é vã, antes é a vossa vida; e por esta mesma palavra prolongareis os dias na terra a que passaes o Jordão a possuil-a.</p>
+<p><b>47.</b> Porque esta palavra não vos é vã, antes é a vossa vida; e por esta mesma palavra prolongareis os dias na terra a que passais o Jordão a possuil-a.</p>
 <p><b>48.</b> Depois falou o Senhor a Moisés, n’aquele mesmo dia, dizendo:</p>
 <p><b>49.</b> Sobe ao monte d’Abarim, ao monte Nebo, que está na terra de Moab, defronte de Jericó, e vê a terra de Canaan, que darei aos filhos de Israel por possessão.</p>
-<p><b>50.</b> E morre no monte, ao qual subirás; e recolhe-te aos teus povos, como Aarão teu irmão morreu no monte de Hor, e se recolheu aos seus povos.</p>
+<p><b>50.</b> E morre no monte, ao qual subiràs; e recolhe-te aos teus povos, como Aarão teu irmão morreu no monte de Hor, e se recolheu aos seus povos.</p>
 <p><b>51.</b> Porquanto traspassastes contra mim no meio dos filhos de Israel, ás águas da contenção em Cades, no deserto de Zin: pois me não santificastes no meio doe filhos de Israel.</p>
-<p><b>52.</b> Pelo que verás a terra diante de ti, porém não entrarás n’ela, na terra que darei aos filhos de Israel.</p>
+<p><b>52.</b> Pelo que veràs a terra diante de ti, porém não entraràs n’ela, na terra que darei aos filhos de Israel.</p>
   `,
   58: `
 <h3>Deuteronômio 33</h3>
@@ -6054,7 +6054,7 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> E foi rei em Jeshurun, quando se congregaram em um os Cabeças do povo com as tribos de Israel.</p>
 <p><b>6.</b> Viva Ruben, e não morra, e que os seus homens sejam numerosos.</p>
 <p><b>7.</b> E isto é o que disse de Judah; e disse: Ouve, ó Senhor, a voz de Judah, e introduze-o no seu povo: as suas mãos lhe bastem, e tu lhe sejas em ajuda contra os seus inimigos.</p>
-<p><b>8.</b> E de Levi disse: Teu Thummim e teu Urim são para o teu amado, que tu provaste em Massah, com quem contendeste ás águas de Meribah.</p>
+<p><b>8.</b> E de Levi disse: Teu Tumim e teu Urim são para o teu amado, que tu provaste em Massah, com quem contendeste ás águas de Meribah.</p>
 <p><b>9.</b> Aquele que disse a seu pae e a sua mãe: Nunca o vi; e não conheceu a seus irmãos, e não estimou a seus filhos: pois guardaram a tua palavra e observaram o teu concerto.</p>
 <p><b>10.</b> Ensinaram os teus juízos a Jacob, e a tua lei a Israel; meteram incenso no teu nariz, e o holocausto sobre o teu altar.</p>
 <p><b>11.</b> Abençoa o seu poder, ó Senhor, e a obra das suas mãos te aguarde: fere os lombos dos que se levantam contra ele e o aborrecem, que nunca mais se levantem.</p>
@@ -6075,12 +6075,12 @@ window.BIBLE_READINGS = {
 <p><b>26.</b> Não ha outro, ó Jeshurun, similhante a Deus! que cavalga sobre os céus para a tua ajuda, e com a sua alteza sobre as mais altas nuvens.</p>
 <p><b>27.</b> O Deus eterno te seja por habitação, e por baixo sejam os braços eternos: e ele lance o inimigo de diante de ti, e diga: Destroe-o.</p>
 <p><b>28.</b> Israel pois habitará só seguro, na terra da fonte de Jacob, na terra de grão e de mosto: e os seus céus gotejarão orvalho.</p>
-<p><b>29.</b> Bemaventurado tu, ó Israel! quem é como tu? um povo salvo pelo Senhor, o escudo do teu socorro, e a espada da tua alteza: pelo que os teus inimigos te serão sujeitos, e tu pisarás sobre as suas alturas.</p>
+<p><b>29.</b> Bemaventurado tu, ó Israel! quem é como tu? um povo salvo pelo Senhor, o escudo do teu socorro, e a espada da tua alteza: pelo que os teus inimigos te serão sujeitos, e tu pisaràs sobre as suas alturas.</p>
 <h3>Deuteronômio 34</h3>
 <p><b>1.</b> Então subiu Moisés das campinas de Moab ao monte Nebo, ao cume de Pisga, que está defronte de Jericó; e o Senhor mostrou-lhes toda a terra desde Gilead até Dan;</p>
 <p><b>2.</b> E todo Naftali, e a terra d’Efraim, e Manassés; e toda a terra de Judah, até ao mar ultimo;</p>
 <p><b>3.</b> E o sul, e a campina do vale de Jericó, a cidade das palmeiras até Zoar.</p>
-<p><b>4.</b> E disse-lhe o Senhor: Esta é a terra de que jurei a Abrahão, Isaac, e Jacob, dizendo: Á tua semente a darei: mostro-t’a para a veres com os teus olhos; porém lá não passarás.</p>
+<p><b>4.</b> E disse-lhe o Senhor: Esta é a terra de que jurei a Abrahão, Isaac, e Jacob, dizendo: Á tua semente a darei: mostro-t’a para a veres com os teus olhos; porém lá não passaràs.</p>
 <p><b>5.</b> Assim morreu ali Moisés, servo do Senhor, na terra de Moab, conforme ao dito do Senhor.</p>
 <p><b>6.</b> E o sepultou n’um vale, na terra de Moab, defronte de Beth-peor; e ninguem tem sabido até hoje a sua sepultura.</p>
 <p><b>7.</b> Era Moisés da edade de cento e vinte anos quando morreu: os seus olhos nunca se escureceram, nem perdeu o seu vigor.</p>
@@ -6095,16 +6095,16 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Todo o logar que pisar a planta do vosso pé vol-o tenho dado, como eu disse a Moisés.</p>
 <p><b>4.</b> Desde o deserto e desde este Libano, até ao grande rio, o rio Eufrates, toda a terra dos hetheos, e até o grande mar para o poente do sol, será o vosso termo.</p>
 <p><b>5.</b> Nenhum se susterá diante de ti, todos os dias da tua vida: como fui com Moisés, assim serei contigo: não te deixarei nem te desampararei.</p>
-<p><b>6.</b> Esforça-te, e tem bom animo: porque tu farás a este povo herdar a terra que jurei a seus pães lhes daria.</p>
+<p><b>6.</b> Esforça-te, e tem bom animo: porque tu faràs a este povo herdar a terra que jurei a seus pães lhes daria.</p>
 <p><b>7.</b> Tão somente esforça-te e tem mui bom animo, para teres o cuidado de fazer conforme a toda a lei que meu servo Moisés te ordenou; d’ela não te desvies, nem para a direita nem para a esquerda, para que prudentemente te conduzas por onde quer que andares.</p>
-<p><b>8.</b> Não se aparte da tua boca o livro d’esta lei; antes medita n’ele dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto n’ele está escripto; porque então farás prosperar o teu caminho, e então prudentemente te conduzirás.</p>
+<p><b>8.</b> Não se aparte da tua boca o livro d’esta lei; antes medita n’ele dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto n’ele está escrito; porque então faràs prosperar o teu caminho, e então prudentemente te conduziràs.</p>
 <p><b>9.</b> Não t’o mandei eu? esforça-te, e tem bom animo; não pasmes, nem te espantes: porque o Senhor teu Deus é contigo, por onde quer que andares.</p>
 <p><b>10.</b> Então deu ordem Josué aos príncipes do povo, dizendo:</p>
-<p><b>11.</b> Passae pelo meio do arraial, e ordenae ao povo, dizendo: Provei-vos de comida, porque dentro de três dias passareis este Jordão, para que entreis a possuir a terra que vos dá o Senhor vosso Deus, que possuaes.</p>
+<p><b>11.</b> Passae pelo meio do arraial, e ordenae ao povo, dizendo: Provei-vos de comida, porque dentro de três dias passareis este Jordão, para que entreis a possuir a terra que vos dá o Senhor vosso Deus, que possuais.</p>
 <p><b>12.</b> E falou Josué aos rubenitas, e aos gaditas, e á meia tribu de Manassés, dizendo:</p>
 <p><b>13.</b> Lembrae-vos da palavra que vos mandou Moisés, o servo do Senhor, dizendo: O Senhor vosso Deus vos dá descanço, e vos dá esta terra.</p>
 <p><b>14.</b> Vossas mulheres, vossos meninos e vosso gado fiquem na terra que Moisés vos deu d’esta banda do Jordão; porém vós passareis armados na frente de vossos irmãos, todos os valentes e valorosos, e ajudal-os-heis;</p>
-<p><b>15.</b> Até que o Senhor dê descanço a vossos irmãos, como a vós, e eles tambem possuam a terra que o Senhor vosso Deus lhes dá; então tornareis á terra da vossa herança, e possuireis a que vos deu Moisés, o servo do Senhor, d’esta banda do Jordão, para o nascente do sol.</p>
+<p><b>15.</b> Até que o Senhor dê descanço a vossos irmãos, como a vós, e eles também possuam a terra que o Senhor vosso Deus lhes dá; então tornareis á terra da vossa herança, e possuireis a que vos deu Moisés, o servo do Senhor, d’esta banda do Jordão, para o nascente do sol.</p>
 <p><b>16.</b> Então responderam a Josué, dizendo: Tudo quanto nos ordenaste faremos, e onde quer que nos enviares iremos.</p>
 <p><b>17.</b> Como em tudo ouvimos a Moisés, assim te ouviremos a ti: tão somente que o Senhor teu Deus seja contigo, como foi com Moisés.</p>
 <p><b>18.</b> Todo o homem, que fôr rebelde á tua boca, e não ouvir as tuas palavras em tudo quanto lhe mandares, morrerá: tão somente esforça-te, e tem bom animo.</p>
@@ -6117,18 +6117,18 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Porém aquela mulher tomou a ambos aqueles homens, e os escondeu, e disse: É verdade que vieram homens a mim, porém eu não sabia d’onde eram.</p>
 <p><b>5.</b> E aconteceu que, havendo-se de fechar a porta, sendo já escuro, aqueles homens sairam; não sei para onde aqueles homens se foram: ide após d’eles depressa, porque vós os alcançareis.</p>
 <p><b>6.</b> Porém ela os tinha feito subir ao telhado, e os tinha escondido entre as canas do linho, que puzera em ordem sobre o telhado.</p>
-<p><b>7.</b> E foram-se aqueles homens após d’eles pelo caminho do Jordão, até aos váos: e fechou-se a porta, havendo saido os que iam após d’eles.</p>
+<p><b>7.</b> E foram-se aqueles homens após d’eles pelo caminho do Jordão, até aos vàos: e fechou-se a porta, havendo saido os que iam após d’eles.</p>
 <p><b>8.</b> E, antes que eles dormissem, ela subiu a eles sobre o telhado;</p>
 <p><b>9.</b> E disse aos homens: Bem sei que o Senhor vos deu esta terra, e que o pavor de vós caiu sobre nós, e que todos os moradores da terra estão desmaiados diante de vós.</p>
 <p><b>10.</b> Porque temos ouvido que o Senhor secou as águas do Mar Vermelho diante de vós, quando saíeis do Egito, e o que fizestes aos dois reis dos amorrheos, a Sehon e a Og, que estavam d’além do Jordão, os quais destruistes.</p>
 <p><b>11.</b> O que ouvindo, desmaiou o nosso coração, e em ninguem mais ha animo algum, por causa da vossa presença: porque o Senhor vosso Deus é Deus em cima nos céus e em baixo na terra.</p>
-<p><b>12.</b> Agora pois, jurae-me, vos peço, pelo Senhor, pois que vos fiz beneficencia, que vós tambem fareis beneficencia á casa de meu pae, e dae-me um certo signal.</p>
-<p><b>13.</b> De que dareis a vida a meu pae e a minha mãe, como tambem a meus irmãos e a minhas irmãs, com tudo o que teem, e de que livrareis as nossas vidas da morte.</p>
+<p><b>12.</b> Agora pois, jurae-me, vos peço, pelo Senhor, pois que vos fiz beneficencia, que vós também fareis beneficencia á casa de meu pae, e dae-me um certo signal.</p>
+<p><b>13.</b> De que dareis a vida a meu pae e a minha mãe, como também a meus irmãos e a minhas irmãs, com tudo o que teem, e de que livrareis as nossas vidas da morte.</p>
 <p><b>14.</b> Então aqueles homens responderam-lhe: A nossa vida responderá pela vossa até ao ponto de morrer, se não denunciardes este nosso negocio, e será pois que, dando-nos o Senhor esta terra, usaremos contigo de beneficencia e de fidelidade.</p>
 <p><b>15.</b> Ela então os fez descer por uma corda pela janela, porquanto a sua casa estava sobre o muro da cidade, e ela morava sobre o muro.</p>
 <p><b>16.</b> E disse-lhes: Ide-vos ao monte, para que, porventura, vos não encontrem os perseguidores, e escondei-vos lá três dias, até que voltem os perseguidores, e depois ide pelo vosso caminho.</p>
 <p><b>17.</b> E disseram-lhe aqueles homens: Desobrigados seremos d’este teu juramento que nos fizeste jurar.</p>
-<p><b>18.</b> Eis que, vindo nós á terra, atarás este cordão de fio d’escarlata á janela por onde nos fizeste descer; e recolherás em casa contigo a teu pae, e a tua mãe, e a teus irmãos e a toda a familia de teu pae.</p>
+<p><b>18.</b> Eis que, vindo nós á terra, ataràs este cordão de fio d’escarlata á janela por onde nos fizeste descer; e recolheràs em casa contigo a teu pae, e a tua mãe, e a teus irmãos e a toda a familia de teu pae.</p>
 <p><b>19.</b> Será pois que qualquer que sair fora da porta da tua casa o seu sangue será sobre a sua cabeça, e nós seremos sem culpa; mas qualquer que estiver contigo em casa o seu sangue seja sobre a nossa cabeça, se n’ele se puzer mão.</p>
 <p><b>20.</b> Porém, se tu denunciares este nosso negocio, seremos desobrigados do teu juramento, que nos fizeste jurar.</p>
 <p><b>21.</b> E ela disse: Conforme ás vossas palavras, assim seja. Então os despediu; e eles se foram; e ela atou o cordão d’escarlata á janela.</p>
@@ -6138,12 +6138,12 @@ window.BIBLE_READINGS = {
 <h3>Josué 3</h3>
 <p><b>1.</b> Levantou-se pois Josué de madrugada, e partiram de Sittim, e vieram até ao Jordão, ele e todos os filhos d’Israel: e pousaram ali, antes que passassem.</p>
 <p><b>2.</b> E sucedeu, ao fim de três dias, que os príncipes passaram pelo meio do arraial;</p>
-<p><b>3.</b> E ordenaram ao povo, dizendo: Quando virdes a arca do concerto do Senhor vosso Deus, e que os sacerdotes levitas a levam, parti vós tambem do vosso logar, e segui-a.</p>
-<p><b>4.</b> Haja comtudo distancia entre vós e ela, como da medida de dois mil covados: e não vos chegueis a ela, para que saibaes o caminho pelo qual haveis d’ir; porquanto por este caminho nunca passastes antes.</p>
-<p><b>5.</b> Disse Josué tambem ao povo: Santificai-vos, porque ámanhã fará o Senhor maravilhas no meio de vós.</p>
+<p><b>3.</b> E ordenaram ao povo, dizendo: Quando virdes a arca do concerto do Senhor vosso Deus, e que os sacerdotes levitas a levam, parti vós também do vosso logar, e segui-a.</p>
+<p><b>4.</b> Haja comtudo distancia entre vós e ela, como da medida de dois mil covados: e não vos chegueis a ela, para que saibais o caminho pelo qual haveis d’ir; porquanto por este caminho nunca passastes antes.</p>
+<p><b>5.</b> Disse Josué também ao povo: Santificai-vos, porque ámanhã fará o Senhor maravilhas no meio de vós.</p>
 <p><b>6.</b> E falou Josué aos sacerdotes, dizendo: Levantae a arca do concerto, e passae adiante d’este povo. Levantaram pois a arca do concerto, e foram andando adiante do povo.</p>
 <p><b>7.</b> E o Senhor disse a Josué: Este dia começarei a engrandecer-te perante os olhos de todo o Israel, para que saibam, que assim como fui com Moisés assim serei contigo.</p>
-<p><b>8.</b> Tu pois ordenarás aos sacerdotes que levam a arca do concerto, dizendo: Quando vierdes até á borda das águas do Jordão, parareis no Jordão.</p>
+<p><b>8.</b> Tu pois ordenaràs aos sacerdotes que levam a arca do concerto, dizendo: Quando vierdes até á borda das águas do Jordão, parareis no Jordão.</p>
 <p><b>9.</b> Então disse Josué aos filhos d’Israel: Chegae-vos para cá, e ouvi as palavras do Senhor vosso Deus.</p>
 <p><b>10.</b> Disse mais Josué: N’isto conhecereis que o Deus vivo está no meio de vós: e que de todo lançará de diante de vós aos cananeus, e aos hetheos, e aos heveos, e aos phereseos, e aos girgaseos, e aos amorrheos, e aos jebuseos.</p>
 <p><b>11.</b> Eis que a arca do concerto do Senhor de toda a terra passa o Jordão diante de vós.</p>
@@ -6162,7 +6162,7 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> Para que isto seja por signal entre vós; e quando vossos filhos no futuro perguntarem, dizendo: Que vos significam estas pedras?</p>
 <p><b>7.</b> Então lhes direis que as águas do Jordão se separaram diante da arca do concerto do Senhor; passando ela pelo Jordão, separaram-se as águas do Jordão: assim que estas pedras serão para sempre por memorial aos filhos de Israel.</p>
 <p><b>8.</b> Fizeram pois os filhos d’Israel assim como Josué tinha ordenado, e levantaram doze pedras do meio do Jordão, como o Senhor dissera a Josué, segundo o numero das tribos dos filhos de Israel: e levaram-n’as comsigo ao alojamento, e as depositaram ali.</p>
-<p><b>9.</b> Levantou Josué tambem doze pedras no meio do Jordão, do logar do assento dos pés dos sacerdotes, que levavam a arca do concerto: e ali estão até ao dia d’hoje.</p>
+<p><b>9.</b> Levantou Josué também doze pedras no meio do Jordão, do logar do assento dos pés dos sacerdotes, que levavam a arca do concerto: e ali estão até ao dia d’hoje.</p>
 <p><b>10.</b> Pararam pois os sacerdotes, que levavam a arca, no meio do Jordão, em pé, até que se cumpriu quanto o Senhor a Josué mandara dizer ao povo, conforme a tudo quanto Moisés tinha ordenado a Josué; e apressou-se o povo, e passou.</p>
 <p><b>11.</b> E sucedeu que, assim que todo o povo acabou de passar, então passou a arca do Senhor, e os sacerdotes á vista do povo.</p>
 <p><b>12.</b> E passaram os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manassés, armados na frente dos filhos d’Israel, como Moisés lhes tinha dito;</p>
@@ -6176,10 +6176,10 @@ window.BIBLE_READINGS = {
 <p><b>20.</b> E as doze pedras, que tinham tomado do Jordão, levantou Josué em Gilgal.</p>
 <p><b>21.</b> E falou aos filhos d’Israel, dizendo: Quando no futuro vossos filhos perguntarem a seus pães, dizendo: Que significam estas pedras?</p>
 <p><b>22.</b> Fareis saber a vossos filhos, dizendo: Israel passou em seco este Jordão.</p>
-<p><b>23.</b> Porque o Senhor vosso Deus fez secar as águas do Jordão diante de vós, até que passasseis; como o Senhor vosso Deus fez ao Mar Vermelho, que fez secar perante nós, até que passámos.</p>
-<p><b>24.</b> Para que todos os povos da terra conheçam a mão do Senhor, que é forte: para que temaes ao Senhor vosso Deus todos os dias.</p>
+<p><b>23.</b> Porque o Senhor vosso Deus fez secar as águas do Jordão diante de vós, até que passasseis; como o Senhor vosso Deus fez ao Mar Vermelho, que fez secar perante nós, até que passàmos.</p>
+<p><b>24.</b> Para que todos os povos da terra conheçam a mão do Senhor, que é forte: para que temais ao Senhor vosso Deus todos os dias.</p>
 <h3>Josué 5</h3>
-<p><b>1.</b> E sucedeu que, ouvindo todos os reis dos amorrheos, que habitavam d’esta banda do Jordão, ao ocidente, e todos os reis dos cananeus, que estavam ao pé do mar, que o Senhor tinha secado as águas do Jordão, de diante dos filhos d’Israel, até que passámos, derreteu-se-lhes o coração, e não houve mais animo n’eles, por causa dos filhos d’Israel.</p>
+<p><b>1.</b> E sucedeu que, ouvindo todos os reis dos amorrheos, que habitavam d’esta banda do Jordão, ao ocidente, e todos os reis dos cananeus, que estavam ao pé do mar, que o Senhor tinha secado as águas do Jordão, de diante dos filhos d’Israel, até que passàmos, derreteu-se-lhes o coração, e não houve mais animo n’eles, por causa dos filhos d’Israel.</p>
 <p><b>2.</b> N’aquele tempo disse o Senhor a Josué: Faze facas de pedra, e torna a circumcidar segunda vez aos filhos d’Israel.</p>
 <p><b>3.</b> Então Josué fez para si facas de pedra, e circumcidou aos filhos d’Israel no monte dos prepúcios.</p>
 <p><b>4.</b> E foi esta a causa por que Josué os circumcidou: todo o povo que tinha saido do Egito, os machos, todos os homens de guerra, eram já mortos no deserto, pelo caminho, depois que sairam do Egito.</p>
@@ -6188,12 +6188,12 @@ window.BIBLE_READINGS = {
 <p><b>7.</b> Porém em seu logar pôs a seus filhos; a estes Josué circumcidou: porquanto estavam incircumcisos, porque os não circumcidaram no caminho.</p>
 <p><b>8.</b> E aconteceu que, acabando de circumcidar a toda a nação, ficaram no seu logar no arraial, até que sararam.</p>
 <p><b>9.</b> Disse mais o Senhor a Josué: Hoje revolvi de sobre vós o oprobrio do Egito; pelo que o nome d’aquele logar se chamou Gilgal, até ao dia d’hoje.</p>
-<p><b>10.</b> Estando pois os filhos d’Israel alojados em Gilgal, celebraram a Páscoa no dia quatorze do mez, á tarde, nas campinas de Jericó.</p>
-<p><b>11.</b> E comeram do trigo da terra do ano antecedente, ao outro dia depois da Páscoa, pães asmos e espigas tostadas, no mesmo dia.</p>
+<p><b>10.</b> Estando pois os filhos d’Israel alojados em Gilgal, celebraram a Pàscoa no dia quatorze do mez, á tarde, nas campinas de Jericó.</p>
+<p><b>11.</b> E comeram do trigo da terra do ano antecedente, ao outro dia depois da Pàscoa, pães asmos e espigas tostadas, no mesmo dia.</p>
 <p><b>12.</b> E cessou o maná no dia seguinte, depois que comeram do trigo da terra do ano antecedente; e os filhos d’Israel não tiveram mais maná; porém no mesmo ano comeram das novidades da terra de Canaan.</p>
 <p><b>13.</b> E sucedeu que, estando Josué ao pé de Jericó, levantou os seus olhos, e olhou; e eis-que se pôs em pé diante d’ele um homem que tinha na mão uma espada nua: e chegou-se Josué a ele, e disse-lhe: És tu dos nossos, ou dos nossos inimigos?</p>
 <p><b>14.</b> E disse ele: Não, mas venho agora como principe do exercito do Senhor. Então Josué se prostrou sobre o seu rosto na terra, e o adorou, e disse-lhe: Que diz meu senhor ao seu servo?</p>
-<p><b>15.</b> Então disse o principe do exercito do Senhor a Josué: Descalça os sapatos de teus pés, porque o logar em que estás é santo. E fez Josué assim.</p>
+<p><b>15.</b> Então disse o principe do exercito do Senhor a Josué: Descalça os sapatos de teus pés, porque o logar em que estàs é santo. E fez Josué assim.</p>
   `,
   60: `
 <h3>Josué 6</h3>
@@ -6213,13 +6213,13 @@ window.BIBLE_READINGS = {
 <p><b>14.</b> Assim rodeiaram outra vez a cidade no segundo dia e tornaram para o arraial: e assim fizeram seis dias.</p>
 <p><b>15.</b> E sucedeu que ao setimo dia madrugaram ao subir da alva, e da mesma maneira rodeiaram a cidade sete vezes: n’aquele dia somente rodeiaram a cidade sete vezes.</p>
 <p><b>16.</b> E sucedeu que, tocando os sacerdotes a setima vez as buzinas, disse Josué ao povo: Gritae; porque o Senhor vos tem dado a cidade.</p>
-<p><b>17.</b> Porém a cidade será anathema ao Senhor, ela e tudo quanto houver n’ela: somente a prostituta Rahab viverá, ela e todos os que com ela estiverem em casa; porquanto escondeu os mensageiros que enviámos.</p>
-<p><b>18.</b> Tão somente guardae-vos do anathema, para que não vos metaes em anathema tomando d’ela, e assim façaes maldito o arraial de Israel, e o turbeis.</p>
+<p><b>17.</b> Porém a cidade será anathema ao Senhor, ela e tudo quanto houver n’ela: somente a prostituta Rahab viverá, ela e todos os que com ela estiverem em casa; porquanto escondeu os mensageiros que enviàmos.</p>
+<p><b>18.</b> Tão somente guardae-vos do anathema, para que não vos metais em anathema tomando d’ela, e assim façais maldito o arraial de Israel, e o turbeis.</p>
 <p><b>19.</b> Porém toda a prata, e o ouro, e os vasos de metal, e de ferro, são consagrados ao Senhor: irão ao tesouro do Senhor.</p>
 <p><b>20.</b> Gritou pois o povo, tocando os sacerdotes as buzinas: e sucedeu que, ouvindo o povo o sonido da buzina, gritou o povo com grande grita; e o muro caiu abaixo, e o povo subiu á cidade, cada qual em frente de si, e tomaram a cidade.</p>
 <p><b>21.</b> E, tudo quanto na cidade havia, destruiram totalmente ao fio da espada, desde o homem até á mulher, desde o menino até ao velho, e até ao boi e gado miudo, e ao jumento.</p>
 <p><b>22.</b> Josué, porém, disse aos dois homens que tinham espiado a terra: Entrae na casa da mulher prostituta, e tirae de lá a mulher com tudo quanto tiver, como lhe tendes jurado.</p>
-<p><b>23.</b> Então entraram os mancebos espias, e tiraram a Rahab, e a seu pae, e a sua mãe, e a seus irmãos, e a tudo quanto tinha; tiraram tambem a todas as suas famílias, e puseram-n’os fora do arraial d’Israel.</p>
+<p><b>23.</b> Então entraram os mancebos espias, e tiraram a Rahab, e a seu pae, e a sua mãe, e a seus irmãos, e a tudo quanto tinha; tiraram também a todas as suas famílias, e puseram-n’os fora do arraial d’Israel.</p>
 <p><b>24.</b> Porém a cidade e tudo quanto havia n’ela queimaram-n’o a fogo: tão somente a prata, e o ouro, e os vasos de metal e de ferro, deram para o tesouro da casa do Senhor.</p>
 <p><b>25.</b> Assim deu Josué vida á prostituta Rahab, e á familia de seu pae, e a tudo quanto tinha; e habitou no meio de Israel até ao dia de hoje: porquanto escondera os mensageiros que Josué tinha enviado a espiar a Jericó.</p>
 <p><b>26.</b> E n’aquele tempo Josué os esconjurou, dizendo: Maldito diante do Senhor seja o homem que se levantar e reedificar esta cidade de Jericó: no seu primogenito a fundará, e no seu filho mais novo lhe porá as portas.</p>
@@ -6233,11 +6233,11 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> Então Josué rasgou os seus vestidos, e se prostrou em terra sobre o seu rosto perante a arca do Senhor até á tarde, ele e os anciãos de Israel: e deitaram pó sobre as suas cabeças.</p>
 <p><b>7.</b> E disse Josué: Ah Senhor Jehovah! porque, com efeito, fizeste passar a este povo o Jordão, para nos dares nas mãos dos amorrheos, para nos fazerem perecer? oxalá nos contentaramos com ficarmos d’além do Jordão.</p>
 <p><b>8.</b> Ah Senhor! que direi? pois Israel virou as costas diante dos seus inimigos!</p>
-<p><b>9.</b> Ouvindo isto, os cananeus, e todos os moradores da terra, nos cercarão e desarreigarão o nosso nome da terra: e então que farás ao teu grande nome?</p>
-<p><b>10.</b> Então disse o Senhor a Josué: Levanta-te: porque estás prostrado assim sobre o teu rosto?</p>
-<p><b>11.</b> Israel pecou, e até transgrediram o meu concerto que lhes tinha ordenado, e até tomaram do anathema, e tambem furtaram, e tambem mentiram, e até debaixo da sua bagagem o puseram.</p>
+<p><b>9.</b> Ouvindo isto, os cananeus, e todos os moradores da terra, nos cercarão e desarreigarão o nosso nome da terra: e então que faràs ao teu grande nome?</p>
+<p><b>10.</b> Então disse o Senhor a Josué: Levanta-te: porque estàs prostrado assim sobre o teu rosto?</p>
+<p><b>11.</b> Israel pecou, e até transgrediram o meu concerto que lhes tinha ordenado, e até tomaram do anathema, e também furtaram, e também mentiram, e até debaixo da sua bagagem o puseram.</p>
 <p><b>12.</b> Pelo que os filhos de Israel não poderam subsistir perante os seus inimigos: viraram as costas diante dos seus inimigos; porquanto estão amaldiçoados: não serei mais comvosco, se não desarreigardes o anathema do meio de vós.</p>
-<p><b>13.</b> Levanta-te, santifica o povo, e dize: Santificai-vos para ámanhã, porque assim diz o Senhor, o Deus d’Israel: Anathema ha no meio de ti, Israel: diante dos teus inimigos não poderás suster-te, até que não tires o anathema do meio de vós.</p>
+<p><b>13.</b> Levanta-te, santifica o povo, e dize: Santificai-vos para ámanhã, porque assim diz o Senhor, o Deus d’Israel: Anathema ha no meio de ti, Israel: diante dos teus inimigos não poderàs suster-te, até que não tires o anathema do meio de vós.</p>
 <p><b>14.</b> Ámanhã pois vos chegareis, segundo as vossas tribos: e será que a tribu que o Senhor tomar se chegará, segundo as famílias; e a familia que o Senhor tomar se chegará por casas; e a casa que o Senhor tomar se chegará homem por homem.</p>
 <p><b>15.</b> E será que aquele que fôr tomado com o anathema será queimado a fogo, ele e tudo quanto tiver: porquanto transgrediu o concerto do Senhor, e fez uma loucura em Israel.</p>
 <p><b>16.</b> Então Josué se levantou de madrugada, e fez chegar a Israel, segundo as suas tribos: e a tribu de Judah foi tomada:</p>
@@ -6253,7 +6253,7 @@ window.BIBLE_READINGS = {
 <p><b>26.</b> E levantaram sobre ele um grande montão de pedras, até o dia de hoje; assim o Senhor se tornou do ardor da sua ira: pelo que se chamou o nome d’aquele logar o vale d’Acor, até ao dia de hoje.</p>
 <h3>Josué 8</h3>
 <p><b>1.</b> Então disse o Senhor a Josué: Não temas, e não te espantes; toma contigo toda a gente de guerra, e levanta-te, sobe a Hai: olha que te tenho dado na tua mão o rei d’Hai, e o seu povo, e a sua cidade, e a sua terra.</p>
-<p><b>2.</b> Farás pois a Hai, e a seu rei, como fizeste a Jericó, e a seu rei: salvo que para vós saqueareis os seus despojos, e o seu gado: põe-te emboscadas á cidade, por detraz d’ela.</p>
+<p><b>2.</b> Faràs pois a Hai, e a seu rei, como fizeste a Jericó, e a seu rei: salvo que para vós saqueareis os seus despojos, e o seu gado: põe-te emboscadas á cidade, por detraz d’ela.</p>
 <p><b>3.</b> Então Josué levantou-se, e toda a gente de guerra, para subir contra Hai: e escolheu Josué trinta mil homens valentes e valorosos, e enviou-os de noite.</p>
 <p><b>4.</b> E deu-lhes ordem, dizendo: Olhae, poreis emboscadas á cidade, por detraz da cidade; não vos alongueis muito da cidade: e todos vós estareis apercebidos.</p>
 <p><b>5.</b> Porém eu e todo o povo que está comigo nos achegaremos á cidade: e será que, quando nos sairem ao encontro, como d’antes, fugiremos diante d’eles.</p>
@@ -6262,8 +6262,8 @@ window.BIBLE_READINGS = {
 <p><b>8.</b> E será que, tomando vós a cidade, poreis a cidade a fogo; conforme a palavra do Senhor fareis; olhae que vol-o tenho mandado.</p>
 <p><b>9.</b> Assim Josué os enviou, e eles se foram á emboscada; e ficaram entre Bethel e Hai, ao ocidente d’Hai: porém Josué passou aquela noite no meio do povo.</p>
 <p><b>10.</b> E levantou-se Josué de madrugada, e contou o povo: e subiram ele e os anciãos de Israel diante do povo contra Hai.</p>
-<p><b>11.</b> Subiu tambem toda a gente de guerra, que estava com ele, e chegaram-se, e vieram fronteiros á cidade: e alojaram-se da banda do norte d’Hai; e havia um vale entre ele e Hai.</p>
-<p><b>12.</b> Tomou tambem alguns cinco mil homens, e pôl-os entre Bethel e Hai em emboscada, ao ocidente da cidade.</p>
+<p><b>11.</b> Subiu também toda a gente de guerra, que estava com ele, e chegaram-se, e vieram fronteiros á cidade: e alojaram-se da banda do norte d’Hai; e havia um vale entre ele e Hai.</p>
+<p><b>12.</b> Tomou também alguns cinco mil homens, e pôl-os entre Bethel e Hai em emboscada, ao ocidente da cidade.</p>
 <p><b>13.</b> E puseram o povo, todo o arraial que estava ao norte da cidade, e a sua emboscada ao ocidente da cidade: e foi Josué aquela noite ao meio do vale.</p>
 <p><b>14.</b> E sucedeu que, vendo-o o rei d’Hai, se apressaram, e se levantaram de madrugada, e os homens da cidade sairam ao encontro d’Israel ao combate, ele e todo o seu povo, ao tempo assignalado, perante as campinas: porque ele não sabia, que se lhe houvesse posto emboscada detraz da cidade.</p>
 <p><b>15.</b> Josué pois e todo o Israel se houveram como feridos diante d’eles, e fugiram pelo caminho do deserto.</p>
@@ -6273,19 +6273,19 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> Então a emboscada se levantou do seu logar apressadamente, e correram, estendendo ele a sua mão, e vieram á cidade, e a tomaram: e apressaram-se, e puseram a cidade a fogo.</p>
 <p><b>20.</b> E virando-se os homens de Hai para traz, olharam, e eis-que o fumo da cidade subia ao céu, e não tiveram logar para fugirem para uma parte nem outra: porque o povo, que fugia para o deserto, se tornou contra os que os seguiam.</p>
 <p><b>21.</b> E vendo Josué e todo o Israel que a emboscada tomara a cidade, e que o fumo da cidade subia, tornaram, e feriram os homens d’Hai.</p>
-<p><b>22.</b> Tambem aqueles da cidade lhes sairam ao encontro, e assim cairam no meio dos israelitas, uns de uma, e outros de outra parte: e feriram-n’os, até que nenhum d’eles ficou, o que escapasse.</p>
+<p><b>22.</b> Também aqueles da cidade lhes sairam ao encontro, e assim cairam no meio dos israelitas, uns de uma, e outros de outra parte: e feriram-n’os, até que nenhum d’eles ficou, o que escapasse.</p>
 <p><b>23.</b> Porém ao rei d’Hai tomaram vivo, e o trouxeram a Josué.</p>
 <p><b>24.</b> E sucedeu que, acabando os israelitas de matar todos os moradores d’Hai no campo, no deserto onde os tinham seguido, e havendo todos caido ao fio da espada, até todos serem consumidos, todo o Israel se tornou a Hai, e a puseram a fio de espada.</p>
 <p><b>25.</b> E todos os que cairam aquele dia, assim homens como mulheres, foram doze mil: todos moradores d’Hai.</p>
 <p><b>26.</b> Porque Josué não retirou a sua mão, que estendera com a lança, até destruir totalmente a todos os moradores d’Hai.</p>
 <p><b>27.</b> Tão somente os israelitas saquearam para si o gado e os despojos da cidade, conforme á palavra do Senhor, que tinha ordenado a Josué.</p>
 <p><b>28.</b> Queimou pois Josué a Hai: e a tornou n’um montão perpetuo, em assolamento, até ao dia d’hoje.</p>
-<p><b>29.</b> E ao rei d’Hai enforcou n’um madeiro, até á tarde: e ao pôr do sol ordenou Josué, que o seu corpo se tirasse do madeiro; e o lançaram á porta da cidade, e levantaram sobre ele um grande montão de pedras, até ao dia d’hoje.</p>
+<p><b>29.</b> E ao rei d’Hai enforcou n’um madeiro, até á tarde: e ao pôr do sol ordenou Josué, que o seu corpo se tirasse do madeiro; e o lançaram à porta da cidade, e levantaram sobre ele um grande montão de pedras, até ao dia d’hoje.</p>
 <p><b>30.</b> Então Josué edificou um altar ao Senhor Deus d’Israel, no monte d’Ebal,</p>
-<p><b>31.</b> Como Moisés, servo do Senhor, ordenou aos filhos d’Israel, conforme ao que está escripto no livro da lei de Moisés, a saber: um altar de pedras inteiras, sobre o qual se não movera ferro: e ofereceram sobre ele holocaustos ao Senhor, e sacrificaram sacrificios pacificos.</p>
-<p><b>32.</b> Tambem escreveu ali em pedras uma copia da lei de Moisés, que já tinha escripto diante dos filhos d’Israel.</p>
+<p><b>31.</b> Como Moisés, servo do Senhor, ordenou aos filhos d’Israel, conforme ao que está escrito no livro da lei de Moisés, a saber: um altar de pedras inteiras, sobre o qual se não movera ferro: e ofereceram sobre ele holocaustos ao Senhor, e sacrificaram sacrificios pacificos.</p>
+<p><b>32.</b> Também escreveu ali em pedras uma copia da lei de Moisés, que já tinha escrito diante dos filhos d’Israel.</p>
 <p><b>33.</b> E todo o Israel, com os seus anciãos, e os seus príncipes, e os seus juízes, estavam d’uma e outra banda da arca, perante os sacerdotes levitas, que levavam a arca do concerto do Senhor, assim estrangeiros como naturais; metade d’eles em frente do monte Gerizim, e a outra metade em frente do monte Ebal; como Moisés, servo do Senhor, ordenara, para abençoar primeiramente o povo de Israel.</p>
-<p><b>34.</b> E depois leu em alta voz todas as palavras da lei, a benção e a maldição, conforme a tudo o que está escripto no livro da lei.</p>
+<p><b>34.</b> E depois leu em alta voz todas as palavras da lei, a benção e a maldição, conforme a tudo o que está escrito no livro da lei.</p>
 <p><b>35.</b> Palavra nenhuma houve, de tudo o que Moisés ordenara, que Josué não lesse perante toda a congregação d’Israel, e das mulheres, e dos meninos, e dos estrangeiros, que andavam no meio d’eles.</p>
   `
 
