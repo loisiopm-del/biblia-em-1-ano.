@@ -3984,6 +3984,275 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> O Senhor faça resplandecer o seu rosto sobre ti, e tenha misericordia de ti:</p>
 <p><b>26.</b> O Senhor sobre ti levante o seu rosto, e te dê a paz.</p>
 <p><b>27.</b> Assim porão o meu nome sobre os filhos d'Israel, e eu os abençoarei.</p>
+  `,
+  39: `
+<h3>Números 7</h3>
+<p><b>1.</b> E aconteceu, no dia em que Moysés acabou de levantar o tabernaculo, e o ungiu, e o sanctificou, e todos os seus vasos; também o altar, e todos os seus vasos, e os ungiu, e os sanctificou,</p>
+<p><b>2.</b> Que os principes d'Israel, os Cabeças da casa de seus paes, os que foram principes das tribus, que estavam sobre os que foram contados, offereceram,</p>
+<p><b>3.</b> E trouxeram a sua offerta perante o Senhor, seis carros cobertos, e doze bois; por dois principes um carro, e por cada um um boi: e os trouxeram diante do tabernaculo.</p>
+<p><b>4.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>5.</b> Toma os d'elles, e serão para servir no ministerio da tenda da congregação: e os darás aos levitas, a cada qual segundo o seu ministerio.</p>
+<p><b>6.</b> Assim Moysés tomou os carros e os bois, e os deu aos levitas.</p>
+<p><b>7.</b> Dois carros e quatro bois deu aos filhos de Gerson, segundo o seu ministerio:</p>
+<p><b>8.</b> E quatro carros e oito bois deu aos filhos de Merari, segundo o seu ministerio, debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
+<p><b>9.</b> Mas aos filhos de Kohath nada deu, porquanto a seu cargo estava o ministerio e o levavam aos hombros.</p>
+<p><b>10.</b> E offereceram os principes para a consagração do altar, no dia em que foi ungido; offereceram pois os principes a sua offerta perante o altar.</p>
+<p><b>11.</b> E disse o Senhor a Moysés: Cada principe offerecerá a sua offerta (cada qual em seu dia) para a consagração do altar.</p>
+<p><b>12.</b> O que pois no primeiro dia offereceu a sua offerta foi Naasson, filho d'Amminadab, pela tribu de Judah.</p>
+<p><b>13.</b> E a sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>14.</b> Uma taça de dez siclos de oiro, cheia de incenso;</p>
+<p><b>15.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>16.</b> Um bode para expiação do peccado;</p>
+<p><b>17.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Naasson, filho d'Amminadab.</p>
+<p><b>18.</b> No segundo dia fez a sua offerta Nathanael, filho de Suhar, principe d'Issacar.</p>
+<p><b>19.</b> E pela sua offerta offereceu um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario: ambos cheios de flor de farinha amassada com azeite, para a offerta de manjares;</p>
+<p><b>20.</b> Uma taça de dez siclos de oiro, cheia de incenso;</p>
+<p><b>21.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>22.</b> Um bode para expiação do peccado;</p>
+<p><b>23.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Nathanael, filho de Suhar.</p>
+<p><b>24.</b> No terceiro dia offereceu o principe dos filhos de Zebulon, Eliab, filho de Helon.</p>
+<p><b>25.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha amassada com azeite, para offerta de manjares;</p>
+<p><b>26.</b> Uma taça de dez siclos de oiro, cheia de incenso;</p>
+<p><b>27.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>28.</b> Um bode para expiação do peccado;</p>
+<p><b>29.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta d'Eliab, filho de Helon.</p>
+<p><b>30.</b> No quarto dia offereceu o principe dos filhos de Ruben, Elizur, filho de Sedeur:</p>
+<p><b>31.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>32.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>33.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>34.</b> Um bode para expiação do peccado;</p>
+<p><b>35.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Elizur, filho de Sedeur.</p>
+<p><b>36.</b> No quinto dia offereceu o principe dos filhos de Simeão, Selumiel, filho de Surisaddai.</p>
+<p><b>37.</b> A sua offerta foi um prato de prata, de peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha amassada com azeite, para offerta de manjares;</p>
+<p><b>38.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>39.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>40.</b> Um bode para expiação do peccado.</p>
+<p><b>41.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Selumiel, filho de Surisaddai.</p>
+<p><b>42.</b> No sexto dia offereceu o principe dos filhos de Gad, Eliasaph, filho de Dehuel.</p>
+<p><b>43.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>44.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>45.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>46.</b> Um bode para expiação do peccado;</p>
+<p><b>47.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta d'Eliasaph, filho de Dehuel.</p>
+<p><b>48.</b> No setimo dia offereceu o principe dos filhos d'Ephraim, Elisama, filho d'Ammihud.</p>
+<p><b>49.</b> A sua offerta foi um prato de prata do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>50.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>51.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>52.</b> Um bode para expiação do peccado;</p>
+<p><b>53.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta d'Elisama, filho d'Ammihud.</p>
+<p><b>54.</b> No oitavo dia offereceu o principe dos filhos de Manasseh, Gamaliel, filho de Pedazur:</p>
+<p><b>55.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha amassada, com azeite para offerta de manjares;</p>
+<p><b>56.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>57.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>58.</b> Um bode para expiação do peccado;</p>
+<p><b>59.</b> E para sacrificio pacifico dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Gamaliel, filho de Pedazur.</p>
+<p><b>60.</b> No dia nono offereceu o principe dos filhos de Benjamin, Abidan, filho de Gideoni:</p>
+<p><b>61.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>62.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>63.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>64.</b> Um bode para expiação do peccado;</p>
+<p><b>65.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno; esta foi a offerta d'Abidan, filho de Gideoni.</p>
+<p><b>66.</b> No decimo dia offereceu o principe dos filhos de Dan, Ahieser, filho d'Amisaddai,</p>
+<p><b>67.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>68.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>69.</b> Um novilho, um carneiro, um cordeiro d'um anno, para holocausto;</p>
+<p><b>70.</b> Um bode para expiação do peccado;</p>
+<p><b>71.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta d'Ahieser, filho d'Amisaddai.</p>
+<p><b>72.</b> No dia undecimo offereceu o principe dos filhos d'Aser, Pagiel, filho d'Ochran.</p>
+<p><b>73.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>74.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>75.</b> Um novilho, um carneiro, um cordeiro d'um anno para holocausto;</p>
+<p><b>76.</b> Um bode para expiação do peccado;</p>
+<p><b>77.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta de Pagiel, filho d'Ochran.</p>
+<p><b>78.</b> No duodecimo dia offereceu o principe dos filhos de Naphtali, Ahira, filho d'Enan.</p>
+<p><b>79.</b> A sua offerta foi um prato de prata, do peso de cento e trinta siclos, uma bacia de prata de setenta siclos, segundo o siclo do sanctuario; ambos cheios de flor de farinha, amassada com azeite, para offerta de manjares;</p>
+<p><b>80.</b> Uma taça de dez siclos d'oiro, cheia de incenso;</p>
+<p><b>81.</b> Um novilho, um carneiro, um cordeiro d'um anno para holocausto;</p>
+<p><b>82.</b> Um bode para expiação do peccado;</p>
+<p><b>83.</b> E para sacrificio pacifico, dois bois, cinco carneiros, cinco bodes, cinco cordeiros d'um anno: esta foi a offerta d'Ahira, filho d'Enan.</p>
+<p><b>84.</b> Esta é a consagração do altar, feita pelos principes d'Israel, no dia em que foi ungido, doze pratos de prata, doze bacias de prata, doze taças d'oiro.</p>
+<p><b>85.</b> Cada prato de prata de cento e trinta siclos, e cada bacia de setenta: toda a prata dos vasos foi dois mil e quatrocentos siclos, segundo o siclo do sanctuario:</p>
+<p><b>86.</b> Doze taças d'oiro cheias de incenso, cada taça de dez siclos, segundo o siclo do sanctuario: todo o oiro das taças foi de cento e vinte siclos;</p>
+<p><b>87.</b> Todos os bois para holocausto foram doze novilhos, doze carneiros, doze cordeiros d'um anno, com a sua offerta de manjares, e doze bodes para expiação do peccado.</p>
+<p><b>88.</b> E todos os bois para sacrificio pacifico foram vinte e quatro novilhos: os carneiros sessenta, os bodes sessenta, os cordeiros d'um anno sessenta: esta é a consagração do altar, depois que foi ungido.</p>
+<p><b>89.</b> E, quando Moysés entrava na tenda da congregação para fallar com Elle, então ouvia a voz que lhe fallava de cima do propiciatorio, que está sobre a arca do testemunho entre os dois cherubins: assim com ele fallava.</p>
+<h3>Números 8</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla a Aarão, e dize-lhe: Quando accenderes as lampadas, defronte do candieiro allumiarão as sete lampadas.</p>
+<p><b>3.</b> E Aarão fez assim: defronte da face do candieiro acendeu as suas lampadas, como o Senhor ordenara a Moysés.</p>
+<p><b>4.</b> E era esta obra do candieiro de oiro batido; desde o seu pé até ás suas flores era batido: conforme ao modelo que o Senhor mostrara a Moysés, assim ele fez o candieiro.</p>
+<p><b>5.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>6.</b> Toma os levitas do meio dos filhos de Israel, e purifica-os;</p>
+<p><b>7.</b> E assim lhes farás, para os purificar: Esparge sobre elles a agua da expiação; e sobre toda a sua carne farão passar a navalha, e lavarão os seus vestidos, e se purificarão.</p>
+<p><b>8.</b> Então tomarão um novilho, com a sua offerta de manjares de flor de farinha amassada com azeite; e tomarás outro novilho, para expiação do peccado.</p>
+<p><b>9.</b> E farás chegar os levitas perante a tenda da congregação; e farás ajuntar toda a congregação dos filhos de Israel.</p>
+<p><b>10.</b> Farás pois chegar os levitas perante o Senhor; e os filhos de Israel porão as suas mãos sobre os levitas.</p>
+<p><b>11.</b> E Aarão moverá os levitas por offerta de movimento perante o Senhor pelos filhos de Israel; e serão para servirem no ministerio do Senhor.</p>
+<p><b>12.</b> E os levitas porão as suas mãos sobre a cabeça dos novilhos: então sacrifica tu um para expiação do peccado, e o outro para holocausto ao Senhor, para fazer expiação sobre os levitas.</p>
+<p><b>13.</b> E porás os levitas perante Aarão, e perante os seus filhos, e os moverás por offerta de movimento ao Senhor.</p>
+<p><b>14.</b> E separarás os levitas do meio dos filhos de Israel, para que os levitas meus sejam.</p>
+<p><b>15.</b> E depois os levitas entrarão para fazerem o serviço da tenda da congregação: e tu os purificarás, e por offerta de movimento os moverás.</p>
+<p><b>16.</b> Porquanto elles do meio dos filhos de Israel, me são dados: em lugar de todo aquelle que abre a madre, do primogenito de cada qual dos filhos de Israel, para mim os tenho tomado.</p>
+<p><b>17.</b> Porque meu é todo o primogenito entre os filhos de Israel, entre os homens e entre os animaes; no dia em que, na terra do Egypto, feri a todo o primogenito, os sanctifiquei para mim.</p>
+<p><b>18.</b> E tomei os levitas em lugar de todo o primogenito entre os filhos de Israel.</p>
+<p><b>19.</b> E os levitas, dados a Aarão e a seus filhos, do meio dos filhos de Israel, tenho dado para ministrarem o ministerio dos filhos de Israel na tenda da congregação, e para fazer expiação pelos filhos de Israel, para que não haja praga entre os filhos de Israel, chegando-se os filhos de Israel ao sanctuario.</p>
+<p><b>20.</b> E fez Moysés e Aarão, e toda a congregação dos filhos de Israel, com os levitas assim: conforme a tudo o que o Senhor ordenara a Moysés ácerca dos levitas, assim os filhos de Israel lhes fizeram.</p>
+<p><b>21.</b> E os levitas se purificaram, e lavaram os seus vestidos, e Aarão os moveu por offerta movida perante o Senhor, e Aarão fez expiação por elles, para purifical-os.</p>
+<p><b>22.</b> E depois vieram os levitas, para ministrarem o seu ministerio na tenda da congregação, perante Aarão e perante os seus filhos: como o Senhor ordenara a Moysés ácerca dos levitas, assim lhes fizeram.</p>
+<p><b>23.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>24.</b> Isto é o officio dos levitas: Da edade de vinte e cinco annos e para cima entrarão, para fazerem o serviço no ministerio da tenda da congregação;</p>
+<p><b>25.</b> Mas desde a edade de cincoenta annos sairá da milicia d'este ministerio, e nunca mais servirá:</p>
+<p><b>26.</b> Porém com os seus irmãos servirá na tenda da congregação, para terem cuidado da guarda; porém o ministerio não ministrará: assim farás com os levitas nas suas guardas.</p>
+<h3>Números 9</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés no deserto de Sinai, no anno segundo da sua saida da terra do Egypto, no mez primeiro, dizendo:</p>
+<p><b>2.</b> Que os filhos de Israel celebrem a paschoa a seu tempo determinado.</p>
+<p><b>3.</b> No dia quatorze d'este mez, pela tarde, a seu tempo determinado a celebrareis: segundo todos os seus estatutos, e segundo todos os seus ritos, a celebrareis.</p>
+<p><b>4.</b> Disse pois Moysés aos filhos de Israel que celebrassem a paschoa.</p>
+<p><b>5.</b> Então celebraram a paschoa no dia quatorze do mez primeiro, pela tarde, no deserto de Sinai; conforme a tudo o que o Senhor ordenara a Moysés, assim fizeram os filhos de Israel.</p>
+<p><b>6.</b> E houve alguns que estavam immundos pelo corpo de um homem morto; e no mesmo dia não podiam celebrar a paschoa: pelo que se chegaram perante Moysés e perante Aarão aquelle mesmo dia.</p>
+<p><b>7.</b> E aquelles homens disseram-lhe: Immundos estamos nós pelo corpo de um homem morto; porque seriamos privados de offerecer a offerta do Senhor a seu tempo determinado no meio dos filhos de Israel?</p>
+<p><b>8.</b> E disse-lhes Moysés: Esperae, e ouvirei o que o Senhor vos ordenará.</p>
+<p><b>9.</b> Então fallou o Senhor a Moysés, dizendo:</p>
+<p><b>10.</b> Falla aos filhos de Israel, dizendo: Quando alguem entre vós, ou entre as vossas gerações, fôr immundo por corpo morto, ou se achar em jornada longe de vós, comtudo ainda celebrará a paschoa ao Senhor.</p>
+<p><b>11.</b> No mez segundo, no dia quatorze, de tarde, a celebrarão: com pães asmos e hervas amargas a comerão.</p>
+<p><b>12.</b> D'ela nada deixarão até á manhã, e d'ela não quebrarão osso algum: segundo todo o estatuto da paschoa a celebrarão.</p>
+<p><b>13.</b> Porém, quando um homem fôr limpo, e não estiver de caminho, e deixar de celebrar a paschoa, tal alma dos seus povos será extirpada: porquanto não offereceu a offerta do Senhor a seu tempo determinado; tal homem levará o seu peccado.</p>
+<p><b>14.</b> E, quando um estrangeiro peregrinar entre vós, e também celebrar a paschoa ao Senhor, segundo o estatuto da paschoa e segundo o seu rito assim a celebrará: um mesmo estatuto haverá para vós, assim para o estrangeiro como para o natural da terra.</p>
+<p><b>15.</b> E no dia de levantar o tabernaculo, a nuvem cobriu o tabernaculo sobre a tenda do testemunho: e á tarde estava sobre o tabernaculo como uma apparencia de fogo até á manhã.</p>
+<p><b>16.</b> Assim era de continuo: a nuvem o cobria, e de noite havia apparencia de fogo.</p>
+<p><b>17.</b> Mas sempre que a nuvem se alçava sobre a tenda, os filhos de Israel após d'ela partiam: e no lugar onde a nuvem parava, ali os filhos de Israel assentavam o seu arraial.</p>
+<p><b>18.</b> Segundo o dito do Senhor, os filhos de Israel partiam, e segundo o dito do Senhor assentavam o arraial: todos os dias em que a nuvem parava sobre o tabernaculo assentavam o arraial.</p>
+<p><b>19.</b> E, quando a nuvem se detinha muitos dias sobre o tabernaculo, então os filhos de Israel tinham cuidado da guarda do Senhor, e não partiam.</p>
+<p><b>20.</b> E era que, quando a nuvem poucos dias estava sobre o tabernaculo, segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam.</p>
+<p><b>21.</b> Porém era que, quando a nuvem desde a tarde até a manhã ficava ali, e a nuvem se alçava pela manhã, então partiam: quer de dia quer de noite, alçando-se a nuvem, partiam.</p>
+<p><b>22.</b> Ou, quando a nuvem sobre o tabernaculo se detinha dois dias, ou um mez, ou um anno, ficando sobre ele, então os filhos d'Israel se alojavam, e não partiam; e alçando-se ela partiam.</p>
+<p><b>23.</b> Segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam: da guarda do Senhor tinham cuidado segundo o dito do Senhor pela mão de Moysés.</p>
+<h3>Números 10</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Faze-te duas trombetas de prata: d'obra batida as farás: e te serão para a convocação da congregação, e para a partida dos arraiaes.</p>
+<p><b>3.</b> E, quando as tocarem ambas, então toda a congregação se congregará a ti á porta da tenda da congregação.</p>
+<p><b>4.</b> Mas, quando tocar uma só, então a ti se congregarão os principes, os Cabeças dos milhares de Israel.</p>
+<p><b>5.</b> Quando, retinindo, as tocardes, então partirão os arraiaes que alojados estão da banda do oriente.</p>
+<p><b>6.</b> Mas, quando a segunda vez, retinindo, as tocardes, então partirão os arraiaes que se alojam da banda do sul: retinindo, as tocarão para as suas partidas.</p>
+<p><b>7.</b> Porém, ajuntando a congregação, as tocareis; mas sem retinir.</p>
+<p><b>8.</b> E os filhos d'Aarão, sacerdotes, tocarão as trombetas: e a vós serão por estatuto perpetuo nas vossas gerações.</p>
+<p><b>9.</b> E, quando na vossa terra sairdes a pelejar contra o inimigo, que vos aperta, também tocareis as trombetas retinindo, e perante o Senhor vosso Deus haverá lembrança de vós, e sereis salvos de vossos inimigos.</p>
+<p><b>10.</b> Similhantemente, no dia da vossa alegria, e nas vossas solemnidades, e nos principios dos vossos mezes, também tocareis as trombetas sobre os vossos holocaustos, sobre os vossos sacrificios pacificos, e vos serão por memorial perante vosso Deus: Eu sou o Senhor vosso Deus.</p>
+<p><b>11.</b> E aconteceu, no anno segundo, no segundo mez, aos vinte do mez, que a nuvem se alçou de sobre o tabernaculo da congregação.</p>
+<p><b>12.</b> E os filhos d'Israel se partiram segundo as suas partidas do deserto de Sinai: e a nuvem parou no deserto de Paran.</p>
+<p><b>13.</b> Assim partiram pela primeira vez segundo o dito do Senhor, pela mão de Moysés.</p>
+<p><b>14.</b> Porque primeiramente partiu a bandeira do arraial dos filhos de Judah segundo os seus exercitos: e sobre o seu exército estava Naasson, filho d'Amminadab.</p>
+<p><b>15.</b> E sobre o exército da tribu dos filhos d'Issacar, Nathanael, filho de Suhar.</p>
+<p><b>16.</b> E sobre o exército da tribu dos filhos de Zebulon, Eliab, filho de Helon.</p>
+<p><b>17.</b> Então desarmaram o tabernaculo, e os filhos de Gerson e os filhos de Merari partiram, levando o tabernaculo.</p>
+<p><b>18.</b> Depois partiu a bandeira do arraial de Ruben segundo os seus exercitos: e sobre o seu exército estava Elizur, filho de Sedeur.</p>
+<p><b>19.</b> E sobre o exército da tribu dos filhos de Simeão, Selumiel, filho de Surisaddai.</p>
+<p><b>20.</b> E sobre o exército da tribu dos filhos de Gad, Eliasaph, filho de Dehuel.</p>
+<p><b>21.</b> Então partiram os kohathitas, levando o sanctuario; e os outros levantaram o tabernaculo, entretanto que estes vinham.</p>
+<p><b>22.</b> Depois partiu a bandeira do arraial dos filhos d'Ephraim segundo os seus exercitos: e sobre o seu exército estava Elisama, filho d'Ammihud.</p>
+<p><b>23.</b> E sobre o exército da tribu dos filhos de Manasseh, Gamaliel, filho de Pedazur.</p>
+<p><b>24.</b> E sobre o exército da tribu dos filhos de Benjamin, Abidan, filho de Gideoni.</p>
+<p><b>25.</b> Então partiu a bandeira do arraial dos filhos de Dan, fechando todos os arraiaes segundo os seus exercitos: e sobre o seu exército estava Ahiezer, filho de Ammisaddai.</p>
+<p><b>26.</b> E sobre o exército da tribu dos filhos d'Aser, Pagiel, filho de Ochran.</p>
+<p><b>27.</b> E sobre o exército da tribu dos filhos de Naphtali, Ahira, filho d'Enan.</p>
+<p><b>28.</b> Estas eram as partidas dos filhos d'Israel segundo os seus exercitos, quando partiam.</p>
+<p><b>29.</b> Disse então Moysés a Hobab, filho de Reguel o midianita, sogro de Moysés: Nós caminhamos para aquelle lugar, de que o Senhor disse: Vol-o darei: vai comnosco, e te faremos bem; porque o Senhor fallou bem sobre Israel.</p>
+<p><b>30.</b> Porém ele lhe disse: Não irei; antes irei á minha terra e á minha parentela.</p>
+<p><b>31.</b> E ele disse: Ora não nos deixes: porque tu sabes que nós nos alojamos no deserto; nos servirás d'olhos.</p>
+<p><b>32.</b> E será que, vindo tu comnosco, e succedendo o bem, com que o Senhor nos fará bem, também nós te faremos bem.</p>
+<p><b>33.</b> Assim partiram do monte do Senhor caminho de tres dias: e a arca do concerto do Senhor caminhou diante d'elles caminho de tres dias, para lhes buscar lugar de descanço.</p>
+<p><b>34.</b> E a nuvem do Senhor ia sobre elles de dia, quando partiam do arraial.</p>
+<p><b>35.</b> Era pois que, partindo a arca, Moysés dizia: Levanta-te, Senhor, e dissipados sejam os teus inimigos, e fujam diante de ti os aborrecedores.</p>
+<p><b>36.</b> E, pousando ela, dizia: Torna-te, ó Senhor, para os muitos milhares d'Israel.</p>
+  `,
+  40: `
+<h3>Números 11</h3>
+<p><b>1.</b> E aconteceu que, queixando-se o povo, era mal aos ouvidos do Senhor; porque o Senhor ouviu-o, e a sua ira se acendeu, e o fogo do Senhor ardeu entre elles, e consumiu os que estavam na ultima parte do arraial.</p>
+<p><b>2.</b> Então o povo clamou a Moysés, e Moysés orou ao Senhor, e o fogo se apagou.</p>
+<p><b>3.</b> Pelo que chamou aquelle lugar Tabera, porquanto o fogo do Senhor se accendera entre elles.</p>
+<p><b>4.</b> E o vulgo, que estava no meio d'elles, veiu a ter grande desejo: pelo que os filhos d'Israel tornaram a chorar, e disseram: Quem nos dará carne a comer?</p>
+<p><b>5.</b> Lembramo-nos dos peixes que no Egypto comiamos de graça; e dos pepinos, e dos melões, e dos pórros, e das cebolas, e dos alhos.</p>
+<p><b>6.</b> Mas agora a nossa alma se secca; coisa nenhuma ha senão este manná diante dos nossos olhos.</p>
+<p><b>7.</b> E era o manná como semente de coentro, e a sua côr como a côr de bedelio.</p>
+<p><b>8.</b> Espalhava-se o povo, e o colhia, e em moinhos o moia, ou n'um gral o pizava, e em panellas o cozia, e d'ele fazia bolos: e o seu sabor era como o sabor d'azeite fresco.</p>
+<p><b>9.</b> E, quando o orvalho descia de noite sobre o arraial, o manná descia sobre ele.</p>
+<p><b>10.</b> Então Moysés ouviu chorar o povo pelas suas familias, cada qual á porta da sua tenda: e a ira do Senhor grandemente se acendeu, e pareceu mal aos olhos de Moysés.</p>
+<p><b>11.</b> E disse Moysés ao Senhor: Porque fizeste mal a teu servo, e porque não achei graça aos teus olhos; que pozesses sobre mim o cargo de todo este povo?</p>
+<p><b>12.</b> Concebi eu porventura todo este povo? pari-o eu? que me dissesses: leva-o ao teu collo, como o aio leva o que cria, á terra que juraste a seus paes?</p>
+<p><b>13.</b> D'onde teria eu carne para dar a todo este povo? porquanto contra mim choram, dizendo: Dá-nos carne a comer:</p>
+<p><b>14.</b> Eu só não posso levar a todo este povo, porque muito pesado é para mim.</p>
+<p><b>15.</b> E se assim fazes comigo, mata-me eu t'o peço, se tenho achado graça aos teus olhos, e não me deixes ver o meu mal.</p>
+<p><b>16.</b> E disse o Senhor a Moysés: Ajunta-me setenta homens dos anciãos d'Israel, de quem sabes que são anciãos do povo, e seus officiaes: e os trarás perante a tenda da congregação, e ali se porão contigo.</p>
+<p><b>17.</b> Então eu descerei e ali fallarei contigo, e tirarei do espirito que está sobre ti, e o porei sobre elles: e contigo levarão o cargo do povo, para que tu só o não leves.</p>
+<p><b>18.</b> E dirás ao povo: Sanctificae-vos para ámanhã, e comereis carne: porquanto chorastes aos ouvidos do Senhor, dizendo: Quem nos dará carne a comer? pois bem nos ia no Egypto: pelo que o Senhor vos dará carne, e comereis:</p>
+<p><b>19.</b> Não comereis um dia, nem dois dias, nem cinco dias, nem dez dias, nem vinte dias;</p>
+<p><b>20.</b> Até um mez inteiro, até vos sair pelos narizes, até que vos enfastieis d'ela: porquanto rejeitastes ao Senhor, que está no meio de vós, e chorastes diante d'ele, dizendo: Porque saimos do Egypto?</p>
+<p><b>21.</b> E disse Moysés: Seiscentos mil homens de pé é este povo, no meio do qual estou: e tu tens dito: Dar-lhes-hei carne, e comerão um mez inteiro.</p>
+<p><b>22.</b> Degolar-se-hão para elles ovelhas e vaccas, que lhes bastem? ou ajuntar-se-hão para elles todos os peixes do mar, que lhes bastem?</p>
+<p><b>23.</b> Porém o Senhor disse a Moysés: Seria pois encurtada a mão do Senhor? agora verás se a minha palavra te acontecerá ou não.</p>
+<p><b>24.</b> E saiu Moysés, e fallou as palavras do Senhor ao povo, e ajuntou setenta homens dos anciãos do povo e os poz de roda da tenda.</p>
+<p><b>25.</b> Então o Senhor desceu na nuvem, e lhe fallou; e, tirando do espirito, que estava sobre ele, o poz sobre aquelles setenta anciãos: e aconteceu que, assim como o espirito repousou sobre elles, prophetizaram; mas depois nunca mais.</p>
+<p><b>26.</b> Porém no arraial ficaram dois homens; o nome d'um era Eldad, e o nome do outro Medad; e repousou sobre elles o espirito (porquanto estavam entre os escriptos, aiuda que não sairam á tenda), e prophetizavam no arraial.</p>
+<p><b>27.</b> Então correu um moço, e o annunciou a Moysés, e disse: Eldad e Medad prophetizam no arraial.</p>
+<p><b>28.</b> E Josué, filho de Nun, servidor de Moysés, um dos seus mancebos escolhidos, respondeu, e disse: Senhor meu, Moysés, prohibe-lh'o.</p>
+<p><b>29.</b> Porém Moysés lhe disse: Tens tu ciumes por mim? Oxalá que todo o povo do Senhor fosse propheta, que o Senhor désse o seu espirito sobre ele!</p>
+<p><b>30.</b> Depois Moysés se recolheu ao arraial, ele e os anciãos de Israel.</p>
+<p><b>31.</b> Então soprou um vento do Senhor, e trouxe codornizes do mar, e as espalhou pelo arraial quasi caminho d'um dia d'uma banda, e quasi caminho d'um dia da outra banda, á roda do arraial; e estavam quasi dois covados sobre a terra.</p>
+<p><b>32.</b> Então o povo se levantou todo aquelle dia e toda aquella noite, e todo o dia seguinte, e colheram as codornizes; o que menos tinha, colhera dez homers; e as estenderam para si ao redor do arraial.</p>
+<p><b>33.</b> Quando a carne estava entre os seus dentes, antes que fosse mastigada, se acendeu a ira do Senhor contra o povo, e feriu o Senhor o povo com uma praga mui grande.</p>
+<p><b>34.</b> Pelo que o nome d'aquelle lugar se chamou Kibroth-hattaava porquanto ali enterraram o povo que teve o desejo.</p>
+<p><b>35.</b> De Kibroth-hattaava caminhou o povo para Hazaaroth, e pararam em Hazaaroth.</p>
+<h3>Números 12</h3>
+<p><b>1.</b> E fallaram Miriam e Aarão contra Moysés, por causa da mulher cushita, que tomara: porquanto tinha tomado a mulher cushita.</p>
+<p><b>2.</b> E disseram: Porventura fallou o Senhor sómente por Moysés? não fallou também por nós? E o Senhor o ouviu.</p>
+<p><b>3.</b> E era o homem Moysés mui manso, mais de que todos os homens que havia sobre a terra.</p>
+<p><b>4.</b> E logo o Senhor disse a Moysés, e a Aarão, e a Miriam: Vós tres sahi á tenda da congregação. E sairam elles tres.</p>
+<p><b>5.</b> Então o Senhor desceu na columna da nuvem, e se poz á porta da tenda: depois chamou a Aarão e a Miriam, e elles sairam ambos.</p>
+<p><b>6.</b> E disse: Ouvi agora as minhas palavras; se entre vós houver propheta, Eu, o Senhor, em visão a ele me farei conhecer, ou em sonhos fallarei com ele.</p>
+<p><b>7.</b> Não é assim com o meu servo Moysés que é fiel em toda a minha casa.</p>
+<p><b>8.</b> Bocca a bocca fallo com ele, e de vista, e não por figuras; pois ele vê a similhança do Senhor: porque pois não tivestes temor de fallar contra o meu servo, contra Moysés?</p>
+<p><b>9.</b> Assim a ira do Senhor contra elles se acendeu; e foi-se.</p>
+<p><b>10.</b> E a nuvem se desviou de sobre a tenda; e eis que Miriam era leprosa como a neve: e olhou Aarão para Miriam, e eis que era leprosa.</p>
+<p><b>11.</b> Pelo que Aarão disse a Moysés: Ah senhor meu, ora não ponhas sobre nós este peccado, que fizemos loucamente, e com que havemos peccado.</p>
+<p><b>12.</b> Ora não seja ela como um morto, que saindo do ventre de sua mãe, a metade da sua carne já está consumida.</p>
+<p><b>13.</b> Clamou pois Moysés ao Senhor, dizendo: Ó Deus, rogo-te que a cures.</p>
+<p><b>14.</b> E disse o Senhor a Moysés: Se seu pai cuspira em seu rosto, não seria envergonhada sete dias? esteja fechada sete dias fóra do arraial, e depois a recolham.</p>
+<p><b>15.</b> Assim Miriam esteve fechada fóra do arraial sete dias, e o povo não partiu, até que recolheram a Miriam.</p>
+<p><b>16.</b> Porém depois o povo partiu de Hazeroth; e assentaram o arraial no deserto de Paran.</p>
+<h3>Números 13</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Envia homens que espiem a terra de Canaan, que eu hei de dar aos filhos d'Israel; de cada tribu de seus paes enviareis um homem, sendo cada qual maioral entre elles.</p>
+<p><b>3.</b> E enviou-os Moysés do deserto de Paran, segundo o dito do Senhor; todos aquelles homens eram Cabeças dos filhos d'Israel.</p>
+<p><b>4.</b> E estes são os seus nomes: Da tribu de Ruben, Sammua, filho de Saccur,</p>
+<p><b>5.</b> Da tribu de Simeão Saphath, filho de Hori;</p>
+<p><b>6.</b> Da tribu de Judah, Caleb, filho de Jefoné;</p>
+<p><b>7.</b> Da tribu d'Issacar, Jigeal, filho de José;</p>
+<p><b>8.</b> Da tribu d'Ephraim, Hosea, filho de Nun;</p>
+<p><b>9.</b> Da tribu de Benjamin, Palti, filho de Raphu;</p>
+<p><b>10.</b> Da tribu de Zebulon, Gaddiel, filho de Sodi;</p>
+<p><b>11.</b> Da tribu de José, pela tribu de Manasseh, Gaddi filho de Susi;</p>
+<p><b>12.</b> Da tribu de Dan, Ammiel, filho de Gemalli;</p>
+<p><b>13.</b> Da tribu d'Aser, Sethur, filho de Michael;</p>
+<p><b>14.</b> Da tribu de Naphtali, Nabbi, filho de Vophsi;</p>
+<p><b>15.</b> Da tribu de Gad, Guel, filho de Machi.</p>
+<p><b>16.</b> Estes são os nomes dos homens que Moysés enviou a espiar aquella terra: e a Hosea, filho de Nun, Moysés chamou Josué.</p>
+<p><b>17.</b> Enviou-os pois Moysés a espiar a terra de Canaan: e disse-lhes: Subi por aqui para a banda do sul, e subi á montanha:</p>
+<p><b>18.</b> E vêde que terra é, e o povo que n'ela habita; se é forte ou fraco; se pouco ou muito.</p>
+<p><b>19.</b> E qual é a terra em que habita, se boa ou má: e quaes são as cidades em que habita; ou em arraiaes, ou em fortalezas.</p>
+<p><b>20.</b> Tambem qual é a terra, se grossa ou magra: se n'ela ha arvores, ou não: e esforçae-vos, e tomae do fruto da terra. E eram aquelles dias os dias das primicias das uvas.</p>
+<p><b>21.</b> Assim subiram, e espiaram a terra desde o deserto de Zin, até Rehob, á entrada de Hamath.</p>
+<p><b>22.</b> E subiram para a banda do sul, e vieram até Hebron; e estavam ali Aiman, Sesai, e Talmai, filhos d'Enac: e Hebron foi edificada sete annos antes de Zoan no Egypto.</p>
+<p><b>23.</b> Depois vieram até ao valle d'Escol, e d'ali cortaram um ramo de vide com um cacho d'uvas, o qual trouxeram dois homens sobre uma verga: como também das romãs e dos figos.</p>
+<p><b>24.</b> Chamaram áquelle lugar o valle d'Escol, por causa do cacho que d'ali cortaram os filhos de Israel.</p>
+<p><b>25.</b> Depois tornaram-se d'espiar a terra, ao fim de quarenta dias.</p>
+<p><b>26.</b> E caminharam, e vieram a Moysés e a Aarão, e a toda a congregação dos filhos de Israel no deserto de Paran, a Cades, e, tornando, deram-lhes conta a elles, e a toda a congregação, e mostraram-lhes o fruto da terra.</p>
+<p><b>27.</b> E contaram-lhe e disseram: Fomos á terra a que nos enviaste; e verdadeiramente mana leite e mel, e este é o fruto.</p>
+<p><b>28.</b> O povo porém que habita n'essa terra é poderoso, e as cidades fortes e mui grandes; e também ali vimos os filhos d'Enac.</p>
+<p><b>29.</b> Os amalequitas habitam na terra do sul; e os heteos, e os jebuseos, e os amorrheos habitam na montanha: e os cananeos habitam ao pé do mar, e pela ribeira do Jordão.</p>
+<p><b>30.</b> Então Caleb fez calar o povo perante Moysés, e disse: Subamos animosamente, e possuamol-a em herança: porque certamente prevaleceremos contra ela.</p>
+<p><b>31.</b> Porém os homens que com ele subiram disseram: Não poderemos subir contra aquelle povo, porque é mais forte do que nós.</p>
+<p><b>32.</b> E infamaram a terra que tinham espiado para com os filhos d'Israel, dizendo: A terra, pelo meio da qual passamos a espiar, é terra que consome os seus moradores; e todo o povo que vimos no meio d'ela são homens de grande estatura.</p>
+<p><b>33.</b> Tambem vimos ali gigantes, filhos d'Enac, descendentes dos gigantes: e eramos aos nossos olhos como gafanhotos, e assim também eramos aos seus olhos.</p>
   `
 
 };
