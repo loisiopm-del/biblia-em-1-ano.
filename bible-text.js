@@ -369,5 +369,73 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> Levanta-te, percorre essa terra, no seu comprimento e na sua largura; porque a ti a darei.</p>
 <p><b>18.</b> E Abrão armou as suas tendas, e veio, e habitou nos carvalhais de Manre, que estão junto a Hebrom; e edificou ali um altar ao Senhor.</p>
   `,
+  5: `
+<h3>Gênesis 14 — Abrão resgata Ló</h3>
+<p><b>1.</b> E aconteceu nos dias de Anrafel, rei de Sinar, Arioque, rei de Elasar, Quedorlaomer, rei de Elão, e Tidal, rei de Goim,</p>
+<p><b>2.</b> Que estes fizeram guerra a Bera, rei de Sodoma, a Birsa, rei de Gomorra, a Sinabe, rei de Admá, e a Semeber, rei de Zeboim, e ao rei de Bela (esta é Zoar).</p>
+<p><b>3.</b> Todos estes se ajuntaram no vale de Sidim (que é o mar Salgado).</p>
+<p><b>4.</b> Doze anos haviam servido a Quedorlaomer, mas ao décimo terceiro ano rebelaram-se.</p>
+<p><b>5.</b> E ao décimo quarto ano veio Quedorlaomer, e os reis que estavam com ele, e feriram aos refains em Astarote-Carnaim, e aos zuzins em Hã, e aos emins em Savé-Quiriataim,</p>
+<p><b>6.</b> E aos horeus no seu monte Seir, até à campina de Parã, que está junto ao deserto.</p>
+<p><b>7.</b> Depois tornaram e vieram a En-Mispate (que é Cades), e feriram toda a terra dos amalequitas, e também os amorreus, que habitavam em Hazazom-Tamar.</p>
+<p><b>8.</b> Então saiu o rei de Sodoma, e o rei de Gomorra, e o rei de Admá, e o rei de Zeboim, e o rei de Bela (esta é Zoar), e ordenaram batalha contra eles no vale de Sidim,</p>
+<p><b>9.</b> Contra Quedorlaomer, rei de Elão, e Tidal, rei de Goim, e Anrafel, rei de Sinar, e Arioque, rei de Elasar; quatro reis contra cinco.</p>
+<p><b>10.</b> E o vale de Sidim estava cheio de poços de betume; e fugiram os reis de Sodoma e de Gomorra, e caíram ali; e os restantes fugiram para um monte.</p>
+<p><b>11.</b> E tomaram toda a fazenda de Sodoma e de Gomorra, e todo o seu mantimento, e foram-se.</p>
+<p><b>12.</b> Também tomaram a Ló, que habitava em Sodoma, filho do irmão de Abrão, e a sua fazenda, e foram-se.</p>
+<p><b>13.</b> Então veio um que escapara, e o contou a Abrão, o hebreu; ele habitava junto dos carvalhais de Manre, o amorreu, irmão de Escol e irmão de Aner; eles eram confederados de Abrão.</p>
+<p><b>14.</b> Ouvindo, pois, Abrão que o seu irmão estava preso, armou os seus criados, nascidos em sua casa, trezentos e dezoito, e os perseguiu até Dã.</p>
+<p><b>15.</b> E dividiu-se contra eles de noite, ele e os seus criados, e os feriu, e os perseguiu até Hobá, que fica à esquerda de Damasco.</p>
+<p><b>16.</b> E tornou a trazer toda a fazenda, e tornou a trazer também a Ló, seu irmão, e a sua fazenda, e também as mulheres e o povo.</p>
+<p><b>17.</b> E o rei de Sodoma saiu-lhe ao encontro (depois que voltou de ferir a Quedorlaomer e aos reis que estavam com ele) até ao vale de Savé, que é o vale do Rei.</p>
+<p><b>18.</b> E Melquisedeque, rei de Salém, trouxe pão e vinho; e era este sacerdote do Deus Altíssimo.</p>
+<p><b>19.</b> E abençoou-o, e disse: Bendito seja Abrão do Deus Altíssimo, o Possuidor dos céus e da terra;</p>
+<p><b>20.</b> E bendito seja o Deus Altíssimo, que entregou os teus inimigos nas tuas mãos. E deu-lhe o dízimo de tudo.</p>
+<p><b>21.</b> E o rei de Sodoma disse a Abrão: Dá-me a mim as pessoas, e a fazenda toma para ti.</p>
+<p><b>22.</b> Abrão, porém, disse ao rei de Sodoma: Levantei minha mão ao Senhor, o Deus Altíssimo, o Possuidor dos céus e da terra,</p>
+<p><b>23.</b> Que desde um fio até à correia de um sapato, não tomarei coisa alguma de tudo o que é teu, para que não digas: Eu enriqueci a Abrão;</p>
+<p><b>24.</b> Salvo tão somente o que os mancebos comeram, e a parte que toca aos varões que comigo foram, Aner, Escol e Manre; estes que tomem a sua parte.</p>
+
+<h3>Gênesis 15 — Deus faz uma aliança com Abrão</h3>
+<p><b>1.</b> Depois destas coisas veio a palavra do Senhor a Abrão em visão, dizendo: Não temas, Abrão, eu sou o teu escudo, o teu grandíssimo galardão.</p>
+<p><b>2.</b> Então disse Abrão: Senhor Deus, que me hás de dar, pois ando sem filhos, e o mordomo da minha casa é Eliezer, de Damasco?</p>
+<p><b>3.</b> Disse mais Abrão: Eis que não me tens dado descendência, e eis que um nascido na minha casa será o meu herdeiro.</p>
+<p><b>4.</b> E eis que veio a palavra do Senhor a ele, dizendo: Este não será o teu herdeiro; mas aquele que de tuas entranhas sair, este será o teu herdeiro.</p>
+<p><b>5.</b> Então o levou fora, e disse: Olha agora para os céus, e conta as estrelas, se as podes contar. E disse-lhe: Assim será a tua descendência.</p>
+<p><b>6.</b> E creu ele no Senhor, e imputou-lhe isto por justiça.</p>
+<p><b>7.</b> Disse-lhe mais: Eu sou o Senhor, que te tirei de Ur dos caldeus, para dar-te a ti esta terra, para herdá-la.</p>
+<p><b>8.</b> E disse ele: Senhor Deus, como saberei que hei de herdá-la?</p>
+<p><b>9.</b> E disse-lhe: Toma-me uma bezerra de três anos, e uma cabra de três anos, e um carneiro de três anos, uma rola e um pombinho.</p>
+<p><b>10.</b> E trouxe-lhe todos estes, e partiu-os pelo meio, e pôs cada parte deles em frente da outra; mas as aves não partiu.</p>
+<p><b>11.</b> E as aves desciam sobre os cadáveres; Abrão, porém, as enxotava.</p>
+<p><b>12.</b> E, pondo-se o sol, um profundo sono caiu sobre Abrão; e eis que grande espanto e grande escuridão caiu sobre ele.</p>
+<p><b>13.</b> Então disse a Abrão: Saibas, de certo, que peregrina será a tua descendência em terra que não é sua, e servi-los-ão; e afligi-los-ão quatrocentos anos.</p>
+<p><b>14.</b> Mas também eu julgarei a gente à qual servirão, e depois sairão com grande fazenda.</p>
+<p><b>15.</b> E tu irás a teus pais em paz; em boa velhice serás sepultado.</p>
+<p><b>16.</b> E a quarta geração tornará para cá, porque a medida da injustiça dos amorreus não está ainda cheia.</p>
+<p><b>17.</b> E sucedeu que, posto o sol, houve escuridão; e eis um forno de fumo, e uma tocha de fogo, que passou por aquelas metades.</p>
+<p><b>18.</b> Naquele mesmo dia fez o Senhor uma aliança com Abrão, dizendo: À tua descendência tenho dado esta terra, desde o rio do Egito até ao grande rio Eufrates;</p>
+<p><b>19.</b> E o queneu, e o quenezeu, e o cadmoneu,</p>
+<p><b>20.</b> E o heteu, e o ferezeu, e os refains,</p>
+<p><b>21.</b> E o amorreu, e o cananeu, e o girgaseu, e o jebuseu.</p>
+
+<h3>Gênesis 16 — Agar e o nascimento de Ismael</h3>
+<p><b>1.</b> Ora Sarai, mulher de Abrão, não lhe dava filhos; e ela tinha uma serva egípcia, cujo nome era Agar.</p>
+<p><b>2.</b> E disse Sarai a Abrão: Eis que o Senhor me tem impedido de ter filhos; entra, pois, à minha serva; porventura terei filhos dela. E ouviu Abrão a voz de Sarai.</p>
+<p><b>3.</b> Assim tomou Sarai, mulher de Abrão, a Agar egípcia, sua serva, e deu-a por mulher a Abrão, seu marido, ao fim de dez anos que Abrão habitara na terra de Canaã.</p>
+<p><b>4.</b> E ele entrou a Agar, e ela concebeu; e vendo ela que concebera, foi sua senhora desprezada aos seus olhos.</p>
+<p><b>5.</b> Então disse Sarai a Abrão: Meu agravo seja sobre ti; minha serva pus eu em teu regaço; vendo ela agora que concebeu, sou desprezada aos seus olhos; o Senhor julgue entre mim e ti.</p>
+<p><b>6.</b> E disse Abrão a Sarai: Eis que tua serva está na tua mão, faze-lhe o que bom é aos teus olhos. E afligiu-a Sarai, e ela fugiu de sua face.</p>
+<p><b>7.</b> E o anjo do Senhor a achou junto a uma fonte de água no deserto, junto à fonte no caminho de Sur.</p>
+<p><b>8.</b> E disse: Agar, serva de Sarai, de onde vens, e para onde vais? E ela disse: Venho fugida da face de Sarai, minha senhora.</p>
+<p><b>9.</b> Então lhe disse o anjo do Senhor: Torna-te para tua senhora, e humilha-te debaixo de suas mãos.</p>
+<p><b>10.</b> Disse-lhe mais o anjo do Senhor: Multiplicarei sobremaneira a tua descendência, que não será contada, por numerosa que será.</p>
+<p><b>11.</b> Disse-lhe também o anjo do Senhor: Eis que concebeste, e darás à luz um filho, e chamarás o seu nome Ismael; porquanto o Senhor ouviu a tua aflição.</p>
+<p><b>12.</b> E ele será homem feroz, e a sua mão será contra todos, e a mão de todos contra ele; e habitará diante da face de todos os seus irmãos.</p>
+<p><b>13.</b> E ela chamou o nome do Senhor, que com ela falava: Tu és Deus da vista, porque disse: Não olhei eu também para aquele que me vê?</p>
+<p><b>14.</b> Por isso se chama aquele poço de Beer-Laai-Roi; eis que está entre Cades e Berede.</p>
+<p><b>15.</b> E Agar deu um filho a Abrão; e Abrão chamou o nome do seu filho que Agar dera à luz, Ismael.</p>
+<p><b>16.</b> E era Abrão da idade de oitenta e seis anos, quando Agar deu Ismael a Abrão.</p>
+  `,
 
 };
