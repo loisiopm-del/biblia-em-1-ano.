@@ -257,8 +257,7 @@ window.BIBLE_READINGS = {
   <p><b>27.</b> Alargue Deus a Jafé, e habite nas tendas de Sem: e seja-lhe Canaan por servo.</p>
   <p><b>28.</b> E viveu Noé, depois do dilúvio, trezentos e cinquenta anos.</p>
   <p><b>29.</b> E foram todos os dias de Noé novecentos e cinquenta anos, e morreu.</p>
-  `
-
+  `,
   4: `
 <h3>Gênesis 10 — Os descendentes de Noé</h3>
 <p><b>1.</b> Estas pois são as gerações dos filhos de Noé. Sem, Cão, e Jafé; e nasceram-lhe filhos depois do dilúvio.</p>
