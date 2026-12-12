@@ -6044,6 +6044,70 @@ window.BIBLE_READINGS = {
 <p><b>50.</b> E morre no monte, ao qual subirás; e recolhe-te aos teus povos, como Aarão teu irmão morreu no monte de Hor, e se recolheu aos seus povos.</p>
 <p><b>51.</b> Porquanto traspassastes contra mim no meio dos filhos de Israel, ás aguas da contenção em Cades, no deserto de Zin: pois me não sanctificastes no meio doe filhos de Israel.</p>
 <p><b>52.</b> Pelo que verás a terra diante de ti, porém não entrarás n’ella, na terra que darei aos filhos de Israel.</p>
+  `,
+  58: `
+<h3>Deuteronômio 33</h3>
+<p><b>1.</b> Esta, porém, é a benção com que Moysés, homem de Deus, abençoou os filhos de Israel antes da sua morte.</p>
+<p><b>2.</b> Disse pois: O Senhor veiu de Sinai, e lhes subiu de Seir; resplandeceu desde o monte Paran, e veiu com dez milhares de sanctos: á sua direita havia para elles o fogo da lei.</p>
+<p><b>3.</b> Na verdade ama os povos; todos os seus sanctos estão na tua mão; postos serão no meio, entre os teus pés, cada um receberá das tuas palavras.</p>
+<p><b>4.</b> Moysés nos deu a lei por herança da congregação de Jacob.</p>
+<p><b>5.</b> E foi rei em Jeshurun, quando se congregaram em um os Cabeças do povo com as tribus de Israel.</p>
+<p><b>6.</b> Viva Ruben, e não morra, e que os seus homens sejam numerosos.</p>
+<p><b>7.</b> E isto é o que disse de Judah; e disse: Ouve, ó Senhor, a voz de Judah, e introduze-o no seu povo: as suas mãos lhe bastem, e tu lhe sejas em ajuda contra os seus inimigos.</p>
+<p><b>8.</b> E de Levi disse: Teu Thummim e teu Urim são para o teu amado, que tu provaste em Massah, com quem contendeste ás aguas de Meribah.</p>
+<p><b>9.</b> Aquelle que disse a seu pae e a sua mãe: Nunca o vi; e não conheceu a seus irmãos, e não estimou a seus filhos: pois guardaram a tua palavra e observaram o teu concerto.</p>
+<p><b>10.</b> Ensinaram os teus juizos a Jacob, e a tua lei a Israel; metteram incenso no teu nariz, e o holocausto sobre o teu altar.</p>
+<p><b>11.</b> Abençoa o seu poder, ó Senhor, e a obra das suas mãos te aguarde: fere os lombos dos que se levantam contra elle e o aborrecem, que nunca mais se levantem.</p>
+<p><b>12.</b> E de Benjamin disse: O amado do Senhor habitará seguro com elle; todo o dia o cobrirá, e morará entre os seus hombros.</p>
+<p><b>13.</b> E de José disse: Bemdita do Senhor seja a sua terra, com o mais excellente dos céus, como orvalho, e com o abysmo que jaz abaixo.</p>
+<p><b>14.</b> E com as mais excellentes novidades do sol, e com as mais excellentes producções da lua,</p>
+<p><b>15.</b> E com o mais excellente dos montes antigos, e com o mais excellente dos outeiros eternos,</p>
+<p><b>16.</b> E com o mais excellente da terra, e com a sua plenidão, e com a benevolencia d’aquelle que habitava na sarça, a benção venha sobre a cabeça de José, e sobre o alto da cabeça do que foi separado de seus irmãos.</p>
+<p><b>17.</b> Elle tem a gloria do primogenito do seu boi, e as suas pontas são pontas de unicornio; com elles escorneará os povos juntamente até ás extremidades da terra: estes pois são os dez milhares de Ephraim, e estes são os milhares de Manasseh.</p>
+<p><b>18.</b> E de Zebulon disse: Zebulon, alegra-te nas tuas saidas; e tu, Issacar, nas tuas tendas.</p>
+<p><b>19.</b> Elles chamarão os povos ao monte: ali offerecerão offertas de justiça, porque chuparão a abundancia dos mares e os thesouros escondidos da areia.</p>
+<p><b>20.</b> E de Gad disse: Bemdito aquelle que faz dilatar a Gad, habita como a leoa, e despedaça o braço e alto da cabeça.</p>
+<p><b>21.</b> E se proveu do primeiro, porquanto ali estava escondida a porção do legislador: pelo que veiu com os chefes do povo, executou a justiça do Senhor e os seus juizos para com Israel.</p>
+<p><b>22.</b> E de Dan disse: Dan é leãozinho; saltará de Basan.</p>
+<p><b>23.</b> E de Naphtali disse: Farta-te, ó Naphtali, da benevolencia, e enchete da benção do Senhor; possue o occidente e o meio dia.</p>
+<p><b>24.</b> E de Aser disse: Bemdito seja Aser com seus filhos, agrade a seus irmãos, e banhe em azeite o seu pé.</p>
+<p><b>25.</b> O ferro e o metal será o teu calçado; e a tua força será como os teus dias.</p>
+<p><b>26.</b> Não ha outro, ó Jeshurun, similhante a Deus! que cavalga sobre os céus para a tua ajuda, e com a sua alteza sobre as mais altas nuvens.</p>
+<p><b>27.</b> O Deus eterno te seja por habitação, e por baixo sejam os braços eternos: e elle lance o inimigo de diante de ti, e diga: Destroe-o.</p>
+<p><b>28.</b> Israel pois habitará só seguro, na terra da fonte de Jacob, na terra de grão e de mosto: e os seus céus gotejarão orvalho.</p>
+<p><b>29.</b> Bemaventurado tu, ó Israel! quem é como tu? um povo salvo pelo Senhor, o escudo do teu soccorro, e a espada da tua alteza: pelo que os teus inimigos te serão sujeitos, e tu pisarás sobre as suas alturas.</p>
+<h3>Deuteronômio 34</h3>
+<p><b>1.</b> Então subiu Moysés das campinas de Moab ao monte Nebo, ao cume de Pisga, que está defronte de Jericó; e o Senhor mostrou-lhes toda a terra desde Gilead até Dan;</p>
+<p><b>2.</b> E todo Naphtali, e a terra d’Ephraim, e Manasseh; e toda a terra de Judah, até ao mar ultimo;</p>
+<p><b>3.</b> E o sul, e a campina do valle de Jericó, a cidade das palmeiras até Zoar.</p>
+<p><b>4.</b> E disse-lhe o Senhor: Esta é a terra de que jurei a Abrahão, Isaac, e Jacob, dizendo: Á tua semente a darei: mostro-t’a para a veres com os teus olhos; porém lá não passarás.</p>
+<p><b>5.</b> Assim morreu ali Moysés, servo do Senhor, na terra de Moab, conforme ao dito do Senhor.</p>
+<p><b>6.</b> E o sepultou n’um valle, na terra de Moab, defronte de Beth-peor; e ninguem tem sabido até hoje a sua sepultura.</p>
+<p><b>7.</b> Era Moysés da edade de cento e vinte annos quando morreu: os seus olhos nunca se escureceram, nem perdeu o seu vigor.</p>
+<p><b>8.</b> E os filhos d’Israel prantearam a Moysés trinta dias nas campinas de Moab: e os dias do pranto do luto de Moysés se cumpriram.</p>
+<p><b>9.</b> E Josué, filho de Nun, foi cheio do espirito de sabedoria, porquanto Moysés tinha posto sobre elle as suas mãos: assim os filhos d’Israel lhe deram ouvidos, e fizeram como o Senhor ordenara a Moysés.</p>
+<p><b>10.</b> E nunca mais se levantou em Israel propheta algum como Moysés, a quem o Senhor conhecera cara a cara;</p>
+<p><b>11.</b> Nem similhante em todos os signaes e maravilhas, a que o Senhor o enviou para fazer na terra do Egypto, a Pharaó, e a todos os seus servos, e a toda a sua terra;</p>
+<p><b>12.</b> E em toda a mão forte, e em todo o espanto grande, que obrou Moysés aos olhos de todo o Israel.</p>
+<h3>Josué 1</h3>
+<p><b>1.</b> E succedeu depois da morte de Moysés, servo do Senhor, que o Senhor fallou a Josué, filho de Nun, servo de Moysés, dizendo:</p>
+<p><b>2.</b> Moysés, meu servo, é morto: levanta-te pois agora, passa este Jordão, tu e todo este povo, a terra que eu dou aos filhos d’Israel.</p>
+<p><b>3.</b> Todo o logar que pisar a planta do vosso pé vol-o tenho dado, como eu disse a Moysés.</p>
+<p><b>4.</b> Desde o deserto e desde este Libano, até ao grande rio, o rio Euphrates, toda a terra dos hetheos, e até o grande mar para o poente do sol, será o vosso termo.</p>
+<p><b>5.</b> Nenhum se susterá diante de ti, todos os dias da tua vida: como fui com Moysés, assim serei comtigo: não te deixarei nem te desampararei.</p>
+<p><b>6.</b> Esforça-te, e tem bom animo: porque tu farás a este povo herdar a terra que jurei a seus paes lhes daria.</p>
+<p><b>7.</b> Tão sómente esforça-te e tem mui bom animo, para teres o cuidado de fazer conforme a toda a lei que meu servo Moysés te ordenou; d’ella não te desvies, nem para a direita nem para a esquerda, para que prudentemente te conduzas por onde quer que andares.</p>
+<p><b>8.</b> Não se aparte da tua bocca o livro d’esta lei; antes medita n’elle dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto n’elle está escripto; porque então farás prosperar o teu caminho, e então prudentemente te conduzirás.</p>
+<p><b>9.</b> Não t’o mandei eu? esforça-te, e tem bom animo; não pasmes, nem te espantes: porque o Senhor teu Deus é comtigo, por onde quer que andares.</p>
+<p><b>10.</b> Então deu ordem Josué aos principes do povo, dizendo:</p>
+<p><b>11.</b> Passae pelo meio do arraial, e ordenae ao povo, dizendo: Provei-vos de comida, porque dentro de tres dias passareis este Jordão, para que entreis a possuir a terra que vos dá o Senhor vosso Deus, que possuaes.</p>
+<p><b>12.</b> E fallou Josué aos rubenitas, e aos gaditas, e á meia tribu de Manasseh, dizendo:</p>
+<p><b>13.</b> Lembrae-vos da palavra que vos mandou Moysés, o servo do Senhor, dizendo: O Senhor vosso Deus vos dá descanço, e vos dá esta terra.</p>
+<p><b>14.</b> Vossas mulheres, vossos meninos e vosso gado fiquem na terra que Moysés vos deu d’esta banda do Jordão; porém vós passareis armados na frente de vossos irmãos, todos os valentes e valorosos, e ajudal-os-heis;</p>
+<p><b>15.</b> Até que o Senhor dê descanço a vossos irmãos, como a vós, e elles tambem possuam a terra que o Senhor vosso Deus lhes dá; então tornareis á terra da vossa herança, e possuireis a que vos deu Moysés, o servo do Senhor, d’esta banda do Jordão, para o nascente do sol.</p>
+<p><b>16.</b> Então responderam a Josué, dizendo: Tudo quanto nos ordenaste faremos, e onde quer que nos enviares iremos.</p>
+<p><b>17.</b> Como em tudo ouvimos a Moysés, assim te ouviremos a ti: tão sómente que o Senhor teu Deus seja comtigo, como foi com Moysés.</p>
+<p><b>18.</b> Todo o homem, que fôr rebelde á tua bocca, e não ouvir as tuas palavras em tudo quanto lhe mandares, morrerá: tão sómente esforça-te, e tem bom animo.</p>
   `
 
 };
