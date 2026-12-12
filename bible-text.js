@@ -5074,6 +5074,235 @@ window.BIBLE_READINGS = {
 <p><b>11.</b> Pois Machla, Thirsa, e Hogla, e Milca, e Noha, filhas de Selofad, se casaram com os filhos de seus tios.</p>
 <p><b>12.</b> Das familias dos de Manasseh, filho de José, ellas foram mulheres: assim a sua herança ficou á tribu da familia de seu pae.</p>
 <p><b>13.</b> Estes são os mandamentos e os juizos que mandou o Senhor pela mão de Moysés aos filhos de Israel nas campinas dos moabitas, junto ao Jordão de Jericó.</p>
+  `,
+  48: `
+<h3>Deuteronômio 1</h3>
+<p><b>1.</b> Estas são as palavras que Moysés fallou a todo o Israel d’áquem do Jordão, no deserto, na planicie defronte do Mar de Suph, entre Paran e Tophel, e Laban, e Hazeroth, e Dizahab.</p>
+<p><b>2.</b> Onze jornadas ha, desde Horeb, caminho da montanha de Seir, até Cades-barnea.</p>
+<p><b>3.</b> E succedeu que, no anno quadragesimo, no mez undecimo, no primeiro dia do mez, Moysés fallou aos filhos de Israel, conforme a tudo o que o Senhor lhe mandara ácerca d’elles,</p>
+<p><b>4.</b> Depois que feriu a Sehon, rei dos amorrheos, que habitava em Hesbon, e a Og, rei de Basan, que habitava em Astaroth, em Edrei.</p>
+<p><b>5.</b> D’áquem do Jordão, na terra de Moab, começou Moysés a declarar esta lei, dizendo:</p>
+<p><b>6.</b> O Senhor nosso Deus nos fallou em Horeb, dizendo: Assás haveis estado n’este monte.</p>
+<p><b>7.</b> Virae-vos, e parti-vos, e ide á montanha dos amorrheos, e a todos os seus visinhos, á planicie, e á montanha, e ao valle, e ao sul, e á ribeira do mar; á terra dos cananeos, e ao Libano, até ao grande rio, o rio Euphrates.</p>
+<p><b>8.</b> Vêdes aqui esta terra vol-a dei diante de vós: entrae e possui a terra que o Senhor jurou a vossos paes, Abrahão, Isaac, e Jacob, que a daria a elles e á sua semente depois d’elles.</p>
+<p><b>9.</b> E no mesmo tempo eu vos fallei, dizendo: Eu não poderei levar-vos só.</p>
+<p><b>10.</b> O Senhor vosso Deus já vos tem multiplicado: e eis-que já hoje em multidão sois como as estrellas dos céus.</p>
+<p><b>11.</b> O Senhor Deus de vossos paes vos augmente, como sois, ainda mil vezes mais: e vos abençoe, como vos tem fallado.</p>
+<p><b>12.</b> Como supportaria eu só as vossas molestias, e as vossas cargas, e as vossas differenças?</p>
+<p><b>13.</b> Tomae-vos homens sabios e entendidos, experimentados entre as vossas tribus, para que os ponha por vossas cabeças.</p>
+<p><b>14.</b> Então vós me respondestes, e dissestes: Bom é de fazer a palavra que tens fallado.</p>
+<p><b>15.</b> Tomei pois os cabeças de vossas tribus, homens sabios e experimentados, e os tenho posto por cabeças sobre vós, por capitães de milhares, e por capitães de cem, e por capitães de cincoenta, e por capitães de dez, e por governadores das vossas tribus.</p>
+<p><b>16.</b> E no mesmo tempo mandei a vossos juizes, dizendo: Ouvi a causa entre vossos irmãos, e julgae justamente entre o homem e seu irmão, e entre o estrangeiro que está com elle.</p>
+<p><b>17.</b> Não attentareis para pessoa alguma em juizo, ouvireis assim o pequeno como o grande: não temereis a face de ninguem, porque o juizo é de Deus; porém a causa que vos fôr difficil fareis vir a mim, e eu a ouvirei.</p>
+<p><b>18.</b> Assim n’aquelle tempo vos ordenei todas as coisas que havieis de fazer.</p>
+<p><b>19.</b> Então partimos de Horeb, e caminhámos por todo aquelle grande e tremendo deserto que vistes, pelo caminho das montanhas dos amorrheos, como o Senhor nosso Deus nos ordenara: e chegámos a Cades-barnea.</p>
+<p><b>20.</b> Então eu vos disse: Chegados sois ás montanhas dos amorrheos, que o Senhor nosso Deus nos dará.</p>
+<p><b>21.</b> Eis aqui o Senhor teu Deus te deu esta terra diante de ti: sobe, possue-a, como te fallou o Senhor Deus de teus paes: não temas, e não te assustes.</p>
+<p><b>22.</b> Então todos vós vos chegastes a mim, e dissestes: Mandemos homens adiante de nós, para que nos espiem a terra, e nos dêem resposta, por que caminho devemos subir a ella, e a que cidades devemos ir.</p>
+<p><b>23.</b> Pareceu-me pois bem este negocio: de sorte que de vós tomei doze homens, de cada tribu um homem.</p>
+<p><b>24.</b> E foram-se, e subiram á montanha, e vieram até ao valle de Escol, e o espiaram.</p>
+<p><b>25.</b> E tomaram do fructo da terra nas suas mãos, e nol-o trouxeram, e nos tornaram a dar resposta, e disseram: Boa é a terra que nos dá o Senhor nosso Deus.</p>
+<p><b>26.</b> Porém vós não quizestes subir: mas fostes rebeldes ao mandado do Senhor nosso Deus.</p>
+<p><b>27.</b> E murmurastes nas vossas tendas, e dissestes: Porquanto o Senhor nos aborrece, nos tirou da terra do Egypto para nos entregar nas mãos dos amorrheos, para destruir-nos.</p>
+<p><b>28.</b> Para onde subiremos? nossos irmãos fizeram com que se derretesse o nosso coração, dizendo: Maior e mais alto é este povo do que nós, as cidades são grandes e fortificadas até aos céus; e tambem vimos ali filhos dos gigantes.</p>
+<p><b>29.</b> Então eu vos disse: Não vos espanteis, nem os temaes.</p>
+<p><b>30.</b> O Senhor vosso Deus que vae adiante de vós, elle por vós pelejará, conforme a tudo o que fez comvosco, diante de vossos olhos, no Egypto;</p>
+<p><b>31.</b> Como tambem no deserto, onde viste que o Senhor teu Deus n’elle te levou, como um homem leva seu filho, por todo o caminho que andastes, até chegardes a este logar.</p>
+<p><b>32.</b> Mas nem por isso crestes ao Senhor vosso Deus,</p>
+<p><b>33.</b> Que foi adiante de vós por todo o caminho, para vos achar o logar onde vós deverieis acampar: de noite no fogo, para vos mostrar o caminho por onde havieis de andar, e de dia na nuvem.</p>
+<p><b>34.</b> Ouvindo pois o Senhor a voz das vossas palavras, indignou-se, e jurou, dizendo:</p>
+<p><b>35.</b> Nenhum dos homens d’esta maligna geração verá esta boa terra que jurei de dar a vossos paes,</p>
+<p><b>36.</b> Salvo Caleb, filho de Jefoné; elle a verá, e a terra que pisou darei a elle e a seus filhos: porquanto perseverou em seguir ao Senhor.</p>
+<p><b>37.</b> Tambem o Senhor se indignou contra mim por causa de vós, dizendo: Tambem tu lá não entrarás.</p>
+<p><b>38.</b> Josué, filho de Nun, que está em pé diante de ti, elle ali entrará: esforça-o, porque elle a fará herdar a Israel.</p>
+<p><b>39.</b> E vossos meninos, de que dissestes: Por presa serão: e vossos filhos, que hoje nem bem nem mal sabem, elles ali entrarão, e a elles, a darei, e elles a possuirão.</p>
+<p><b>40.</b> Porém vós virae-vos, e parti para o deserto, pelo caminho do Mar Vermelho.</p>
+<p><b>41.</b> Então respondestes, e me dissestes: Peccámos contra o Senhor: nós subiremos e pelejaremos, conforme a tudo o que nos ordenou o Senhor nosso Deus: e armastes-vos pois vós, cada um dos seus instrumentos de guerra, e estivestes prestes para subir á montanha.</p>
+<p><b>42.</b> E disse-me o Senhor: Dize-lhes: Não subaes nem pelejeis, pois não estou no meio de vós; para que não sejaes feridos diante de vossos inimigos.</p>
+<p><b>43.</b> Porém, fallando-vos eu, não ouvistes: antes fostes rebeldes ao mandado do Senhor, e vos ensoberbecestes, e subistes á montanha.</p>
+<p><b>44.</b> E os amorrheos, que habitavam n’aquella montanha, vos sairam ao encontro; e perseguiram-vos como fazem as abelhas, e vos derrotaram desde Seir até Horma.</p>
+<p><b>45.</b> Tornando pois vós, e chorando perante o Senhor, o Senhor não ouviu a vossa voz, nem vos escutou.</p>
+<p><b>46.</b> Assim em Cades estivestes muitos dias, segundo os dias que ali estivestes.</p>
+<h3>Deuteronômio 2</h3>
+<p><b>1.</b> Depois virámo-nos, e caminhámos ao deserto, caminho do Mar Vermelho, como o Senhor me tinha dito, e muitos dias rodeámos a montanha de Seir.</p>
+<p><b>2.</b> Então o Senhor me fallou, dizendo:</p>
+<p><b>3.</b> Assás tendes rodeado esta montanha: virae-vos para o norte.</p>
+<p><b>4.</b> E dá ordem ao povo, dizendo: Passareis pelos termos de vossos irmãos, os filhos de Esaú, que habitam em Seir: e elles terão medo de vós; porém guardae-vos bem,</p>
+<p><b>5.</b> Não vos entremettaes com elles, porque vos não darei da sua terra nem ainda a pisada da planta de um pé: porquanto a Esaú tenho dado a montanha de Seir por herança.</p>
+<p><b>6.</b> Comprareis d’elles, por dinheiro, comida para comerdes: e tambem agua para beber d’elles comprareis por dinheiro.</p>
+<p><b>7.</b> Pois o Senhor teu Deus te abençoou em toda a obra das tuas mãos; elle sabe que andas por este grande deserto: estes quarenta annos o Senhor teu Deus esteve comtigo, coisa nenhuma te faltou.</p>
+<p><b>8.</b> Passando pois de nossos irmãos, os filhos de Esaú, que habitavam em Seir, desde o caminho da planicie de Elath e de Ezeon-geber, nos virámos e passámos o caminho do deserto de Moab.</p>
+<p><b>9.</b> Então o Senhor me disse: Não molestes a Moab, e não contendas com elles em peleja, porque te não darei herança da sua terra; porquanto tenho dado a Ar aos filhos de Lot por herança.</p>
+<p><b>10.</b> (Os emeos d’antes habitaram n’ella: um povo grande e numeroso, e alto como os gigantes;</p>
+<p><b>11.</b> Tambem estes foram contados por gigantes como os enaquins: e os moabitas os chamavam emeos.</p>
+<p><b>12.</b> D’antes os horeos tambem habitaram em Seir: porém os filhos de Esaú os lançaram fóra, e os destruiram de diante de si, e habitaram no seu logar, assim como Israel fez á terra da sua herança, que o Senhor lhes tinha dado.)</p>
+<p><b>13.</b> Levantae-vos agora, e passae o ribeiro de Zered: assim passámos o ribeiro de Zered.</p>
+<p><b>14.</b> E os dias que caminhámos, desde Cades-barnea até que passámos o ribeiro de Zered, foram trinta e oito annos, até que toda aquella geração dos homens de guerra se consumiu do meio do arraial, como o Senhor lhes jurara.</p>
+<p><b>15.</b> Assim tambem foi contra elles a mão do Senhor, para os destruir do meio do arraial até os haver consumido.</p>
+<p><b>16.</b> E succedeu que, sendo já consumidos todos os homens de guerra, pela morte, do meio do arraial.</p>
+<p><b>17.</b> O Senhor me fallou, dizendo:</p>
+<p><b>18.</b> Hoje passarás a Ar, pelos termos de Moab;</p>
+<p><b>19.</b> E te chegarás até defronte dos filhos de Ammon: não os molestes, e com elles não contendas: porque da terra dos filhos de Ammon te não darei herança, porquanto aos filhos de Lot a tenho dado por herança.</p>
+<p><b>20.</b> (Tambem esta foi contada por terra de gigantes; d’antes n’ella habitavam gigantes, e os ammonitas os chamavam zamzummeos:</p>
+<p><b>21.</b> Um povo grande, e numeroso, e alto, como os gigantes: e o Senhor os destruiu de diante de si, e elles os lançaram fóra, e habitaram no seu logar;</p>
+<p><b>22.</b> Assim como fez com os filhos d’Esaú, que habitavam em Seir, de diante dos quaes destruiu os horeos, e elles os lançaram fóra, e habitaram no seu logar até este dia;</p>
+<p><b>23.</b> Tambem os caftoreos, que sairam de Caftor, destruiram os aveos, que habitavam em Kazerim até Gaza, e habitaram no seu logar).</p>
+<p><b>24.</b> Levantae-vos, parti e passae o ribeiro d’Arnon; eis-aqui na tua mão tenho dado a Sehon, amorrheo, rei de Hesbon, e a sua terra; começa a possuil-a, e contende com elles em peleja.</p>
+<p><b>25.</b> N’este dia começarei a pôr um terror e um temor de ti diante dos povos que estão debaixo de todo o céu: os que ouvirem a tua fama tremerão diante de ti e se angustiarão.</p>
+<p><b>26.</b> Então mandei mensageiros desde o deserto de Quedemoth a Sehon, rei de Hesbon, com palavras de paz, dizendo:</p>
+<p><b>27.</b> Deixa-me passar pela tua terra: sómente pela estrada irei; não me desviarei para a direita nem para a esquerda.</p>
+<p><b>28.</b> A comida que eu coma vender-m’a-has por dinheiro, e dar-me-has por dinheiro a agua que beba: tão sómente deixa-me passar a pé;</p>
+<p><b>29.</b> Como fizeram comigo os filhos d’Esaú, que habitam em Seir, e os moabitas que habitam em Ar: até que eu passe o Jordão, a terra que o Senhor nosso Deus nos ha de dar.</p>
+<p><b>30.</b> Mas Sehon, rei de Hesbon, não nos quiz deixar passar por si, porquanto o Senhor teu Deus endurecera o seu espirito, e fizera obstinado o seu coração, por t’o dar na tua mão, como n’este dia se vê.</p>
+<p><b>31.</b> E o Senhor me disse: Eis-aqui, tenho começado a dar-te Sehon, e a sua terra diante de ti: começa pois a possuil-a, para que herdes a sua terra.</p>
+<p><b>32.</b> E Sehon saiu-nos ao encontro, elle e todo o seu povo, á peleja, a Jahaz:</p>
+<p><b>33.</b> E o Senhor nosso Deus nol-o deu diante de nós, e o ferimos a elle, e a seus filhos, e a todo o seu povo.</p>
+<p><b>34.</b> E n’aquelle tempo tomámos todas as suas cidades, e destruimos todas as cidades, homens, e mulheres e creanças: não deixámos a ninguem.</p>
+<p><b>35.</b> Sómente tomámos em presa o gado para nós, e o despojo das cidades que tinhamos tomado.</p>
+<p><b>36.</b> Desde Aroer, que está á borda do ribeiro d’Arnon, e a cidade que está junto ao ribeiro, até Gilead, nenhuma cidade houve que de nós escapasse: tudo isto o Senhor nosso Deus nos entregou diante de nós.</p>
+<p><b>37.</b> Sómente á terra dos filhos de Ammon não chegaste: nem a toda a borda do ribeiro de Jabbok, nem ás cidades da montanha, nem a coisa alguma que nos prohibira o Senhor nosso Deus.</p>
+<h3>Deuteronômio 3</h3>
+<p><b>1.</b> Depois nós virámos e subimos o caminho de Basan: e Og rei de Basan, nos saiu ao encontro, elle e todo o seu povo, á peleja em Edrei.</p>
+<p><b>2.</b> Então o Senhor me disse: Não temas, porque a elle e a todo o seu povo, e a sua terra, tenho dado na tua mão: e far-lhe-has como fizeste a Sehon, rei dos amorrheos, que habitava em Hesbon.</p>
+<p><b>3.</b> E tambem o Senhor nosso Deus nos deu na nossa mão a Og, rei de Basan, e a todo o seu povo: de maneira que o ferimos, até que ninguem lhe ficou de restante.</p>
+<p><b>4.</b> E n’aquelle tempo tomámos todas as suas cidades: nenhuma cidade houve que lhes não tomassemos: sessenta cidades, toda a borda da terra d’Argob, o reino d’Og em Basan.</p>
+<p><b>5.</b> Todas estas cidades eram fortificadas com altos muros, portas e ferrolhos: de mais d’outras muitas cidades sem muros.</p>
+<p><b>6.</b> E destruimol-as como fizemos a Sehon, rei de Hesbon, destruindo todas as cidades, homens, mulheres e creanças.</p>
+<p><b>7.</b> Porém todo o gado, e o despojo das cidades, tomámos para nós por presa.</p>
+<p><b>8.</b> Assim n’aquelle tempo tomámos a terra da mão d’aquelles dois reis dos amorrheos, que estavam d’áquem do Jordão: desde o rio d’Arnon, até ao monte de Hermon;</p>
+<p><b>9.</b> (Os Sidonios a Hermon chamam Sirion; porém os amorrheos o chamam Senir);</p>
+<p><b>10.</b> Todas as cidades da terra plana, e todo o Gilead, e todo o Basan, até Salcha e Edrei, cidades do reino d’Og em Basan.</p>
+<p><b>11.</b> Porque só Og, o rei de Basan, ficou do resto dos gigantes; eis que o seu leito, um leito de ferro, não está porventura em Rabba dos filhos d’Ammon? de nove covados o seu comprimento, e de quatro covados a sua largura, pelo covado d’um homem.</p>
+<p><b>12.</b> Tomámos pois esta terra em possessão n’aquelle tempo: desde Aroer, que está junto ao ribeiro d’Arnon, e a metade da montanha de Gilead, com as suas cidades, tenho dado aos rubenitas e gaditas.</p>
+<p><b>13.</b> E o resto de Gilead, como tambem todo o Basan, o reino d’Og, dei á meia tribu de Manasseh; toda aquella borda da terra d’Argob, por todo o Basan, se chamava a terra dos gigantes.</p>
+<p><b>14.</b> Jair, filho de Manasseh, alcançou toda a borda da terra de Argob, até ao termo dos gesuritas, e maachatitas, e a chamou de seu nome, Basan-havot-jair até este dia.</p>
+<p><b>15.</b> E a Machir dei Gilead.</p>
+<p><b>16.</b> Mas aos rubenitas e gaditas dei desde Gilead até ao ribeiro d’Arnon, o meio do ribeiro, e o termo: e até ao ribeiro de Jabbok, o termo dos filhos d’Ammon.</p>
+<p><b>17.</b> Como tambem a campina, e o Jordão com o termo: desde Cinnereth até ao mar da campina, o Mar Salgado, abaixo d’Asdoth-pisga para o oriente.</p>
+<p><b>18.</b> E vos dei ordem mais no mesmo tempo, dizendo: O Senhor vosso Deus vos deu esta terra, para possuil-a: passae pois armados vós, todos os homens valentes, diante de vossos irmãos, os filhos d’Israel.</p>
+<p><b>19.</b> Tão sómente vossas mulheres, e vossas creanças, e vosso gado (porque eu sei que tendes muito gado) ficarão nas vossas cidades, que já vos tenho dado,</p>
+<p><b>20.</b> Até que o Senhor dê descanço a vossos irmãos como a vós: para que elles herdem tambem a terra que o Senhor vosso Deus lhes ha de dar d’além do Jordão: então voltareis cada qual á sua herança que já vos tenho dado.</p>
+<p><b>21.</b> Tambem dei ordem a Josué no mesmo tempo, dizendo: Os teus olhos vêem tudo o que o Senhor vosso Deus tem feito a estes dois reis; assim fará o Senhor a todos os reinos, a que tu passarás.</p>
+<p><b>22.</b> Não os temaes: porque o Senhor vosso Deus é o que peleja por vós.</p>
+<p><b>23.</b> Tambem eu pedi graça ao Senhor no mesmo tempo, dizendo:</p>
+<p><b>24.</b> Senhor JEHOVAH! já começaste a mostrar ao teu servo a tua grandeza e a tua forte mão: porque, que Deus ha nos céus e na terra, que possa obrar segundo as tuas obras, e segundo a tua fortaleza?</p>
+<p><b>25.</b> Rogo-te que me deixes passar, para que veja esta boa terra que está d’além do Jordão; esta boa montanha, e o Libano.</p>
+<p><b>26.</b> Porém o Senhor indignou-se muito contra mim por causa de vós, e não me ouviu; antes me disse: Baste-te; não me falles mais n’este negocio:</p>
+<p><b>27.</b> Sobe ao cume de Pisga, e levanta os teus olhos ao occidente, e ao norte, e ao sul, e ao oriente, e vê com os teus olhos: porque não passarás este Jordão.</p>
+<p><b>28.</b> Manda pois a Josué, e esforça-o, e conforta-o; porque elle passará diante d’este povo, e o fará possuir a terra que vires.</p>
+<p><b>29.</b> Assim ficámos n’este valle, defronte de Beth-peor.</p>
+  `,
+  49: `
+<h3>Deuteronômio 4</h3>
+<p><b>1.</b> Agora, pois, ó Israel, ouve os estatutos e os juizos que eu vos ensino, para os fazerdes: para que vivaes, e entreis, e possuaes a terra que o Senhor Deus de vossos paes vos dá.</p>
+<p><b>2.</b> Não accrescentareis á palavra que vos mando, nem diminuireis d’ella, para que guardeis os mandamentos do Senhor vosso Deus, que eu vos mando.</p>
+<p><b>3.</b> Os vossos olhos teem visto o que Deus fez por Baal-peor; pois a todo o homem que seguiu a Baal-peor o Senhor teu Deus consumiu do meio de ti.</p>
+<p><b>4.</b> Porém vós, que vos chegastes ao Senhor vosso Deus, hoje todos estaes vivos.</p>
+<p><b>5.</b> Vêdes aqui vos tenho ensinado estatutos e juizos, como me mandou o Senhor meu Deus: para que assim façaes no meio da terra a qual ides a herdar.</p>
+<p><b>6.</b> Guardae-os pois, e fazei-os, porque esta será a vossa sabedoria e o vosso entendimento perante os olhos dos povos, que ouvirão todos estes estatutos, e dirão: Este grande povo só é gente sabia e entendida.</p>
+<p><b>7.</b> Porque, que gente ha tão grande, que tenha deuses tão chegados como o Senhor nosso Deus, todas as vezes que o chamamos?</p>
+<p><b>8.</b> E que gente ha tão grande, que tenha estatutos e juizos tão justos como toda esta lei que hoje dou perante vós?</p>
+<p><b>9.</b> Tão sómente guarda-te a ti mesmo, e guarda bem a tua alma, que te não esqueças d’aquellas coisas que os teus olhos teem visto, e se não apartem do teu coração todos os dias da tua vida: e as farás saber a teus filhos, e aos filhos de teus filhos:</p>
+<p><b>10.</b> O dia em que estiveste perante o Senhor teu Deus em Horeb, quando o Senhor me disse: Ajunta-me este povo, e os farei ouvir as minhas palavras, e aprendel-as-hão, para me temerem todos os dias que na terra viverem, e as ensinarão a seus filhos;</p>
+<p><b>11.</b> E vós vos chegastes, e vos pozestes ao pé do monte: e o monte ardia em fogo até ao meio dos céus, e havia trevas, e nuvens e escuridão;</p>
+<p><b>12.</b> Então o Senhor vos fallou do meio do fogo: a voz das palavras ouvistes; porém, além da voz, não vistes similhança nenhuma.</p>
+<p><b>13.</b> Então vos annunciou elle o seu concerto, que vos ordenou fazer, os dez mandamentos, e os escreveu em duas taboas de pedra.</p>
+<p><b>14.</b> Tambem o Senhor me ordenou ao mesmo tempo que vos ensinasse estatutos e juizos, para que os fizesseis na terra a qual passaes a possuir.</p>
+<p><b>15.</b> Guardae pois com diligencia as vossas almas, pois similhança nenhuma vistes no dia em que o Senhor vosso Deus em Horeb fallou comvosco do meio do fogo;</p>
+<p><b>16.</b> Para que não vos corrompaes, e vos façaes alguma esculptura, similhança de imagem, figura de macho ou de femea;</p>
+<p><b>17.</b> Figura d’algum animal que haja na terra; figura d’alguma ave aligera que vôa pelos céus;</p>
+<p><b>18.</b> Figura d’algum animal que anda de rastos sobre a terra; figura d’algum peixe que esteja nas aguas debaixo da terra;</p>
+<p><b>19.</b> Que não levantes os teus olhos aos céus e vejas o sol, e a lua, e as estrellas, todo o exercito dos céus; e sejas impellido a que te inclines perante elles, e sirvas áquelles que o Senhor teu Deus repartiu a todos os povos debaixo de todos os céus.</p>
+<p><b>20.</b> Mas o Senhor vos tomou, e vos tirou do forno de ferro do Egypto, para que lhe sejaes por povo hereditario, como n’este dia se vê.</p>
+<p><b>21.</b> Tambem o Senhor se indignou contra mim por causa das vossas palavras, e jurou que eu não passaria o Jordão, e que não entraria na boa terra que o Senhor teu Deus te dará por herança.</p>
+<p><b>22.</b> Porque eu n’esta terra morrerei, não passarei o Jordão: porém vós o passareis, e possuireis aquella boa terra.</p>
+<p><b>23.</b> Guardae-vos de que vos esqueçaes do concerto do Senhor vosso Deus, que tem feito comvosco, e vos façaes esculptura alguma, imagem d’alguma coisa que o Senhor vosso Deus vos prohibiu.</p>
+<p><b>24.</b> Porque o Senhor teu Deus é um fogo que consome, um Deus zeloso.</p>
+<p><b>25.</b> Quando pois gerardes filhos, e filhos de filhos, e vos envelhecerdes na terra, e vos corromperdes, e fizerdes alguma esculptura, similhança d’alguma coisa, e fizerdes mal aos olhos do Senhor, para o provocar á ira:</p>
+<p><b>26.</b> Hoje tomo por testemunhas contra vós o céu e a terra, que certamente perecereis depressa da terra, a qual passaes o Jordão a possuir: não prolongareis os vossos dias n’ella, antes sereis de todo destruidos.</p>
+<p><b>27.</b> E o Senhor vos espalhará entre os povos, e ficareis poucos em numero entre as gentes ás quaes o Senhor vos conduzirá.</p>
+<p><b>28.</b> E ali servireis a deuses que são obra de mãos de homens, madeira e pedra, que não vêem nem ouvem, nem comem nem cheiram.</p>
+<p><b>29.</b> Então d’ali buscarás ao Senhor teu Deus, e o acharás, quando o buscares de todo o teu coração e de toda a tua alma.</p>
+<p><b>30.</b> Quando estiveres em angustia, e todas estas coisas te alcançarem, então no fim de dias te virarás ao Senhor teu Deus, e ouvirás a sua voz.</p>
+<p><b>31.</b> Porquanto o Senhor teu Deus é Deus misericordioso; e não te desamparará, nem te destruirá, nem se esquecerá do concerto que jurou a teus paes.</p>
+<p><b>32.</b> Porque, pergunta agora aos tempos passados, que te precederam desde o dia em que Deus creou o homem sobre a terra, desde uma extremidade do céu até á outra, se succedeu jámais coisa tão grande como esta, ou se se ouviu coisa como esta?</p>
+<p><b>33.</b> Ou se algum povo ouviu a voz de Deus fallando do meio do fogo, como tu a ouviste, e ficou vivo?</p>
+<p><b>34.</b> Ou se um Deus intentou ir tomar para si um povo do meio de outro povo com provas, com signaes, e com milagres, e com peleja, e com mão forte, e com braço estendido, e com grandes espantos, conforme a tudo quanto o Senhor vosso Deus vos fez no Egypto aos vossos olhos?</p>
+<p><b>35.</b> A ti te foi mostrado para que soubesses que o Senhor é Deus: nenhum outro ha senão elle.</p>
+<p><b>36.</b> Desde os céus te fez ouvir a sua voz, para te ensinar, e sobre a terra te mostrou o seu grande fogo, e ouviste as suas palavras do meio do fogo.</p>
+<p><b>37.</b> E, porquanto amava teus paes, e escolhera a sua semente depois d’elles, te tirou do Egypto diante de si, com a sua grande força:</p>
+<p><b>38.</b> Para lançar fóra de diante de ti gentes maiores e mais poderosas do que tu, para te introduzir n’ella, e te dar a sua terra por herança, como n’este dia se vê.</p>
+<p><b>39.</b> Pelo que hoje saberás, e reflectirás no teu coração, que só o Senhor é Deus em cima no céu, e em baixo na terra; nenhum outro ha.</p>
+<p><b>40.</b> E guardarás os teus estatutos e os seus mandamentos, que te ordeno hoje, para que bem te vá a ti, e a teus filhos depois de ti, e para que prolongues os dias na terra que o Senhor teu Deus te dá para todo o sempre.</p>
+<p><b>41.</b> Então Moysés separou tres cidades d’áquem do Jordão, da banda do nascimento do sol;</p>
+<p><b>42.</b> Para que ali se acolhesse o homicida que de improviso matasse o seu proximo a quem d’antes não tivesse odio algum: e se acolhesse a uma d’estas cidades, e vivesse;</p>
+<p><b>43.</b> A Bezer, no deserto, na terra plana, para os rubenitas; e a Ramoth, em Gilead, para os gaditas; e a Golan, em Basan, para os manassitas.</p>
+<p><b>44.</b> Esta é pois a lei que Moysés propoz aos filhos de Israel.</p>
+<p><b>45.</b> Estes são os testemunhos, e os estatutos, e os juizos, que Moysés fallou aos filhos de Israel, havendo saido do Egypto;</p>
+<p><b>46.</b> D’aquem do Jordão, no valle defronte de Beth-peor, na terra de Sehon, rei dos amorrheos, que habitava em Hesbon: a quem feriu Moysés e os filhos de Israel, havendo elles saido do Egypto.</p>
+<p><b>47.</b> E tomaram a sua terra em possessão, como tambem a terra de Og, rei de Basan, dois reis dos amorrheos, que estavam d’áquem do Jordão, da banda do nascimento do sol.</p>
+<p><b>48.</b> Desde Aroer, que está á borda do ribeiro de Arnon, até ao monte de Sion, que é Hermon,</p>
+<p><b>49.</b> E toda a campina d’áquem do Jordão, da banda do oriente, até ao mar da campina, abaixo de Asdoth-pisga.</p>
+<h3>Deuteronômio 5</h3>
+<p><b>1.</b> E chamou Moysés a todo o Israel, e disse-lhes: Ouve, ó Israel, os estatutos e juizos que hoje vos fallo aos ouvidos: e aprendel-os-heis, e guardal-os-heis, para os fazer.</p>
+<p><b>2.</b> O Senhor nosso Deus fez comnosco concerto em Horeb.</p>
+<p><b>3.</b> Não com nossos paes fez o Senhor este concerto, senão comnosco, todos os que hoje aqui estamos vivos.</p>
+<p><b>4.</b> Cara a cara o Senhor fallou comnosco no monte, do meio do fogo</p>
+<p><b>5.</b> (N’aquelle tempo eu estava em pé entre o Senhor e vós, para vos notificar a palavra do Senhor: porque temestes o fogo, e não subistes ao monte), dizendo:</p>
+<p><b>6.</b> Eu sou o Senhor teu Deus, que te tirei da terra do Egypto, da casa da servidão:</p>
+<p><b>7.</b> Não terás outros deuses diante de mim;</p>
+<p><b>8.</b> Não farás para ti imagem de esculptura, nem similhança alguma do que ha em cima no céu, nem em baixo na terra, nem nas aguas debaixo da terra:</p>
+<p><b>9.</b> Não te encurvarás a ellas, nem as servirás: porque Eu, o Senhor teu Deus, sou Deus zeloso, que visito a maldade dos paes sobre os filhos, até á terceira e quarta geração d’aquelles que me aborrecem,</p>
+<p><b>10.</b> E faço misericordia em milhares aos que me amam, e guardam os meus mandamentos.</p>
+<p><b>11.</b> Não tomarás o nome do Senhor teu Deus em vão: porque o Senhor não terá por innocente ao que tomar o seu nome em vão;</p>
+<p><b>12.</b> Guarda o dia de sabbado, para o sanctificar, como te ordenou o Senhor teu Deus.</p>
+<p><b>13.</b> Seis dias trabalharás, e farás toda a tua obra,</p>
+<p><b>14.</b> Mas o setimo dia é o sabbado do Senhor teu Deus: não farás nenhuma obra n’elle, nem tu, nem teu filho, nem tua filha, nem o teu servo, nem a tua serva, nem o teu boi, nem o teu jumento, nem animal algum teu, nem o estrangeiro que está dentro de tuas portas: para que o teu servo e a tua serva descancem como tu:</p>
+<p><b>15.</b> Porque te lembrarás que foste servo na terra do Egypto, e que o Senhor teu Deus te tirou d’ali com mão forte e braço estendido: pelo que o Senhor teu Deus te ordenou que guardasses o dia de sabbado.</p>
+<p><b>16.</b> Honra a teu pae e a tua mãe, como o Senhor teu Deus te ordenou, para que se prolonguem os teus dias, e para que te vá bem na terra que te dá o Senhor teu Deus.</p>
+<p><b>17.</b> Não matarás.</p>
+<p><b>18.</b> E não adulterarás.</p>
+<p><b>19.</b> E não furtarás.</p>
+<p><b>20.</b> E não dirás falso testemunho contra o teu proximo;</p>
+<p><b>21.</b> E não cobiçarás a mulher do teu proximo: e não desejarás a casa do teu proximo, nem o seu campo, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem coisa alguma do teu proximo.</p>
+<p><b>22.</b> Estas palavras fallou o Senhor a toda a vossa congregação no monte do meio do fogo, da nuvem e da escuridade, com grande voz, e nada accrescentou: e as escreveu em duas taboas de pedra, e a mim m’as deu.</p>
+<p><b>23.</b> E succedeu que, ouvindo a voz do meio das trevas, e vendo o monte ardendo em fogo, vos achegastes a mim, todos os Cabeças das vossas tribus, e vossos anciãos;</p>
+<p><b>24.</b> E dissestes: Eis aqui o Senhor vosso Deus nos fez ver a sua gloria e a sua grandeza, e ouvimos a sua voz do meio do fogo: hoje vimos que Deus falla com o homem, e que o homem fica vivo.</p>
+<p><b>25.</b> Agora pois, porque morreriamos? pois este grande fogo nos consumiria: se ainda mais ouvissemos a voz do Senhor nosso Deus, morreriamos.</p>
+<p><b>26.</b> Porque, quem ha de toda a carne, que ouviu a voz do Deus vivente fallando do meio do fogo, como nós, e ficou vivo?</p>
+<p><b>27.</b> Chega-te tu, e ouve tudo o que disser o Senhor nosso Deus: e tu nos dirás tudo o que te disser o Senhor nosso Deus, e o ouviremos, e o faremos.</p>
+<p><b>28.</b> Ouvindo pois o Senhor a voz das vossas palavras, quando me fallaveis a mim, o Senhor me disse: Eu ouvi a voz das palavras d’este povo, que te disseram: em tudo fallaram elles bem.</p>
+<p><b>29.</b> Quem dera que elles tivessem tal coração que me temessem, e guardassem todos os meus mandamentos todos os dias! para que bem lhes fosse a elles e a seus filhos para sempre.</p>
+<p><b>30.</b> Vae, dize-lhes: Tornae-vos ás vossas tendas.</p>
+<p><b>31.</b> Porém tu está aqui commigo, para que eu a ti te diga todos os mandamentos, e estatutos, e juizos, que tu lhes has de ensinar que façam na terra que eu lhes darei para possuil-a.</p>
+<p><b>32.</b> Olhae pois que façaes como vos mandou o Senhor vosso Deus: não declinareis, nem para a direita nem para a esquerda.</p>
+<p><b>33.</b> Andareis em todo o caminho que vos manda o Senhor vosso Deus, para que vivaes e bem vos succeda, e prolongueis os dias na terra que haveis de possuir.</p>
+<h3>Deuteronômio 6</h3>
+<p><b>1.</b> Estes, pois, são os mandamentos, os estatutos e os juizos que mandou o Senhor vosso Deus para se vos ensinar, para que os fizesseis na terra a que passaes a possuir;</p>
+<p><b>2.</b> Para que temas ao Senhor teu Deus, e guardes todos os seus estatutos e mandamentos, que eu te ordeno, tu, e teu filho, e o filho de teu filho, todos os dias da tua vida, e que teus dias sejam prolongados.</p>
+<p><b>3.</b> Ouve pois, ó Israel, e attenta que os guardes, para que bem te succeda, e muito te multipliques, como te disse o Senhor Deus de teus paes, na terra que mana leite e mel.</p>
+<p><b>4.</b> Ouve, Israel, o Senhor nosso Deus é o unico Senhor.</p>
+<p><b>5.</b> Amarás pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder.</p>
+<p><b>6.</b> E estas palavras, que hoje te ordeno, estarão no teu coração;</p>
+<p><b>7.</b> E as intimarás a teus filhos, e d’ellas fallarás assentado em tua casa, e andando pelo caminho, e deitando-te e levantando-te.</p>
+<p><b>8.</b> Tambem as atarás por signal na tua mão, e te serão por testeiras entre os teus olhos.</p>
+<p><b>9.</b> E as escreverás nos umbraes de tua casa, e nas tuas portas.</p>
+<p><b>10.</b> Havendo-te pois o Senhor teu Deus introduzido na terra que jurou a teus paes, Abrahão, Isaac e Jacob, te daria: grandes e boas cidades, que tu não edificaste,</p>
+<p><b>11.</b> E casas cheias de todo o bem, que tu não encheste, e poços cavados, que tu não cavaste, vinhas e olivaes, que tu não plantaste, e comeres, e te fartares,</p>
+<p><b>12.</b> Guarda-te, e que te não esqueças do Senhor, que te tirou da terra do Egypto, da casa da servidão.</p>
+<p><b>13.</b> O Senhor teu Deus temerás, e a elle servirás, e pelo seu nome jurarás.</p>
+<p><b>14.</b> Não seguireis outros deuses, os deuses dos povos que houver á roda de vós;</p>
+<p><b>15.</b> Porque o Senhor vosso Deus é um Deus zeloso no meio de ti, para que a ira do Senhor teu Deus se não accenda contra ti, e te destrua de sobre a face da terra.</p>
+<p><b>16.</b> Não tentareis o Senhor vosso Deus, como o tentaste em Massah.</p>
+<p><b>17.</b> Diligentemente guardareis os mandamentos do Senhor vosso Deus; como tambem os seus testemunhos, e seus estatutos, que te tem mandado.</p>
+<p><b>18.</b> E farás o recto e o bom aos olhos do Senhor: para que bem te succeda, e entres, e possuas a boa terra, sobre a qual o Senhor jurou a teus paes.</p>
+<p><b>19.</b> Para que lance fóra a todos os teus inimigos de diante de ti, como o Senhor tem dito.</p>
+<p><b>20.</b> Quando teu filho te perguntar pelo tempo adiante, dizendo: Quaes são os testemunhos, e estatutos e juizos que o Senhor nosso Deus vos ordenou?</p>
+<p><b>21.</b> Então dirás a teu filho: Eramos servos de Pharaó no Egypto; porém o Senhor nos tirou com mão forte do Egypto;</p>
+<p><b>22.</b> E o Senhor deu signaes grandes, e nocivas maravilhas no Egypto, a Pharaó e a toda a sua casa, aos nossos olhos;</p>
+<p><b>23.</b> E d’ali nos tirou, para nos levar, e nos dar a terra que jurára a nossos paes.</p>
+<p><b>24.</b> E o Senhor nos ordenou que fizessemos todos estes estatutos, para temer ao Senhor nosso Deus, para o nosso perpetuo bem, para nos guardar em vida, como no dia d’hoje.</p>
+<p><b>25.</b> E será para nós justiça, quando tivermos cuidado de fazer todos estes mandamentos perante o Senhor nosso Deus, como nos tem ordenado.</p>
   `
 
 };
