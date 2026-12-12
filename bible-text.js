@@ -1569,6 +1569,507 @@ window.BIBLE_READINGS = {
 <p><b>20.</b> Assim os abençoou n'aquelle dia, dizendo: Em ti abençoará Israel, dizendo: Deus te ponha como a Ephraim e como a Manasseh. E poz a Ephraim diante de Manasseh.</p>
 <p><b>21.</b> Depois disse Israel a José: Eis que eu morro, mas Deus será comvosco, e vos fará tornar á terra de vossos pais.</p>
 <p><b>22.</b> E eu te tenho dado a ti um pedaço da terra sobre teus irmãos, que tomei com a minha espada e com o meu arco da mão dos amorrheos.</p>
+  `,
+  16: `
+<h3>Gênesis 49</h3>
+<p><b>1.</b> Depois chamou Jacó a seus filhos, e disse: Ajuntae-vos, e anunciar-vos-hei o que vos ha de acontecer nos derradeiros dias:</p>
+<p><b>2.</b> Ajuntae-vos, e ouvi, filhos de Jacó; e ouvi a Israel vosso pai:</p>
+<p><b>3.</b> Ruben, tu és meu primogenito, minha força, e o principio de meu vigor, o mais excellente em alteza, e o mais excellente em potencia.</p>
+<p><b>4.</b> Fervente como a agua, não serás o mais excellente; porquanto subiste ao leito de teu pai. Então o contaminaste; subiu á minha cama.</p>
+<p><b>5.</b> Simeão e Levi são irmãos: as suas espadas são instrumentos de violencia.</p>
+<p><b>6.</b> No seu secreto conselho não entre minha alma, com a sua congregação minha gloria não se ajunte; porque no seu furor mataram varões, e na sua teima arrebataram bois.</p>
+<p><b>7.</b> Maldito seja o seu furor, pois era forte, e a sua ira, pois era dura: eu os dividirei em Jacó, e os espalharei em Israel.</p>
+<p><b>8.</b> Judah, te louvarão os teus irmãos; a tua mão será sobre o pescoço de teus inimigos: os filhos de teu pai a ti se inclinarão.</p>
+<p><b>9.</b> Judah é um leãosinho, da preza subiste, filho meu: encurva-se, e deita-se como um leão, e como um leão velho: quem o despertará?</p>
+<p><b>10.</b> O sceptro não se arredará de Judah, nem o legislador d'entre seus pés, até que não venha Shiloh; e a ele congregarão os povos.</p>
+<p><b>11.</b> Elle amarrará o seu jumentinho á vide, e o filho da sua jumenta á cepa mais excellente: ele lavará o seu vestido no vinho, e a sua capa em sangue de uvas.</p>
+<p><b>12.</b> Os olhos serão vermelhos de vinho, e os dentes brancos de leite.</p>
+<p><b>13.</b> Zabulon habitará no porto dos mares, e será porto dos navios, e o seu termo será para Sidon.</p>
+<p><b>14.</b> Issacar é jumento de fortes ossos, deitado entre dois fardos.</p>
+<p><b>15.</b> E viu ele que o descanço era bom, e seu hombro para acarretar, e serviu debaixo de tributo.</p>
+<p><b>16.</b> Dan julgará o seu povo, como uma das tribus d'Israel.</p>
+<p><b>17.</b> Dan será serpente junto ao caminho, uma vibora junto á vereda, que morde os calcanhares do cavallo, e faz cair o seu cavalleiro por detrás.</p>
+<p><b>18.</b> A tua salvação espero, ó Senhor!</p>
+<p><b>19.</b> Quanto a Gad, uma tropa o accommetterá; mas ele a accommetterá por fim.</p>
+<p><b>20.</b> De Aser, o seu pão será gordo, e ele dará delicias reaes.</p>
+<p><b>21.</b> Naphtali é uma cerva solta: ele dá palavras formosas.</p>
+<p><b>22.</b> José é um ramo fructifero, ramo fructifero junto á fonte; seus ramos correm sobre o muro.</p>
+<p><b>23.</b> Os frecheiros lhe deram amargura, e o frecharam e aborreceram.</p>
+<p><b>24.</b> O seu arco, porém, susteve-se no forte, e os braços de suas mãos foram fortalecidos pelas mãos do Valente de Jacó (d'onde é o pastor e a pedra d'Israel).</p>
+<p><b>25.</b> Pelo Deus de teu pai, o qual te ajudará, e pelo Todo-poderoso, o qual te abençoará com bençãos dos céus de cima, com bençãos do abysmo que está debaixo, com bençãos dos peitos e da madre.</p>
+<p><b>26.</b> As bençãos de teu pai excederão as bençãos de meus pais, até á extremidade dos outeiros eternos: ellas estarão sobre a cabeça de José, e sobre o alto da cabeça do separado de seus irmãos.</p>
+<p><b>27.</b> Benjamin é lobo que despedaça; pela manhã comerá a preza, e á tarde repartirá o despojo.</p>
+<p><b>28.</b> Todas estas são as doze tribus de Israel: e isto é o que lhes fallou seu pai quando os abençoou; a cada um d'elles abençoou segundo a sua benção.</p>
+<p><b>29.</b> Depois ordenou-lhes, e disse-lhes: Eu me congrego ao meu povo; sepultae-me com meus pais, na cova que está no campo de Ephron, o hetheo,</p>
+<p><b>30.</b> Na cova que está no campo de Machpela, que está em frente de Mamre, na terra de Canaan, a qual Abrahão comprou com aquelle campo de Ephron, o hetheo, por herança de sepultura:</p>
+<p><b>31.</b> Ali sepultaram a Abrahão, e a Sarah sua mulher: ali sepultaram a Isaac, e a Rebecca sua mulher: e ali eu sepultei a Lia.</p>
+<p><b>32.</b> O campo, e a cova que está n'ele, foi comprado aos filhos de Heth.</p>
+<p><b>33.</b> Acabando pois Jacó de dar mandamentos a seus filhos, encolheu os seus pés na cama, e espirou, e foi congregado ao seu povo.</p>
+<h3>Gênesis 50</h3>
+<p><b>1.</b> Então José se lançou sobre o rosto de seu pai; e chorou sobre ele, e o beijou.</p>
+<p><b>2.</b> E José ordenou aos seus servos, os medicos, que embalsamassem a seu pai: e os medicos embalsamaram a Israel.</p>
+<p><b>3.</b> E cumpriram-se-lhe quarenta dias; porque assim se cumprem os dias d'aquelles que se embalsamam: e os egypcios o choraram setenta dias.</p>
+<p><b>4.</b> Passados pois os dias de seu choro, fallou José á casa de Pharaó, dizendo: Se agora tenho achado graça aos vossos olhos, rogo-vos que falleis aos ouvidos de Pharaó, dizendo:</p>
+<p><b>5.</b> Meu pai me fez jurar, dizendo: Eis que eu morro: em meu sepulchro, que cavei para mim na terra de Canaan, ali me sepultarás. Agora pois, te peço, que eu suba, para que sepulte a meu pai; então voltarei.</p>
+<p><b>6.</b> E Pharaó disse: Sobe, e sepulta a teu pai como ele te fez jurar.</p>
+<p><b>7.</b> E José subiu para sepultar a seu pai: e subiram com ele todos os servos de Pharaó, os anciãos da sua casa, e todos os anciãos da terra do Egypto,</p>
+<p><b>8.</b> Como também toda a casa de José, e seus irmãos, e a casa de seu pai: sómente deixaram na terra de Gosen os seus meninos e as suas ovelhas, e as suas vaccas.</p>
+<p><b>9.</b> E subiram também com ele, tanto carros como gente a cavallo; e o concurso foi grandissimo.</p>
+<p><b>10.</b> Chegando elles pois á planicie do espinhal, que está além do Jordão, fizeram um grande e gravissimo pranto; e fez a seu pai um grande pranto por sete dias.</p>
+<p><b>11.</b> E vendo os moradores da terra, os cananeos, o luto na planicie do espinhal, disseram: É este o pranto grande dos egypcios. Por isso chamou-se o seu nome Abelmizraim, que está além do Jordão.</p>
+<p><b>12.</b> E fizeram-lhe os seus filhos assim como ele lhes ordenara,</p>
+<p><b>13.</b> Pois os seus filhos o levaram á terra de Canaan, e o sepultaram na cova do campo de Machpela, que Abrahão tinha comprado com o campo, por herança de sepultura, d'Ephron, o hetheo, em frente de Mamre.</p>
+<p><b>14.</b> Depois tornou-se José para o Egypto, ele e seus irmãos, e todos os que com ele subiram a sepultar seu pai, depois de haver sepultado seu pai.</p>
+<p><b>15.</b> Vendo então os irmãos de José que seu pai já estava morto, disseram: Porventura nos aborrecerá José, e nos pagará certamente todo o mal que lhe fizemos.</p>
+<p><b>16.</b> Portanto enviaram a José, dizendo: Teu pai mandou, antes da sua morte, dizendo:</p>
+<p><b>17.</b> Assim direis a José: Perdoa, rogo-te, a transgressão de teus irmãos, e o seu peccado, porque te fizeram mal: agora pois rogamos-te que perdoes a transgressão dos servos do Deus de teu pai. E José chorou quando elles lhe fallavam.</p>
+<p><b>18.</b> Depois vieram também seus irmãos, e prostraram-se diante d'ele, e disseram: Eis-nos aqui por teus servos.</p>
+<p><b>19.</b> E José lhes disse: Não temaes, porque porventura estou eu em lugar de Deus?</p>
+<p><b>20.</b> Vós bem intentastes mal contra mim, porém Deus o intentou para bem, para fazer como está n'este dia, para conservar em vida a um povo grande:</p>
+<p><b>21.</b> Agora pois não temaes: eu vos sustentarei a vós e a vossos meninos. Assim os consolou, e fallou segundo o coração d'elles.</p>
+<p><b>22.</b> José pois habitou no Egypto, ele e a casa de seu pai: e viveu José cento e dez annos,</p>
+<p><b>23.</b> E viu José os filhos de Ephraim, da terceira geração: também os filhos de Machir, filho de Manasseh, nasceram sobre os joelhos de José.</p>
+<p><b>24.</b> E disse José a seus irmãos: Eu morro; mas Deus certamente vos visitará, e vos fará subir d'esta terra á terra que jurou a Abrahão, a Isaac e a Jacó.</p>
+<p><b>25.</b> E José fez jurar os filhos de Israel, dizendo: Certamente vos visitará Deus, e fareis transportar os meus ossos d'aqui.</p>
+<p><b>26.</b> E morreu José da edade de cento e dez annos; e o embalsamaram, e o pozeram n'um caixão no Egypto.</p>
+<h3>Êxodo 1</h3>
+<p><b>1.</b> Estes pois são os nomes dos filhos de Israel, que entraram no Egypto com Jacó: cada um entrou com sua casa:</p>
+<p><b>2.</b> Ruben, Simeão, Levi, e Judah;</p>
+<p><b>3.</b> Issacar, Zabulon, e Benjamin;</p>
+<p><b>4.</b> Dan e Naphtali, Gad e Aser.</p>
+<p><b>5.</b> Todas as almas, pois, que procederam da côxa de Jacó, foram setenta almas: José, porém, estava no Egypto.</p>
+<p><b>6.</b> Sendo pois José fallecido, e todos os seus irmãos, e toda aquella geração,</p>
+<p><b>7.</b> Os filhos de Israel fructificaram, e augmentaram muito, e multiplicaram-se, e foram fortalecidos grandemente; de maneira que a terra se encheu d'elles.</p>
+<p><b>8.</b> Depois levantou-se um novo rei sobre o Egypto, que não conhecera a José;</p>
+<p><b>9.</b> O qual disse ao seu povo: Eis que o povo dos filhos de Israel é muito, e mais poderoso do que nós.</p>
+<p><b>10.</b> Eia, usemos sabiamente para com ele, para que não se multiplique, e aconteça que, vindo guerra, ele também se ajunte com os nossos inimigos, e peleje contra nós, e suba da terra.</p>
+<p><b>11.</b> E pozeram sobre elles maioraes de tributos, para os affligirem com suas cargas. Porque edificaram a Pharaó cidades de thesouros, Pitom e Ramesses.</p>
+<p><b>12.</b> Mas quanto mais o affligiam, tanto mais se multiplicava, e tanto mais crescia: de maneira que se enfadavam por causa dos filhos de Israel.</p>
+<p><b>13.</b> E os egypcios faziam servir os filhos de Israel com dureza;</p>
+<p><b>14.</b> Assim que lhes fizeram amargar a vida com dura servidão em barro, e em tijolos, e com todo o trabalho no campo; com todo o seu serviço, em que os serviam com dureza.</p>
+<p><b>15.</b> E o rei do Egypto fallou ás parteiras das hebreas (das quaes o nome de uma era Siphra, e o nome da outra Pua),</p>
+<p><b>16.</b> E disse: Quando ajudardes a parir as hebreas, e as virdes sobre os assentos, se fôr filho, matae-o; mas se fôr filha, então viva.</p>
+<p><b>17.</b> As parteiras, porém, temeram a Deus, e não fizeram como o rei do Egypto lhes dissera, antes conservavam os meninos com vida.</p>
+<p><b>18.</b> Então o rei do Egypto chamou as parteiras, e disse-lhes: Porque fizestes isto, que guardastes os meninos com vida?</p>
+<p><b>19.</b> E as parteiras disseram a Pharaó: Porquanto as mulheres hebreas não são como as egypcias: porque são vivas, e já teem parido antes que a parteira venha a ellas.</p>
+<p><b>20.</b> Portanto Deus fez bem ás parteiras. E o povo se augmentou, e se fortaleceu muito.</p>
+<p><b>21.</b> E aconteceu que, porquanto as parteiras temeram a Deus, estabeleceu-lhes casas.</p>
+<p><b>22.</b> Então ordenou Pharaó a todo o seu povo, dizendo: A todos os filhos que nascerem lançareis no rio, mas a todas as filhas guardareis com vida.</p>
+<h3>Êxodo 2</h3>
+<p><b>1.</b> E foi-se um varão da casa de Levi, e casou com uma filha de Levi.</p>
+<p><b>2.</b> E a mulher concebeu, e pariu um filho, e, vendo que ele era formoso, escondeu-o tres mezes.</p>
+<p><b>3.</b> Não podendo, porém, mais escondel-o tomou uma arca de juncos, e a betumou com betume e pêz; e, pondo n'ela o menino, a poz nos juncos á borda do rio.</p>
+<p><b>4.</b> E sua irmã parou-se de longe, para saber o que lhe havia de acontecer.</p>
+<p><b>5.</b> E a filha de Pharaó desceu a lavar-se no rio, e as suas donzellas passeavam, pela borda do rio: e ela viu a arca no meio dos juncos, e enviou a sua creada, e a tomou.</p>
+<p><b>6.</b> E abrindo-a, viu ao menino, e eis que o menino chorava; e moveu-se de compaixão d'ele, e disse: Dos meninos dos hebreos é este.</p>
+<p><b>7.</b> Então disse sua irmã á filha de Pharaó: Irei eu a chamar uma ama das hebreas, que crie este menino por ti?</p>
+<p><b>8.</b> E a filha de Pharaó disse-lhe: Vai. E foi-se a moça, e chamou a mãe do menino.</p>
+<p><b>9.</b> Então lhe disse a filha de Pharaó: Leva este menino, e cria-m'o: eu te darei teu salario. E a mulher tomou o menino, e creou-o.</p>
+<p><b>10.</b> E, sendo o menino já grande, ela o trouxe á filha de Pharaó, a qual o adoptou; e chamou o seu nome Moysés, e disse: Porque das aguas o tenho tirado.</p>
+<p><b>11.</b> E aconteceu n'aquelles dias que, sendo Moysés já grande, saiu a seus irmãos, e attentou nas suas cargas: e viu que um varão egypcio feria a um hebreu, varão de seus irmãos.</p>
+<p><b>12.</b> E olhou a uma e a outra banda, e, vendo que ninguem ali havia, feriu ao egypcio, e escondeu-o na areia.</p>
+<p><b>13.</b> E tornou a sair no dia seguinte, e eis que dois varões hebreos contendiam; e disse ao injusto: Porque feres a teu proximo?</p>
+<p><b>14.</b> O qual disse: Quem te tem posto a ti por maioral e juiz sobre nós? pensas matar-me, como mataste o egypcio? Então temeu Moysés, e disse: Certamente este negocio foi descoberto.</p>
+<p><b>15.</b> Ouvindo pois Pharaó este negocio, procurou matar a Moysés: mas Moysés fugiu de diante da face de Pharaó, e habitou na terra de Midian, e assentou-se junto a um poço.</p>
+<p><b>16.</b> E o sacerdote de Midian tinha sete filhas, as quaes vieram a tirar agua, e encheram as pias, para dar de beber ao rebanho de seu pai.</p>
+<p><b>17.</b> Então vieram os pastores, e lançaram-as d'ali; Moysés porém levantou-se, e defendeu-as, e abeberou-lhes o rebanho.</p>
+<p><b>18.</b> E vindo ellas a Reuel seu pai, ele disse: Porque hoje tomastes tão depressa?</p>
+<p><b>19.</b> E ellas disseram: Um homem egypcio nos livrou da mão dos pastores; e também nos tirou agua em abundancia, e abeberou o rebanho.</p>
+<p><b>20.</b> E disse a suas filhas: E onde está ele? porque deixastes o homem? chamae-o para que coma pão.</p>
+<p><b>21.</b> E Moysés consentiu em morar com aquelle homem: e ele deu a Moysés sua filha Zippora,</p>
+<p><b>22.</b> A qual pariu um filho, e ele chamou o seu nome Gerson, porque disse: Peregrino fui em terra estranha.</p>
+<p><b>23.</b> E aconteceu depois de muitos d'estes dias, morrendo o rei do Egypto, que os filhos de Israel suspiraram por causa da servidão, e clamaram: e o seu clamor subiu a Deus por causa de sua servidão.</p>
+<p><b>24.</b> E ouviu Deus o seu gemido, e lembrou-se Deus do seu concerto com Abrahão, com Isaac, e com Jacó;</p>
+<p><b>25.</b> E attentou Deus para os filhos d'Israel, e conheceu-os Deus.</p>
+  `,
+  17: `
+<h3>Êxodo 3</h3>
+<p><b>1.</b> E apascentava Moysés o rebanho de Jethro, seu sogro, sacerdote em Midian: e levou o rebanho atrás do deserto, e veiu ao monte de Deus, a Horeb.</p>
+<p><b>2.</b> E appareceu-lhe o anjo do Senhor em uma chamma de fogo do meio d'uma sarça: e olhou, e eis que a sarça ardia no fogo, e a sarça não se consumia.</p>
+<p><b>3.</b> E Moysés disse: Agora me virarei para lá, e verei esta grande visão, porque a sarça se não queima.</p>
+<p><b>4.</b> E vendo o Senhor que se virava para lá a vêr, bradou Deus a ele do meio da sarça, e disse: Moysés, Moysés. E ele disse: Eis-me aqui.</p>
+<p><b>5.</b> E disse: Não te chegues para cá: tira os teus sapatos de teus pés; porque o lugar em que tu estás é terra sancta.</p>
+<p><b>6.</b> Disse mais: Eu sou o Deus de teu pai, o Deus de Abrahão, o Deus de Isaac, e o Deus de Jacó. E Moysés encobriu o seu rosto, porque temeu olhar para Deus.</p>
+<p><b>7.</b> E disse o Senhor: Tenho visto attentamente a afflicção do meu povo, que está no Egypto, e tenho ouvido o seu clamor por causa dos seus exactores, porque conheci as suas dôres.</p>
+<p><b>8.</b> Portanto desci para livral-o da mão dos egypcios, e para fazel-o subir d'aquella terra, a uma terra boa e larga, a uma terra que mana leite e mel: ao lugar do Cananeo, e do Hetheo, e do Amorrheo, e do Pherezeo, e do Heveo, e do Jebuseo.</p>
+<p><b>9.</b> E agora, eis que o clamor dos filhos d'Israel é vindo a mim, e também tenho visto a oppressão com que os egypcios os opprimem.</p>
+<p><b>10.</b> Vem agora, pois, e eu te enviarei a Pharaó, para que tires o meu povo (os filhos d'Israel), do Egypto.</p>
+<p><b>11.</b> Então Moysés disse a Deus: Quem sou eu, que vá a Pharaó e tire do Egypto os filhos d'Israel?</p>
+<p><b>12.</b> E Deus disse: Certamente eu serei contigo; e isto te será por signal de que eu te enviei: Quando houveres tirado este povo do Egypto, servireis a Deus n'este monte.</p>
+<p><b>13.</b> Então disse Moysés a Deus: Eis que quando vier aos filhos d'Israel, e lhes disser: O Deus de vossos pais me enviou a vós; e elles me disserem: Qual é o seu nome? que lhes direi?</p>
+<p><b>14.</b> E disse Deus a Moysés: SEREI O QUE SEREI. Disse mais: Assim dirás aos filhos d'Israel: SEREI me enviou a vós.</p>
+<p><b>15.</b> E Deus disse mais a Moysés: Assim dirás aos filhos d'Israel: O Senhor Deus de vossos pais, o Deus de Abrahão, o Deus de Isaac, e o Deus de Jacó, me enviou a vós: este é meu nome eternamente, e este é meu memorial de geração em geração.</p>
+<p><b>16.</b> Vai, e ajunta os anciãos d'Israel, e dize-lhes: O Senhor, o Deus de vossos pais, o Deus de Abrahão, de Isaac e de Jacó, me appareceu, dizendo: Certamente vos tenho visitado, e visto o que vos é feito no Egypto.</p>
+<p><b>17.</b> Portanto eu disse: Far-vos-hei subir da afflicção do Egypto á terra do cananeo, do hetheo, e do amorrheo, e do pherezeo, e do heveo, e do jebuseo, a uma terra que mana leite e mel.</p>
+<p><b>18.</b> E ouvirão a tua voz; e virás, tu e os anciãos d'Israel, ao rei do Egypto, e dir-lhe-heis: O Senhor, o Deus dos hebreos, nos encontrou: agora pois deixa-nos ir caminho de tres dias para o deserto, para que sacrifiquemos ao Senhor nosso Deus.</p>
+<p><b>19.</b> Eu sei, porém, que o rei do Egypto não vos deixará ir, nem ainda por uma mão forte.</p>
+<p><b>20.</b> Porque eu estenderei a minha mão, e ferirei ao Egypto com todas as minhas maravilhas que farei no meio d'ele: depois vos deixará ir.</p>
+<p><b>21.</b> E eu darei graça a este povo aos olhos dos egypcios; e acontecerá que, quando sairdes, não saireis vazios,</p>
+<p><b>22.</b> Porque cada mulher pedirá á sua visinha e á sua hospeda vasos de prata, e vasos de oiro, e vestidos, os quaes poreis sobre vossos filhos e sobre vossas filhas; e despojareis ao Egypto.</p>
+<h3>Êxodo 4</h3>
+<p><b>1.</b> Então respondeu Moysés, e disse: Mas eis que me não crerão, nem ouvirão a minha voz, porque dirão: O Senhor não te appareceu.</p>
+<p><b>2.</b> E o Senhor disse-lhe: Que é isso na tua mão? E ele disse: Uma vara.</p>
+<p><b>3.</b> E ele disse: Lança-a na terra. Elle a lançou na terra, e tornou-se em cobra: e Moysés fugia d'ela.</p>
+<p><b>4.</b> Então disse o Senhor a Moysés: Estende a tua mão, e pega-lhe pela cauda, E estendeu sua mão, e pegou-lhe pela cauda, e tornou-se em vara na sua mão,</p>
+<p><b>5.</b> Para que creiam que te appareceu o Senhor, Deus de seus pais, o Deus de Abrahão, o Deus de Isaac e o Deus de Jacó.</p>
+<p><b>6.</b> E disse-lhe mais o Senhor: Mette agora a tua mão no teu seio. E, tirando-a, eis que a sua mão estava leprosa, branca como a neve.</p>
+<p><b>7.</b> E disse: Torna a metter a tua mão no teu seio. E tornou a metter sua mão no seu seio: depois tirou-a do seu seio, e eis que se tornara como a sua outra carne.</p>
+<p><b>8.</b> E acontecerá que, se elles te não crerem, nem ouvirem a voz do primeiro signal, crerão a voz do derradeiro signal;</p>
+<p><b>9.</b> E se acontecer que ainda não creiam a estes dois signaes, nem ouvirem a tua voz, tomarás das aguas do rio, e as derramarás na terra secca: e as aguas, que tomarás do rio, tornar-se-hão em sangue sobre a terra secca.</p>
+<p><b>10.</b> Então disse Moysés ao Senhor: Ah Senhor! eu não sou homem que bem falla, nem de hontem nem de antehontem, nem ainda desde que tens fallado ao teu servo; porque sou pesado de bocca, e pesado de lingua.</p>
+<p><b>11.</b> E disse-lhe o Senhor: Quem fez a bocca do homem? ou quem fez o mudo, ou o surdo, ou o que vê, ou o cego? não sou eu, o Senhor?</p>
+<p><b>12.</b> Vai pois agora, e eu serei com a tua bocca, e te ensinarei o que has de fallar.</p>
+<p><b>13.</b> Elle porém disse: Ah Senhor! envia pela mão d'aquelle a quem tu has de enviar.</p>
+<p><b>14.</b> Então se acendeu a ira do Senhor contra Moysés, e disse: Não é Aarão, o levita, teu irmão? eu sei que ele fallará muito bem: e eis que ele também sai ao teu encontro; e, vendo-te, se alegrará em seu coração.</p>
+<p><b>15.</b> E tu lhe fallarás, e porás as palavras na sua bocca: e eu serei com a tua bocca, e com a sua bocca, ensinando-vos o que haveis de fazer.</p>
+<p><b>16.</b> E ele fallará por ti ao povo: e acontecerá que ele te será por bocca, e tu lhe serás por Deus.</p>
+<p><b>17.</b> Toma pois esta vara na tua mão, com que farás os signaes.</p>
+<p><b>18.</b> Então foi-se Moysés, e voltou para Jethro seu sogro, e disse-lhe; Eu irei agora, e tornarei a meus irmãos, que estão no Egypto, para ver se ainda vivem. Disse pois Jethro a Moysés: Vai em paz.</p>
+<p><b>19.</b> Disse também o Senhor a Moysés em Midian: Vai, volta para o Egypto; porque todos os que buscavam a tua alma morreram.</p>
+<p><b>20.</b> Tomou pois Moysés sua mulher e seus filhos, e os levou sobre um jumento, e tornou-se á terra do Egypto; e Moysés tomou a vara de Deus na sua mão.</p>
+<p><b>21.</b> E disse o Senhor a Moysés: Quando fores tornado ao Egypto, attenta que faças diante de Pharaó todas as maravilhas que tenho posto na tua mão: mas eu endurecerei o seu coração, para que não deixe ir o povo.</p>
+<p><b>22.</b> Então dirás a Pharaó: Assim diz o Senhor: Israel é meu filho, meu primogenito.</p>
+<p><b>23.</b> E eu te tenho dito: Deixa ir o meu filho, para que me sirva; mas tu recusaste deixal-o ir: eis que eu matarei a teu filho, o teu primogenito.</p>
+<p><b>24.</b> E aconteceu no caminho, n'uma estalagem, que o Senhor o encontrou, e o quiz matar.</p>
+<p><b>25.</b> Então Zippora tomou uma pedra aguda, e circumcidou o prepucio de seu filho, e o lançou a seus pés, e disse: Certamente me és um esposo sanguinario.</p>
+<p><b>26.</b> E desviou-se d'ele. Então ela disse: Esposo sanguinario, por causa da circumcisão.</p>
+<p><b>27.</b> Disse também o Senhor a Aarão: Vai ao encontro de Moysés ao deserto. E ele foi, encontrou-o no monte de Deus, e beijou-o.</p>
+<p><b>28.</b> E denunciou Moysés a Aarão todas as palavras do Senhor, que o enviara, e todos os signaes que lhe mandara.</p>
+<p><b>29.</b> Então foram Moysés e Aarão, e ajuntaram todos os anciãos dos filhos de Israel.</p>
+<p><b>30.</b> E Aarão fallou todas as palavras que o Senhor fallara a Moysés, e fez os signaes perante os olhos do povo,</p>
+<p><b>31.</b> E o povo creu, e ouviram que o Senhor visitava aos filhos d'Israel, e que via a sua afflicção: e inclinaram-se, e adoraram.</p>
+<h3>Êxodo 5</h3>
+<p><b>1.</b> E depois foram Moysés e Aarão, e disseram a Pharaó: Assim diz o Senhor Deus d'Israel: Deixa ir o meu povo, para que me celebre uma festa no deserto.</p>
+<p><b>2.</b> Mas Pharaó disse: Quem é o Senhor, cuja voz eu ouvirei, para deixar ir Israel? não conheço o Senhor, nem tão pouco deixarei ir Israel.</p>
+<p><b>3.</b> E elles disseram: O Deus dos hebreos nos encontrou; portanto deixa-nos agora ir caminho de tres dias ao deserto, para que não venha sobre nós com pestilencia ou com espada.</p>
+<p><b>4.</b> Então disse-lhes o rei do Egypto: Moysés e Aarão, porque fazeis cessar o povo das suas obras? ide a vossas cargas.</p>
+<p><b>5.</b> E disse também Pharaó: Eis que o povo da terra já é muito, e vós fazeis cessal-os das suas cargas.</p>
+<p><b>6.</b> Portanto deu ordem Pharaó n'aquelle mesmo dia aos exactores do povo, e aos seus officiaes, dizendo:</p>
+<p><b>7.</b> D'aqui em diante não torneis a dar palha ao povo, para fazer tijolos, como fizestes hontem e antehontem: vão elles mesmos, e colham palhas para si.</p>
+<p><b>8.</b> E lhes imporeis a conta dos tijolos que fizeram hontem, e antehontem: nada diminuireis d'ela: porque elles estão ociosos; por isso clamam, dizendo: Vamos, sacrifiquemos ao nosso Deus.</p>
+<p><b>9.</b> Aggrave-se o serviço sobre estes homens, para que se occupem n'ele, e não confiem em palavras de mentira.</p>
+<p><b>10.</b> Então sairam os exactores do povo, e seus officiaes, e fallaram ao povo, dizendo: Assim diz Pharaó: Eu não vos darei palha;</p>
+<p><b>11.</b> Ide vós mesmos, e tomae vós palha d'onde a achardes: porque nada se diminuirá de vosso serviço.</p>
+<p><b>12.</b> Então o povo se espalhou por toda a terra do Egypto, a colher rastolho em lugar de palha.</p>
+<p><b>13.</b> E os exactores os apertavam, dizendo: Acabae vossa obra, a tarefa de cada dia, como quando havia palha.</p>
+<p><b>14.</b> E foram açoitados os officiaes dos filhos d'Israel, que os exactores de Pharaó tinham posto sobre elles, dizendo estes: Porque não acabastes vossa tarefa, fazendo tijolos como antes, assim também hontem e hoje?</p>
+<p><b>15.</b> Pelo que foram-se os officiaes dos filhos d'Israel, e clamaram a Pharaó, dizendo: Porque fazes assim a teus servos?</p>
+<p><b>16.</b> Palha não se dá a teus servos, e nos dizem: Fazei tijolos: e eis que teus servos são açoitados; porém o teu povo tem a culpa.</p>
+<p><b>17.</b> Mas ele disse: Vós sois ociosos: vós sois ociosos: por isso dizeis: Vamos, sacrifiquemos ao Senhor.</p>
+<p><b>18.</b> Ide pois agora, trabalhae: palha porém não se vos dará: comtudo, dareis a conta dos tijolos.</p>
+<p><b>19.</b> Então os officiaes dos filhos d'Israel viram-se em afflicção, porquanto se dizia: Nada diminuireis de vossos tijolos, da tarefa do dia no seu dia.</p>
+<p><b>20.</b> E encontraram a Moysés e a Aarão, que estavam defronte d'elles, quando sairam de Pharaó,</p>
+<p><b>21.</b> E disseram-lhes: O Senhor attente sobre vós, e julgue isso, porquanto fizeste feder o nosso cheiro diante de Pharaó, e diante de seus servos, dando-lhes a espada nas mãos, para nos matar.</p>
+<p><b>22.</b> Então se tornou Moysés ao Senhor, e disse: Senhor! porque fizeste mal a este povo? porque me enviaste?</p>
+<p><b>23.</b> Porque desde que entrei a Pharaó, para fallar em teu nome, ele maltratou a este povo; e de nenhuma sorte livraste o teu povo.</p>
+  `,
+  18: `
+<h3>Êxodo 6</h3>
+<p><b>1.</b> Então disse o Senhor a Moysés: Agora verás o que hei de fazer a Pharaó: porque por uma mão poderosa os deixará ir, sim, por uma mão poderosa os lançará de sua terra.</p>
+<p><b>2.</b> Fallou mais Deus a Moysés, e disse: Eu sou o Senhor,</p>
+<p><b>3.</b> E eu appareci a Abrahão, a Isaac, e a Jacó, como Deus o Todo-poderoso: mas pelo meu nome, o Senhor, não lhes fui perfeitamente conhecido.</p>
+<p><b>4.</b> E também estabeleci o meu concerto com elles, para dar-lhes a terra de Canaan, a terra de suas peregrinações, na qual foram peregrinos.</p>
+<p><b>5.</b> E também tenho ouvido o gemido dos filhos d'Israel, aos quaes os egypcios fazem servir, e me lembrei do meu concerto.</p>
+<p><b>6.</b> Portanto dize aos filhos de Israel: Eu sou o Senhor, e vos tirarei de debaixo das cargas dos egypcios, e vos resgatarei com braço estendido e com juizos grandes.</p>
+<p><b>7.</b> E eu vos tomarei por meu povo, e serei vosso Deus; e sabereis que eu sou o Senhor vosso Deus, que vos tiro de debaixo das cargas dos egypcios;</p>
+<p><b>8.</b> E eu vos levarei á terra, ácerca da qual levantei minha mão, que a daria a Abrahão, a Isaac, e a Jacó, e vol-a darei por herança, eu o Senhor.</p>
+<p><b>9.</b> D'este modo fallou Moysés aos filhos d'Israel, mas elles não ouviram a Moysés, por causa da ancia do espirito e da dura servidão.</p>
+<p><b>10.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>11.</b> Entra, e falla a Pharaó rei do Egypto, que deixe sair os filhos d'Israel da sua terra.</p>
+<p><b>12.</b> Moysés, porém, fallou perante o Senhor, dizendo: Eis que os filhos d'Israel me não teem ouvido; como pois Pharaó me ouvirá? também eu sou incircumciso dos labios.</p>
+<p><b>13.</b> Todavia o Senhor fallou a Moysés e a Aarão, e deu-lhes mandamento para os filhos de Israel, e para Pharaó rei do Egypto, para que tirassem os filhos de Israel da terra do Egypto.</p>
+<p><b>14.</b> Estas são as cabeças das casas de seus pais: Os filhos de Ruben, o primogenito de Israel: Hanoch e Pallu, Hezron e Carmi; estas são as familias de Ruben.</p>
+<p><b>15.</b> E os filhos de Simeão: Jemuel, e Jamin, e Ohad, e Jachin, e Zohar, e Shaul, filho de uma cananea; estas são as familias de Simeão.</p>
+<p><b>16.</b> E estes são os nomes dos filhos de Levi, segundo as suas gerações: Gerson, e Koath, e Merari: e os annos da vida de Levi foram cento e trinta e sete annos.</p>
+<p><b>17.</b> Os filhos de Gerson: Libni e Simei, segundo as suas familias;</p>
+<p><b>18.</b> E os filhos de Kohath: Amram, e Izhar, e Hebron, e Uzziel: e os annos da vida de Kohath foram cento e trinta e tres annos.</p>
+<p><b>19.</b> E os filhos de Merari: Mahali e Musi: estas são as familias de Levi, segundo as suas gerações.</p>
+<p><b>20.</b> E Amram tomou por mulher a Jochebed, sua tia, e ela pariu-lhe a Aarão e a Moysés: e os annos da vida de Amram foram cento e trinta e sete annos.</p>
+<p><b>21.</b> E os filhos de Izhar: Korah, e Nepheg, e Zichri.</p>
+<p><b>22.</b> E os filhos de Uzziel: Misael, e Elzaphan e Sithri.</p>
+<p><b>23.</b> E Aarão tomou por mulher a Eliseba, filha de Amminadab, irmã de Nahasson; e ela pariu-lhe a Nadab, e Abihu, Eleazar e Ithamar.</p>
+<p><b>24.</b> E os filhos de Korah: Assir, e Elkana, e Abiasaph: estas são as familias dos Korithas.</p>
+<p><b>25.</b> E Eleazar, filho de Aarão, tomou para si por mulher uma das filhas de Putiel, e ela pariu-lhe a Phineas: estas são as cabeças dos pais dos levitas, segundo as suas familias.</p>
+<p><b>26.</b> Estes são Aarão e Moysés, aos quaes o Senhor disse: Tirae os filhos de Israel da terra do Egypto, segundo os seus exercitos.</p>
+<p><b>27.</b> Estes são os que fallaram a Pharaó, rei do Egypto, para que tirasse do Egypto os filhos de Israel: estes são Moysés e Aarão.</p>
+<p><b>28.</b> E aconteceu que n'aquelle dia, quando o Senhor fallou a Moysés na terra do Egypto,</p>
+<p><b>29.</b> Fallou o Senhor a Moysés, dizendo: Eu sou o Senhor; falla a Pharaó, rei do Egypto, tudo quanto eu te digo a ti.</p>
+<p><b>30.</b> Então disse Moysés perante o Senhor: Eis que eu sou incircumciso dos labios; como pois Pharaó me ouvirá?</p>
+<h3>Êxodo 7</h3>
+<p><b>1.</b> Então disse o Senhor a Moysés: Eis que te tenho posto por Deus sobre Pharaó, e Aarão, teu irmão, será o teu propheta.</p>
+<p><b>2.</b> Tu fallarás tudo o que eu te mandar: e Aarão teu irmão fallará a Pharaó, que deixe ir os filhos de Israel da sua terra.</p>
+<p><b>3.</b> Eu, porém, endurecerei o coração de Pharaó, e multiplicarei na terra do Egypto os meus signaes e as minhas maravilhas.</p>
+<p><b>4.</b> Pharaó pois não vos ouvirá; e eu porei minha mão sobre o Egypto, e tirarei meus exercitos, meu povo, os filhos de Israel, da terra do Egypto, com grandes juizos.</p>
+<p><b>5.</b> Então os egypcios saberão que eu sou o Senhor, quando estender a minha mão sobre o Egypto, e tirar os filhos de Israel do meio d'elles.</p>
+<p><b>6.</b> Então fez Moysés e Aarão; como o Senhor lhes ordenara, assim fizeram.</p>
+<p><b>7.</b> E Moysés era da edade de oitenta annos, e Aarão da edade de oitenta e tres annos, quando fallaram a Pharaó.</p>
+<p><b>8.</b> E o Senhor fallou a Moysés e a Aarão, dizendo:</p>
+<p><b>9.</b> Quando Pharaó vos fallar, dizendo: Fazei por vós algum milagre; dirás a Aarão: Toma a tua vara, e lança-a diante de Pharaó; e se tornará em serpente.</p>
+<p><b>10.</b> Então Moysés e Aarão entraram a Pharaó, e fizeram assim como o Senhor ordenara: e lançou Aarão a sua vara diante de Pharaó, e diante dos seus servos, e tornou-se em serpente.</p>
+<p><b>11.</b> E Pharaó também chamou os sabios e encantadores: e os magos do Egypto fizeram também o mesmo com os seus encantamentos,</p>
+<p><b>12.</b> Porque cada um lançou sua vara, e tornaram-se em serpentes: mas a vara de Aarão tragou as varas d'elles.</p>
+<p><b>13.</b> Porém o coração de Pharaó se endureceu, e não os ouviu, como o Senhor tinha dito.</p>
+<p><b>14.</b> Então disse o Senhor a Moysés: O coração de Pharaó está aggravado: recusa deixar ir o povo.</p>
+<p><b>15.</b> Vai pela manhã a Pharaó: eis que ele sairá ás aguas: põe-te em frente d'ele na praia do rio, e tomarás em tua mão a vara que se tornou em cobra.</p>
+<p><b>16.</b> E lhe dirás: O Senhor, o Deus dos hebreos, me tem enviado a ti, dizendo: Deixa ir o meu povo, para que me sirva no deserto; porém eis que até agora não tens ouvido.</p>
+<p><b>17.</b> Assim diz o Senhor: N'isto saberás que eu sou o Senhor: Eis que eu com esta vara, que tenho em minha mão, ferirei as aguas que estão no rio, e tornar-se-hão em sangue.</p>
+<p><b>18.</b> E os peixes, que estão no rio, morrerão, e o rio federá; e os egypcios nausear-se-hão, bebendo a agua do rio.</p>
+<p><b>19.</b> Disse mais o Senhor a Moysés: Dize a Aarão: Toma tu a vara, e estende a tua mão sobre as aguas do Egypto, sobre as suas correntes, sobre os seus rios, e sobre os seus tanques, e sobre todo o ajuntamento das suas aguas, para que se tornem em sangue: e haja sangue em toda a terra do Egypto, assim nos vasos de madeira como nos de pedra.</p>
+<p><b>20.</b> E Moysés e Aarão fizeram assim como o Senhor tinha mandado: e levantou a vara, e feriu as aguas que estavam no rio, diante dos olhos de Pharaó, e diante dos olhos de seus servos; e todas as aguas do rio se tornaram em sangue.</p>
+<p><b>21.</b> E os peixes, que estavam no rio, morreram, e o rio fedeu, que os egypcios não podiam beber a agua do rio: e houve sangue por toda a terra do Egypto.</p>
+<p><b>22.</b> Porém os magos do Egypto também fizeram o mesmo com os seus encantamentos; de maneira que o coração de Pharaó se endureceu, e não os ouviu, como o Senhor tinha dito.</p>
+<p><b>23.</b> E virou-se Pharaó, e foi para sua casa: nem ainda n'isto poz seu coração.</p>
+<p><b>24.</b> E todos os egypcios cavaram poços junto ao rio, para beberem agua; porquanto não podiam beber das aguas do rio.</p>
+<p><b>25.</b> Assim se cumpriram sete dias, depois que o Senhor ferira o rio.</p>
+<h3>Êxodo 8</h3>
+<p><b>1.</b> Depois disse o Senhor a Moysés: Entra a Pharaó, e dize-lhe: Assim diz o Senhor: Deixa ir o meu povo, para que me sirva.</p>
+<p><b>2.</b> E se recusares deixal-o ir, eis que ferirei com rãs todos os teus termos.</p>
+<p><b>3.</b> E o rio creará rãs, que subirão e virão á tua casa, e ao teu dormitorio, e sobre a tua cama, e ás casas dos teus servos, e sobre o teu povo, e aos teus fornos, e ás tuas amassadeiras.</p>
+<p><b>4.</b> E as rãs subirão sobre ti, e sobre o teu povo, e sobre todos os teus servos.</p>
+<p><b>5.</b> Disse mais o Senhor a Moysés: Dize a Aarão: Estende a tua mão com tua vara sobre as correntes, e sobre os rios, e sobre os tanques, e faze subir rãs sobre a terra do Egypto.</p>
+<p><b>6.</b> E Aarão estendeu a sua mão sobre as aguas do Egypto, e subiram rãs, e cobriram a terra do Egypto.</p>
+<p><b>7.</b> Então os magos fizeram o mesmo com os seus encantamentos: e fizeram subir rãs sobre a terra do Egypto.</p>
+<p><b>8.</b> E Pharaó chamou a Moysés e a Aarão, e disse: Rogae ao Senhor que tire as rãs de mim e do meu povo; depois deixarei ir o povo, para que sacrifiquem ao Senhor.</p>
+<p><b>9.</b> E Moysés disse a Pharaó: Tu tenhas a honra sobre mim: Quando orarei por ti, e pelos teus servos, e por teu povo, para tirar as rãs de ti, e das suas casas, que sómente fiquem no rio?</p>
+<p><b>10.</b> E ele disse: Ámanhã. E Moysés disse: Seja conforme á tua palavra, para que saibas que ninguem ha como o Senhor nosso Deus.</p>
+<p><b>11.</b> E as rãs apartar-se-hão de ti, e das tuas casas, e dos teus servos, e do teu povo: sómente ficarão no rio.</p>
+<p><b>12.</b> Então saiu Moysés e Aarão de Pharaó: e Moysés clamou ao Senhor por causa das rãs que tinha posto sobre Pharaó,</p>
+<p><b>13.</b> E o Senhor fez conforme á palavra de Moysés: e as rãs morreram nas casas, nos pateos, e nos campos,</p>
+<p><b>14.</b> E ajuntaram-as em montões, e a terra fedeu.</p>
+<p><b>15.</b> Vendo pois Pharaó que havia descanço, aggravou o seu coração, e não os ouviu, como o Senhor tinha dito.</p>
+<p><b>16.</b> Disse mais o Senhor a Moysés: Dize a Aarão: Estende a tua vara, e fere o pó da terra, para que se torne em piolhos por toda a terra do Egypto.</p>
+<p><b>17.</b> E fizeram assim; porque Aarão estendeu a sua mão com a sua vara, e feriu o pó da terra, e havia muitos piolhos nos homens e no gado: todo o pó da terra se tornou em piolhos em toda a terra do Egypto.</p>
+<p><b>18.</b> E os magos fizeram também assim com os seus encantamentos para produzir piolhos, mas não poderam: e havia piolhos nos homens e no gado.</p>
+<p><b>19.</b> Então disseram os magos a Pharaó: Isto é o dedo de Deus. Porém o coração de Pharaó se endureceu, e não os ouvia, como o Senhor tinha dito.</p>
+<p><b>20.</b> Disse mais o Senhor a Moysés: Levanta-te pela manhã cedo, e põe-te diante de Pharaó; eis que ele sairá ás aguas, e dize-lhe: Assim diz o Senhor: Deixa ir o meu povo, para que me sirva.</p>
+<p><b>21.</b> Porque se não deixares ir o meu povo, eis que enviarei enxames de moscas sobre ti, e sobre os teus servos, e sobre o teu povo, e á tuas casas; e as casas dos egypcios se encherão d'estes enxames, e também a terra em que elles estiverem.</p>
+<p><b>22.</b> E n'aquelle dia eu separarei a terra de Goshen, em que meu povo habita, que n'ela não haja enxames de moscas, para que saibas que eu sou o Senhor no meio d'esta terra.</p>
+<p><b>23.</b> E porei separação entre o meu povo e o teu povo: ámanhã será este signal.</p>
+<p><b>24.</b> E o Senhor fez assim; e vieram grandes enxames de moscas á casa de Pharaó, e ás casas dos seus servos, e sobre toda a terra do Egypto: a terra foi corrompida d'estes enxames.</p>
+<p><b>25.</b> Então chamou Pharaó a Moysés e a Aarão, e disse: Ide, e sacrificae ao vosso Deus n'esta terra.</p>
+<p><b>26.</b> E Moysés disse: Não convem que façamos assim, porque sacrificariamos ao Senhor nosso Deus a abominação dos egypcios: eis que se sacrificassemos a abominação dos egypcios perante os seus olhos, não nos apedrejariam elles?</p>
+<p><b>27.</b> Deixa-nos ir caminho de tres dias ao deserto, para que sacrifiquemos ao Senhor nosso Deus, como ele nos dirá.</p>
+<p><b>28.</b> Então disse Pharaó: Deixar-vos-hei ir, para que sacrifiqueis ao Senhor vosso Deus no deserto; sómente que, indo, não vades longe; orae também por mim.</p>
+<p><b>29.</b> E Moysés disse: Eis que saio de ti, e orarei ao Senhor, que estes enxames de moscas se retirem ámanhã de Pharaó, dos seus servos, e do seu povo: sómente que Pharaó não mais me engane, não deixando ir a este povo para sacrificar ao Senhor.</p>
+<p><b>30.</b> Então saiu Moysés de Pharaó, e orou ao Senhor,</p>
+<p><b>31.</b> E fez o Senhor conforme á palavra de Moysés, e os enxames de moscas se retiraram de Pharaó, dos seus servos, e do seu povo: não ficou uma só.</p>
+<p><b>32.</b> Mas aggravou Pharaó ainda esta vez seu coração, e não deixou ir o povo.</p>
+  `,
+  19: `
+<h3>Êxodo 9</h3>
+<p><b>1.</b> Depois o Senhor disse a Moysés: Entra a Pharaó, e dize-lhe: Assim diz o Senhor, o Deus dos hebreos: Deixa ir o meu povo, para que me sirva.</p>
+<p><b>2.</b> Porque se recusares de os deixar ir, e ainda por força os detiveres,</p>
+<p><b>3.</b> Eis que a mão do Senhor será sobre teu gado, que está no campo, sobre os cavallos, sobre os jumentos, sobre os camelos, sobre os bois, e sobre as ovelhas, com pestilencia gravissima.</p>
+<p><b>4.</b> E o Senhor fará separação entre o gado dos israelitas, e o gado dos egypcios, que nada morra de tudo o que fôr dos filhos d'Israel.</p>
+<p><b>5.</b> E o Senhor assignalou certo tempo, dizendo: Ámanhã fará o Senhor esta coisa na terra.</p>
+<p><b>6.</b> E o Senhor fez esta coisa no dia seguinte, e todo o gado dos egypcios morreu: porém do gado dos filhos d'Israel não morreu nenhum.</p>
+<p><b>7.</b> E Pharaó enviou a ver, e eis que do gado d'Israel não morrera nenhum: porém o coração de Pharaó se aggravou, e não deixou ir o povo.</p>
+<p><b>8.</b> Então disse o Senhor a Moysés e a Aarão: Tomae vossos punhos cheios da cinza do forno, e Moysés a espalhe para o céu diante dos olhos de Pharaó;</p>
+<p><b>9.</b> E tornar-se-ha em pó miudo sobre toda a terra do Egypto, e se tornará em sarna, que arrebente em ulceras nos homens e no gado, por toda a terra do Egypto.</p>
+<p><b>10.</b> E elles tomaram a cinza do forno, e pozeram-se diante de Pharaó, e Moysés a espalhou para o céu: e tornou-se em sarna, que arrebentava em ulceras nos homens e no gado;</p>
+<p><b>11.</b> De maneira que os magos não podiam parar diante de Moysés, por causa da sarna; porque havia sarna em os magos, e em todos os egypcios.</p>
+<p><b>12.</b> Porém o Senhor endureceu o coração de Pharaó, e não os ouviu, como o Senhor tinha dito a Moysés.</p>
+<p><b>13.</b> Então disse o Senhor a Moysés: Levanta-te pela manhã cedo, e põe-te diante de Pharaó, e dize-lhe: Assim diz o Senhor, o Deus dos hebreos: Deixa ir o meu povo, para que me sirva;</p>
+<p><b>14.</b> Porque esta vez enviarei todas as minhas pragas sobre o teu coração, e sobre os teus servos, e sobre o teu povo, para que saibas que não ha outro como Eu em toda a terra.</p>
+<p><b>15.</b> Porque agora tenho estendido minha mão, para te ferir a ti e ao teu povo com pestilencia, e para que sejas destruido da terra;</p>
+<p><b>16.</b> Mas devéras para isto te levantei, para mostrar minha potencia em ti, e para que o meu nome seja annunciado em toda a terra.</p>
+<p><b>17.</b> Tu ainda te levantas contra o meu povo, para não os deixar ir?</p>
+<p><b>18.</b> Eis que ámanhã por este tempo farei chover saraiva mui grave, qual nunca houve no Egypto, desde o dia em que foi fundado até agora.</p>
+<p><b>19.</b> Agora pois envia, recolhe o teu gado, e tudo o que tens no campo; todo o homem e animal, que fôr achado no campo, e não fôr recolhido á casa, a saraiva cairá sobre elles, e morrerão.</p>
+<p><b>20.</b> Quem dos servos de Pharaó temia a palavra do Senhor, fez fugir os seus servos e o seu gado para as casas;</p>
+<p><b>21.</b> Mas aquelle que não tinha applicado a palavra do Senhor ao seu coração, deixou os seus servos e o seu gado no campo.</p>
+<p><b>22.</b> Então disse o Senhor a Moysés: Estende a tua mão para o céu, e haverá saraiva em toda a terra do Egypto, sobre os homens e sobre o gado, e sobre toda a herva do campo na terra de Egypto.</p>
+<p><b>23.</b> E Moysés estendeu a sua vara para o céu, e o Senhor deu trovões e saraiva, e fogo corria pela terra; e o Senhor fez chover saraiva sobre a terra do Egypto.</p>
+<p><b>24.</b> E havia saraiva, e fogo misturado entre a saraiva, mui grave, qual nunca houve em toda a terra do Egypto, desde que veiu a ser uma nação.</p>
+<p><b>25.</b> E a saraiva feriu, em toda a terra do Egypto, tudo quanto havia no campo, desde os homens até aos animaes: também a saraiva feriu toda a herva do campo, e quebrou todas as arvores do campo.</p>
+<p><b>26.</b> Sómente na terra de Goshen, onde estavam, os filhos de Israel, não havia saraiva.</p>
+<p><b>27.</b> Então Pharaó enviou para chamar a Moysés e a Aarão, e disse-lhes: Esta vez pequei; o Senhor é justo, mas eu e o meu povo impios.</p>
+<p><b>28.</b> Orae ao Senhor (pois que basta) para que não haja mais trovões de Deus nem saraiva; e eu vos deixarei ir, e não ficareis mais aqui.</p>
+<p><b>29.</b> Então lhe disse Moysés: Em saindo da cidade estenderei minhas mãos ao Senhor: os trovões cessarão, e não haverá mais saraiva; para que saibas que a terra é do Senhor.</p>
+<p><b>30.</b> Todavia, quanto a ti e aos teus servos, eu sei que ainda não temereis diante do Senhor Deus.</p>
+<p><b>31.</b> E o linho e a cevada foram feridos, porque a cevada já estava na espiga, e o linho na cana,</p>
+<p><b>32.</b> Mas o trigo e o centeio não foram feridos, porque estavam cobertos.</p>
+<p><b>33.</b> Saiu pois Moysés de Pharaó, da cidade, e estendeu as suas mãos ao Senhor: e cessaram os trovões e a saraiva, e a chuva não caiu mais sobre a terra.</p>
+<p><b>34.</b> Vendo Pharaó que cessou a chuva, e a saraiva, e os trovões, continuou em peccar: e aggravou o seu coração, ele e os seus servos.</p>
+<p><b>35.</b> Assim o coração de Pharaó se endureceu, e não deixou ir os filhos de Israel, como o Senhor tinha dito por Moysés.</p>
+<h3>Êxodo 10</h3>
+<p><b>1.</b> Depois disse o Senhor a Moysés: Entra a Pharaó, porque tenho aggravado o seu coração, e o coração de seus servos, para fazer estes meus signaes no meio d'ele,</p>
+<p><b>2.</b> E para que contes aos ouvidos de teus filhos, e dos filhos de teus filhos, as coisas que obrei no Egypto, e os meus signaes, que tenho feito entre elles: para que saibaes que eu sou o Senhor.</p>
+<p><b>3.</b> Assim foram Moysés e Aarão a Pharaó, e disseram-lhe: Assim diz o Senhor, o Deus dos hebreos: Até quando recusas humilhar-te diante de mim? deixa ir o meu povo, para que me sirva;</p>
+<p><b>4.</b> Porque se ainda recusares deixar ir o meu povo, eis que trarei ámanhã gafanhotos aos teus termos,</p>
+<p><b>5.</b> E cobrirão a face da terra, que a terra não se poderá ver; e elles comerão o resto do que escapou, o que vos ficou da saraiva: também comerão toda a arvore que vos cresce no campo;</p>
+<p><b>6.</b> E encherão as tuas casas, e as casas de todos os teus servos, e as casas de todos os egypcios, quaes nunca viram teus pais, nem os pais de teus pais, desde o dia, era que elles foram sobre a terra até ao dia de hoje. E virou-se, e saiu da presença de Pharaó.</p>
+<p><b>7.</b> E os servos de Pharaó disseram-lhe: Até quando este nos ha de ser por laço? deixa ir os homens, para que sirvam ao Senhor seu Deus: ainda não sabes que o Egypto está destruido?</p>
+<p><b>8.</b> Então Moysés e Aarão foram levados outra vez a Pharaó, e ele disse-lhes: Ide, servi ao Senhor vosso Deus. Quaes são os que hão de ir?</p>
+<p><b>9.</b> E Moysés disse: Havemos de ir com os nossos meninos, e com os nossos velhos; com os nossos filhos, e com as nossas filhas, com as nossas ovelhas, e com os nossos bois havemos de ir; porque festa do Senhor temos.</p>
+<p><b>10.</b> Então ele lhes disse: Seja o Senhor assim comvosco, como eu vos deixarei ir a vós e a vossos filhos: olhae que ha mal diante da vossa face.</p>
+<p><b>11.</b> Não será assim: andae agora vós, varões, e servi ao Senhor; pois isso é o que pedistes. E os empuxaram da face de Pharaó.</p>
+<p><b>12.</b> Então disse o Senhor a Moysés: Estende a tua mão sobre a terra do Egypto pelos gafanhotos, para que venham sobre a terra do Egypto, e comam toda a herva da terra, tudo o que deixou a saraiva.</p>
+<p><b>13.</b> Então estendeu Moysés sua vara sobre a terra do Egypto, e o Senhor trouxe sobre a terra um vento oriental todo aquelle dia e toda aquella noite: e aconteceu que pela manhã o vento oriental trouxe os gafanhotos.</p>
+<p><b>14.</b> E vieram os gafanhotos sobre toda a terra do Egypto, e assentaram-se sobre todos os termos do Egypto; mui graves foram; antes d'estes nunca houve taes gafanhotos, nem depois d'elles virão outros taes.</p>
+<p><b>15.</b> Porque cobriram a face de toda a terra, de modo que a terra se escureceu; e comeram toda a herva da terra, e todo o fruto das arvores, que deixara a saraiva; e não ficou alguma verdura nas arvores, nem na herva do campo, em toda a terra do Egypto.</p>
+<p><b>16.</b> Então Pharaó se apressou a chamar a Moysés e a Aarão, e disse: Pequei contra o Senhor vosso Deus, e contra vós.</p>
+<p><b>17.</b> Agora, pois, peço-vos que perdoeis o meu peccado sómente d'esta vez, e que oreis ao Senhor vosso Deus que tire de mim sómente esta morte.</p>
+<p><b>18.</b> E saiu da presença de Pharaó, e orou ao Senhor.</p>
+<p><b>19.</b> Então o Senhor trouxe um vento occidental fortissimo, o qual levantou os gafanhotos e os lançou no Mar Vermelho; nem ainda um gafanhoto ficou em todos os termos do Egypto.</p>
+<p><b>20.</b> O Senhor, porém, endureceu o coração de Pharaó, e não deixou ir os filhos de Israel.</p>
+<p><b>21.</b> Então disse o Senhor a Moysés: Estende a tua mão para o céu, e virão trevas sobre a terra do Egypto, trevas que se apalpem.</p>
+<p><b>22.</b> E Moysés estendeu a sua mão para o céu, e houve trevas espessas em toda a terra do Egypto por tres dias.</p>
+<p><b>23.</b> Não viu um ao outro, e ninguem se levantou do seu lugar por tres dias; mas todos os filhos de Israel tinham luz em suas habitações.</p>
+<p><b>24.</b> Então Pharaó chamou a Moysés, e disse: Ide, servi ao Senhor: sómente fiquem vossas ovelhas e vossas vaccas: vão também comvosco as vossas creanças.</p>
+<p><b>25.</b> Moysés, porém, disse: Tu também darás em nossas mãos sacrificios e holocaustos, que offereçamos ao Senhor nosso Deus.</p>
+<p><b>26.</b> E também o nosso gado ha de ir comnosco, nem uma unha ficará; porque d'aquelle havemos de tomar, para servir ao Senhor nosso Deus: porque não sabemos com que havemos de servir ao Senhor, até que cheguemos lá.</p>
+<p><b>27.</b> O Senhor, porém, endureceu o coração de Pharaó, e não os quiz deixar ir.</p>
+<p><b>28.</b> E disse-lhe Pharaó: Vai-te de mim, guarda-te que não mais vejas o meu rosto: porque no dia em que vires o meu rosto, morrerás.</p>
+<p><b>29.</b> E disse Moysés: Bem disseste; eu nunca mais verei o teu rosto.</p>
+<h3>Êxodo 11</h3>
+<p><b>1.</b> E o senhor dissera a Moysés: Ainda uma praga trarei sobre Pharaó e sobre o Egypto: depois vos deixarei ir d'aqui: e, quando vos deixar ir totalmente, a toda a pressa vos lançará d'aqui.</p>
+<p><b>2.</b> Falla agora aos ouvidos do povo, que cada varão peça ao seu visinho, e cada mulher á sua visinha, vasos de prata e vasos de oiro.</p>
+<p><b>3.</b> E o Senhor deu graça ao povo aos olhos dos egypcios; também o varão Moysés era mui grande na terra do Egypto, aos olhos dos servos de Pharaó, e aos olhos do povo.</p>
+<p><b>4.</b> Disse mais Moysés: Assim o Senhor tem dito: Á meia noite eu sairei pelo meio do Egypto;</p>
+<p><b>5.</b> E todo o primogenito na terra do Egypto morrerá, desde o primogenito de Pharaó, que houvera de assentar-se sobre o seu throno, até ao primogenito da serva que está detraz da mó, e todo o primogenito dos animaes.</p>
+<p><b>6.</b> E haverá grande clamor em toda a terra do Egypto, qual nunca houve similhante e nunca haverá;</p>
+<p><b>7.</b> Mas entre todos os filhos de Israel nem ainda um cão moverá a sua lingua, desde os homens até aos animaes, para que saibaes que o Senhor fez differença entre os egypcios e os israelitas.</p>
+<p><b>8.</b> Então todos estes teus servos descerão a mim, e se inclinarão diante de mim, dizendo: Sae tu, e todo o povo que te segue as pisadas; e depois eu sairei. E saiu de Pharaó em ardor de ira.</p>
+<p><b>9.</b> O Senhor dissera a Moysés: Pharaó vos não ouvirá, para que as minhas maravilhas se multipliquem na terra do Egypto.</p>
+<p><b>10.</b> E Moysés e Aarão fizeram todas estas maravilhas diante de Pharaó; mas o Senhor endureceu o coração de Pharaó, que não deixou ir os filhos de Israel da sua terra.</p>
+  `,
+  20: `
+<h3>Êxodo 12</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés e a Aarão na terra do Egypto, dizendo:</p>
+<p><b>2.</b> Este mesmo mez vos será o principio dos mezes: este vos será o primeiro dos mezes do anno.</p>
+<p><b>3.</b> Fallae a toda a congregação d'Israel, dizendo: Aos dez d'este mez tome cada um para si um cordeiro, segundo as casas dos pais, um cordeiro para cada casa.</p>
+<p><b>4.</b> Mas se a casa fôr pequena para um cordeiro, então ele tome a seu visinho perto de sua casa, conforme ao numero das almas: cada um conforme ao seu comer, fareis a conta conforme ao cordeiro.</p>
+<p><b>5.</b> O cordeiro, ou cabrito, será sem macula, um macho de um anno, o qual tomareis das ovelhas ou das cabras,</p>
+<p><b>6.</b> E o guardareis até ao decimo quarto dia d'este mez, e todo o ajuntamento da congregação de Israel o sacrificará á tarde.</p>
+<p><b>7.</b> E tomarão do sangue, e pol-o-hão em ambas as umbreiras, e na lumieira da porta, nas casas em que o comerão.</p>
+<p><b>8.</b> E n'aquella noite comerão a carne assada no fogo, com pães asmos; com hervas amargosas a comerão.</p>
+<p><b>9.</b> Não comereis d'ele crú, nem cozido em agua, senão assado ao fogo, a sua cabeça com os seus pés e com a sua fressura.</p>
+<p><b>10.</b> E nada d'ele deixareis até ámanhã: mas o que d'ele ficar até ámanhã, queimareis no fogo.</p>
+<p><b>11.</b> Assim pois o comereis: os vossos lombos cingidos, os vossos sapatos nos pés, e o vosso cajado na mão: e o comereis apressadamente: esta é a paschoa do Senhor.</p>
+<p><b>12.</b> E eu passarei pela terra do Egypto esta noite, e ferirei todo o primogenito na terra do Egypto, desde os homens até aos animaes; e em todos os deuses do Egypto farei juizos, Eu sou o Senhor.</p>
+<p><b>13.</b> E aquelle sangue vos será por signal nas casas em que estiverdes; vendo eu sangue, passarei por cima de vós, e não haverá entre vós praga de mortandade, quando eu ferir a terra do Egypto.</p>
+<p><b>14.</b> E este dia vos será por memoria, e celebral-o-heis por festa ao Senhor: nas vossas gerações o celebrareis por estatuto perpetuo.</p>
+<p><b>15.</b> Sete dias comereis pães asmos; ao primeiro dia tirareis o fermento das vossas casas; porque qualquer que comer pão levedado, desde o primeiro até ao setimo dia, aquella alma será cortada d'Israel.</p>
+<p><b>16.</b> E ao primeiro dia haverá sancta convocação; também ao setimo dia tereis sancta convocação: nenhuma obra se fará n'elles, senão o que cada alma houver de comer; isso sómente apromptareis para vós.</p>
+<p><b>17.</b> Guardae pois a festa dos pães asmos, porque n'aquelle mesmo dia tirei vossos exercitos da terra do Egypto: pelo que guardareis a este dia nas vossas gerações por estatuto perpetuo.</p>
+<p><b>18.</b> No primeiro mez, aos quatorze dias do mez, á tarde, comereis pães asmos até vinte e um do mez á tarde.</p>
+<p><b>19.</b> Por sete dias não se ache nenhum fermento nas vossas casas: porque qualquer que comer pão levedado, aquella alma será cortada da congregação de Israel, assim o estrangeiro como o natural da terra.</p>
+<p><b>20.</b> Nenhuma coisa levedada comereis; em todas as vossas habitações comereis pães asmos.</p>
+<p><b>21.</b> Chamou pois Moysés a todos os anciãos de Israel, e disse-lhes: Escolhei e tomae vós cordeiros para vossas familias, e sacrificae a paschoa.</p>
+<p><b>22.</b> Então tomae um mólho de hyssopo, e molhae-o no sangue que estiver na bacia, e mettei na lumieira da porta, e em ambas as umbreiras, do sangue que estiver na bacia, porém nenhum de vós saia da porta da sua casa até á manhã.</p>
+<p><b>23.</b> Porque o Senhor passará para ferir aos egypcios, porém quando vir o sangue na lumieira da porta, e em ambas as umbreiras, o Senhor passará aquella porta, e não deixará ao destruidor entrar em vossas casas, para vos ferir.</p>
+<p><b>24.</b> Portanto guardae isto por estatuto para vós, e para vossos filhos para sempre.</p>
+<p><b>25.</b> E acontecerá que, quando entrardes na terra que o Senhor vos dará, como tem dito, guardareis este culto.</p>
+<p><b>26.</b> E acontecerá que, quando vossos filhos vos disserem: Que culto é este vosso?</p>
+<p><b>27.</b> Então direis: Este é o sacrificio da paschoa ao Senhor, que passou as casas dos filhos d'Israel no Egypto, quando feriu aos egypcios, e livrou as nossas casas. Então o povo inclinou-se, e adorou.</p>
+<p><b>28.</b> E foram os filhos d'Israel, e fizeram isso; como o Senhor ordenara a Moysés e a Aarão, assim fizeram.</p>
+<p><b>29.</b> E aconteceu, á meia noite, que o Senhor feriu a todos os primogenitos na terra do Egypto, desde o primogenito de Pharaó, que se sentava em seu throno, até ao primogenito do captivo que estava no carcere, e todos os primogenitos dos animaes.</p>
+<p><b>30.</b> E Pharaó levantou-se de noite, ele e todos os seus servos, e todos os egypcios; e havia grande clamor no Egypto, porque não havia casa em que não houvesse um morto.</p>
+<p><b>31.</b> Então chamou a Moysés e a Aarão de noite, e disse: Levantae-vos, sahi do meio do meu povo, tanto vós como os filhos d'Israel: e ide, servi ao Senhor, como tendes dito.</p>
+<p><b>32.</b> Levae também comvosco vossas ovelhas e vossas vaccas, como tendes dito; e ide, e abençoae-me também a mim.</p>
+<p><b>33.</b> E os egypcios apertavam ao povo, apressando-se para lançal-os da terra; porque diziam: Todos somos mortos.</p>
+<p><b>34.</b> E o povo tomou a sua massa, antes que levedasse, as suas amassadeiras atadas em seus vestidos, sobre seus hombros.</p>
+<p><b>35.</b> Fizeram pois os filhos de Israel conforme á palavra de Moysés, e pediram aos egypcios vasos de prata, e vasos de oiro, e vestidos.</p>
+<p><b>36.</b> E o Senhor deu graça ao povo em os olhos dos egypcios, e emprestavam-lhes; e elles despojavam aos egypcios.</p>
+<p><b>37.</b> Assim partiram os filhos de Israel de Rameses para Succoth, coisa de seiscentos mil de pé, sómente de varões, sem contar os meninos.</p>
+<p><b>38.</b> E subiu também com elles muita mistura de gente, e ovelhas, e vaccas, uma grande multidão de gado.</p>
+<p><b>39.</b> E cozeram bolos asmos da massa que levaram do Egypto, porque não se tinha levedado, porquanto foram lançados do Egypto; e não se poderam deter, nem ainda se prepararam comida.</p>
+<p><b>40.</b> O tempo que os filhos de Israel habitaram no Egypto foi de quatrocentos e trinta annos.</p>
+<p><b>41.</b> E aconteceu, passados os quatrocentos e trinta annos, n'aquelle mesmo dia succedeu que todos os exercitos do Senhor sairam da terra do Egypto.</p>
+<p><b>42.</b> Esta noite se guardará ao Senhor, porque n'ela os tirou da terra do Egypto: esta é a noite do Senhor, que devem guardar todos os filhos de Israel nas suas gerações.</p>
+<p><b>43.</b> Disse mais o Senhor a Moysés e a Aarão: Esta é a ordenança da paschoa; nenhum filho do estrangeiro comerá d'ela.</p>
+<p><b>44.</b> Porém todo o servo de qualquer, comprado por dinheiro, depois que o houveres circumcidado, então comerá d'ela.</p>
+<p><b>45.</b> O estrangeiro e o assalariado não comerão d'ela.</p>
+<p><b>46.</b> N'uma casa se comerá; não levarás d'aquella carne fóra da casa, nem d'ela quebrareis osso.</p>
+<p><b>47.</b> Toda a congregação de Israel o fará.</p>
+<p><b>48.</b> Porém se algum estrangeiro se hospedar contigo, e quizer celebrar a paschoa ao Senhor, seja-lhe circumcidado todo o macho, e então chegará a celebral-a, e será como o natural da terra; mas nenhum incircumciso comerá d'ela.</p>
+<p><b>49.</b> Uma mesma lei haja para o natural, e para o estrangeiro que peregrinar entre vós.</p>
+<p><b>50.</b> E todos os filhos de Israel o fizeram: como o Senhor ordenara a Moysés e a Aarão, assim fizeram.</p>
+<p><b>51.</b> E aconteceu n'aquelle mesmo dia que o Senhor tirou os filhos de Israel da terra do Egypto, segundo os seus exercitos.</p>
+<h3>Êxodo 13</h3>
+<p><b>1.</b> Então fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Sanctifica-me todo o primogenito, o que abrir toda a madre entre os filhos de Israel, de homens e de animaes: porque meu é.</p>
+<p><b>3.</b> E Moysés disse ao povo: Lembrae-vos d'este mesmo dia, em que saistes do Egypto, da casa da servidão; pois com mão forte o Senhor vos tirou d'aqui: portanto não comereis pão levedado.</p>
+<p><b>4.</b> Hoje, no mez de Abib, vós sahis.</p>
+<p><b>5.</b> E acontecerá que, quando o Senhor te houver mettido na terra dos cananeos, e dos hetheos, e dos amorrheos, e dos heveos, e dos jebuzeos, a qual jurou a teus pais que t'a daria, terra que mana leite e mel, guardarás este culto n'este mez.</p>
+<p><b>6.</b> Sete dias comerãs pães asmos; e ao setimo dia haverá festa ao Senhor.</p>
+<p><b>7.</b> Sete dias se comerão pães asmos, e o levedado não se verá contigo, nem ainda fermento será visto em todos os teus termos.</p>
+<p><b>8.</b> E n'aquelle mesmo dia farás saber a teu filho, dizendo: Isto é pelo que o Senhor me tem feito, quando eu sahi do Egypto.</p>
+<p><b>9.</b> E te será por signal sobre tua mão, e por lembrança entre teus olhos; para que a lei do Senhor esteja em tua bocca: porquanto com mão forte o Senhor te tirou do Egypto.</p>
+<p><b>10.</b> Portanto tu guardarás este estatuto a seu tempo, de anno em anno.</p>
+<p><b>11.</b> Tambem acontecerá que, quando o Senhor te houver mettido na terra dos cananeos, como jurou a ti e a teus pais, quando t'a houver dado,</p>
+<p><b>12.</b> Farás passar ao Senhor tudo o que abrir a madre, e tudo o que abrir a madre do fruto dos animaes que terás: os machos serão do Senhor.</p>
+<p><b>13.</b> Porém tudo o que abrir a madre da jumenta, resgatarás com cordeiro; e se o não resgatares cortar-lhe-has a cabeça: mas todo o primogenito do homem entre teus filhos resgatarás.</p>
+<p><b>14.</b> Se acontecer que teu filho no tempo futuro te pergunte, dizendo: Que é isto? dir-lhe-has: O Senhor nos tirou com mão forte do Egypto, da casa da servidão.</p>
+<p><b>15.</b> Porque succedeu que, endurecendo-se Pharaó, para não nos deixar ir, o Senhor matou todos os primogenitos na terra do Egypto, do primogenito do homem até ao primogenito dos animaes: por isso eu sacrifico ao Senhor os machos de tudo que abre a madre; porém a todo o primogenito de meus filhos eu resgato.</p>
+<p><b>16.</b> E será por signal sobre tua mão, e por frontaes entre os teus olhos; porque o Senhor nos tirou do Egypto com mão forte.</p>
+<p><b>17.</b> E aconteceu, que quando Pharaó deixou ir o povo, Deus não os levou pelo caminho da terra dos philisteos, que estava mais perto; porque Deus disse: Para que porventura o povo não se arrependa, vendo a guerra, e se tornem ao Egypto.</p>
+<p><b>18.</b> Mas Deus fez rodear o povo pelo caminho no deserto do Mar Vermelho: e subiram os filhos de Israel da terra do Egypto armados.</p>
+<p><b>19.</b> E tomou Moysés os ossos de José comsigo, porquanto havia este estreitamente ajuramentado aos filhos de Israel, dizendo: Certamente Deus vos visitará; fazei pois subir d'aqui os meus ossos comvosco.</p>
+<p><b>20.</b> Assim se partiram de Succoth, e acamparam-se em Etham, á entrada do deserto.</p>
+<p><b>21.</b> E o Senhor ia adiante d'elles, de dia n'uma columna de nuvem, para os guiar pelo caminho, e de noite n'uma columna de fogo, para os allumiar, para que caminhassem de dia e de noite.</p>
+<p><b>22.</b> Nunca tirou de diante da face do povo a columna de nuvem, de dia, nem a columna de fogo, de noite.</p>
+<h3>Êxodo 14</h3>
+<p><b>1.</b> Então fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel que tornem, e que se acampem diante de Pi-hahiroth, entre Migdol e o mar, diante de Baal-zephon: em frente d'ele assentareis o campo junto ao mar.</p>
+<p><b>3.</b> Então Pharaó dirá dos filhos de Israel: Estão embaraçados na terra, o deserto os encerrou.</p>
+<p><b>4.</b> E eu endurecerei o coração de Pharaó, para que os persiga, e serei glorificado em Pharaó em todo o seu exército, e saberão os egypcios que eu sou o Senhor. E elles fizeram assim.</p>
+<p><b>5.</b> Sendo pois annunciado ao rei do Egypto que o povo fugia, mudou-se o coração de Pharaó e dos seus servos contra o povo, e disseram: Porque fizemos isso, havendo deixado ir a Israel, que nos não sirva?</p>
+<p><b>6.</b> E apromptou o seu carro, e tomou comsigo o seu povo;</p>
+<p><b>7.</b> E tomou seiscentos carros escolhidos, e todos os carros do Egypto, e os capitães sobre elles todos.</p>
+<p><b>8.</b> Porque o Senhor endureceu o coração de Pharaó, rei do Egypto, que perseguisse aos filhos de Israel: porém os filhos de Israel sairam com alta mão.</p>
+<p><b>9.</b> E os egypcios perseguiram-n'os, todos os cavallos e carros de Pharaó, e os seus cavalleiros, e o seu exército, e alcançaram-n'os acampados junto ao mar, perto de Pi-hahiroth, diante de Baal-zephon.</p>
+<p><b>10.</b> E, chegando Pharaó, os filhos de Israel levantaram seus olhos, e eis que os egypcios vinham atraz d'elles, e temeram muito; então os filhos de Israel clamaram ao Senhor.</p>
+<p><b>11.</b> E disseram a Moysés: Não havia sepulchros no Egypto, que nos tiraste de lá, para que morramos n'este deserto? porque nos fizeste isto, que nos tens tirado do Egypto?</p>
+<p><b>12.</b> Não é esta a palavra que te temos fallado no Egypto, dizendo: Deixa-nos, que sirvamos aos egypcios? pois que melhor nos fôra servir aos egypcios, do que morrermos no deserto.</p>
+<p><b>13.</b> Moysés, porém, disse ao povo: Não temaes; estae quietos, e vêde o livramento do Senhor, que hoje vos fará: porque aos egypcios, que hoje vistes, nunca mais vereis para sempre:</p>
+<p><b>14.</b> O Senhor pelejará por vós, e vos calareis.</p>
+<p><b>15.</b> Então disse o Senhor a Moysés: Porque clamas a mim? dize aos filhos de Israel que marchem.</p>
+<p><b>16.</b> E tu, levanta a tua vara, e estende a tua mão sobre o mar, e fende-o, para que os filhos de Israel passem pelo meio do mar em secco.</p>
+<p><b>17.</b> E eu, eis que endurecerei o coração dos egypcios, para que entrem n'ele atraz d'elles; e eu serei glorificado em Pharaó, e em todo o seu exército, nos seus carros e nos seus cavalleiros,</p>
+<p><b>18.</b> E os egypcios saberão que eu sou o Senhor, quando fôr glorificado em Pharaó, nos seus carros e nos seus cavalleiros.</p>
+<p><b>19.</b> E o anjo de Deus, que ia diante do exército d'Israel, se retirou, e ia detraz d'elles: também a columna de nuvem se retirou de diante d'elles, e se poz atraz d'elles,</p>
+<p><b>20.</b> E ia entre o campo dos egypcios e o campo d'Israel: e a nuvem era escuridade para aquelles, e para estes esclarecia a noite: de maneira que em toda a noite não chegou um ao outro.</p>
+<p><b>21.</b> Então Moysés estendeu a sua mão sobre o mar, e o Senhor fez retirar o mar por um forte vento oriental toda aquella noite; e o mar tornou-se em secco, e as aguas foram partidas.</p>
+<p><b>22.</b> E os filhos d'Israel entraram pelo meio do mar em secco: e as aguas foram-lhes como muro á sua direita e á sua esquerda.</p>
+<p><b>23.</b> E os egypcios seguiram-n'os, e entraram atraz d'elles todos os cavallos de Pharaó, os seus carros e os seus cavalleiros, até ao meio do mar.</p>
+<p><b>24.</b> E aconteceu que, na vigilia d'aquella manhã, o Senhor, na columna do fogo e da nuvem, viu o campo dos egypcios: e alvorotou o campo dos egypcios,</p>
+<p><b>25.</b> E tirou-lhes as rodas dos seus carros, e fel-os andar difficultosamente. Então disseram os egypcios: Fujamos da face d'Israel, porque o Senhor por elles peleja contra os egypcios.</p>
+<p><b>26.</b> E disse o Senhor a Moysés: Estende a tua mão sobre o mar, para que as aguas tornem sobre os egypcios, sobre os seus carros e sobre os seus cavalleiros.</p>
+<p><b>27.</b> Então Moysés estendeu a sua mão sobre o mar, e o mar tornou-se em sua força ao amanhecer, e os egypcios fugiram ao seu encontro: e o Senhor derribou os egypcios no meio do mar,</p>
+<p><b>28.</b> Porque as aguas, tornando, cobriram os carros e os cavalleiros de todo o exército de Pharaó, que os haviam seguido no mar: nem ainda um d'elles ficou.</p>
+<p><b>29.</b> Mas os filhos d'Israel foram pelo meio do mar secco: e as aguas foram-lhes como muro á sua mão direita e á sua esquerda.</p>
+<p><b>30.</b> Assim o Senhor salvou Israel n'aquelle dia da mão dos egypcios: e Israel viu os egypcios mortos na praia do mar.</p>
+<p><b>31.</b> E viu Israel a grande mão que o Senhor mostrara aos egypcios; e temeu o povo ao Senhor, e creram no Senhor e em Moysés, seu servo.</p>
+<h3>Êxodo 15</h3>
+<p><b>1.</b> Então cantou Moysés e os filhos d'Israel este cantico ao Senhor, e fallaram, dizendo: Cantarei ao Senhor, porque summamente se exaltou: lançou no mar o cavallo e o seu cavalleiro.</p>
+<p><b>2.</b> O Senhor é a minha força, e o meu cantico; ele me foi por salvação; este é o meu Deus, portanto lhe farei uma habitação; ele é o Deus de meu pai, por isso o exaltarei.</p>
+<p><b>3.</b> O Senhor é varão de guerra: o Senhor é o seu nome.</p>
+<p><b>4.</b> Lançou no mar os carros de Pharaó e o seu exército; e os seus escolhidos principes afogaram-se no Mar Vermelho.</p>
+<p><b>5.</b> Os abysmos os cobriram: desceram ás profundezas como pedra.</p>
+<p><b>6.</b> A tua dextra, ó Senhor, se tem glorificado em potencia: a tua dextra, ó Senhor, tem despedaçado o inimigo;</p>
+<p><b>7.</b> E com a grandeza da tua excellencia derribaste aos que se levantaram contra ti: enviaste o teu furor, que os consumiu como o rastolho.</p>
+<p><b>8.</b> E com o sopro dos teus narizes amontoaram-se as aguas, as correntes pararam-se como montão: os abysmos coalharam-se no coração do mar.</p>
+<p><b>9.</b> O inimigo dizia: Perseguirei, alcançarei, repartirei os despojos: fartar-se-ha a minha alma d'elles, arrancarei a minha espada, a minha mão os destruirá,</p>
+<p><b>10.</b> Sopraste com o teu vento, o mar os cobriu: afundaram-se como chumbo em vehementes aguas.</p>
+<p><b>11.</b> Ó Senhor, quem é como tu entre os deuses? quem é como tu glorificado em sanctidade, terrivel em louvores, obrando maravilhas?</p>
+<p><b>12.</b> Estendeste a tua mão direita: a terra os tragou.</p>
+<p><b>13.</b> Tu, com a tua beneficencia, guiaste a este povo, que salvaste: com a tua força o levaste á habitação da tua sanctidade.</p>
+<p><b>14.</b> Os povos o ouvirão, elles estremecerão: apoderar-se-ha uma dôr dos habitantes da Palestina.</p>
+<p><b>15.</b> Então os principes de Edom se pasmarão, dos poderosos dos moabitas apoderar-se-ha um tremor, derreter-se-hão todos os habitantes de Canaan.</p>
+<p><b>16.</b> Espanto e pavor cairá sobre elles: pela grandeza do teu braço emmudecerão como pedra; até que o teu povo haja passado, ó Senhor, até que passe este povo que adquiriste.</p>
+<p><b>17.</b> Tu os introduzirás, e os plantarás no monte da tua herança, no lugar que tu, ó Senhor, apparelhaste para a tua habitação, o sanctuario, ó Senhor, que as tuas mãos estabeleceram.</p>
+<p><b>18.</b> O Senhor reinará eterna e perpetuamente;</p>
+<p><b>19.</b> Porque os cavallos de Pharaó, com os seus carros e com os seus cavalleiros, entraram no mar, e o Senhor fez tornar as aguas do mar sobre elles; mas os filhos d'Israel passaram em secco pelo meio do mar.</p>
+<p><b>20.</b> Então Miriam, a prophetiza, a irmã d'Aarão, tomou o tamboril na sua mão, e todas as mulheres sairam atraz d'ela com tamboris e com danças.</p>
+<p><b>21.</b> E Miriam lhes respondia: Cantae ao Senhor, porque summamente se exaltou, e lançou no mar o cavallo com o seu cavalleiro.</p>
+<p><b>22.</b> Depois fez Moysés partir os israelitas do Mar Vermelho, e sairam ao deserto de Sur: e andaram tres dias no deserto, e não acharam aguas.</p>
+<p><b>23.</b> Então chegaram a Marah; mas não poderam beber as aguas de Marah, porque eram amargas: por isso chamou-se o seu nome Marah.</p>
+<p><b>24.</b> E o povo murmurou contra Moysés, dizendo: Que havemos de beber?</p>
+<p><b>25.</b> E ele clamou ao Senhor, e o Senhor mostrou-lhe um lenho que lançou nas aguas, e as aguas se tornaram doces: ali lhes deu estatutos e uma ordenação, e ali os provou.</p>
+<p><b>26.</b> E disse: Se ouvires attento a voz do Senhor teu Deus, e obrares o que é recto diante de seus olhos, e inclinares os teus ouvidos aos seus mandamentos, e guardares todos os seus estatutos, nenhuma das enfermidades porei sobre ti, que puz sobre o Egypto; porque eu sou o Senhor que te sara.</p>
+<p><b>27.</b> Então vieram a Elim, e havia ali doze fontes d'agua e setenta palmeiras: e ali se acamparam junto das aguas.</p>
   `
 
 };
