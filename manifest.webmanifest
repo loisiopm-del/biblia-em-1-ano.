@@ -1,0 +1,12 @@
+{
+  "name": "Bíblia em 1 Ano",
+  "short_name": "Bíblia em 1 Ano",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#173d32",
+  "description": "Acompanhe sua leitura da Bíblia em 1 ano.",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
