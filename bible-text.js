@@ -895,6 +895,141 @@ window.BIBLE_READINGS = {
 <p><b>33.</b> E concebeu outra vez, e pariu um filho, dizendo: Porquanto o Senhor ouviu que eu era aborrecida, me deu tambem este; e chamou o seu nome Simeão.</p>
 <p><b>34.</b> E concebeu outra vez, e pariu um filho, dizendo: Agora esta vez se ajuntarà meu marido comigo, porque tres filhos lhe tenho parido: por isso chamou o seu nome Levi.</p>
 <p><b>35.</b> E concebeu outra vez, e pariu um filho, dizendo: Esta vez louvarei ao Senhor. Por isso chamou o seu nome Judah: e cessou de parir.</p>
+  `,
+  10: `
+<h3>Gênesis 30</h3>
+<p><b>1.</b> Vendo pois Raquel que não dava à luz filhos a Jacó, teve Raquel inveja de sua irmã, e disse a Jacó: Dá-me filhos, ou se não morro.</p>
+<p><b>2.</b> Então se acendeu a ira de Jacó contra Raquel, e disse: Estou eu no lugar de Deus, que te impediu o fruto de teu ventre?</p>
+<p><b>3.</b> E ela disse: Eis aqui minha serva Bilha; entra a ela, para que pára sobre os meus joelhos, e eu também seja edificada dela.</p>
+<p><b>4.</b> Assim lhe deu a Bilha sua serva por mulher: e Jacó entrou a ela.</p>
+<p><b>5.</b> E concebeu Bilha, e deu à luz a Jacó um filho.</p>
+<p><b>6.</b> Então disse Raquel: Julgou-me Deus, e também ouviu a minha voz, e me deu um filho; por isso chamou o seu nome Dan.</p>
+<p><b>7.</b> E Bilha, serva de Raquel, concebeu outra vez, e deu à luz a Jacó o segundo filho.</p>
+<p><b>8.</b> Então disse Raquel: Com luctas de Deus tenho luctado com minha irmã, também venci; e chamou o seu nome Naphtali.</p>
+<p><b>9.</b> Vendo pois Lia que cessava de parir, tomou também a Zilpah sua serva, e deu-a a Jacó por mulher.</p>
+<p><b>10.</b> E deu à luz Zilpah, serva de Lia, um filho a Jacó.</p>
+<p><b>11.</b> Então disse Lia: Vem uma turba: e chamou o seu nome Gad.</p>
+<p><b>12.</b> Depois deu à luz Zilpah, serva de Lia, um segundo filho a Jacó.</p>
+<p><b>13.</b> Então disse Lia: Para minha ventura; porque as filhas me terão por bemaventurada: e chamou o seu nome Asher.</p>
+<p><b>14.</b> E foi Ruben nos dias da sega do trigo, e achou mandrágoras no campo. E trouxe-as a Lia, sua mãe. Então disse Raquel a Lia: Ora dá-me das mandrágoras do teu filho.</p>
+<p><b>15.</b> E ela lhe disse: É já pouco que hajas tomado o meu marido, tomarás também as mandrágoras do meu filho? Então disse Raquel: Por isso se deitará contigo esta noite pelas mandrágoras de teu filho.</p>
+<p><b>16.</b> Vindo pois Jacó á tarde do campo, saiu-lhe Lia ao encontro, e disse: A mim entrarás, porque certamente te aluguei com as mandrágoras do meu filho. E deitou-se com ela aquella noite.</p>
+<p><b>17.</b> E ouviu Deus a Lia, e concebeu, e deu à luz um quinto filho.</p>
+<p><b>18.</b> Então disse Lia: Deus me tem dado o meu galardão, pois tenho dado minha serva ao meu marido: e chamou o seu nome Issacar.</p>
+<p><b>19.</b> E Lia concebeu outra vez, e deu à luz a Jacó um sexto filho.</p>
+<p><b>20.</b> E disse Lia: Deus me deu a mim uma boa dadiva; desta vez morará o meu marido comigo, porque lhe tenho parido seis filhos: e chamou o seu nome Zebulon.</p>
+<p><b>21.</b> E depois deu à luz uma filha, e chamou o seu nome Dinah.</p>
+<p><b>22.</b> E lembrou-se Deus de Raquel, e Deus a ouviu, e abriu a sua madre,</p>
+<p><b>23.</b> E ela concebeu, e deu à luz um filho, e disse: Tirou-me Deus a minha vergonha.</p>
+<p><b>24.</b> E chamou o seu nome José, dizendo: O Senhor me accrescente outro filho.</p>
+<p><b>25.</b> E aconteceu que, como Raquel deu à luz a José, disse Jacó a Labão: Deixa-me ir, que me vá ao meu lugar, e á minha terra.</p>
+<p><b>26.</b> Dá-me as minhas mulheres, e os meus filhos, pelas quaes te tenho servido, e ir-me-hei; pois tu sabes o meu serviço, que te tenho feito.</p>
+<p><b>27.</b> Então lhe disse Labão: Se agora tenho achado graça em teus olhos, fica comigo. Tenho experimentado que o Senhor me abençoou por amor de ti.</p>
+<p><b>28.</b> E disse mais: Determina-me o teu salario, que t'o darei.</p>
+<p><b>29.</b> Então lhe disse: Tu sabes como te tenho servido, e como passou o teu gado comigo.</p>
+<p><b>30.</b> Porque o pouco que tinhas antes de mim, é augmentado até uma multidão: e o Senhor te tem abençoado por meu trabalho. Agora pois, quando hei-de trabalhar também por minha casa?</p>
+<p><b>31.</b> E disse ele: Que te darei? Então disse Jacó: Nada me darás; se me fizeres isto, tornarei a apascentar e a guardar o teu rebanho.</p>
+<p><b>32.</b> Passarei hoje por todo o teu rebanho, separando d'ele todos os salpicados e malhados, e todos os morenos entre os cordeiros, e os malhados e salpicados entre as cabras: e isto será o meu salario.</p>
+<p><b>33.</b> Assim testificará por mim a minha justiça no dia d'ámanhã, quando vieres e o meu salario estiver diante de tua face: tudo o que não for salpicado e malhado entre as cabras e moreno entre os cordeiros, ser-me-ha por furto.</p>
+<p><b>34.</b> Então disse Labão: Eis que oxalá seja conforme á tua palavra.</p>
+<p><b>35.</b> E separou n'aquelle mesmo dia os bodes listrados e malhados e todas as cabras salpicadas e malhadas, tudo em que havia brancura, e todo o moreno entre os cordeiros; e deu-os nas mãos dos seus filhos.</p>
+<p><b>36.</b> E poz tres dias de caminho entre si e Jacó: e Jacó apascentava o resto dos rebanhos de Labão.</p>
+<p><b>37.</b> Então tomou Jacó varas verdes d'alamo, e d'aveleira e de castanheiro, e descascou n'ellas riscas brancas, descobrindo a brancura que nas varas havia,</p>
+<p><b>38.</b> E poz estas varas, que tinha descascado, em frente do rebanho, nos canos e nas pias d'agua, aonde o rebanho vinha a beber, e conceberam vindo a beber,</p>
+<p><b>39.</b> E concebia o rebanho diante das varas, e as ovelhas pariam listrados, salpicados e malhados.</p>
+<p><b>40.</b> Então separou Jacó os cordeiros, e poz as faces do rebanho para os listrados, e todo o moreno entre o rebanho de Labão; e poz o seu rebanho á parte, e não o poz com o rebanho de Labão.</p>
+<p><b>41.</b> E succedia que cada vez que concebiam as ovelhas fortes, punha Jacó as varas diante dos olhos do rebanho nos canos, para que concebessem diante das varas.</p>
+<p><b>42.</b> Mas quando enfraqueceu o rebanho, não as poz. Assim as fracas eram de Labão, e as fortes de Jacó.</p>
+<p><b>43.</b> E cresceu o varão em grande maneira, e teve muitos rebanhos, e servas, e servos, e camelos e jumentos.</p>
+<h3>Gênesis 31</h3>
+<p><b>1.</b> Então ouvia as palavras dos filhos de Labão, que diziam: Jacó tem tomado tudo o que era de nosso pai, e do que era de nosso pai fez ele toda esta gloria.</p>
+<p><b>2.</b> Viu também Jacó o rosto de Labão, e eis que não era para com ele como d'hontem e d'ante-hontem.</p>
+<p><b>3.</b> E disse o Senhor a Jacó: Torna-te á terra dos teus pais, e á tua parentela, e eu serei contigo.</p>
+<p><b>4.</b> Então enviou Jacó, e chamou a Raquel e a Lia ao campo, ao seu rebanho,</p>
+<p><b>5.</b> E disse-lhes: Vejo que o rosto de vosso pai para comigo não é como d'hontem e d'ante-hontem; porém o Deus de meu pai esteve comigo;</p>
+<p><b>6.</b> E vós mesmas sabeis que com todo o meu poder tenho servido a vosso pai;</p>
+<p><b>7.</b> Mas vosso pai me enganou e mudou o salario dez vezes; porém Deus não lhe permittiu que me fizesse mal.</p>
+<p><b>8.</b> Quando ele dizia assim: Os salpicados serão o teu salario; então todos os rebanhos pariam salpicados. E quando ele dizia assim: Os listrados serão o teu salario, então todos os teus rebanhos pariam listrados.</p>
+<p><b>9.</b> Assim Deus tirou o gado de vosso pai, e m'o deu a mim.</p>
+<p><b>10.</b> E succedeu que, ao tempo em que o rebanho concebia, eu levantei os meus olhos, e vi em sonhos, e eis que os bodes, que cobriam as ovelhas, eram listrados, salpicados e malhados.</p>
+<p><b>11.</b> E disse-me o anjo de Deus em sonhos: Jacó. E eu disse: Eis-me aqui.</p>
+<p><b>12.</b> E disse ele: Levanta agora os teus olhos, e vê todos os bodes que cobrem o rebanho, que são listrados, salpicados e malhados: porque tenho visto tudo o que Labão te fez.</p>
+<p><b>13.</b> Eu sou o Deus de Beth-el, onde teus ungido uma columna, onde me tens votado o voto; levanta-te agora, sai-te desta terra, e torna-te á terra da tua parentela.</p>
+<p><b>14.</b> Então responderam Raquel e Lia, e disseram-lhe: Ha ainda para nós parte ou herança na casa de nosso pai?</p>
+<p><b>15.</b> Não nos considera ele como estranhas? pois vendeu-nos, e comeu de todo o nosso dinheiro.</p>
+<p><b>16.</b> Porque toda a riqueza, que Deus tirou de nosso pai, é nossa e de nossos filhos: agora pois, faze tudo o que Deus te tem dito.</p>
+<p><b>17.</b> Então se levantou Jacó, pondo os seus filhos e as suas mulheres sobre os camelos;</p>
+<p><b>18.</b> E levou todo o seu gado, e toda a sua fazenda, que havia adquirido, o gado que possuia, que alcançara em Paddan-aram, para ir a Isaac, seu pai, á terra de Canaan.</p>
+<p><b>19.</b> E havendo Labão ido a tosquiar as suas ovelhas, furtou Raquel os idolos que seu pai tinha.</p>
+<p><b>20.</b> E esquivou-se Jacó de Labão o arameo, porque não lhe fez saber que fugia.</p>
+<p><b>21.</b> E fugiu ele com tudo o que tinha, e levantou-se, e passou o rio: e poz o seu rosto para a montanha de Gilead.</p>
+<p><b>22.</b> E no terceiro dia foi annunciado a Labão que Jacó tinha fugido.</p>
+<p><b>23.</b> Então tomou comsigo os seus irmãos, e atraz d'ele proseguiu o caminho por sete dias; e alcançou-o na montanha de Gilead.</p>
+<p><b>24.</b> Veiu porém Deus a Labão o arameo em sonhos de noite, e disse-lhe: Guarda-te, que não falles com Jacó nem bem nem mal.</p>
+<p><b>25.</b> Alcançou pois Labão a Jacó, e armara Jacó a sua tenda n'aquella montanha: armou também Labão com os seus irmãos a sua na montanha de Gilead.</p>
+<p><b>26.</b> Então disse Labão a Jacó: Que fizeste, que te esquivaste de mim, e levaste as minhas filhas como captivas pela espada?</p>
+<p><b>27.</b> Porque fugiste occultamente, e te esquivaste de mim, e não me fizeste saber, para que eu te enviasse com alegria, e com canticos, e com tamboril e com harpa?</p>
+<p><b>28.</b> Tambem não me permittiste beijar os meus filhos e as minhas filhas. Loucamente pois agora fizeste, fazendo assim.</p>
+<p><b>29.</b> Poder havia em minha mão para vos fazer mal, mas o Deus de vosso pai me fallou hontem á noite, dizendo: Guarda-te, que não falles com Jacó nem bem nem mal.</p>
+<p><b>30.</b> E agora te querias ir embora, porquanto tinhas saudades de voltar a casa de teu pai; porque furtaste os meus deuses?</p>
+<p><b>31.</b> Então respondeu Jacó, e disse a Labão: Porque temia; pois que dizia comigo, se porventura me não arrebatarias as tuas filhas.</p>
+<p><b>32.</b> Com quem achares os teus deuses, esse não viva; reconhece diante de nossos irmãos o que é teu do que está comigo, e toma-o para ti. Pois Jacó não sabia que Raquel os tinha furtado.</p>
+<p><b>33.</b> Então entrou Labão na tenda de Jacó, e na tenda de Lia, e na tenda d'ambas as servas, e não os achou; e saindo da tenda de Lia, entrou na tenda de Raquel.</p>
+<p><b>34.</b> Mas tinha tomado Raquel os idolos, e os tinha posto na albarda de um camelo, e assentara-se sobre elles; e apalpou Labão toda a tenda, e não os achou.</p>
+<p><b>35.</b> E ela disse a seu pai: Não se accenda a ira aos olhos de meu senhor, que não posso levantar-me diante da tua face; porquanto tenho o costume das mulheres. E ele procurou, mas não achou os idolos.</p>
+<p><b>36.</b> Então irou-se Jacó, e contendeu com Labão; e respondeu Jacó, e disse a Labão: Qual é a minha transgressão? qual é o meu peccado, que tão furiosamente me tens perseguido?</p>
+<p><b>37.</b> Havendo apalpado todos os meus moveis, que achaste de todos os moveis da tua casa? põe-o aqui diante dos meus irmãos, e teus irmãos; e que julguem entre nós ambos.</p>
+<p><b>38.</b> Estes vinte anos eu estive contigo, as tuas ovelhas e as tuas cabras nunca moveram, e não comi os carneiros do teu rebanho.</p>
+<p><b>39.</b> Não te trouxe eu o despedaçado; eu o pagava; o furtado de dia e o furtado de noite da minha mão o requerias.</p>
+<p><b>40.</b> Estive eu de sorte que de dia me consumia o calor, e de noite a geada; e o meu somno foi-se dos meus olhos.</p>
+<p><b>41.</b> Tenho estado agora vinte anos na tua casa; quatorze anos te servi por tuas duas filhas, e seis anos por teu rebanho; mas o meu salario tens mudado dez vezes.</p>
+<p><b>42.</b> Se o Deus de meu pai, o Deus de Abrahão, e o Temor de Isaac não fôra comigo, por certo me enviarias agora vazio. Deus attendeu á minha afflicção, e ao trabalho das minhas mãos, e reprehendeu-te hontem á noite.</p>
+<p><b>43.</b> Então respondeu Labão, e disse a Jacó: Estas filhas são minhas filhas, e estes filhos são meus filhos, e este rebanho é o meu rebanho, e tudo o que vês, meu é: e que farei hoje a estas minhas filhas, ou a seus filhos, que pariram?</p>
+<p><b>44.</b> Agora pois vem, e façamos concerto eu e tu, que seja por testemunho entre mim e ti.</p>
+<p><b>45.</b> Então tomou Jacó uma pedra, e erigiu-a por columna.</p>
+<p><b>46.</b> E disse Jacó a seus irmãos: Ajuntae pedras. E tomaram pedras, e fizeram um montão, e comeram ali sobre aquelle montão.</p>
+<p><b>47.</b> E chamou-o Labão Jegar-sahadutha: porém Jacó chamou-o Galeed.</p>
+<p><b>48.</b> Então disse Labão: Este montão seja hoje por testemunha entre mim e entre ti: por isso se chamou o seu nome Galeed,</p>
+<p><b>49.</b> E Mizpah, porquanto disse: Attente o Senhor entre mim e ti, quando nós estivermos apartados um do outro:</p>
+<p><b>50.</b> Se affligires as minhas filhas, e se tomares mulheres além das minhas filhas, ninguem está comnosco: attenta que Deus é testemunha entre mim e ti.</p>
+<p><b>51.</b> Disse mais Labão a Jacó: Eis aqui este mesmo montão, e eis aqui essa columna que levantei entre mim e entre ti.</p>
+<p><b>52.</b> Este montão seja testemunha, e esta columna seja testemunha, que eu não passarei este montão a ti, e que tu não passarás este montão e esta columna a mim, para mal.</p>
+<p><b>53.</b> O Deus de Abrahão, e o Deus de Nahor, o Deus de seu pai julgue entre nós. E jurou Jacó pelo Temor de seu pai Isaac.</p>
+<p><b>54.</b> E sacrificou Jacó um sacrificou na montanha, e convidou seus irmãos, para comer pão; e comeram pão, e passaram a noite na montanha.</p>
+<p><b>55.</b> E levantou-se Labão pela manhã de madrugada, e beijou seus filhos, e suas filhas, e abençoou-os, e partiu; e voltou Labão ao seu lugar.</p>
+<h3>Gênesis 32</h3>
+<p><b>1.</b> E foi também Jacó o seu caminho, e encontraram-o os anjos de Deus.</p>
+<p><b>2.</b> E Jacó disse, quando os viu: Este é o exército de Deus. E chamou o nome daquele lugar Mahanaim.</p>
+<p><b>3.</b> E enviou Jacó mensageiros diante da sua face a Esaú seu irmão, á terra de Seir, território de Edom.</p>
+<p><b>4.</b> E ordenou-lhes, dizendo: Assim direis a meu senhor Esaú: Assim diz Jacó, teu servo: Como peregrino morei com Labão, e me detive lá até agora;</p>
+<p><b>5.</b> E tenho bois e jumentos, ovelhas, e servos e servas; e enviei para o anunciar a meu senhor, para que ache graça em teus olhos.</p>
+<p><b>6.</b> E os mensageiros tornaram a Jacó, dizendo: Viemos a teu irmão Esaú; e também ele vem a encontrar-te, e quatrocentos homens com ele.</p>
+<p><b>7.</b> Então Jacó temeu muito, e angustiou-se; e repartiu o povo que com ele estava, e as ovelhas, e as vaccas, e os camelos, em dois bandos.</p>
+<p><b>8.</b> Porque dizia: Se Esaú vier a um bando, e o ferir, o outro bando escapará.</p>
+<p><b>9.</b> Disse mais Jacó: Deus de meu pai Abrahão, e Deus de meu pai Isaac, o Senhor, que me disseste: Torna-te á tua terra, e á tua parentela, e far-te-hei bem;</p>
+<p><b>10.</b> Menor sou eu que todas as beneficencias, e que toda a fidelidade que fizeste ao teu servo; porque com meu cajado passei este Jordão, e agora me tornei em dois bandos;</p>
+<p><b>11.</b> Livra-me, peço-te, da mão de meu irmão, da mão de Esaú: porque o temo, que porventura não venha, e me fira, e a mãe com os filhos.</p>
+<p><b>12.</b> E tu o disseste: Certamente te farei bem, e farei a tua semente como a areia do mar, que pela multidão não se pode contar.</p>
+<p><b>13.</b> E passou ali aquella noite; e tomou do que lhe veiu á sua mão, um presente para seu irmão Esaú:</p>
+<p><b>14.</b> Duzentas cabras, e vinte bodes; duzentas ovelhas, e vinte carneiros;</p>
+<p><b>15.</b> Trinta camelas de leite com suas crias, quarenta vaccas, e dez novilhos; vinte jumentas, e dez jumentinhos;</p>
+<p><b>16.</b> E deu-o na mão dos seus servos, cada rebanho á parte, e disse a seus servos: Passae adiante da minha face, e ponde espaço entre rebanho e rebanho.</p>
+<p><b>17.</b> E ordenou ao primeiro, dizendo: Quando Esaú, meu irmão, te encontrar, e te perguntar, dizendo: De quem és, e para onde vaes, e cujos são estes diante da tua face,</p>
+<p><b>18.</b> Então dirás: São de teu servo Jacó, presente que envia a meu senhor, a Esaú; e eis que ele mesmo vem também atraz de nós.</p>
+<p><b>19.</b> E ordenou também ao segundo, e ao terceiro, e a todos os que vinham atraz dos rebanhos, dizendo: Conforme a esta mesma palavra, fallareis a Esaú, quando o achardes.</p>
+<p><b>20.</b> E direis também: Eis que o teu servo Jacó vem atraz de nós. Porque dizia: Eu o aplacarei com o presente, que vai diante de mim, e depois verei a sua face; porventura acceitará a minha face.</p>
+<p><b>21.</b> Assim passou o presente diante da sua face; ele porém passou aquella noite no arraial.</p>
+<p><b>22.</b> E levantou-se aquella mesma noite, e tomou as suas duas mulheres, e as suas duas servas, e os seus onze filhos, e passou o váo de Jabbok.</p>
+<p><b>23.</b> E tomou-os, e fel-os passar o ribeiro; e fez passar tudo o que tinha.</p>
+<p><b>24.</b> Jacó porém ficou só; e luctou com ele um varão, até que a alva subia.</p>
+<p><b>25.</b> E vendo que não prevalecia contra ele, tocou a juntura de sua côxa, e se deslocou a juntura da côxa de Jacó, luctando com ele.</p>
+<p><b>26.</b> E disse: Deixa-me ir, porque já a alva subiu. Porém ele disse: Não te deixarei ir, se me não abençoares.</p>
+<p><b>27.</b> E disse-lhe: Qual é o teu nome? E ele disse: Jacó.</p>
+<p><b>28.</b> Então disse: Não se chamará mais o teu nome Jacó, mas Israel: pois como principe luctaste com Deus, e com os homens, e prevaleceste.</p>
+<p><b>29.</b> E Jacó lhe perguntou, e disse: Dá-me, peço-te, a saber o teu nome. E disse: Porque perguntas pelo meu nome? E abençoou-o ali.</p>
+<p><b>30.</b> E chamou Jacó o nome daquele lugar Peniel, porque dizia: Tenho visto a Deus face a face, e a minha alma foi salva.</p>
+<p><b>31.</b> E saiu-lhe o sol, quando passou a Penuel; e manquejava da sua côxa.</p>
+<p><b>32.</b> Por isso os filhos de Israel não comem o nervo encolhido, que está sobre a juntura da côxa, até o dia de hoje; porquanto tocara a juntura da côxa de Jacó no nervo encolhido.</p>
   `
 
 };
