@@ -21,13 +21,13 @@
     <section id="home" class="hidden">
       <div class="greeting"><p class="eyebrow">SEU PROGRESSO</p><h2 id="progress-title">Progresso de você</h2></div>
       <div class="progress-panel panel"><p id="journey-start" class="journey-start"></p><div class="progress-line"><strong id="completed-count">0 de 365 dias</strong><strong id="progress-percent">0%</strong></div><div class="track"><div id="progress-fill"></div></div></div>
-      <div class="today panel"><div class="today-head"><div><p class="eyebrow">PRÓXIMA LEITURA</p><h2 id="day-heading">Dia 1</h2></div><span id="day-date" class="date"></span></div><p id="reading-reference" class="reference"></p><p id="reading-note" class="muted">A leitura bíblica será exibida aqui.</p><button id="open-reading" class="primary">Abrir leitura</button></div>
+      <div class="today panel"><div class="today-head"><div><p class="eyebrow">PRÓXIMA LEITURA</p><h2 id="day-heading">Dia 1</h2><span id="day-icon" class="day-icon" aria-hidden="true"></span></div><span id="day-date" class="date"></span></div><p id="reading-reference" class="reference"></p><p id="reading-note" class="muted">A leitura bíblica será exibida aqui.</p><button id="open-reading" class="primary">Abrir leitura</button></div>
       <button id="share-app" class="secondary">Compartilhar aplicativo</button>
       <a class="developer-contact" href="mailto:loisio2003@yahoo.com.br?subject=Contato%20-%20B%C3%ADblia%20em%201%20Ano">Falar com o desenvolvedor</a>
     </section>
     <section id="reader" class="panel hidden">
       <button id="back-home" class="back">← Voltar ao progresso</button>
-      <p class="eyebrow" id="reader-date"></p><h2 id="reader-title">Dia 1</h2><p class="reference" id="reader-reference"></p>
+      <p class="eyebrow" id="reader-date"></p><h2 id="reader-title">Dia 1</h2><span id="reader-icon" class="day-icon reader-day-icon" aria-hidden="true"></span><p class="reference" id="reader-reference"></p>
       <div class="reader-navigation"><button id="previous-day" class="secondary" disabled>← Dia anterior</button><button id="next-day" class="secondary">Próximo dia →</button></div>
       <div id="bible-text" class="bible-text"><p>Estamos preparando a inclusão do texto bíblico integral da edição escolhida. Esta etapa ainda não está concluída.</p></div>
       <button id="complete-reading" class="primary">Marcar leitura como concluída</button>
@@ -36,6 +36,6 @@
   </main>
   <div id="celebration" class="celebration hidden" role="status" aria-live="polite"><div class="celebration-card"><div class="confetti">✦ ✧ ✦</div><h2 id="celebration-title">Parabéns!</h2><p id="celebration-message"></p><button id="close-celebration" class="primary">Continuar</button></div></div>
   <script src="./bible-text.js?v=9"></script>
-  <script src="./app.js?v=10"></script>
+  <script src="./app.js?v=11"></script>
 </body>
 </html>
