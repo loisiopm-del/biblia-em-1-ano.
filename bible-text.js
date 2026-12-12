@@ -4720,6 +4720,222 @@ window.BIBLE_READINGS = {
 <p><b>63.</b> Estes são os que foram contados por Moysés e Eleazar, o sacerdote, que contaram os filhos de Israel nas campinas de Moab, ao pé do Jordão de Jericó.</p>
 <p><b>64.</b> E entre estes nenhum houve dos que foram contados por Moysés e Aarão, o sacerdote; quando contaram aos filhos de Israel no deserto de Sinai.</p>
 <p><b>65.</b> Porque o Senhor dissera d’elles que certamente morreriam no deserto: e nenhum d’elles ficou, senão Caleb, filho de Jefoné, e Josué, filho de Nun.</p>
+  `,
+  45: `
+<h3>Números 27</h3>
+<p><b>1.</b> E chegaram as filhas de Selofad, filho de Hepher, filho de Gilead, filho de Machir, filho de Manasseh, entre as familias de Manasseh, filho de José: (e estes são os nomes de suas filhas: Machla, Noa, Hogla, Milca, e Tirza);</p>
+<p><b>2.</b> E pozeram-se diante de Moysés, e diante de Eleazar, o sacerdote, e diante dos principes e de toda a congregação, á porta da tenda da congregação, dizendo:</p>
+<p><b>3.</b> Nosso pae morreu no deserto, e não estava entre a congregação dos que se congregaram contra o Senhor na congregação de Coré: mas morreu no seu proprio peccado, e não teve filhos.</p>
+<p><b>4.</b> Porque se tiraria o nome de nosso pae do meio da sua familia, porquanto não teve filhos? Dá-nos possessão entre os irmãos de nosso pae.</p>
+<p><b>5.</b> E Moysés levou a sua causa perante o Senhor.</p>
+<p><b>6.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>7.</b> As filhas de Selofad fallam rectamente: certamente lhes darás possessão de herança entre os irmãos de seu pae; e a herança de seu pae farás passar a ellas.</p>
+<p><b>8.</b> E fallarás aos filhos de Israel, dizendo: Quando alguem morrer, e não tiver filho, então fareis passar a sua herança a sua filha.</p>
+<p><b>9.</b> E, se não tiver filha, então a sua herança dareis a seus irmãos.</p>
+<p><b>10.</b> Porém, se não tiver irmãos, então dareis a sua herança aos irmãos de seu pae.</p>
+<p><b>11.</b> Se tambem seu pae não tiver irmãos, então a sua herança dareis a seu parente, áquelle que lhe fôr o mais chegado da sua familia, para que a possua: isto aos filhos de Israel será por estatuto de direito, como o Senhor ordenou a Moysés.</p>
+<p><b>12.</b> Depois disse o Senhor a Moysés: Sobe a este monte de Abarim, e vê a terra que tenho dado aos filhos de Israel.</p>
+<p><b>13.</b> E, havendo-a visto, então serás recolhido aos teus povos, assim tu como foi recolhido teu irmão Aarão:</p>
+<p><b>14.</b> Porquanto rebeldes fostes no deserto de Zin, na contenda da congregação, ao meu mandado de me sanctificar nas aguas diante dos seus olhos: (estas são as aguas de Meribah de Cades, no deserto de Zin.)</p>
+<p><b>15.</b> Então fallou Moysés ao Senhor, dizendo:</p>
+<p><b>16.</b> O Senhor, Deus dos espiritos de toda a carne, ponha um homem sobre esta congregação,</p>
+<p><b>17.</b> Que saia diante d’elles, e que entre diante d’elles, e que os faça sair, e que os faça entrar: para que a congregação do Senhor não seja como ovelhas que não teem pastor.</p>
+<p><b>18.</b> Então disse o Senhor a Moysés: Toma para ti a Josué, filho de Nun, homem em quem ha o espirito, e põe a tua mão sobre elle.</p>
+<p><b>19.</b> E apresenta-o perante Eleazar, o sacerdote, e perante toda a congregação, e dá-lhe mandamentos aos olhos d’elles.</p>
+<p><b>20.</b> E põe sobre elle da tua gloria, para que obedeça toda a congregação dos filhos de Israel.</p>
+<p><b>21.</b> E se porá perante Eleazar, o sacerdote, o qual por elle consultará, segundo o juizo de Urim, perante o Senhor: conforme ao seu dito sairão, e conforme ao seu dito entrarão, elle e todos os filhos de Israel com elle, e toda a congregação.</p>
+<p><b>22.</b> E fez Moysés como o Senhor lhe ordenara: porque tomou a Josué, e apresentou-o perante Eleazar, o sacerdote, e perante toda a congregação:</p>
+<p><b>23.</b> E sobre elle poz as suas mãos, e lhe deu mandamentos, como o Senhor ordenara pela mão de Moysés.</p>
+<h3>Números 28</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Dá ordem aos filhos de Israel, e dize-lhes: Da minha offerta, do meu manjar para as minhas offertas queimadas, do meu cheiro suave, tereis cuidado, para m’as offerecer ao seu tempo determinado.</p>
+<p><b>3.</b> E dir-lhes-has: Esta é a offerta queimada que offerecereis ao Senhor: dois cordeiros d’um anno, sem mancha, cada dia, em continuo holocausto:</p>
+<p><b>4.</b> Um cordeiro sacrificarás pela manhã, e o outro cordeiro sacrificarás de tarde:</p>
+<p><b>5.</b> E a decima parte d’um epha de flor de farinha em offerta de manjares, misturada com a quarta parte d’um hin de azeite moido.</p>
+<p><b>6.</b> Este é o holocausto continuo, instituido no monte Sinai, em cheiro suave, offerta queimada ao Senhor.</p>
+<p><b>7.</b> E a sua libação será a quarta parte d’um hin para um cordeiro: no sanctuario offerecerás a libação de bebida forte ao Senhor.</p>
+<p><b>8.</b> E o outro cordeiro sacrificarás de tarde, como a offerta de manjares da manhã, e como a sua libação o apparelharás em offerta queimada de cheiro suave ao Senhor.</p>
+<p><b>9.</b> Porém no dia de sabbado dois cordeiros d’um anno, sem mancha, e duas decimas de flor de farinha, misturada com azeite, em offerta de manjares, com a sua libação.</p>
+<p><b>10.</b> Holocausto é do sabbado em cada sabbado, além do holocausto continuo, e a sua libação.</p>
+<p><b>11.</b> E nos principios dos vossos mezes offerecereis, em holocausto ao Senhor, dois bezerros e um carneiro, sete cordeiros d’um anno, sem mancha;</p>
+<p><b>12.</b> E tres decimas de flor de farinha misturada com azeite, em offerta de manjares, para um bezerro; e duas decimas de flor de farinha misturada com azeite, em offerta de manjares, para um carneiro.</p>
+<p><b>13.</b> E uma decima de flor de farinha misturada com azeite, em offerta de manjares, para um cordeiro: holocausto é de cheiro suave, offerta queimada ao Senhor.</p>
+<p><b>14.</b> E as suas libações serão a metade d’um hin de vinho para um bezerro, e a terça parte d’um hin para um carneiro, e a quarta parte d’um hin para um cordeiro: este é o holocausto da lua nova de cada mez, segundo os mezes do anno.</p>
+<p><b>15.</b> Tambem um bode para expiação do peccado ao Senhor, além do holocausto continuo, com a sua libação se offerecerá.</p>
+<p><b>16.</b> Porém no mez primeiro, aos quatorze dias do mez, é a paschoa do Senhor.</p>
+<p><b>17.</b> E aos quinze dias do mesmo mez haverá festa: sete dias se comerão pães asmos.</p>
+<p><b>18.</b> No primeiro dia haverá sancta convocação: nenhuma obra servil fareis:</p>
+<p><b>19.</b> Mas offerecereis offerta queimada em holocausto ao Senhor, dois bezerros e um carneiro, e sete cordeiros d’um anno: servos-hão elles sem mancha.</p>
+<p><b>20.</b> E a sua offerta de manjares será de flor de farinha misturada com azeite: offerecereis tres decimas para um bezerro, e duas decimas para um carneiro.</p>
+<p><b>21.</b> Para cada cordeiro offerecereis uma decima, para cada um dos sete cordeiros;</p>
+<p><b>22.</b> E um bode para expiação do peccado, para fazer expiação por vós.</p>
+<p><b>23.</b> Estas coisas offerecereis, além do holocausto da manhã, que é o holocausto continuo.</p>
+<p><b>24.</b> Segundo este modo, cada dia offerecereis por sete dias o manjar da offerta queimada em cheiro suave ao Senhor: além do holocausto continuo se offerecerá com a sua libação.</p>
+<p><b>25.</b> E no setimo dia tereis sancta convocação: nenhuma obra servil fareis.</p>
+<p><b>26.</b> Similhantemente, tereis sancta convocação no dia das primicias, quando offerecerdes offerta nova de manjares ao Senhor, segundo as vossas semanas; nenhuma obra servil fareis.</p>
+<p><b>27.</b> Então offerecereis ao Senhor por holocausto, em cheiro suave, dois bezerros, um carneiro e sete cordeiros d’um anno:</p>
+<p><b>28.</b> E a sua offerta de manjares de flor de farinha misturada com azeite: tres decimas para um bezerro, duas decimas para um carneiro;</p>
+<p><b>29.</b> Para cada cordeiro uma decima, para cada um dos sete cordeiros;</p>
+<p><b>30.</b> Um bode para fazer expiação por vós.</p>
+<p><b>31.</b> Além do holocausto continuo, e a sua offerta de manjares, os offerecereis (ser-vos-hão elles sem mancha) com as suas libações.</p>
+<h3>Números 29</h3>
+<p><b>1.</b> Similhantemente, tereis sancta convocação no setimo mez, no primeiro dia do mez: nenhuma obra servil fareis: servos-ha um dia de jubilação.</p>
+<p><b>2.</b> Então por holocausto, em cheiro suave ao Senhor, offerecereis um bezerro, um carneiro e sete cordeiros d’um anno, sem mancha.</p>
+<p><b>3.</b> E pela sua offerta de manjares de flor de farinha misturada com azeite, tres decimas para o bezerro, e duas decimas para o carneiro,</p>
+<p><b>4.</b> E uma decima para um cordeiro, para cada um dos sete cordeiros.</p>
+<p><b>5.</b> E um bode para expiação do peccado, para fazer expiação por vós;</p>
+<p><b>6.</b> Além do holocausto do mez, e a sua offerta manjares, e o holocausto continuo, e a sua offerta de manjares, com as suas libações, segundo o seu estatuto, em cheiro suave, offerta queimada ao Senhor.</p>
+<p><b>7.</b> E no dia dez d’este setimo mez tereis sancta convocação, e affligireis as vossas almas: nenhuma obra fareis.</p>
+<p><b>8.</b> Mas por holocausto, em cheiro suave ao Senhor, offerecereis um bezerro, um carneiro e sete cordeiros d’um anno: ser-vos-hão elles sem mancha.</p>
+<p><b>9.</b> E, pela sua offerta de manjares de flor de farinha misturada com azeite, tres decimas para o bezerro, duas decimas para o carneiro,</p>
+<p><b>10.</b> E uma decima para um cordeiro, para cada um dos sete cordeiros;</p>
+<p><b>11.</b> Um bode para expiação do peccado, além da expiação do peccado pelas propiciações, e o holocausto continuo, e a sua offerta de manjares com as suas libações.</p>
+<p><b>12.</b> Similhantemente, aos quinze dias d’este setimo mez tereis sancta convocação; nenhuma obra servil fareis: mas sete dias celebrareis festa ao Senhor.</p>
+<p><b>13.</b> E, por holocausto em offerta queimada, de cheiro suave ao Senhor, offerecereis treze bezerros, dois carneiros e quatorze cordeiros d’um anno: ser-vos-hão elles sem mancha.</p>
+<p><b>14.</b> E, pela sua offerta de manjares de flor de farinha misturada com azeite, tres decimas para um bezerro, para cada um dos treze bezerros, duas decimas para cada carneiro, entre os dois carneiros;</p>
+<p><b>15.</b> E para um cordeiro uma decima, para cada um dos quatorze cordeiros;</p>
+<p><b>16.</b> E um bode para expiação do peccado, além do holocausto continuo, a sua offerta de manjares e a sua libação:</p>
+<p><b>17.</b> Depois, no segundo dia, doze bezerros, dois carneiros, quatorze cordeiros d’um anno, sem mancha;</p>
+<p><b>18.</b> E a sua offerta de manjares e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao seu numero, segundo o estatuto;</p>
+<p><b>19.</b> E um bode para expiação do peccado, além do holocausto continuo, a sua offerta de manjares e as suas libações.</p>
+<p><b>20.</b> E, no terceiro dia, onze bezerros, dois carneiros, quatorze cordeiros d’um anno, sem mancha;</p>
+<p><b>21.</b> E as suas offertas de manjares, e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao seu numero, segundo o estatuto;</p>
+<p><b>22.</b> E um bode para expiação do peccado, além do holocausto continuo, e a sua offerta de manjares e a sua libação.</p>
+<p><b>23.</b> E, no quarto dia, dez bezerros, dois carneiros, quatorze cordeiros d’um anno, sem mancha;</p>
+<p><b>24.</b> A sua offerta de manjares, e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao numero, segundo o estatuto;</p>
+<p><b>25.</b> E um bode para expiação do peccado, além do holocausto continuo, a sua offerta de manjares e a sua libação.</p>
+<p><b>26.</b> E, no quinto dia, nove bezerros, dois carneiros e quatorze cordeiros d’um anno sem mancha;</p>
+<p><b>27.</b> E a sua offerta de manjares, e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao numero, segundo o estatuto;</p>
+<p><b>28.</b> E um bode para expiação do peccado, além do holocausto continuo, e a sua offerta de manjares e a sua libação.</p>
+<p><b>29.</b> E, no sexto dia, oito bezerros, dois carneiros, quatorze cordeiros d’um anno, sem mancha;</p>
+<p><b>30.</b> E a sua offerta de manjares, e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao seu numero, segundo o estatuto;</p>
+<p><b>31.</b> E um bode para expiação do peccado, de mais do holocausto continuo, a sua offerta de manjares e a sua libação.</p>
+<p><b>32.</b> E, no setimo dia, sete bezerros, dois carneiros, quatorze cordeiros d’um anno, sem mancha;</p>
+<p><b>33.</b> E a sua offerta de manjares, e as suas libações para os bezerros, para os carneiros e para os cordeiros, conforme ao seu numero, segundo o seu estatuto,</p>
+<p><b>34.</b> E um bode para expiação do peccado, de mais do holocausto continuo, a sua offerta de manjares e a sua libação.</p>
+<p><b>35.</b> No oitavo dia tereis dia de solemnidade; nenhuma obra servil fareis;</p>
+<p><b>36.</b> E por holocausto em offerta queimada de cheiro suave ao Senhor offerecereis um bezerro, um carneiro, sete cordeiros d’um anno, sem mancha;</p>
+<p><b>37.</b> A sua offerta de manjares e as suas libações para o bezerro, para o carneiro e para os cordeiros, conforme ao seu numero, segundo o estatuto,</p>
+<p><b>38.</b> E um bode para expiação do peccado, de mais do holocausto continuo, e a sua offerta de manjares e a sua libação.</p>
+<p><b>39.</b> Estas coisas fareis ao Senhor nas vossas solemnidades, de mais dos vossos votos, e das vossas offertas voluntarias, com os vossos holocaustos, e com as vossas offertas de manjares, e com as vossas libações, e com as vossas offertas pacificas.</p>
+<p><b>40.</b> E fallou Moysés aos filhos d’Israel, conforme a tudo o que o Senhor ordenara a Moysés.</p>
+  `,
+  46: `
+<h3>Números 30</h3>
+<p><b>1.</b> E fallou Moysés aos Cabeças das tribus dos filhos d’Israel, dizendo: Esta é a palavra que o Senhor tem ordenado:</p>
+<p><b>2.</b> Quando um homem fizer voto ao Senhor, ou jurar juramento, ligando a sua alma com obrigação, não violará a sua palavra: segundo tudo o que saiu da sua bocca, fará.</p>
+<p><b>3.</b> Tambem quando uma mulher fizer voto ao Senhor, e com obrigação se ligar em casa de seu pae na sua mocidade;</p>
+<p><b>4.</b> E seu pae ouvir o seu voto e a sua obrigação, com que ligou a sua alma; e seu pae se calar para com ella, todos os seus votos serão valiosos: e toda a obrigação com que ligou a sua alma, será valiosa.</p>
+<p><b>5.</b> Mas se seu pae lhe tolher no dia que tal ouvir, todos os seus votos e as suas obrigações, com que tiver ligado a sua alma, não serão valiosos: mas o Senhor lh’o perdoará, porquanto seu pae lh’os tolheu.</p>
+<p><b>6.</b> E se ella tiver marido, e fôr obrigada a alguns votos, ou á pronunciação dos seus beiços, com que tiver ligado a sua alma;</p>
+<p><b>7.</b> E seu marido o ouvir, e se calar para com ella no dia em que o ouvir, os seus votos serão valiosos: e as suas obrigações com que ligou a sua alma, serão valiosas.</p>
+<p><b>8.</b> Mas se seu marido lh’o tolher no dia em que o ouvir, e anullar o seu voto a que estava obrigada, como tambem a pronunciação dos seus beiços, com que ligou a sua alma; o Senhor lh’o perdoará.</p>
+<p><b>9.</b> No tocante ao voto da viuva, ou da repudiada; tudo com que ligar a sua alma, sobre ella será valioso.</p>
+<p><b>10.</b> Porém se fez voto na casa de seu marido, ou ligou a sua alma com obrigação de juramento;</p>
+<p><b>11.</b> E seu marido o ouviu, e se calou para com ella, e lh’o não tolheu; todos os seus votos serão valiosos; e toda a obrigação, com que ligou a sua alma, será valiosa.</p>
+<p><b>12.</b> Porém se seu marido lh’os annullou no dia em que os ouviu; tudo quanto saiu dos seus beiços, quer dos seus votos, quer da obrigação da sua alma, não será valioso: seu marido lh’os annullou, e o Senhor lh’o perdoará.</p>
+<p><b>13.</b> Todo o voto, e todo o juramento d’obrigação, para humilhar a alma, seu marido o confirmará, ou annullará.</p>
+<p><b>14.</b> Porém se seu marido de dia em dia se calar inteiramente para com ella; então confirma todos os seus votos e todas as suas obrigações, que estiverem sobre ella: confirmado lh’os tem, porquanto se calou para com ella no dia em que o ouviu.</p>
+<p><b>15.</b> Porém se de todo lh’os annullar depois que o ouviu; então elle levará a iniquidade d’ella.</p>
+<p><b>16.</b> Estes são os estatutos que o Senhor ordenou a Moysés entre o marido e sua mulher; entre o pae e a sua filha, na sua mocidade, em casa de seu pae.</p>
+<h3>Números 31</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Vinga os filhos d’Israel dos midianitas: depois recolhido serás aos teus povos.</p>
+<p><b>3.</b> Fallou pois Moysés ao povo, dizendo: Armem-se alguns de vós para a guerra, e saiam contra os midianitas, para fazerem a vingança do Senhor nos midianitas.</p>
+<p><b>4.</b> Mil de cada tribu entre todas as tribus de Israel enviareis á guerra.</p>
+<p><b>5.</b> Assim foram dados dos milhares d’Israel mil de cada tribu: doze mil armados para a peleja.</p>
+<p><b>6.</b> E Moysés os mandou á guerra de cada tribu mil, a elles e a Phineas, filho d’Eleazar sacerdote, á guerra com os vasos sanctos, e com as trombetas do alarido na sua mão.</p>
+<p><b>7.</b> E pelejaram contra os midianitas, como o Senhor ordenara a Moysés: e mataram a todo o macho.</p>
+<p><b>8.</b> Mataram mais, além dos que já foram mortos, os reis dos midianitas, Evi, e a Requem, e a Zur, e a Hur, e a Reba, cinco reis dos midianitas: tambem a Balaão filho de Beor mataram á espada.</p>
+<p><b>9.</b> Porém os filhos d’Israel levaram presas as mulheres dos midianitas, e as suas creanças: tambem roubaram todos os seus animaes, e todo o seu gado, e toda a sua fazenda.</p>
+<p><b>10.</b> E queimaram a fogo todas as suas cidades com todas as suas habitações, e todos os seus acampamentos.</p>
+<p><b>11.</b> E tomaram todo o despojo e toda a presa d’homens e d’animais.</p>
+<p><b>12.</b> E trouxeram a Moysés e a Eleazar o sacerdote e á congregação dos filhos de Israel os captiveiros, e a presa, e o despojo para o arraial, nas campinas de Moab, que estão junto do Jordão de Jericó.</p>
+<p><b>13.</b> Porém Moysés e Eleazar, o sacerdote, e todos os maioraes da congregação sairam a recebel-os até fóra do arraial.</p>
+<p><b>14.</b> E indignou-se Moysés grandemente contra os officiaes do exercito, capitães dos milhares e capitães das centenas, que vinham do serviço d’aquella guerra.</p>
+<p><b>15.</b> E Moysés disse-lhes: Deixastes viver todas as mulheres?</p>
+<p><b>16.</b> Eis que estas foram as que por conselho de Balaão deram occasião aos filhos de Israel de traspassar contra o Senhor, no negocio de Peor: pelo que aquella praga houve entre a congregação do Senhor.</p>
+<p><b>17.</b> Agora pois matae todo o macho entre as creanças; e matae toda a mulher, que conheceu algum homem, deitando-se com elle.</p>
+<p><b>18.</b> Porém todas as creanças femeas, que não conheceram algum homem deitando-se com elle, para vós deixae viver.</p>
+<p><b>19.</b> E vós alojae-vos sete dias fóra do arraial: qualquer que tiver matado alguma pessoa, e qualquer que tiver tocado algum morto, ao terceiro dia, e ao setimo dia vos purificareis, a vós e a vossos captivos.</p>
+<p><b>20.</b> Tambem purificareis todo o vestido, e toda a obra de pelles, e toda a obra de pellos de cabras, e todo o vaso de madeira.</p>
+<p><b>21.</b> E disse Eleazar, o sacerdote, aos homens da guerra, que partiram á peleja: Este é o estatuto da lei que o Senhor ordenou a Moysés.</p>
+<p><b>22.</b> Comtudo o oiro, e a prata, o cobre, o ferro, o estanho, e o chumbo;</p>
+<p><b>23.</b> Toda a cousa que pode supportar o fogo, para que fique limpo: todavia se expiará com a agua da separação: mas tudo que não pode supportar o fogo, o fareis passar pela agua.</p>
+<p><b>24.</b> Tambem lavareis os vossos vestidos ao setimo dia, para que fiqueis limpos: e depois entrareis no arraial.</p>
+<p><b>25.</b> Fallou mais o Senhor a Moysés dizendo:</p>
+<p><b>26.</b> Toma a somma da presa dos prisioneiros, de homens, e d’animaes, tu e Eleazar, o sacerdote, e os Cabeças das casas dos paes da congregação;</p>
+<p><b>27.</b> E divide a presa em duas metades, entre os que accometteram a peleja, e sairam á guerra, e toda a congregação.</p>
+<p><b>28.</b> Então para o Senhor tomará o tributo dos homens de guerra, que sairam a esta guerra, de cada quinhentos uma alma, dos homens, e dos bois, e dos jumentos e das ovelhas.</p>
+<p><b>29.</b> Da sua ametade o tomareis, e o dareis ao sacerdote, Eleazar, para a offerta alçada do Senhor.</p>
+<p><b>30.</b> Mas da metade dos filhos de Israel tomarás de cada cincoenta um, dos homens, dos bois, dos jumentos, e das ovelhas, de todos os animaes; e os darás aos levitas que teem cuidado da guarda do tabernaculo do Senhor.</p>
+<p><b>31.</b> E fizeram Moysés e Eleazar, o sacerdote, como o Senhor ordenara a Moysés.</p>
+<p><b>32.</b> Foi pois a presa, o restante do despojo, que tomaram os homens de guerra, seiscentas e setenta e cinco mil ovelhas;</p>
+<p><b>33.</b> E setenta e dois mil bois;</p>
+<p><b>34.</b> E sessenta e um mil jumentos;</p>
+<p><b>35.</b> E, das mulheres que não conheceram homem algum deitando-se com elle, todas as almas foram trinta e duas mil.</p>
+<p><b>36.</b> E a metade, a parte dos que sairam á guerra, foi em numero de trezentas e trinta e sete mil e quinhentas ovelhas.</p>
+<p><b>37.</b> E das ovelhas foi o tributo para o Senhor seiscentas e setenta e cinco.</p>
+<p><b>38.</b> E foram os bois trinta e seis mil: e o seu tributo para o Senhor setenta e dois.</p>
+<p><b>39.</b> E foram os jumentos trinta mil e quinhentos: e o seu tributo para o Senhor sessenta e um.</p>
+<p><b>40.</b> E houve d’almas humanas dezeseis mil: e o seu tributo para o Senhor trinta e duas almas.</p>
+<p><b>41.</b> E deu Moysés a Eleazar, o sacerdote, o tributo da offerta alçada do Senhor, como o Senhor ordenara a Moysés.</p>
+<p><b>42.</b> E da metade dos filhos de Israel que Moysés partira da dos homens que pelejaram.</p>
+<p><b>43.</b> (A metade para a congregação foi, das ovelhas, trezentas e trinta e sete mil e quinhentas;</p>
+<p><b>44.</b> E dos bois trinta e seis mil;</p>
+<p><b>45.</b> E dos jumentos trinta mil e quinhentos;</p>
+<p><b>46.</b> E das almas humanas dezeseis mil),</p>
+<p><b>47.</b> D’esta metade dos filhos de Israel, Moysés tomou um de cada cincoenta, d’homens e d’animaes, e os deu aos levitas, que tinham cuidado da guarda do tabernaculo do Senhor, como o Senhor ordenara a Moysés.</p>
+<p><b>48.</b> Então chegaram-se a Moysés os capitães que estavam sobre os milhares do exercito, os tribunos e os centuriões;</p>
+<p><b>49.</b> E disseram a Moysés: Teus servos tomaram a somma dos homens de guerra que estiveram sob a nossa mão; e nenhum falta de nós.</p>
+<p><b>50.</b> Pelo que trouxemos uma offerta ao Senhor, cada um o que achou, vasos d’oiro, cadeias, ou manilhas, anneis, arrecadas, e collares, para fazer propiciação pelas nossas almas perante o Senhor.</p>
+<p><b>51.</b> Assim Moysés e Eleazar o sacerdote tomaram d’elles o oiro; sendo todos os vasos bem obrados.</p>
+<p><b>52.</b> E foi todo o oiro da offerta alçada, que offereceram ao Senhor, dezeseis mil e setecentos e cincoenta siclos, dos tribunos e dos centuriões.</p>
+<p><b>53.</b> (Pois os homens de guerra, cada um tinha tomado presa para si).</p>
+<p><b>54.</b> Tomaram pois Moysés e Eleazar o sacerdote o oiro dos tribunos e dos centuriões, e o trouxeram á tenda da congregação por lembrança para os filhos d’Israel perante o Senhor.</p>
+<h3>Números 32</h3>
+<p><b>1.</b> E os filhos de Ruben e os filhos de Gad tinham muito gado em grande multidão; e viram a terra de Jaezer, e a terra de Gilead, e eis que o logar era logar de gado.</p>
+<p><b>2.</b> Vieram pois os filhos de Gad e os filhos de Ruben, e fallaram a Moysés e a Eleazar, o sacerdote, e aos maioraes da congregação, dizendo:</p>
+<p><b>3.</b> Ataroth, e Dibon, e Jaezer, e Nimra, e Hesbon, e Eleal, e Schebam, e Nebo, e Behon;</p>
+<p><b>4.</b> A terra que o Senhor feriu diante da congregação de Israel, é terra de gado: e os teus servos teem gado.</p>
+<p><b>5.</b> Disseram mais: Se achámos graça aos teus olhos, dê-se esta terra aos teus servos em possessão; e não nos faças passar o Jordão.</p>
+<p><b>6.</b> Porém Moysés disse aos filhos de Gad e aos filhos de Ruben: Irão vossos irmãos á peleja, e ficareis vós aqui?</p>
+<p><b>7.</b> Porque pois descorajaes o coração dos filhos d’Israel, para que não passem á terra que o Senhor lhes tem dado?</p>
+<p><b>8.</b> Assim fizeram vossos paes, quando os mandei de Cades-barnea, a ver esta terra.</p>
+<p><b>9.</b> Chegando elles até ao valle d’Escol, e vendo esta terra, descorajaram o coração dos filhos de Israel, para que não viessem á terra que o Senhor lhes tinha dado.</p>
+<p><b>10.</b> Então a ira do Senhor se accendeu n’aquelle mesmo dia, e jurou, dizendo:</p>
+<p><b>11.</b> Que os varões, que subiram do Egypto, de vinte annos e para cima não verão a terra que jurei a Abrahão, a Isaac, e a Jacob porquanto não perseveraram em seguir-me;</p>
+<p><b>12.</b> Excepto Caleb, filho de Jefoné o kenezeo, e Josué filho de Nun, porquanto perseveraram em seguir ao Senhor.</p>
+<p><b>13.</b> Assim se accendeu a ira do Senhor contra Israel, e fêl-os andar errantes até que se consumiu toda aquella geração, que fizera mal aos olhos do Senhor.</p>
+<p><b>14.</b> E eis-que vós, uma multidão de homens peccadores, vos levantastes em logar de vossos paes, para ainda mais accrescentar o furor da ira do Senhor contra Israel.</p>
+<p><b>15.</b> Se vós vos virardes de seguil-o, tambem elle os deixará de novo no deserto, e destruireis a todo este povo.</p>
+<p><b>16.</b> Então chegaram-se a elle, e disseram: Edificaremos curraes aqui para o nosso gado, e cidades para as nossas crianças;</p>
+<p><b>17.</b> Porém nós nos armaremos, apressando-nos diante dos d’Israel, até que os levemos ao seu logar: e ficarão as nossas crianças nas cidades fortes por causa dos moradores da terra.</p>
+<p><b>18.</b> Não voltaremos para nossas casas, até que os filhos d’Israel estejam de posse cada um da sua herança.</p>
+<p><b>19.</b> Porque não herdaremos com elles d’além do Jordão, nem mais adiante; porquanto nós já teremos a nossa herança d’áquem do Jordão ao oriente.</p>
+<p><b>20.</b> Então Moysés lhes disse: Se isto fizerdes assim, se vos armardes á guerra perante o Senhor;</p>
+<p><b>21.</b> E cada um de vós, armado, passar o Jordão perante o Senhor, até que haja lançado fóra os seus inimigos de diante d’elle;</p>
+<p><b>22.</b> E a terra esteja subjugada perante o Senhor; então voltareis depois, e ficareis desculpados perante o Senhor e perante Israel: e esta terra vos será por possessão perante o Senhor:</p>
+<p><b>23.</b> E se não fizerdes assim, eis que peccastes contra o Senhor: porém sentireis o vosso peccado, quando vos achar.</p>
+<p><b>24.</b> Edificae vós cidades para as vossas crianças, e curraes para as vossas ovelhas; e fazei o que saiu da vossa bocca.</p>
+<p><b>25.</b> Então fallaram os filhos de Gad, e os filhos de Ruben a Moysés, dizendo: Como ordena meu senhor, assim farão teus servos.</p>
+<p><b>26.</b> As nossas crianças, as nossas mulheres, a nossa fazenda, e todos os nossos animaes estarão ahi nas cidades de Gilead.</p>
+<p><b>27.</b> Mas os teus servos passarão, cada um armado para pelejar para a guerra, perante o Senhor, como tem dito meu senhor.</p>
+<p><b>28.</b> Então Moysés deu ordem ácêrca d’elles a Eleazar, o sacerdote, e a Josué filho de Nun, e aos Cabeças das casas dos paes das tribus dos filhos d’Israel;</p>
+<p><b>29.</b> E disse-lhes Moysés: Se os filhos de Gad, e os filhos de Ruben passarem comvosco o Jordão, armado cada um para a guerra perante o Senhor; e a terra estiver subjugada diante de vós, em possessão lhes dareis a terra de Gilead;</p>
+<p><b>30.</b> Porém se não passarem, armados, comvosco, então se porão por possuidores no meio de vós na terra de Canaan.</p>
+<p><b>31.</b> E responderam os filhos de Gad e os filhos de Ruben, dizendo: O que o Senhor fallou a teus servos, isso faremos.</p>
+<p><b>32.</b> Nós passaremos, armados, perante o Senhor á terra de Canaan, e teremos a possessão de nossa herança d’áquem do Jordão.</p>
+<p><b>33.</b> Assim deu-lhes Moysés, aos filhos de Gad, e aos filhos de Ruben, e á meia tribu de Manasseh, filho de José, o reino de Sehon, rei dos amorrheos, e o reino d’Og, rei de Basan: a terra com as suas cidades nos seus termos, as cidades do seu contorno.</p>
+<p><b>34.</b> E os filhos de Gad edificaram a Dibon, e Ataroth, e Aroer;</p>
+<p><b>35.</b> E Atroth-sophan, e Jaezer, e Jogbeha;</p>
+<p><b>36.</b> E Beth-nimra, e Bethharan, cidades fortes; e curraes d’ovelhas.</p>
+<p><b>37.</b> E os filhos de Ruben edificaram a Hesbon, e Eleal, as e Quiriathaim;</p>
+<p><b>38.</b> E Nebo, e Baal-meon, mudando-lhes o nome, e Sibma: e os nomes das cidades que edificaram chamaram por outros nomes.</p>
+<p><b>39.</b> E os filhos de Machir, filho de Manasseh, foram-se para Gilead, e a tomaram: e d’aquella possessão lançaram os amorrheos, que estavam n’ella.</p>
+<p><b>40.</b> Assim Moysés deu Gilead a Machir, filho de Manasseh, o qual habitou n’ella.</p>
+<p><b>41.</b> E foi-se Jair, filho de Manasseh, e tomou as suas aldeias; e chamou-as Havot-jair.</p>
+<p><b>42.</b> E foi-se Nobah, e tomou a Quenath com as suas aldeias; e chamou-a Nobah, segundo o seu nome.</p>
   `
 
 };
