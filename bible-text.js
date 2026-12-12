@@ -5493,6 +5493,153 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> E ajuntarás todo o seu despojo no meio da sua praça; e a cidade e todo o seu despojo queimarás totalmente para o Senhor teu Deus, e será montão perpetuo, nunca mais se edificará.</p>
 <p><b>17.</b> Tambem nada se pegará á tua mão do anathema, para que o Senhor se aparte do ardor da sua ira, e te faça misericordia, e tenha piedade de ti, e te multiplique, como jurou a teus paes;</p>
 <p><b>18.</b> Quando ouvires a voz do Senhor teu Deus, para guardar todos os seus mandamentos, que hoje te ordeno; para fazer o que fôr recto aos olhos do Senhor teu Deus.</p>
+  `,
+  52: `
+<h3>Deuteronômio 14</h3>
+<p><b>1.</b> Filhos sois do Senhor vosso Deus: não vos dareis golpes, nem poreis calva entre vossos olhos por causa de algum morto.</p>
+<p><b>2.</b> Porque és povo sancto ao Senhor teu Deus: e o Senhor te escolheu, de todos os povos que ha sobre a face da terra, para lhe seres o seu povo proprio.</p>
+<p><b>3.</b> Nenhuma abominação comereis.</p>
+<p><b>4.</b> Estes são os animaes que comereis: o boi, o gado miudo das ovelhas, e o gado miudo das cabras,</p>
+<p><b>5.</b> O veado, e a corça, e o bufalo, e a cabra montez, e o teixugo, e o boi silvestre, e o gamo.</p>
+<p><b>6.</b> Todo o animal que tem unhas fendidas, que tem a unha dividida em duas, que remoe, entre os animaes, aquillo comereis.</p>
+<p><b>7.</b> Porém estes não comereis, dos que sómente remoem, ou que teem a unha fendida: o camelo, e a lebre, e o coelho, porque remoem mas não teem a unha fendida: immundos vos serão.</p>
+<p><b>8.</b> Nem o porco, porque tem unha fendida, mas não remoe; immundo vos será: não comereis da carne d’estes, e não tocareis no seu cadaver.</p>
+<p><b>9.</b> Isto comereis de tudo o que ha nas aguas: tudo o que tem barbatanas e escamas comereis.</p>
+<p><b>10.</b> Mas tudo o que não tiver barbatanas nem escamas não o comereis: immundo vos será.</p>
+<p><b>11.</b> Toda a ave limpa comereis.</p>
+<p><b>12.</b> Porém estas são as de que não comereis: a aguia, e o quebrantosso, e o xofrango,</p>
+<p><b>13.</b> E o abutre, e a pêga, e o milhano, segundo a sua especie,</p>
+<p><b>14.</b> E todo o corvo, segundo a sua especie,</p>
+<p><b>15.</b> E o abestruz, e o mocho, e o cuco, e o gavião, segundo a sua especie,</p>
+<p><b>16.</b> E o bufo, e a coruja, e a gralha.</p>
+<p><b>17.</b> E o cysne, e o pelicano, e o corvo marinho,</p>
+<p><b>18.</b> E a cegonha, e a garça, segundo a sua especie, e a poupa, e o morcego.</p>
+<p><b>19.</b> Tambem todo o reptil que vôa, vos será immundo: não se comerá.</p>
+<p><b>20.</b> Toda a ave limpa comereis.</p>
+<p><b>21.</b> Não comereis nenhum animal morto; ao estrangeiro, que está dentro das tuas portas, o darás a comer, ou o venderás ao estranho, porquanto és povo sancto ao Senhor teu Deus. Não cozerás o cabrito com o leite da sua mãe.</p>
+<p><b>22.</b> Certamente darás os dizimos de toda a novidade da tua semente, que cada anno se recolher do campo.</p>
+<p><b>23.</b> E, perante o Senhor teu Deus, no logar que escolher para ali fazer habitar o seu nome, comereis os dizimos do teu grão, do teu mosto e do teu azeite, e os primogenitos das tuas vaccas e das tuas ovelhas: para que aprendas a temer ao Senhor teu Deus todos os dias.</p>
+<p><b>24.</b> E quando o caminho te fôr tão comprido que os não possas levar, por estar longe de ti o logar que escolher o Senhor teu Deus para ali pôr o seu nome, quando o Senhor teu Deus te tiver abençoado;</p>
+<p><b>25.</b> Então vende-os, e ata o dinheiro na tua mão, e vae ao logar que escolher o Senhor teu Deus;</p>
+<p><b>26.</b> E aquelle dinheiro darás por tudo o que deseja a tua alma, por vaccas, e por ovelhas, e por vinho, e por bebida forte, e por tudo o que te pedir a tua alma: come-o ali perante o Senhor teu Deus, e alegra-te, tu e a tua casa;</p>
+<p><b>27.</b> Porém não desampararás o levita que está dentro dos tuas portas; pois não tem parte nem herança comtigo.</p>
+<p><b>28.</b> Ao fim de tres annos tirarás todos os dizimos da tua novidade no mesmo anno, e os recolherás nas tuas portas:</p>
+<p><b>29.</b> Então virá o levita (pois nem parte nem herança tem comtigo), e o estrangeiro, e o orphão, e a viuva, que estão dentro das tuas portas, e comerão, e fartar-se-hão: para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos, que fizeres.</p>
+<h3>Deuteronômio 15</h3>
+<p><b>1.</b> Ao fim dos sete annos farás remissão.</p>
+<p><b>2.</b> Este pois é o modo da remissão: que todo o credor, que emprestou ao seu proximo uma coisa, permittirá: não a exigirá do seu proximo ou do seu irmão, pois a remissão do Senhor é apregoada.</p>
+<p><b>3.</b> Do estranho a exigirás; mas o que tiveres em poder de teu irmão a tua mão o permittirá:</p>
+<p><b>4.</b> Sómente para que entre ti não haja pobre: pois o Senhor abundantemente te abençoará na terra que o Senhor teu Deus te dará por herança, para possuil-a.</p>
+<p><b>5.</b> Se sómente ouvires diligentemente a voz do Senhor teu Deus para cuidares em fazer todos estes mandamentos que hoje te ordeno:</p>
+<p><b>6.</b> Porque o Senhor teu Deus te abençoará, como te tem dito: assim, emprestarás a muitas nações, mas não tomarás emprestimos: e dominarás sobre muitas nações, mas ellas não dominarão sobre ti.</p>
+<p><b>7.</b> Quando entre ti houver algum pobre de teus irmãos, em alguma das tuas portas, na tua terra que o Senhor teu Deus te dá, não endurecerás o teu coração, nem fecharás a tua mão a teu irmão que fôr pobre;</p>
+<p><b>8.</b> Antes lhe abrirás de todo a tua mão, e livremente lhe emprestarás o que lhe falta, quanto baste para a sua necessidade.</p>
+<p><b>9.</b> Guarda-te, que não haja palavra de Belial no teu coração, dizendo: Vae-se approximando o setimo anno, o anno da remissão: e que o teu olho seja maligno para com teu irmão pobre, e não lhe dês nada; e que elle clame contra ti ao Senhor, e que haja em ti peccado.</p>
+<p><b>10.</b> Livremente lhe darás e que o teu coração não seja maligno, quando lhe déres: pois por esta causa te abençoará o Senhor teu Deus em toda a tua obra, e em tudo no que pozeres a tua mão.</p>
+<p><b>11.</b> Pois nunca cessará o pobre do meio da terra: pelo que te ordeno, dizendo: Livremente abrirás a tua mão para o teu irmão, para o teu necessitado, e para o teu pobre na tua terra.</p>
+<p><b>12.</b> Quando teu irmão hebreo ou irmã hebrea se vender a ti, seis annos te servirá, mas no setimo anno o despedirás forro de ti.</p>
+<p><b>13.</b> E, quando o despedires de ti forro, não o despedirás vazio.</p>
+<p><b>14.</b> Liberalmente o fornecerás do teu rebanho, e da tua eira, e do teu lagar: d’aquillo com que o Senhor teu Deus te tiver abençoado lhe darás.</p>
+<p><b>15.</b> E lembrar-te-has de que foste servo na terra do Egypto, e de que o Senhor teu Deus te resgatou: pelo que te ordeno hoje esta coisa.</p>
+<p><b>16.</b> Porém será que, dizendo-te elle: Não sairei de ti; porquanto te ama a ti e a tua casa, por estar bem comtigo;</p>
+<p><b>17.</b> Então tomarás uma sovela, e lhe furarás a orelha, á porta, e teu servo será para sempre: e tambem assim farás á tua serva.</p>
+<p><b>18.</b> Não seja aos teus olhos coisa dura, quando o despedires forro de ti; pois seis annos te serviu em dobro do salario do jornaleiro: assim o Senhor teu Deus te abençoará em tudo o que fizeres.</p>
+<p><b>19.</b> Todo o primogenito que nascer entre as tuas vaccas e entre as tuas ovelhas, o macho sanctificarás ao Senhor teu Deus: com primogenito do teu boi não trabalharás, nem tosquiarás o primogenito das tuas ovelhas.</p>
+<p><b>20.</b> Perante o Senhor teu Deus os comerás de anno em anno, no logar que o Senhor escolher, tu e a tua casa.</p>
+<p><b>21.</b> Porém, havendo n’elle algum defeito, se fôr coxo, ou cego, ou tiver qualquer defeito, não o sacrificarás ao Senhor teu Deus.</p>
+<p><b>22.</b> Nas tuas portas o comerás: o immundo e o limpo o comerão juntamente, como da corça ou do veado.</p>
+<p><b>23.</b> Sómente o seu sangue não comerás: sobre a terra o derramarás como agua.</p>
+<h3>Deuteronômio 16</h3>
+<p><b>1.</b> Guarda o mez d’Abib, e celebra a paschoa ao Senhor teu Deus: porque no mez d’Abib o Senhor teu Deus te tirou do Egypto, de noite.</p>
+<p><b>2.</b> Então sacrificarás a paschoa ao Senhor teu Deus, ovelhas e vaccas, no logar que o Senhor escolher para ali fazer habitar o seu nome.</p>
+<p><b>3.</b> N’ella não comerás levedado: sete dias n’ella comerás pães asmos, pão d’afflicção (porquanto apressadamente saiste da terra do Egypto), para que te lembres do dia da tua saida da terra do Egypto, todos os dias da tua vida.</p>
+<p><b>4.</b> Levedado não apparecerá comtigo por sete dias em todos os teus termos: tambem da carne que matares á tarde, no primeiro dia, nada ficará até á manhã.</p>
+<p><b>5.</b> Não poderás sacrificar a paschoa em nenhuma das tuas portas que te dá o Senhor teu Deus;</p>
+<p><b>6.</b> Senão no logar que escolher o Senhor teu Deus, para fazer habitar o seu nome, ali sacrificarás a paschoa á tarde, ao pôr do sol, ao tempo determinado da tua saida do Egypto.</p>
+<p><b>7.</b> Então a cozerás, e comerás no logar que escolher o Senhor teu Deus; depois virás pela manhã, e irás ás tuas tendas.</p>
+<p><b>8.</b> Seis dias comerás pães asmos e no setimo dia é solemnidade ao Senhor teu Deus: nenhuma obra farás.</p>
+<p><b>9.</b> Sete semanas contarás; desde que a foice começar na seara começarás a contar as sete semanas.</p>
+<p><b>10.</b> Depois celebrarás a festa das semanas ao Senhor teu Deus; o que déres será tributo voluntario da tua mão, segundo o Senhor teu Deus te tiver abençoado.</p>
+<p><b>11.</b> E te alegrarás perante o Senhor teu Deus, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita que está dentro das tuas portas, e o estrangeiro, e o orphão, e a viuva, que estão no meio de ti, no logar que escolher o Senhor teu Deus para ali fazer habitar o seu nome.</p>
+<p><b>12.</b> E lembrar-te-has de que foste servo no Egypto: e guardarás estes estatutos, e os farás.</p>
+<p><b>13.</b> A festa dos tabernaculos guardarás sete dias, quando colheres da tua eira e do teu lagar.</p>
+<p><b>14.</b> E na tua festa te alegrarás, tu, e teu filho, e tua filha, e o teu servo, e a tua serva, e o levita, e o estrangeiro, e o orphão, e a viuva, que estão das tuas portas para dentro.</p>
+<p><b>15.</b> Sete dias celebrarás a festa ao Senhor teu Deus, no logar que o Senhor escolher: porque o Senhor teu Deus te ha de abençoar em toda a tua colheita, e em toda a obra das tuas mãos; pelo que te alegrarás certamente.</p>
+<p><b>16.</b> Tres vezes no anno todo o macho entre ti apparecerá perante o Senhor teu Deus, no logar que escolher, na festa dos pães asmos, e na festa das semanas, e na festa dos tabernaculos; porém não apparecerá vazio perante o Senhor:</p>
+<p><b>17.</b> Cada qual, conforme ao dom da sua mão, conforme á benção do Senhor teu Deus, que te tiver dado.</p>
+<p><b>18.</b> Juizes e officiaes porás em todas as tuas portas que o Senhor teu Deus te der entre as tuas tribus, para que julguem o povo com juizo de justiça.</p>
+<p><b>19.</b> Não torcerás o juizo, não farás accepção de pessoas, nem tomarás peitas; porquanto a peita cega os olhos dos sabios, e perverte as palavras dos justos.</p>
+<p><b>20.</b> A justiça, a justiça seguirás; para que vivas, e possuas a terra que te dará o Senhor teu Deus.</p>
+<p><b>21.</b> Não plantarás nenhum bosque d’arvores junto ao altar do Senhor teu Deus, que fizeres para ti,</p>
+<p><b>22.</b> Nem levantarás estatua, a qual aborrece o Senhor teu Deus.</p>
+  `,
+  53: `
+<h3>Deuteronômio 17</h3>
+<p><b>1.</b> Não sacrificarás ao Senhor teu Deus, boi ou gado miudo em que haja defeito ou alguma coisa má; pois abominação é ao Senhor teu Deus.</p>
+<p><b>2.</b> Quando no meio de ti, em alguma das tuas portas que te dá o Senhor teu Deus, se achar algum homem ou mulher que fizer mal aos olhos do Senhor teu Deus, traspassando o seu concerto,</p>
+<p><b>3.</b> Que se fôr, e servir a outros deuses, e se encurvar a elles, ou ao sol, ou á lua, ou a todo o exercito do céu; o que eu não ordenei;</p>
+<p><b>4.</b> E te fôr denunciado, e o ouvires; então bem o inquirirás: e eis que, sendo verdade, e certo que se fez tal abominação em Israel.</p>
+<p><b>5.</b> Então tirarás o homem ou a mulher que fez este maleficio, ás tuas portas, sim, o tal homem ou mulher: e os apedrejarás com pedras, até que morram.</p>
+<p><b>6.</b> Por bocca de duas testemunhas, ou tres testemunhas, será morto o que houver de morrer: por bocca d’uma só testemunha não morrerá.</p>
+<p><b>7.</b> A mão das testemunhas será primeiro contra elle, para matal-o; e depois a mão de todo o povo: assim tirarás o mal do meio de ti.</p>
+<p><b>8.</b> Quando alguma coisa te fôr difficultosa em juizo, entre sangue e sangue, entre demanda e demanda, entre ferida e ferida, em negocios de pendencias nas tuas portas, então te levantarás, e subirás ao logar que escolher o Senhor teu Deus;</p>
+<p><b>9.</b> E virás aos sacerdotes levitas, e ao juiz que houver n’aquelles dias, e inquirirás, e te annunciarão a palavra que fôr do juizo.</p>
+<p><b>10.</b> E farás conforme ao mandado da palavra que te annunciarão do logar que escolher o Senhor; e terás cuidado de fazer conforme a tudo o que te ensinarem.</p>
+<p><b>11.</b> Conforme ao mandado da lei que te ensinarem, e conforme ao juizo que te disserem, farás: da palavra que te annunciarem te não desviarás, nem para a direita nem para a esquerda.</p>
+<p><b>12.</b> O homem pois que se houver soberbamente, não dando ouvidos ao sacerdote, que está ali para servir ao Senhor teu Deus, nem ao juiz, o tal homem morrerá: e tirarás o mal de Israel:</p>
+<p><b>13.</b> Para que todo o povo o ouça, e tema, e nunca mais se ensoberbeça.</p>
+<p><b>14.</b> Quando entrares na terra, que te dá o Senhor teu Deus, e a possuires, e n’ella habitares, e disseres: Porei sobre mim um rei, assim como teem todas as gentes que estão em redor de mim:</p>
+<p><b>15.</b> Porás certamente sobre ti como rei aquelle que escolher o Senhor teu Deus: d’entre teus irmãos porás rei sobre ti: não poderás pôr homem estranho sobre ti, que não seja de teus irmãos.</p>
+<p><b>16.</b> Porém não multiplicará para si cavallos, nem fará voltar o povo ao Egypto, para multiplicar cavallos; pois o Senhor vos tem dito: Nunca mais voltareis por este caminho.</p>
+<p><b>17.</b> Tão pouco para si multiplicará mulheres, para que o seu coração se não desvie: nem prata nem oiro multiplicará muito para si.</p>
+<p><b>18.</b> Será tambem que, quando se assentar sobre o throno do seu reino, então escreverá para si um traslado d’esta lei n’um livro, do que está diante dos sacerdotes levitas.</p>
+<p><b>19.</b> E o terá comsigo, e n’elle lerá todos os dias da sua vida; para que aprenda a temer ao Senhor seu Deus, para guardar todas as palavras d’esta lei, e estes estatutos, para fazel-os;</p>
+<p><b>20.</b> Para que o seu coração não se levante sobre os seus irmãos, e não se aparte do mandamento, nem para a direita nem para a esquerda: para que prolongue os dias no seu reino, elle e seus filhos no meio de Israel.</p>
+<h3>Deuteronômio 18</h3>
+<p><b>1.</b> Os sacerdotes levitas, toda a tribu de Levi, não terão parte nem herança em Israel: das offertas queimadas do Senhor e da sua herança comerão.</p>
+<p><b>2.</b> Pelo que não terá herança no meio de seus irmãos: o Senhor é a sua herança, como lhe tem dito.</p>
+<p><b>3.</b> Este pois será o direito dos sacerdotes, a receber do povo, dos que sacrificarem sacrificio, seja boi ou gado miudo: que dará ao sacerdote a espadoa, e as queixadas, e o bucho.</p>
+<p><b>4.</b> Dar-lhe-has as primicias do teu grão, do teu mosto e do teu azeite, e as primicias da tosquia das tuas ovelhas.</p>
+<p><b>5.</b> Porque o Senhor teu Deus o escolheu de todas as tuas tribus, para que assista a servir no nome do Senhor, elle e seus filhos, todos os dias.</p>
+<p><b>6.</b> E, quando vier um levita de alguma das tuas portas, de todo o Israel, onde habitar, e vier com todo o desejo da sua alma ao logar que o Senhor escolheu,</p>
+<p><b>7.</b> E servir no nome do Senhor seu Deus, como tambem todos os seus irmãos, os levitas, que assistem ali perante o Senhor;</p>
+<p><b>8.</b> Egual porção comerão, além das suas vendas paternas.</p>
+<p><b>9.</b> Quando entrares na terra que o Senhor teu Deus te dér, não aprenderás a fazer conforme as abominações d’aquellas nações.</p>
+<p><b>10.</b> Entre ti se não achará quem faça passar pelo fogo a seu filho ou a sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro;</p>
+<p><b>11.</b> Nem encantador de encantamentos, nem quem pergunte a um espirito adivinhante, nem magico, nem quem pergunte aos mortos:</p>
+<p><b>12.</b> Pois todo aquelle que faz tal coisa é abominação ao Senhor; e por estas abominações o Senhor teu Deus as lança fóra de diante d’elle.</p>
+<p><b>13.</b> Perfeito serás, como o Senhor teu Deus.</p>
+<p><b>14.</b> Porque estas nações, que has de possuir, ouvem os prognosticadores e os adivinhadores: porém a ti o Senhor teu Deus não permittiu tal coisa.</p>
+<p><b>15.</b> O Senhor teu Deus te despertará um propheta do meio de ti, de teus irmãos, como eu; a elle ouvireis;</p>
+<p><b>16.</b> Conforme a tudo o que pediste ao Senhor teu Deus em Horeb, no dia da congregação, dizendo: Não ouvirei mais a voz do Senhor meu Deus, nem mais verei este grande fogo, para que não morra.</p>
+<p><b>17.</b> Então o Senhor me disse: Bem fallaram n’aquillo que disseram.</p>
+<p><b>18.</b> Eis lhes suscitarei um propheta do meio de seus irmãos, como tu, e porei as minhas palavras na sua bocca, e elle lhes fallará tudo o que eu lhe ordenar.</p>
+<p><b>19.</b> E será que qualquer que não ouvir as minhas palavras, que elle fallar em meu nome, eu o requererei d’elle.</p>
+<p><b>20.</b> Porém o propheta que presumir soberbamente de fallar alguma palavra em meu nome, que eu lhe não tenho mandado fallar, ou o que fallar em nome de outros deuses, o tal propheta morrerá.</p>
+<p><b>21.</b> E, se disseres no teu coração: Como conheceremos a palavra que o Senhor não fallou?</p>
+<p><b>22.</b> Quando o tal propheta fallar em nome do Senhor, e tal palavra se não cumprir, nem succeder assim; esta é palavra que o Senhor não fallou: com soberba a fallou o tal propheta: não tenhas temor d’elle.</p>
+<h3>Deuteronômio 19</h3>
+<p><b>1.</b> Quando o Senhor teu Deus desarraigar as nações cuja terra te dará o Senhor teu Deus, e tu as possuires, e morares nas suas cidades e nas suas casas;</p>
+<p><b>2.</b> Tres cidades separarás no meio da tua terra que te dará o Senhor teu Deus para a possuir.</p>
+<p><b>3.</b> Preparar-te-has o caminho; e os termos da tua terra, que te fará possuir o Senhor teu Deus, partirás em tres: e isto será para que todo o homicida se acolha ali.</p>
+<p><b>4.</b> E este é o caso tocante ao homicida, que se acolher ali, para que viva: aquelle que por erro ferir o seu proximo, a quem não aborrecia d’antes:</p>
+<p><b>5.</b> Como aquelle que entrar com o seu proximo no bosque, para cortar lenha, e, pondo força na sua mão com o machado para cortar a arvore, o ferro saltar do cabo e ferir o seu proximo, e morrer, o tal se acolherá a uma d’estas cidades, e viverá:</p>
+<p><b>6.</b> Para que o vingador do sangue não vá após o homicida, quando se esquentar o seu coração, e o alcançar, por ser comprido o caminho, e lhe tire a vida; porque não é culpado de morte, pois o não aborrecia d’antes.</p>
+<p><b>7.</b> Portanto te dou ordem, dizendo: Tres cidades separarás.</p>
+<p><b>8.</b> E, se o Senhor teu Deus dilatar os teus termos, como jurou a teus paes, e te dér toda a terra que disse daria a teus paes</p>
+<p><b>9.</b> (Quando guardares todos estes mandamentos, que hoje te ordeno, para fazel-os, amando ao Senhor teu Deus e andando nos seus caminhos todos os dias), então accrescentarás outras tres cidades além d’estas tres.</p>
+<p><b>10.</b> Para que o sangue innocente se não derrame no meio da tua terra, que o Senhor teu Deus te dá por herança, e haja sangue sobre ti.</p>
+<p><b>11.</b> Mas, havendo alguem que aborrece a seu proximo, e lhe arma ciladas, e se levanta contra elle, e o fere na vida, que morra, e se acolhe a alguma d’estas cidades,</p>
+<p><b>12.</b> Então os anciãos da sua cidade mandarão, e d’ali o tirarão, e o entregarão na mão do vingador do sangue, para que morra.</p>
+<p><b>13.</b> O teu olho o não poupará; antes tirarás o sangue innocente de Israel, para que bem te succeda.</p>
+<p><b>14.</b> Não mudes o limite do teu proximo, que limitaram os antigos na tua herança, que possuires na terra, que te dá o Senhor teu Deus para a possuires.</p>
+<p><b>15.</b> Uma só testemunha contra ninguem se levantará por qualquer iniquidade, ou por qualquer peccado, seja qual fôr o peccado que peccasse: pela bocca de duas testemunhas, ou pela bocca de tres testemunhas, se estabelecerá o negocio.</p>
+<p><b>16.</b> Quando se levantar testemunha falsa contra alguem, para testificar contra elle ácerca de desvio,</p>
+<p><b>17.</b> Então aquelles dois homens, que tiverem a demanda, se apresentarão perante o Senhor, diante dos sacerdotes e dos juizes que houver n’aquelles dias;</p>
+<p><b>18.</b> E os juizes bem inquirirão; e eis que, sendo a testemunha falsa testemunha, que testificou falsidade contra seu irmão,</p>
+<p><b>19.</b> Far-lhe-heis como cuidou fazer a seu irmão: e assim tirarás o mal do meio de ti.</p>
+<p><b>20.</b> Para que os que ficarem o ouçam e temam, e nunca mais tornem a fazer tal mal no meio de ti.</p>
+<p><b>21.</b> O teu olho não poupará: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.</p>
   `
 
 };
