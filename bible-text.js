@@ -4253,6 +4253,147 @@ window.BIBLE_READINGS = {
 <p><b>31.</b> Porém os homens que com ele subiram disseram: Não poderemos subir contra aquelle povo, porque é mais forte do que nós.</p>
 <p><b>32.</b> E infamaram a terra que tinham espiado para com os filhos d'Israel, dizendo: A terra, pelo meio da qual passamos a espiar, é terra que consome os seus moradores; e todo o povo que vimos no meio d'ela são homens de grande estatura.</p>
 <p><b>33.</b> Tambem vimos ali gigantes, filhos d'Enac, descendentes dos gigantes: e eramos aos nossos olhos como gafanhotos, e assim também eramos aos seus olhos.</p>
+  `,
+  41: `
+<h3>Números 14</h3>
+<p><b>1.</b> Então levantou-se toda a congregação, e alçaram a sua voz: e o povo chorou n’aquella mesma noite.</p>
+<p><b>2.</b> E todos os filhos d’Israel murmuraram contra Moysés e contra Aarão; e toda a congregação lhe disse: Ah se morrêramos na terra do Egypto! ou, ah se morrêramos n’este deserto!</p>
+<p><b>3.</b> E porque o Senhor nos traz a esta terra, para cairmos á espada, e para que nossas mulheres e nossas creanças sejam por presa? não nos seria melhor voltar-mos ao Egypto?</p>
+<p><b>4.</b> E diziam um ao outro: Levantemo-nos um capitão, e voltemos ao Egypto.</p>
+<p><b>5.</b> Então Moysés e Aarão cairam sobre os seus rostos perante todo o ajuntamento dos filhos de Israel.</p>
+<p><b>6.</b> E Josué, filho de Nun, e Caleb filho de Jefoné, dos que espiaram a terra, rasgaram os seus vestidos.</p>
+<p><b>7.</b> E fallaram a toda a congregação dos filhos d’Israel, dizendo: A terra pelo meio da qual passámos a espiar é terra muito boa.</p>
+<p><b>8.</b> Se o Senhor se agradar de nós, então nos porá n’esta terra, e nol-a dará: terra que mana leite e mel.</p>
+<p><b>9.</b> Tão sómente não sejaes rebeldes contra o Senhor, e não temaes o povo d’esta terra, porquanto são elles nosso pão: retirou-se d’elles o seu amparo, e o Senhor é comnosco; não os temaes.</p>
+<p><b>10.</b> Então disse toda a congregação que os apedrejassem com pedras: porém a gloria do Senhor appareceu na tenda da congregação a todos os filhos d’Israel.</p>
+<p><b>11.</b> E disse o Senhor a Moysés: Até quando me provocará este povo? e até quando me não crerão por todos os signaes que fiz no meio d’elles?</p>
+<p><b>12.</b> Com pestilencia o ferirei, e o rejeitarei: e te farei a ti povo maior e mais forte do que este.</p>
+<p><b>13.</b> E disse Moysés ao Senhor: Assim os egypcios o ouvirão; porquanto com a tua força fizeste subir este povo do meio d’elles.</p>
+<p><b>14.</b> E dirão aos moradores d’esta terra, os que ouviram que tu, ó Senhor, estás no meio d’este povo, que de cara a cara, ó Senhor, lhes appareces, que tua nuvem está sobre elles, e que vaes adiante d’elles n’uma columna de nuvem de dia, e n’uma columna de fogo de noite.</p>
+<p><b>15.</b> E matarias este povo como a um só homem? as gentes pois, que ouviram a tua fama, fallarão, dizendo:</p>
+<p><b>16.</b> Porquanto o Senhor não podia pôr este povo na terra que lhes tinha jurado; por isso os matou no deserto.</p>
+<p><b>17.</b> Agora, pois, rogo-te que a força do meu Senhor se engrandeça; como tens fallado, dizendo:</p>
+<p><b>18.</b> O Senhor é longanimo, e grande em beneficencia, que perdôa a iniquidade e a transgressão, que o culpado não tem por innocente, e visita a iniquidade dos paes sobre os filhos até á terceira e quarta geração.</p>
+<p><b>19.</b> Perdôa pois a iniquidade d’este povo, segundo a grandeza da tua benignidade: e como tambem perdoaste a este povo desde a terra do Egypto até aqui.</p>
+<p><b>20.</b> E disse o Senhor: Conforme á tua palavra lhe perdoei.</p>
+<p><b>21.</b> Porém tão certamente como eu vivo, que a gloria do Senhor encherá toda a terra,</p>
+<p><b>22.</b> E que todos os homens que viram a minha gloria e os meus signaes, que fiz no Egypto e no deserto; e me tentaram estas dez vezes, e não obedeceram á minha voz;</p>
+<p><b>23.</b> Não verão a terra de que a seus paes jurei, e até nenhum d’aquelles que me provocaram a verá.</p>
+<p><b>24.</b> Porém o meu servo Caleb, porquanto n’elle houve outro espirito, e perseverou em seguir-me, eu o levarei á terra em que entrou, e a sua semente a possuirá em herança:</p>
+<p><b>25.</b> E os amalequitas e os cananeos habitam no valle: tornae-vos ámanhã, e caminhae para o deserto pelo caminho do Mar Vermelho.</p>
+<p><b>26.</b> Depois fallou o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>27.</b> Até quando soffrerei esta má congregação, que murmura contra mim? tenho ouvido as murmurações dos filhos de Israel, com que murmuram contra mim.</p>
+<p><b>28.</b> Dize-lhes: Assim eu vivo, diz o Senhor, que, como fallastes aos meus ouvidos, assim farei a vós outros.</p>
+<p><b>29.</b> N’este deserto cairão os vossos cadaveres, como tambem todos os que de vós foram contados segundo toda a vossa conta, de vinte annos e para cima, os que d’entre vós contra mim murmurastes;</p>
+<p><b>30.</b> Não entrareis na terra, pela qual levantei a minha mão que vos faria habitar n’ella, salvo Caleb, filho de Jefoné, e Josué, filho de Nun.</p>
+<p><b>31.</b> Mas os vossos filhos, de que dizeis: Por presa serão, metterei n’ella; e elles saberão da terra que vós desprezastes.</p>
+<p><b>32.</b> Porém, quanto a vós, os vossos cadaveres cairão n’este deserto.</p>
+<p><b>33.</b> E vossos filhos pastorearão n’este deserto quarenta annos, e levarão sobre si as vossas fornicações, até que os vossos cadaveres se consumam n’este deserto.</p>
+<p><b>34.</b> Segundo o numero dos dias em que espiastes esta terra, quarenta dias, por cada dia um anno, levareis sobre vós as vossas iniquidades quarenta annos, e conhecereis o meu apartamento.</p>
+<p><b>35.</b> Eu, o Senhor, fallei: se assim não fizer a toda esta má congregação, que se levantou contra mim, n’este deserto se consumirão, e ahi fallecerão.</p>
+<p><b>36.</b> E os homens que Moysés mandara a espiar a terra, e que, voltando, fizeram murmurar toda a congregação contra elle, infamando a terra,</p>
+<p><b>37.</b> Aquelles mesmos homens, que infamaram a terra, morreram da praga perante o Senhor.</p>
+<p><b>38.</b> Mas Josué, filho de Nun, e Caleb, filho de Jefoné, que eram dos homens que foram espiar a terra, ficaram com vida.</p>
+<p><b>39.</b> E fallou Moysés estas palavras a todos os filhos de Israel: então o povo se contristou muito.</p>
+<p><b>40.</b> E levantaram-se pela manhã de madrugada, e subiram ao cume do monte, dizendo: Eis-nos aqui, e subiremos ao logar que o Senhor tem dito; porquanto havemos peccado.</p>
+<p><b>41.</b> Mas Moysés disse: Porque quebrantaes o mandado do Senhor? pois isso não prosperará.</p>
+<p><b>42.</b> Não subaes, pois o Senhor não estará no meio de vós, para que não sejaes feridos diante dos vossos inimigos.</p>
+<p><b>43.</b> Porque os amalequitas e os cananeos estão ali diante da vossa face, e caireis á espada: pois, porquanto vos desviastes do Senhor, o Senhor não será comvosco.</p>
+<p><b>44.</b> Comtudo, temerariamente, tentaram subir ao cume do monte: mas a arca do concerto do Senhor e Moysés não se apartaram do meio do arraial.</p>
+<p><b>45.</b> Então desceram os amalequitas e os cananeos, que habitavam na montanha, e os feriram, derrotando-os até Horma.</p>
+<h3>Números 15</h3>
+<p><b>1.</b> Depois fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, e dize-lhes: Quando entrardes na terra das vossas habitações, que eu vos hei de dar;</p>
+<p><b>3.</b> E ao Senhor fizerdes offerta queimada, holocausto, ou sacrificio, para lhe separar um voto, ou em offerta voluntaria, ou nas vossas solemnidades, para ao Senhor fazer um cheiro suave de ovelhas ou vaccas;</p>
+<p><b>4.</b> Então aquelle que offerecer a sua offerta ao Senhor, por offerta de manjares offerecerá uma decima de flor de farinha misturada com a quarta parte d’um hin de azeite.</p>
+<p><b>5.</b> E de vinho para libação preparareis a quarta parte de um hin, para holocausto ou para sacrificio por cada cordeiro:</p>
+<p><b>6.</b> E por cada carneiro prepararás uma offerta de manjares de duas decimas de flor de farinha, misturada com a terça parte d’um hin de azeite.</p>
+<p><b>7.</b> E de vinho para a libação offerecerás a terça parte de um hin ao Senhor, em cheiro suave.</p>
+<p><b>8.</b> E, quando preparares novilho para holocausto ou sacrificio, para separar um voto, ou um sacrificio pacifico ao Senhor,</p>
+<p><b>9.</b> Com o novilho offerecerás uma offerta de manjares de tres decimas de flor de farinha misturada com a metade d’um hin de azeite,</p>
+<p><b>10.</b> E de vinho para a libação offerecerás a metade de um hin, offerta queimada em cheiro suave ao Senhor.</p>
+<p><b>11.</b> Assim se fará com cada boi, ou com cada carneiro, ou com o gado miudo dos cordeiros ou das cabras.</p>
+<p><b>12.</b> Segundo o numero que offerecerdes, assim o fareis com cada um, segundo o numero d’elles.</p>
+<p><b>13.</b> Todo o natural assim fará estas coisas, offerecendo offerta queimada em cheiro suave ao Senhor.</p>
+<p><b>14.</b> Quando tambem peregrinar comvosco algum estrangeiro, ou que estiver no meio de vós nas vossas gerações, e elle offerecer uma offerta queimada de cheiro suave ao Senhor, como vós fizerdes assim fará elle.</p>
+<p><b>15.</b> Um mesmo estatuto haja para vós, ó congregação, e para o estrangeiro que entre vós peregrina, por estatuto perpetuo nas vossas gerações; como vós, assim será o peregrino perante o Senhor.</p>
+<p><b>16.</b> Uma mesma lei e um mesmo direito haverá para vós e para o estrangeiro que peregrina comvosco.</p>
+<p><b>17.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>18.</b> Falla aos filhos de Israel, e dize-lhes: Quando entrardes na terra em que vos hei de metter,</p>
+<p><b>19.</b> Acontecerá que, quando comerdes do pão da terra, então offerecereis ao Senhor offerta alçada.</p>
+<p><b>20.</b> Das primicias da vossa massa offerecereis um bolo em offerta alçada: como a offerta da eira, assim o offerecereis.</p>
+<p><b>21.</b> Das primicias das vossas massas dareis ao Senhor offerta alçada nas vossas gerações.</p>
+<p><b>22.</b> E, quando vierdes a errar, e não fizerdes todos estes mandamentos, que o Senhor fallou a Moysés,</p>
+<p><b>23.</b> Tudo quanto o Senhor vos tem mandado por mão de Moysés, desde o dia que o Senhor ordenou, e d’ali em diante, nas vossas gerações;</p>
+<p><b>24.</b> Será que, quando se fizer alguma coisa por erro, e fôr encoberto aos olhos da congregação, toda a congregação offerecerá um novilho para holocausto em cheiro suave ao Senhor, com a sua offerta de manjares e libação conforme ao estatuto, e um bode para expiação do peccado.</p>
+<p><b>25.</b> E o sacerdote fará propiciação por toda a congregação dos filhos de Israel, e lhes será perdoado, porquanto foi erro: e trouxeram a sua offerta, offerta queimada ao Senhor, e a sua expiação do peccado perante o Senhor, por causa do seu erro.</p>
+<p><b>26.</b> Será pois perdoado a toda a congregação dos filhos de Israel, e mais ao estrangeiro que peregrina no meio d’elles, porquanto por erro sobreveiu a todo o povo.</p>
+<p><b>27.</b> E, se alguma alma peccar por erro, para expiação do peccado offerecerá uma cabra d’um anno.</p>
+<p><b>28.</b> E o sacerdote fará expiação pela alma errante, quando peccar por erro, perante o Senhor, fazendo expiação por ella, e lhe será perdoado.</p>
+<p><b>29.</b> Para o natural dos filhos de Israel, e para o estrangeiro que no meio d’elles peregrina, uma mesma lei vos será, para aquelle que isso fizer por erro.</p>
+<p><b>30.</b> Mas a alma que fizer alguma coisa á mão levantada, quer seja dos naturaes quer dos estrangeiros, injuria ao Senhor: e tal alma será extirpada do meio do seu povo,</p>
+<p><b>31.</b> Pois desprezou a palavra do Senhor, e annulou o seu mandamento: totalmente será extirpada aquella alma, a sua iniquidade será sobre ella.</p>
+<p><b>32.</b> Estando pois os filhos de Israel no deserto, acharam um homem apanhando lenha no dia de sabbado.</p>
+<p><b>33.</b> E os que o acharam apanhando lenha o trouxeram a Moysés e a Aarão, e a toda a congregação.</p>
+<p><b>34.</b> E o pozeram em guarda; porquanto ainda não estava declarado o que se lhe devia fazer.</p>
+<p><b>35.</b> Disse pois o Senhor a Moysés: Certamente morrerá o tal homem; toda a congregação com pedras o apedrejará para fóra do arraial.</p>
+<p><b>36.</b> Então toda a congregação o tirou para fóra do arraial, e com pedras o apedrejaram, e morreu, como o Senhor ordenara a Moysés.</p>
+<p><b>37.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>38.</b> Falla aos filhos de Israel, e dize-lhes: Que nas bordas dos seus vestidos façam franjas pelas suas gerações: e nas franjas das bordas porão um cordão de azul.</p>
+<p><b>39.</b> E nas franjas vos estará, para que o vejaes, e vos lembreis de todos os mandamentos do Senhor, e os façaes: e não seguireis após o vosso coração, nem após os vossos olhos, após os quaes andaes fornicando.</p>
+<p><b>40.</b> Para que vos lembreis de todos os meus mandamentos, e os façaes, e sanctos sejaes a vosso Deus.</p>
+<p><b>41.</b> Eu sou o Senhor vosso Deus, que vos tirei da terra do Egypto, para vos ser por Deus: Eu sou o Senhor vosso Deus.</p>
+<h3>Números 16</h3>
+<p><b>1.</b> E Coré, filho de Jizhar, filho de Kohath, filho de Levi, tomou comsigo a Dathan e a Abiram, filhos de Eliab, e a On, filho de Peleth, filhos de Ruben,</p>
+<p><b>2.</b> E levantaram-se perante Moysés com duzentos e cincoenta homens dos filhos de Israel, maioraes da congregação, chamados ao ajuntamento, varões de nome,</p>
+<p><b>3.</b> E se congregaram contra Moysés e contra Aarão, e lhes disseram: Baste-vos, pois toda esta congregação, pois que toda a congregação é sancta, todos elles são sanctos, e o Senhor está no meio d’elles: porque pois vos elevaes sobre a congregação do Senhor?</p>
+<p><b>4.</b> Como Moysés isto ouviu, caiu sobre o seu rosto,</p>
+<p><b>5.</b> E fallou a Coré e a toda a sua congregação, dizendo: Ámanhã pela manhã o Senhor fará saber quem é seu, e quem o sancto que elle fará chegar a si: e aquelle a quem escolher fará chegar a si.</p>
+<p><b>6.</b> Fazei isto: tomae vós incensarios, Coré e toda a sua congregação;</p>
+<p><b>7.</b> E, pondo fogo n’elles ámanhã, sobre elles deitae incenso perante o Senhor: e será que o homem a quem o Senhor escolher, este será o sancto: baste-vos, filhos de Levi.</p>
+<p><b>8.</b> Disse mais Moysés a Coré: Ouvi agora, filhos de Levi:</p>
+<p><b>9.</b> Porventura pouco para vós é que o Deus de Israel vos separou da congregação de Israel, para vos fazer chegar a si, a administrar o ministerio do tabernaculo do Senhor e estar perante a congregação para ministrar-lhe:</p>
+<p><b>10.</b> E te fez chegar, e todos os teus irmãos, os filhos de Levi, comtigo; ainda tambem procuraes o sacerdocio?</p>
+<p><b>11.</b> Pelo que tu e toda a tua congregação congregados estaes contra o Senhor; e Aarão, que é elle, que murmuraes contra elle?</p>
+<p><b>12.</b> E Moysés enviou a chamar a Dathan e a Abiram, filhos de Eliab: porém elles disseram: Não subiremos;</p>
+<p><b>13.</b> Porventura pouco é que nos fizeste subir de uma terra que mana leite e mel, para nos matares n’este deserto, senão que tambem totalmente te assenhoreias de nós?</p>
+<p><b>14.</b> Nem tão pouco nos trouxeste a uma terra que mana leite e mel, nem nos déste campos e vinhas em herança; porventura arrancarás os olhos a estes homens? não subiremos.</p>
+<p><b>15.</b> Então Moysés irou-se muito, e disse ao Senhor; Não attentes para a sua offerta; nem um só jumento tomei d’elles, nem a nenhum d’elles fiz mal.</p>
+<p><b>16.</b> Disse mais Moysés a Coré: Tu e toda a tua congregação vos ponde perante o Senhor, tu, e elles, e Aarão, ámanhã.</p>
+<p><b>17.</b> E tomae cada um o seu incensario, e n’elles ponde incenso; e trazei cada um o seu incensario perante o Senhor, duzentos e cincoenta incensarios; tambem tu e Aarão, cada qual o seu incensario.</p>
+<p><b>18.</b> Tomaram pois cada qual o seu incensario, e n’elles pozeram fogo, e n’elles deitaram incenso, e se pozeram perante a porta da tenda da congregação com Moysés e Aarão.</p>
+<p><b>19.</b> E Coré fez ajuntar contra elles toda a congregação á porta da tenda da congregação: então a gloria do Senhor appareceu a toda a congregação.</p>
+<p><b>20.</b> E fallou o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>21.</b> Apartae-vos do meio d’esta congregação, e os consumirei como n’um momento.</p>
+<p><b>22.</b> Mas elles se prostraram sobre os seus rostos, e disseram: Ó Deus, Deus dos espiritos de toda a carne, peccaria um só homem, e indignar-te-has tu tanto contra toda esta congregação?</p>
+<p><b>23.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>24.</b> Falla a toda esta congregação, dizendo: Levantae-vos do redor da habitação de Coré, Dathan e Abiram.</p>
+<p><b>25.</b> Então Moysés levantou-se, e foi a Dathan e a Abiram: e após d’elle foram os anciãos de Israel.</p>
+<p><b>26.</b> E fallou á congregação, dizendo: Desviae-vos, peço-vos, das tendas d’estes impios homens, e não toqueis nada do que é seu, para que porventura não pereçaes em todos os seus peccados.</p>
+<p><b>27.</b> Levantaram-se pois do redor da habitação de Coré, Dathan e Abiram. E Dathan e Abiram sairam, e se pozeram á porta das suas tendas, juntamente com as suas mulheres, e seus filhos, e suas creanças.</p>
+<p><b>28.</b> Então disse Moysés: N’isto conhecereis que o Senhor me enviou a fazer todos estes feitos, que de meu coração não procedem.</p>
+<p><b>29.</b> Se estes morrerem como morrem todos os homens, e se forem visitados como se visitam todos os homens, então o Senhor me não enviou.</p>
+<p><b>30.</b> Mas, se o Senhor crear alguma coisa nova, e a terra abrir a sua bocca e os tragar com tudo o que é seu, e vivos descerem ao sepulchro, então conhecereis que estes homens irritaram ao Senhor.</p>
+<p><b>31.</b> E aconteceu que, acabando elle de fallar todas estas palavras, a terra que estava debaixo d’elles se fendeu.</p>
+<p><b>32.</b> E a terra abriu a sua bocca, e os tragou com as suas casas, como tambem a todos os homens que pertenciam a Coré, e a toda a sua fazenda.</p>
+<p><b>33.</b> E elles e tudo o que era seu desceram vivos ao sepulchro, e a terra os cobriu, e pereceram do meio da congregação.</p>
+<p><b>34.</b> E todo o Israel, que estava ao redor d’elles, fugiu do clamor d’elles; porque diziam: Para que porventura tambem nos não trague a terra a nós.</p>
+<p><b>35.</b> Então saiu fogo do Senhor, e consumiu os duzentos e cincoenta homens que offereciam o incenso.</p>
+<p><b>36.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>37.</b> Dize a Eleazar, filho de Aarão, o sacerdote, que tome os incensarios do meio do incendio, e espalhe o fogo longe, porque sanctos são;</p>
+<p><b>38.</b> Quanto aos incensarios d’aquelles que peccaram contra as suas almas, d’elles se façam folhas estendidas para cobertura do altar; porquanto os trouxeram perante o Senhor; pelo que sanctos são: e serão por signal aos filhos de Israel.</p>
+<p><b>39.</b> E Eleazar, o sacerdote, tomou os incensarios de metal, que trouxeram aquelles que foram queimados, e os estenderam para cobertura do altar,</p>
+<p><b>40.</b> Por memorial para os filhos de Israel, que nenhum estranho, que não fôr da semente de Aarão, se chegue para accender incenso perante o Senhor; para que não seja como Coré e a sua congregação, como o Senhor lhe tinha dito pela bocca de Moysés.</p>
+<p><b>41.</b> Mas no dia seguinte toda a congregação dos filhos de Israel murmurou contra Moysés e contra Aarão, dizendo; Vós matastes o povo do Senhor.</p>
+<p><b>42.</b> E aconteceu que, ajuntando-se a congregação contra Moysés e Aarão, e virando-se para a tenda da congregação, eis que a nuvem a cobriu, e a gloria do Senhor appareceu.</p>
+<p><b>43.</b> Vieram pois Moysés e Aarão perante a tenda da congregação.</p>
+<p><b>44.</b> Então fallou o Senhor a Moysés, dizendo:</p>
+<p><b>45.</b> Levantae-vos do meio d’esta congregação, e a consumirei como n’um momento: então se prostraram sobre os seus rostos,</p>
+<p><b>46.</b> E disse Moysés a Aarão: Toma o teu incensario, e põe n’elle fogo do altar, e deita incenso sobre elle, e vae depressa á congregação, e faze expiação por elles: porque grande indignação saiu de diante do Senhor; já começou a praga.</p>
+<p><b>47.</b> E tomou-o Aarão, como Moysés tinha fallado, e correu ao meio da congregação; e eis que já a praga havia começado entre o povo; e deitou incenso n’elle, e fez expiação pelo povo.</p>
+<p><b>48.</b> E estava em pé entre os mortos e os vivos; e cessou a praga.</p>
+<p><b>49.</b> E os que morreram d’aquella praga foram quatorze mil e setecentos, fóra os que morreram pela causa de Coré.</p>
+<p><b>50.</b> E voltou Aarão a Moysés á porta da tenda da congregação: e cessou a praga.</p>
   `
 
 };
