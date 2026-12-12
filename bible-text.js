@@ -3271,6 +3271,193 @@ window.BIBLE_READINGS = {
 <p><b>55.</b> E da lepra dos vestidos, e das casas,</p>
 <p><b>56.</b> E da inchação, e da apostema, e das empolas;</p>
 <p><b>57.</b> Para ensinar em que dia alguma coisa será immunda, e em que dia será limpa. Esta é a lei da lepra.</p>
+  `,
+  33: `
+<h3>Levítico 15</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>2.</b> Fallae aos filhos de Israel, e dizei-lhes; Qualquer homem que tiver fluxo da sua carne, será immundo por causa do seu fluxo.</p>
+<p><b>3.</b> Esta pois será a sua immundicia por causa do seu fluxo: se a sua carne vasa do seu fluxo, ou se a sua carne estanca do seu fluxo, esta é a sua immundicia.</p>
+<p><b>4.</b> Toda a cama, em que se deitar o que tiver fluxo, será immunda; e toda a coisa, sobre o que se assentar, será immunda.</p>
+<p><b>5.</b> E, qualquer que tocar a sua cama, lavará os seus vestidos, e se banhará em agua, e será immundo até á tarde.</p>
+<p><b>6.</b> E aquelle que se assentar sobre aquillo em que se assentou o que tem o fluxo, lavará os seus vestidos, e se banhará em agua e será immundo até á tarde.</p>
+<p><b>7.</b> E aquelle que tocar a carne do que tem o fluxo, lavará os seus vestidos, e se banhará em agua, e será immundo até á tarde.</p>
+<p><b>8.</b> Quando também o que tem o fluxo cuspir sobre um limpo, então lavará este os seus vestidos, e se banhará em agua, e será immundo até á tarde.</p>
+<p><b>9.</b> Tambem toda a sella, em que cavalgar o que tem o fluxo, será immunda.</p>
+<p><b>10.</b> E qualquer que tocar em alguma coisa que estiver debaixo d'ele, será immundo até á tarde; e aquelle que a levar, lavará os seus vestidos, e se banhará em agua, e será immundo até á tarde.</p>
+<p><b>11.</b> Tambem todo aquelle, a quem tocar o que tem o fluxo, sem haver lavado as suas mãos com agua, lavará os seus vestidos, e se banhará em agua e será immundo até á tarde.</p>
+<p><b>12.</b> E o vaso de barro, que tocar o que tem o fluxo, será quebrado; porém todo o vaso de madeira será lavado com agua.</p>
+<p><b>13.</b> Quando, pois, o que tem o fluxo, estiver limpo do seu fluxo, contar-se-ha sete dias para a sua purificação, e lavará os seus vestidos, e banhará a sua carne em aguas vivas; e será limpo.</p>
+<p><b>14.</b> E ao dia oitavo tomará duas rolas ou dois pombinhos, e virá perante o Senhor, á porta da tenda da congregação, e os dará ao sacerdote:</p>
+<p><b>15.</b> E o sacerdote offerecerá um para expiação do peccado, e o outro para holocausto; e assim o sacerdote fará por ele expiação do seu fluxo perante o Senhor.</p>
+<p><b>16.</b> Tambem o homem, quando sair d'ele a semente da copula, toda a sua carne banhará com agua, e será immundo até á tarde.</p>
+<p><b>17.</b> Tambem todo o vestido, e toda a pelle em que houver semente da copula, se lavará com agua, e será immundo até á tarde.</p>
+<p><b>18.</b> E também a mulher, com que homem se deitar com semente da copula, ambos se banharão com agua, e serão immundos até á tarde;</p>
+<p><b>19.</b> Mas a mulher, quando tiver fluxo, e o seu fluxo de sangue estiver na sua carne, estará sete dias na sua separação, e qualquer que a tocar será immundo até á tarde.</p>
+<p><b>20.</b> E tudo aquillo, sobre o que ela se deitar durante a sua separação, será immundo; e tudo, sobre o que se assentar, será immundo.</p>
+<p><b>21.</b> E qualquer que tocar a sua cama, lavará os seus vestidos, e se banhará com agua, e será immundo até á tarde.</p>
+<p><b>22.</b> E qualquer que tocar alguma coisa, sobre o que ela se tiver assentado, lavará os seus vestidos, e se banhará com agua, e será immundo até á tarde.</p>
+<p><b>23.</b> Se também alguma coisa estiver sobre a cama, ou sobre o vaso em que ela se assentou, se a tocar, será immundo até á tarde.</p>
+<p><b>24.</b> E se, com effeito, qualquer homem se deitar com ela, e a sua immundicia estiver sobre ele, immundo será por sete dias; também toda a cama, sobre que se deitar, será immunda.</p>
+<p><b>25.</b> Tambem a mulher, quando manar o fluxo do seu sangue, por muitos dias fóra do tempo da sua separação, ou quando tiver fluxo de sangue por mais tempo do que a sua separação, todos os dias do fluxo da sua immundicia será immunda, como nos dias da sua separação.</p>
+<p><b>26.</b> Toda a cama, sobre que se deitar todos os dias do seu fluxo, ser-lhe-ha como a cama da sua separação; e toda a coisa, sobre que se assentar, será immunda, conforme á immundicia da sua separação.</p>
+<p><b>27.</b> E qualquer que a tocar será immundo; portanto lavará os seus vestidos, e se banhará com agua, e será immundo até á tarde.</p>
+<p><b>28.</b> Porém quando fôr limpa do seu fluxo, então se contarão sete dias, e depois será limpa.</p>
+<p><b>29.</b> E ao oitavo dia tomará duas rolas, ou dois pombinhos, e os trará ao sacerdote, á porta da tenda da congregação.</p>
+<p><b>30.</b> Então o sacerdote offerecerá um para expiação do peccado, e o outro para holocausto: e o sacerdote fará por ela expiação do fluxo da sua immundicia perante o Senhor.</p>
+<p><b>31.</b> Assim separareis os filhos de Israel das suas immundicias, para que não morram nas suas immundicias, contaminando o meu tabernaculo, que está no meio d'elles.</p>
+<p><b>32.</b> Esta é a lei d'aquelle que tem o fluxo, e d'aquelle de quem sai a semente da copula, e que fica por ela immundo;</p>
+<p><b>33.</b> Como também da mulher enferma na sua separação, e d'aquelle que padece do seu fluxo, seja macho ou femea, e do homem que se deita com mulher immunda.</p>
+<h3>Levítico 16</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, depois que morreram os dois filhos de Aarão, quando se chegaram diante do Senhor e morreram.</p>
+<p><b>2.</b> Disse pois o Senhor a Moysés: Dize a Aarão, teu irmão que não entre no sanctuario em todo o tempo, para dentro do véu, diante do propiciatorio que está sobre a arca, para que não morra; porque eu appareço na nuvem sobre o propiciatorio.</p>
+<p><b>3.</b> Com isto Aarão entrará no sanctuario: com um novilho, para expiação do peccado, e um carneiro para holocausto.</p>
+<p><b>4.</b> Vestirá ele a tunica sancta de linho, e terá ceroulas de linho sobre a sua carne, e cingir-se-ha com um cinto de linho, e se cobrirá com uma mitra de linho: estes são vestidos sanctos: por isso banhará a sua carne na agua, e os vestirá.</p>
+<p><b>5.</b> E da congregação dos filhos de Israel tomará dois bodes para expiação do peccado e um carneiro para holocausto.</p>
+<p><b>6.</b> Depois Aarão offerecerá o novilho da expiação, que será para ele; e fará expiação por si e pela sua casa.</p>
+<p><b>7.</b> Tambem tomará ambos os bodes, e os porá perante o Senhor, á porta da tenda da congregação.</p>
+<p><b>8.</b> E Aarão lançará sortes sobre os dois bodes: uma sorte pelo Senhor, e a outra sorte pelo bode emissario.</p>
+<p><b>9.</b> Então Aarão fará chegar o bode, sobre o qual cair a sorte pelo Senhor, e o offerecerá para expiação do peccado.</p>
+<p><b>10.</b> Mas o bode, sobre que cair a sorte para ser bode emissario, apresentar-se-ha vivo perante o Senhor, para fazer expiação com ele, para envial-o ao deserto como bode emissario.</p>
+<p><b>11.</b> E Aarão fará chegar o novilho da expiação, que será para ele, e fará expiação por si e pela sua casa; e degolará o novilho da expiação, que é para ele.</p>
+<p><b>12.</b> Tomará também o incensario cheio de brazas de fogo do altar, de diante do Senhor, e os seus punhos cheios de incenso aromatico moido, e o metterá dentro do véu.</p>
+<p><b>13.</b> E porá o incenso sobre o fogo perante o Senhor, e a nuvem do incenso cobrirá o propiciatorio, que está sobre o testemunho, para que não morra.</p>
+<p><b>14.</b> E tomará do sangue do novilho, e com o seu dedo espargirá sobre a face do propiciatorio, para a banda do oriente; e perante o propiciatorio espargirá sete vezes do sangue com o seu dedo.</p>
+<p><b>15.</b> Depois degolará o bode da expiação, que será para o povo, e trará o seu sangue para dentro do véu; e fará com o seu sangue como fez com o sangue do novilho, e o espargirá sobre o propiciatorio, e perante a face do propiciatorio.</p>
+<p><b>16.</b> Assim fará expiação pelo sanctuario por causa das immundicias dos filhos de Israel e das suas transgressões, segundo todos os seus peccados: e assim fará para a tenda da congregação que mora com elles no meio das suas immundicias.</p>
+<p><b>17.</b> E nenhum homem estará na tenda da congregação quando ele entrar a fazer expiação no sanctuario, até que ele saia: assim fará expiação por si mesmo, e pela sua casa, e por toda a congregação de Israel.</p>
+<p><b>18.</b> Então sairá ao altar, que está perante o Senhor, e fará expiação por ele; e tomará do sangue do novilho, e do sangue do bode, e o porá sobre os cornos do altar ao redor.</p>
+<p><b>19.</b> E d'aquelle sangue espargirá sobre ele com o seu dedo sete vezes, e o purificará das immundicias dos filhos de Israel, e o sanctificará.</p>
+<p><b>20.</b> Havendo pois acabado de expiar o sanctuario, e a tenda da congregação, e o altar, então fará chegar o bode vivo.</p>
+<p><b>21.</b> E Aarão porá ambas as suas mãos sobre a cabeça do bode vive, e sobre ele confessará todas as iniquidades dos filhos de Israel, e todas as suas transgressões, segundo todos os seus peccados: e os porá sobre a cabeça do bode, e envial-o-ha ao deserto, pela mão d'um homem designado para isso.</p>
+<p><b>22.</b> Assim aquelle bode levará sobre si todas as iniquidades d'elles á terra solitaria; e enviará o bode ao deserto.</p>
+<p><b>23.</b> Depois Aarão virá á tenda da congregação, e despirá os vestidos de linho, que havia vestido quando entrara no sanctuario, e ali os deixará.</p>
+<p><b>24.</b> E banhará a sua carne em agua no lugar sancto, e vestirá os seus vestidos; então sairá e preparará o seu holocausto, e o holocausto do povo, e fará expiação por si e pelo povo.</p>
+<p><b>25.</b> Tambem queimará a gordura da expiação do peccado sobre o altar.</p>
+<p><b>26.</b> E aquelle que tiver levado o bode (que era bode emissario) lavará os seus vestidos, e banhará a sua carne em agua; e depois entrará no arraial.</p>
+<p><b>27.</b> Mas o novilho da expiação, e o bode da expiação do peccado, cujo sangue foi trazido para fazer expiação no sanctuario, será levado fóra do arraial: porém as suas pelles, a sua carne, e o seu esterco queimarão com fogo.</p>
+<p><b>28.</b> E aquelle que os queimar lavará os seus vestidos, e banhará a sua carne em agua; e depois entrará no arraial.</p>
+<p><b>29.</b> E isto vos será por estatuto perpetuo: no setimo mez, aos dez do mez, affligireis as vossas almas, e nenhuma obra fareis, nem o natural nem o estrangeiro que peregrina entre vós.</p>
+<p><b>30.</b> Porque n'aquelle dia fará expiação por vós, para purificar-vos: e sereis purificados de todos os vossos peccados perante o Senhor.</p>
+<p><b>31.</b> É um sabbado de descanço para vós, e affligireis as vossas almas: isto é estatuto perpetuo.</p>
+<p><b>32.</b> E o sacerdote, que fôr ungido, e que fôr sagrado, para administrar o sacerdocio no lugar de seu pai, fará a expiação, havendo vestido os vestidos de linho, os vestidos sanctos:</p>
+<p><b>33.</b> Assim expiará o sancto sanctuario; também expiará a tenda da congregação e o altar; similhantemente fará expiação pelos sacerdotes e por todo o povo da congregação.</p>
+<p><b>34.</b> E isto vos será por estatuto perpetuo, para fazer expiação pelos filhos d'Israel de todos os seus peccados, uma vez no anno. E fez Aarão como o Senhor ordenara a Moysés.</p>
+<h3>Levítico 17</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla a Aarão e aos seus filhos, e a todos os filhos d'Israel, e dize-lhes: Esta é a palavra que o Senhor ordenou, dizendo:</p>
+<p><b>3.</b> Qualquer homem da casa de Israel que degolar boi, ou cordeiro, ou cabra, no arraial, ou quem os degolar fóra do arraial,</p>
+<p><b>4.</b> E os não trouxer á porta da tenda da congregação, para offerecer offerta ao Senhor diante do tabernaculo do Senhor, a tal homem será imputado o sangue; derramou sangue: pelo que tal homem será extirpado do seu povo,</p>
+<p><b>5.</b> Para que os filhos de Israel, trazendo os seus sacrificios, que sacrificam sobre a face do campo, os tragam ao Senhor, á porta da tenda da congregação, ao sacerdote, e os sacrifiquem por sacrificios pacificos ao Senhor.</p>
+<p><b>6.</b> E o sacerdote espargirá o sangue sobre o altar do Senhor, á porta da tenda da congregação, e queimará a gordura por cheiro suave ao Senhor.</p>
+<p><b>7.</b> E nunca mais sacrificarão os seus sacrificios aos demonios, após os quaes elles fornicam: isto ser-lhes-ha por estatuto perpetuo nas suas gerações.</p>
+<p><b>8.</b> Dize-lhes pois: Qualquer homem da casa de Israel, ou dos estrangeiros que peregrinam entre vós, que offerecer holocausto ou sacrificio,</p>
+<p><b>9.</b> E não trouxer á porta da tenda da congregação, para offerecel-o ao Senhor, o tal homem será extirpado dos seus povos.</p>
+<p><b>10.</b> E, qualquer homem da casa de Israel, ou dos estrangeiros que peregrinam entre elles, que comer algum sangue, contra aquella alma que comer sangue, eu porei a minha face, e a extirparei do seu povo.</p>
+<p><b>11.</b> Porque a alma da carne está no sangue; pelo que vol o tenho dado sobre o altar, para fazer expiação pelas vossas almas: porquanto é o sangue que fará expiação pela alma.</p>
+<p><b>12.</b> Portanto tenho dito aos filhos de Israel: Nenhuma alma de entre vós comerá sangue, nem o estrangeiro, que peregrine entre vós, comerá sangue.</p>
+<p><b>13.</b> Tambem, qualquer homem dos filhos de Israel, ou dos estrangeiros que peregrinam entre elles, que caçar caça d'animal ou d'ave que se come, derramará o seu sangue, e o cobrirá com pó;</p>
+<p><b>14.</b> Porquanto é a alma de toda a carne; o seu sangue é pela sua alma: por isso tenho dito aos filhos de Israel: Não comereis o sangue de nenhuma carne, porque a alma de toda a carne é o seu sangue; qualquer que o comer será extirpado.</p>
+<p><b>15.</b> E toda a alma entre os naturaes, ou entre os estrangeiros, que comer corpo morto ou dilacerado, lavará os seus vestidos, e se banhará com agua, e será immunda até á tarde; depois será limpa.</p>
+<p><b>16.</b> Mas, se os não lavar, nem banhar a sua carne, levará sobre si a sua iniquidade.</p>
+  `,
+  34: `
+<h3>Levítico 18</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos de Israel, e dize-lhes: Eu sou o Senhor vosso Deus.</p>
+<p><b>3.</b> Não fareis segundo as obras da terra do Egypto, em que habitastes, nem fareis segundo as obras da terra de Canaan, na qual eu vos metto, nem andareis nos seus estatutos.</p>
+<p><b>4.</b> Fareis conforme aos meus juizos, e os meus estatutos guardareis, para andardes n'elles: Eu sou o Senhor vosso Deus.</p>
+<p><b>5.</b> Portanto os meus estatutos e os meus juizos guardareis; os quaes, fazendo o homem, viverá por elles: Eu sou o Senhor.</p>
+<p><b>6.</b> Nenhum homem se chegará a qualquer parenta da sua carne, para descobrir a sua nudez: Eu sou o Senhor.</p>
+<p><b>7.</b> Não descobrirás a nudez de tua mãe: ela é tua mãe; não descobrirás a sua nudez.</p>
+<p><b>8.</b> Não descobrirás a nudez da mulher de teu pai.</p>
+<p><b>9.</b> A nudez de tua irmã, filha de teu pai, ou filha de tua mãe, nascida em casa, ou fóra da casa, a sua nudez não descobrirás.</p>
+<p><b>10.</b> A nudez da filha do teu filho, ou da filha de tua filha, a sua nudez não descobrirás: porque ela é tua nudez.</p>
+<p><b>11.</b> A nudez da filha da mulher de teu pai, gerada de teu pai (ela é tua irmã), a sua nudez não descobrirás.</p>
+<p><b>12.</b> A nudez da irmã de teu pai não descobrirás; ela é parenta de teu pai.</p>
+<p><b>13.</b> A nudez da irmã de tua mãe não descobrirás; pois ela é parenta de tua mãe.</p>
+<p><b>14.</b> A nudez do irmão de teu pai não descobrirás; não chegarás á sua mulher; ela é tua tia.</p>
+<p><b>15.</b> A nudez de tua nora não descobrirás: ela é mulher de teu filho: não descobrirás a sua nudez.</p>
+<p><b>16.</b> A nudez da mulher de teu irmão não descobrirás; é a nudez de teu irmão.</p>
+<p><b>17.</b> A nudez d'uma mulher e de sua filha não descobrirás: não tomarás a filha de seu filho, nem a filha de sua filha, para descobrir a sua nudez; parentas são: maldade é.</p>
+<p><b>18.</b> E não tomarás uma mulher com sua irmã, para affligil-a, descobrindo a sua nudez com ela na sua vida.</p>
+<p><b>19.</b> E não chegarás á mulher durante a separação da sua immundicia, para descobrir a sua nudez,</p>
+<p><b>20.</b> Nem te deitarás com a mulher de teu proximo para copula de semente, para te contaminar com ela.</p>
+<p><b>21.</b> E da tua semente não darás para fazer passar pelo fogo perante Molech; e não profanarás o nome de teu Deus: Eu sou o Senhor.</p>
+<p><b>22.</b> Com macho te não deitarás, como se fosse mulher: abominação é;</p>
+<p><b>23.</b> Nem te deitarás com um animal, para te não contaminar com ele: nem a mulher se porá perante um animal, para ajuntar-se com ele; confusão é.</p>
+<p><b>24.</b> Com nenhuma d'estas coisas vos contamineis: porque em todas estas coisas se contaminaram as gentes que eu lanço fóra de diante da vossa face.</p>
+<p><b>25.</b> Pelo que a terra está contaminada; e eu visitarei sobre ela a sua iniquidade, e a terra vomitará os seus moradores.</p>
+<p><b>26.</b> Porém vós guardareis os meus estatutos e os meus juizos, e nenhuma d'estas abominações fareis, nem o natural, nem o estrangeiro que peregrina entre vós;</p>
+<p><b>27.</b> Porque todas estas abominações fizeram os homens d'esta terra, que n'ela estavam antes de vós; e a terra foi contaminada.</p>
+<p><b>28.</b> Para que a terra vos não vomite, havendo-a contaminado, como vomitou a gente que n'ela estava antes de vós.</p>
+<p><b>29.</b> Porém, qualquer que fizer alguma d'estas abominações, as almas que as fizeram serão extirpadas do seu povo.</p>
+<p><b>30.</b> Portanto guardareis o meu mandado, não fazendo nenhum dos estatutos abominaveis que se fizeram antes de vós, e não vos contamineis com elles: Eu sou o Senhor vosso Deus.</p>
+<h3>Levítico 19</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla a toda a congregação dos filhos de Israel, e dize-lhes: Sanctos sereis, porque Eu, o Senhor vosso Deus, sou sancto.</p>
+<p><b>3.</b> Cada um temerá a sua mãe e a seu pai, e guardará os meus sabbados: Eu sou o Senhor vosso Deus.</p>
+<p><b>4.</b> Não vos virareis para os idolos, nem vos fareis deuses de fundição: Eu sou o Senhor vosso Deus.</p>
+<p><b>5.</b> E, quando sacrificardes sacrificio pacifico ao Senhor, da vossa propria vontade o sacrificareis.</p>
+<p><b>6.</b> No dia em que o sacrificardes, e no dia seguinte, se comerá; mas o que sobejar ao terceiro dia será queimado com fogo.</p>
+<p><b>7.</b> E, se alguma coisa d'ele fôr comida ao terceiro dia, coisa abominavel é: não será acceita.</p>
+<p><b>8.</b> E qualquer que o comer levará a sua iniquidade, porquanto profanou a sanctidade do Senhor; por isso tal alma será extirpada do seu povo.</p>
+<p><b>9.</b> Quando também segardes a sega da vossa terra, o canto do teu campo não segarás totalmente, nem as espigas caidas colherás da tua sega.</p>
+<p><b>10.</b> Similhantemente não rabiscarás a tua vinha, nem colherás os bagos caidos da tua vinha: deixal-os-has ao pobre e ao estrangeiro: Eu sou o Senhor vosso Deus.</p>
+<p><b>11.</b> Não furtareis nem mentireis, nem usareis de falsidade cada um com o seu proximo;</p>
+<p><b>12.</b> Nem jurareis falso pelo meu nome, pois profanarás o nome do teu Deus: Eu sou o Senhor.</p>
+<p><b>13.</b> Não opprimirás o teu proximo, nem o roubarás: a paga do jornaleiro não ficará contigo até á manhã.</p>
+<p><b>14.</b> Não amaldiçoarás ao surdo, nem porás tropeço diante do cego: mas terás temor do teu Deus: Eu sou o Senhor.</p>
+<p><b>15.</b> Não fareis injustiça no juizo: não acceitarás o pobre, nem respeitarás o grande; com justiça julgarás o teu proximo.</p>
+<p><b>16.</b> Não andarás como mexeriqueiro entre os teus povos: não te porás contra o sangue do teu proximo: Eu sou o Senhor.</p>
+<p><b>17.</b> Não aborrecerás a teu irmão no teu coração: não deixarás de reprehender o teu proximo, e n'ele não soffrerás peccado.</p>
+<p><b>18.</b> Não te vingarás nem guardarás ira contra os filhos do teu povo; mas amarás o teu proximo como a ti mesmo: Eu sou o Senhor.</p>
+<p><b>19.</b> Guardareis os meus estatutos: não permittirás que se ajuntem misturadamente os teus animaes de differente especie: no teu campo não semearás semente de mistura, e vestido de diversos estofos misturados não vestireis.</p>
+<p><b>20.</b> E, quando um homem se deitar com uma mulher que fôr serva desposada do homem, e não fôr resgatada, nem se lhe houver dado liberdade, então serão açoitados; não morrerão, pois não foi libertada.</p>
+<p><b>21.</b> E, por expiação da sua culpa, trará ao Senhor, á porta da tenda da congregação, um carneiro da expiação,</p>
+<p><b>22.</b> E, com o carneiro da expiação da culpa, o sacerdote fará propiciação por ele perante o Senhor, pelo seu peccado que peccou; e o seu peccado, que peccou, lhe será perdoado.</p>
+<p><b>23.</b> E, quando tiverdes entrado na terra, e plantardes toda a arvore de comer, ser-vos-ha incircumciso o seu fruto; tres annos vos será incircumciso; d'ele não se comerá.</p>
+<p><b>24.</b> Porém no quarto anno todo o seu fruto será sancto para dar louvores ao Senhor.</p>
+<p><b>25.</b> E no quinto anno comereis o seu fruto, para que vos faça crescer a sua novidade: Eu sou o Senhor vosso Deus.</p>
+<p><b>26.</b> Não comereis coisa alguma com o sangue; não agourareis nem adivinhareis.</p>
+<p><b>27.</b> Não cortareis o cabello, arredondando os cantos da vossa cabeça, nem damnificarás a ponta da tua barba.</p>
+<p><b>28.</b> Pelos mortos não dareis golpes na vossa carne: nem fareis marca alguma sobre vós: Eu sou o Senhor.</p>
+<p><b>29.</b> Não contaminarás a tua filha, fazendo-a fornicar: para que a terra não fornique, nem se encha de maldade.</p>
+<p><b>30.</b> Guardareis os meus sabbados, e o meu sanctuario reverenciareis: Eu sou o Senhor.</p>
+<p><b>31.</b> Não vos virareis para os adivinhadores e encantadores; não os busqueis, contaminando-vos com elles: Eu sou o Senhor vosso Deus.</p>
+<p><b>32.</b> Diante das cãs te levantarás, e honrarás a face do velho; e terás temor do teu Deus: Eu sou o Senhor.</p>
+<p><b>33.</b> E quando o estrangeiro peregrinar contigo na vossa terra, não o opprimireis.</p>
+<p><b>34.</b> Como um natural entre vós será o estrangeiro que peregrina comvosco: amal-o-has como a ti mesmo, pois estrangeiros fostes na terra do Egypto: Eu sou o Senhor vosso Deus.</p>
+<p><b>35.</b> Não commettereis injustiça no juizo, nem na vara, nem no peso, nem na medida.</p>
+<p><b>36.</b> Balanças justas, pedras justas, epha justa, e justo hin tereis: Eu sou o Senhor vosso Deus, que vos tirei da terra do Egypto.</p>
+<p><b>37.</b> Pelo que guardareis todos os meus estatutos, e todos os meus juizos, e os fareis: Eu sou o Senhor.</p>
+<h3>Levítico 20</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Tambem dirás aos filhos de Israel: Qualquer que, dos filhos de Israel, ou dos estrangeiros que peregrinam em Israel, dér da sua semente a Molech, certamente morrerá; o povo da terra o apedrejará com pedras.</p>
+<p><b>3.</b> E eu porei a minha face contra esse homem, e o extirparei do meio do seu povo, porquanto deu da sua semente a Molech, para contaminar o meu sanctuario e profanar o meu sancto nome.</p>
+<p><b>4.</b> E, se o povo da terra de alguma maneira esconder os seus olhos d'aquelle homem que houver dado da sua semente a Molech, assim que o não matem,</p>
+<p><b>5.</b> Então eu porei a minha face contra aquelle homem, e contra a sua familia, e o extirparei do meio do seu povo, com todos os que fornicam após d'ele, fornicando após de Molech.</p>
+<p><b>6.</b> Quando uma alma se virar para os adivinhadores e encantadores, para fornicar após d'elles, eu porei a minha face contra aquella alma, e a extirparei do meio do seu povo.</p>
+<p><b>7.</b> Portanto sanctificae-vos, e sêde sanctos, pois Eu sou o Senhor vosso Deus.</p>
+<p><b>8.</b> E guardae os meus estatutos, e fazei-os: Eu sou o Senhor que vos sanctifica.</p>
+<p><b>9.</b> Quando um homem amaldiçoar a seu pai ou a sua mãe certamente morrerá: amaldiçoou a seu pai ou a sua mãe; o seu sangue é sobre ele.</p>
+<p><b>10.</b> Tambem o homem que adulterar com a mulher de outro, havendo adulterado com a mulher do seu proximo, certamente morrerá o adultero e a adultera.</p>
+<p><b>11.</b> E o homem que se deitar com a mulher de seu pai descobriu a nudez de seu pai; ambos certamente morrerão: o seu sangue é sobre elles.</p>
+<p><b>12.</b> Similhantemente, quando um homem se deitar com a sua nora, ambos certamente morrerão: fizeram confusão; o seu sangue é sobre elles.</p>
+<p><b>13.</b> Quando também um homem se deitar com outro homem, como com mulher, ambos fizeram abominação; certamente morrerão; o seu sangue é sobre elles.</p>
+<p><b>14.</b> E, quando um homem tomar uma mulher e a sua mãe, maldade é: a ele e a ellas queimarão com fogo, para que não haja maldade no meio de vós.</p>
+<p><b>15.</b> Quando também um homem se deitar com um animal, certamente morrerá; e matareis o animal.</p>
+<p><b>16.</b> Tambem a mulher que se chegar a algum animal, para ter ajuntamento com ele, aquella mulher matarás com o animal; certamente morrerão; o seu sangue é sobre elles.</p>
+<p><b>17.</b> E, quando um homem tomar a sua irmã, filha de seu pai, ou filha de sua mãe, e ele vir a nudez d'ela, e ela vir a sua, torpeza é: portanto serão extirpados aos olhos dos filhos do seu povo: descobriu a nudez de sua irmã, levará sobre si a sua iniquidade.</p>
+<p><b>18.</b> E, quando um homem se deitar com uma mulher que tem a sua enfermidade, e descobriu a sua nudez, descobrindo a sua fonte, e ela descobrir a fonte do seu sangue, ambos serão extirpados do meio do seu povo.</p>
+<p><b>19.</b> Tambem a nudez da irmã de tua mãe, ou da irmã de teu pai não descobrirás: porquanto descobriu a sua parenta, sobre si levarão a sua iniquidade.</p>
+<p><b>20.</b> Quando também um homem se deitar com a sua tia descobriu a nudez de seu tio: seu peccado sobre si levarão; sem filhos morrerão.</p>
+<p><b>21.</b> E quando um homem tomar a mulher de seu irmão, immundicia é: a nudez de seu irmão descobriu: sem filhos ficarão.</p>
+<p><b>22.</b> Guardae pois todos os meus estatutos, e todos os meus juizos, e fazei-os, para que vos não vomite a terra, na qual eu vos metto para habitar n'ela.</p>
+<p><b>23.</b> E não andeis nos estatutos da gente que eu lanço fóra diante da vossa face, porque fizeram todas estas coisas: portanto fui enfadado d'elles.</p>
+<p><b>24.</b> E a vós vos tenho dito: Em herança possuireis a sua terra, e eu a darei a vós, para possuil-a em herança, terra que mana leite e mel: Eu sou o Senhor vosso Deus, que vos separei dos povos.</p>
+<p><b>25.</b> Fareis pois differença entre os animaes limpos e immundos, e entre as aves immundas e as limpas; e as vossas almas não fareis abominaveis por causa dos animaes, ou das aves, ou de tudo o que se arrasta sobre a terra; as quaes coisas apartae de vós, para tel-as por immundas.</p>
+<p><b>26.</b> E ser-me-heis sanctos, porque Eu, o Senhor, sou sancto, e separei-vos dos povos, para serdes meus.</p>
+<p><b>27.</b> Quando pois algum homem ou mulher em si tiver um espirito adivinho, ou fôr encantador, certamente morrerão: com pedras se apedrejarão; o seu sangue é sobre elles.</p>
   `
 
 };
