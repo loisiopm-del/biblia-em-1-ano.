@@ -3009,6 +3009,268 @@ window.BIBLE_READINGS = {
 <p><b>36.</b> O que o Senhor ordenou que se lhes désse d'entre os filhos de Israel no dia em que os ungiu, estatuto perpetuo é pelas suas gerações.</p>
 <p><b>37.</b> Esta é a lei do holocausto, da offerta de manjares, e da expiação do peccado, e da expiação da culpa, e da offerta das consagrações, e do sacrificio pacifico.</p>
 <p><b>38.</b> Que o Senhor ordenou a Moysés no monte Sinai, no dia em que ordenou aos filhos de Israel que offerecessem as suas offertas ao Senhor no deserto de Sinai.</p>
+  `,
+  31: `
+<h3>Levítico 8</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Toma a Aarão e a seus filhos com ele, e os vestidos, e o azeite da uncção, como também o novilho da expiação do peccado, e os dois carneiros, e o cesto dos pães asmos,</p>
+<p><b>3.</b> E ajunta toda a congregação á porta da tenda da congregação.</p>
+<p><b>4.</b> Fez pois Moysés como o Senhor lhe ordenara, e a congregação ajuntou-se á porta da tenda da congregação.</p>
+<p><b>5.</b> Então disse Moysés á congregação: isto é o que o Senhor ordenou que se fizesse.</p>
+<p><b>6.</b> E Moysés fez chegar a Aarão e a seus filhos, e os lavou com agua,</p>
+<p><b>7.</b> E lhe vestiu a tunica, e cingiu-o com o cinto, e pôz sobre ele o manto; também pôz sobre ele o ephod, e cingiu-o com o cinto de artificio do ephod, e o apertou com ele.</p>
+<p><b>8.</b> Depois poz-lhe o peitoral, pondo no peitoral o Urim e o Thummim;</p>
+<p><b>9.</b> E pôz a mitra sobre a sua cabeça, e na mitra diante do seu rosto pôz a lamina de oiro, a corôa da sanctidade, como o Senhor ordenara a Moysés.</p>
+<p><b>10.</b> Então Moysés tomou o azeite da uncção, e ungiu o tabernaculo, e tudo o que havia n'ele, e o sanctificou;</p>
+<p><b>11.</b> E d'ele espargiu sete vezes sobre o altar, e ungiu o altar e todos os seus vasos, como também a pia e a sua base, para sanctifical-as.</p>
+<p><b>12.</b> Depois derramou do azeite da uncção sobre a cabeça de Aarão, e ungiu-o, para sanctifical-o.</p>
+<p><b>13.</b> Tambem Moysés fez chegar os filhos de Aarão, e vestiu-lhes as tunicas, e cingiu-os com o cinto, e apertou-lhes as tiaras, como o Senhor ordenara a Moysés.</p>
+<p><b>14.</b> Então fez chegar o novilho da expiação do peccado; e Aarão e seus filhos pozeram as suas mãos sobre a cabeça do novilho da expiação do peccado;</p>
+<p><b>15.</b> E o degolou; e Moysés tomou o sangue, e pôz d'ele com o seu dedo sobre os cornos do altar em redor, e expiou o altar: depois derramou o resto do sangue á base do altar, e o sanctificou, para fazer expiação sobre ele.</p>
+<p><b>16.</b> Depois tomou toda a gordura que está na fressura, e o redenho do figado, e os dois rins e a sua gordura: e Moysés o queimou sobre o altar.</p>
+<p><b>17.</b> Mas o novilho com o seu coiro, e a sua carne, e o seu esterco queimou com fogo fóra do arraial, como o Senhor ordenara a Moysés.</p>
+<p><b>18.</b> Depois fez chegar o carneiro do holocausto; e Aarão e seus filhos pozeram as suas mãos sobre a cabeça do carneiro:</p>
+<p><b>19.</b> E o degolou; e Moysés espargiu o sangue sobre o altar em redor.</p>
+<p><b>20.</b> Partiu também o carneiro nos seus pedaços; e Moysés queimou a cabeça, e os pedaços e a gordura.</p>
+<p><b>21.</b> Porém a fressura e as pernas lavou com agua; e Moysés queimou todo o carneiro sobre o altar: holocausto de cheiro suave, uma offerta queimada era ao Senhor, como o Senhor ordenou a Moysés.</p>
+<p><b>22.</b> Depois fez chegar o outro carneiro, o carneiro da consagração: e Aarão com seus filhos pozeram as suas mãos sobre a cabeça do carneiro,</p>
+<p><b>23.</b> E o degolou; e Moysés tomou do seu sangue, e o poz sobre a ponta da orelha direita de Aarão, e sobre o pollegar da sua mão direita, e sobre o pollegar do seu pé direito.</p>
+<p><b>24.</b> Tambem fez chegar os filhos de Aarão; e Moysés poz d'aquelle sangue sobre a ponta da orelha direita d'elles, e sobre o pollegar da sua mão direita, e sobre o pollegar do seu pé direito: e Moysés espargiu o resto do sangue sobre o altar em redor.</p>
+<p><b>25.</b> E tomou a gordura, e a cauda, e toda a gordura que está na fressura, e o redenho do figado, e ambos os rins, e a sua gordura e a espadua direita.</p>
+<p><b>26.</b> Tambem do cesto dos pães asmos, que estava diante do Senhor, tomou um bolo asmo, e um bolo de pão azeitado, e um coscorão, e os poz sobre a gordura e sobre a espadua direita.</p>
+<p><b>27.</b> E tudo isto deu nas mãos de Aarão e nas mãos de seus filhos: e os moveu por offerta de movimento perante o Senhor.</p>
+<p><b>28.</b> Depois Moysés tomou-os das suas mãos, e os queimou no altar sobre o holocausto; estas foram uma consagração, por cheiro suave, offerta queimada ao Senhor.</p>
+<p><b>29.</b> E tomou Moysés o peito, e moveu-o por offerta de movimento perante o Senhor: aquella foi a porção de Moysés do carneiro da consagração, como o Senhor ordenara a Moysés.</p>
+<p><b>30.</b> Tomou Moysés também do azeite da uncção, e do sangue que estava sobre o altar, e o espargiu sobre Aarão e sobre os seus vestidos, e sobre os seus filhos, e sobre os vestidos de seus filhos com ele; e sanctificou a Aarão e os seus vestidos, e seus filhos, e os vestidos de seus filhos com ele.</p>
+<p><b>31.</b> E Moysés disse a Aarão, e a seus filhos: Cozei a carne diante da porta da tenda da congregação, e ali a comei com o pão que está no cesto da consagração, como tenho ordenado, dizendo: Aarão e seus filhos a comerão.</p>
+<p><b>32.</b> Mas o que sobejar da carne e do pão, queimareis com fogo.</p>
+<p><b>33.</b> Tambem da porta da tenda da congregação não saireis em sete dias, até ao dia em que se cumprirem os dias da vossa consagração: porquanto por sete dias ele vos consagrará.</p>
+<p><b>34.</b> Como se fez n'este dia, assim o Senhor ordenou se fizesse, para fazer expiação por vós.</p>
+<p><b>35.</b> Ficareis pois á porta da tenda da congregação dia e noite por sete dias, e fareis a guarda do Senhor, para que não morraes: porque assim me foi ordenado.</p>
+<p><b>36.</b> E Aarão e seus filhos fizeram todas as coisas que o Senhor ordenou pela mão de Moysés.</p>
+<h3>Levítico 9</h3>
+<p><b>1.</b> E aconteceu, ao dia oitavo, que Moysés chamou a Aarão e seus filhos, e os anciãos de Israel,</p>
+<p><b>2.</b> E disse a Aarão: Toma-te um bezerro, para expiação do peccado, e um carneiro para holocausto, sem mancha: e traze-os perante o Senhor.</p>
+<p><b>3.</b> Depois fallarás aos filhos de Israel, dizendo: Tomae um bode para expiação do peccado, e um bezerro, e um cordeiro d'um anno, sem mancha, para holocausto:</p>
+<p><b>4.</b> Tambem um boi e um carneiro por sacrificio pacifico, para sacrificar perante o Senhor, e offerta de manjares, amassada com azeite: porquanto hoje o Senhor vos apparecerá.</p>
+<p><b>5.</b> Então trouxeram o que ordenou Moysés, diante da tenda da congregação, e chegou-se toda a congregação, e se poz perante o Senhor.</p>
+<p><b>6.</b> E disse Moysés: Esta coisa que o Senhor ordenou fareis: e a gloria do Senhor vos apparecerá.</p>
+<p><b>7.</b> E disse Moysés a Aarão: Chega-te ao altar, e faze a tua expiação de peccado e o teu holocausto; e faze expiação por ti e pelo povo: depois faze a offerta do povo, e faze expiação por elles, como ordenou o Senhor.</p>
+<p><b>8.</b> Então Aarão se chegou ao altar, e degolou o bezerro da expiação que era por ele.</p>
+<p><b>9.</b> E os filhos d'Aarão trouxeram-lhe o sangue, e molhou o seu dedo no sangue, e o poz sobre os cornos do altar; e o resto do sangue derramou á base do altar.</p>
+<p><b>10.</b> Mas a gordura, e os rins, e o redenho do figado de expiação do peccado queimou sobre o altar, como o Senhor ordenara a Moysés.</p>
+<p><b>11.</b> Porém a carne e o coiro queimou com fogo fóra do arraial.</p>
+<p><b>12.</b> Depois degolou o holocausto, e os filhos d'Aarão lhe entregaram o sangue, e espargiu-o sobre o altar em redor.</p>
+<p><b>13.</b> Tambem lhe entregaram o holocausto nos seus pedaços, com a cabeça; e queimou-o sobre o altar.</p>
+<p><b>14.</b> E lavou a fressura e as pernas, e as queimou sobre o holocausto no altar.</p>
+<p><b>15.</b> Depois fez chegar a offerta do povo, e tomou o bode da expiação do peccado, que era do povo, e o degolou, e o preparou por expiação do peccado, como o primeiro.</p>
+<p><b>16.</b> Fez também chegar o holocausto, e o preparou segundo o rito.</p>
+<p><b>17.</b> E fez chegar a offerta de manjares, e a sua mão encheu d'ela, e a queimou sobre o altar, além do holocausto da manhã.</p>
+<p><b>18.</b> Depois degolou o boi e o carneiro em sacrificio pacifico, que era do povo; e os filhos de Aarão entregaram-lhe o sangue, que espargiu sobre o altar em redor,</p>
+<p><b>19.</b> Como também a gordura do boi e do carneiro, a cauda, e o que cobre a fressura, e os rins, e o redenho do figado.</p>
+<p><b>20.</b> E pozeram a gordura sobre os peitos, e queimou a gordura sobre o altar;</p>
+<p><b>21.</b> Mas os peitos e a espadua direita Aarão moveu por offerta de movimento perante o Senhor, como Moysés tinha ordenado.</p>
+<p><b>22.</b> Depois Aarão levantou as suas mãos ao povo e os abençoou; e desceu, havendo feito a expiação do peccado, e o holocausto, e a offerta pacifica.</p>
+<p><b>23.</b> Então entraram Moysés e Aarão na tenda da congregação: depois sairam, e abençoaram ao povo; e a gloria do Senhor appareceu a todo o povo,</p>
+<p><b>24.</b> Porque o fogo saiu de diante do Senhor, e consumiu o holocausto e a gordura sobre o altar: o que vendo todo o povo, jubilaram e cairam sobre as suas faces.</p>
+<h3>Levítico 10</h3>
+<p><b>1.</b> E os filhos d'Aarão, Nadab e Abihu, tomaram cada um o seu incensario, e puzeram n'elles fogo, e puzeram incenso sobre ele, e trouxeram fogo estranho perante a face do Senhor, o que lhes não ordenara.</p>
+<p><b>2.</b> Então saiu fogo de diante do Senhor, e os consumiu; e morreram perante o Senhor.</p>
+<p><b>3.</b> E disse Moysés a Aarão: Isto é o que o Senhor fallou, dizendo: Serei sanctificado n'aquelles que se cheguem a mim, e serei glorificado diante de todo o povo. Porém Aarão calou-se.</p>
+<p><b>4.</b> E Moysés chamou a Misael e a Elzaphan, filhos d'Ussiel, tio de Aarão, e disse-lhes: Chegae, tirae a vossos irmãos de diante do sanctuario, para fóra do arraial.</p>
+<p><b>5.</b> Então chegaram, e levaram-n'os nas suas tunicas para fóra do arraial, como Moysés tinha dito.</p>
+<p><b>6.</b> E Moysés disse a Aarão, e a seus filhos Eleazar e Ithamar: Não descobrireis as vossas cabeças, nem rasgareis vossos vestidos, para que não morraes, nem venha grande indignação sobre toda a congregação: mas vossos irmãos, toda a casa de Israel, lamentem este incendio que o Senhor acendeu.</p>
+<p><b>7.</b> Nem saireis da porta da tenda da congregação, para que não morraes; porque está sobre vós o azeite da uncção do Senhor. E fizeram conforme á palavra de Moysés.</p>
+<p><b>8.</b> E fallou o Senhor a Aarão, dizendo:</p>
+<p><b>9.</b> Vinho nem bebida forte tu e teus filhos contigo não bebereis, quando entrardes na tenda da congregação, para que não morraes: estatuto perpetuo será isso entre as vossas gerações;</p>
+<p><b>10.</b> E para fazer differença entre o sancto e o profano e entre o immundo e o limpo,</p>
+<p><b>11.</b> E para ensinar aos filhos d'Israel todos os estatutos que o Senhor lhes tem fallado pela mão de Moysés.</p>
+<p><b>12.</b> E disse Moysés a Aarão, e a Eleazar e a Ithamar, seus filhos, que lhe ficaram: Tomae a offerta de manjares, restante das offertas queimadas do Senhor, e comei-a sem levadura junto ao altar, porquanto uma coisa sanctissima é.</p>
+<p><b>13.</b> Portanto o comereis no lugar sancto; porque isto é a tua porção, e a porção de teus filhos das offertas queimadas do Senhor: porque assim me foi ordenado.</p>
+<p><b>14.</b> Tambem o peito da offerta do movimento e a espadua da offerta alçada comereis em lugar limpo, tu, e teus filhos e tuas filhas contigo; porque foram dados por tua porção, e por porção de teus filhos, dos sacrificios pacificos dos filhos de Israel.</p>
+<p><b>15.</b> A espadua da offerta alçada e o peito da offerta do movimento trarão com as offertas queimadas de gordura, para mover por offerta de movimento perante o Senhor; o que será por estatuto perpetuo, para ti e para teus filhos contigo, como o Senhor tem ordenado.</p>
+<p><b>16.</b> E Moysés diligentemente buscou o bode da expiação, e eis que já era queimado: portanto indignou-se grandemente contra Eleazar e contra Ithamar, os filhos que de Aarão ficaram, dizendo:</p>
+<p><b>17.</b> Porque não comestes a expiação do peccado no lugar sancto? pois uma coisa sanctissima é: e o Senhor a deu a vós, para que levasseis a iniquidade da congregação, para fazer expiação por elles diante do Senhor.</p>
+<p><b>18.</b> Eis-que não se trouxe o seu sangue para dentro do sanctuario; certamente haveis de comel-a no sanctuario, como tenho ordenado.</p>
+<p><b>19.</b> Então disse Aarão a Moysés: Eis-que hoje offereceram a sua expiação de peccado e o seu holocausto perante o Senhor, e taes coisas me succederam: se eu hoje comera a expiação do peccado, seria pois acceito aos olhos do Senhor?</p>
+<p><b>20.</b> E Moysés ouvindo isto, foi acceito aos seus olhos.</p>
+  `,
+  32: `
+<h3>Levítico 11</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés e a Aarão, dizendo-lhes:</p>
+<p><b>2.</b> Falla aos filhos d'Israel, dizendo: Estes são os animaes, que comereis de todas as bestas que ha sobre a terra:</p>
+<p><b>3.</b> Tudo o que tem unhas fendidas, e a fenda das unhas se divide em duas, e remoe, entre os animaes, aquillo comereis.</p>
+<p><b>4.</b> D'estes porém não comereis, dos que remoem ou dos que teem unhas fendidas: o camelo, que remoe mas não tem unhas fendidas; este vos será immundo;</p>
+<p><b>5.</b> E o coelho, porque remoe, mas não tem as unhas fendidas; este vos será immundo;</p>
+<p><b>6.</b> E a lebre, porque remoe, mas não tem as unhas fendidas esta vos será immunda.</p>
+<p><b>7.</b> Tambem o porco, porque tem unhas fendidas, e a fenda das unhas se divide em duas, mas não remoe; este vos será immundo.</p>
+<p><b>8.</b> Da sua carne não comereis, nem tocareis no seu cadaver; estes vos serão immundos.</p>
+<p><b>9.</b> Isto comereis de tudo o que ha nas aguas, tudo o que tem barbatanas e escamas nas aguas, nos mares e nos rios; aquillo comereis.</p>
+<p><b>10.</b> Mas tudo o que não tem barbatanas nem escamas, nos mares e nos rios, de todo o reptil das aguas, e de toda a alma vivente que ha nas aguas, estes serão para vós abominação.</p>
+<p><b>11.</b> Ser-vos-hão pois por abominação: da sua carne não comereis, e abominareis o seu cadaver.</p>
+<p><b>12.</b> Tudo o que não tem barbatanas ou escamas, nas aguas, será para vós abominação.</p>
+<p><b>13.</b> E estas abominareis das aves: não se comerão, serão abominação: a aguia, e o quebrantosso, e o xofrango,</p>
+<p><b>14.</b> E o milhano, e o abutre segundo a sua especie,</p>
+<p><b>15.</b> Todo o corvo segundo a sua especie,</p>
+<p><b>16.</b> E o abestruz, e o mocho, e o cuco, e o gavião segundo a sua especie,</p>
+<p><b>17.</b> E o bufo, e o corvo marinho, e a curuja,</p>
+<p><b>18.</b> E a gralha, e o cisne, e o pelicão,</p>
+<p><b>19.</b> E a cegonha, a garça segundo a sua especie, e a poupa, e o morcego.</p>
+<p><b>20.</b> Todo o reptil que vôa, que anda sobre quatro pés, será para vós uma abominação.</p>
+<p><b>21.</b> Mas isto comereis de todo o reptil que vôa, que anda sobre quatro pés: o que tiver pernas sobre os seus pés, para saltar com ellas sobre a terra.</p>
+<p><b>22.</b> D'elles comereis estes: o gafanhoto segundo a sua especie, e o solham segundo a sua especie, e o hargol segundo a sua especie, e o hagab segundo a sua especie.</p>
+<p><b>23.</b> E todo o reptil que vôa, que tem quatro pés, será para vós uma abominação,</p>
+<p><b>24.</b> E por estes sereis immundos: qualquer que tocar os seus cadaveres, immundo será até á tarde.</p>
+<p><b>25.</b> Qualquer que levar os seus cadaveres lavará os seus vestidos, e será immundo até á tarde.</p>
+<p><b>26.</b> Todo o animal que tem unhas fendidas, mas a fenda não se divide em duas, e todo o que não remoe, vos será por immundo: qualquer que tocar n'elles será immundo.</p>
+<p><b>27.</b> E tudo o que anda sobre as suas patas, de todo o animal que anda a quatro pés, vos será por immundo: qualquer que tocar nos seus cadaveres será immundo até á tarde.</p>
+<p><b>28.</b> E o que levar os seus cadaveres lavará os seus vestidos, e será immundo até á tarde: elles vos serão por immundos.</p>
+<p><b>29.</b> Estes também vos serão por immundos entre os reptis que se arrastam sobre a terra: a doninha, e o rato, e o cágado segundo a sua especie,</p>
+<p><b>30.</b> E o ouriço cacheiro, e o lagarto, e a lagartixa, e a lesma e a toupeira.</p>
+<p><b>31.</b> Estes vos serão por immundos entre todo o reptil; qualquer que os tocar, estando elles mortos, será immundo até á tarde.</p>
+<p><b>32.</b> E tudo aquillo sobre o que d'elles cair alguma coisa, estando elles mortos, será immundo; seja vaso de madeira, ou vestido, ou pelle, ou sacco, qualquer instrumento, com que se faz alguma obra, será mettido na agua, e será immundo até á tarde; depois será limpo.</p>
+<p><b>33.</b> E todo o vaso de barro, em que cair alguma coisa d'elles, tudo o que houver n'ele será immundo, e o vaso quebrareis.</p>
+<p><b>34.</b> Todo o manjar que se come, sobre o que vier tal agua, será immundo; e toda a bebida que se bebe, em todo o vaso, será immunda.</p>
+<p><b>35.</b> E aquillo sobre o que cair alguma coisa de seu corpo morto, será immundo: o forno e o vaso de barro serão quebrados; immundos são: portanto vos serão por immundos.</p>
+<p><b>36.</b> Porém a fonte ou cisterna, em que se recolhem aguas, será limpa, mas quem tocar no seu cadaver será immundo.</p>
+<p><b>37.</b> E, se dos seus cadaveres cair alguma coisa sobre alguma semente de semear, que se semeia, será limpa;</p>
+<p><b>38.</b> Mas se fôr deitada agua sobre a semente, e se do seu cadaver cair alguma coisa sobre ela, vos será por immunda.</p>
+<p><b>39.</b> E se morrer algum dos animaes, que vos servem de mantimento, quem tocar no seu cadaver será immundo até á tarde;</p>
+<p><b>40.</b> E quem comer do seu cadaver lavará os seus vestidos, e será immundo até á tarde; e quem levar o seu corpo morto lavará os seus vestidos, e será immundo até á tarde.</p>
+<p><b>41.</b> Tambem todo o reptil, que se arrasta sobre a terra, será abominação; não se comerá.</p>
+<p><b>42.</b> Tudo o que anda sobre o ventre, e tudo o que anda sobre quatro pés, ou que tem mais pés, entre todo o reptil que se arrasta sobre a terra, não comereis, porquanto são uma abominação.</p>
+<p><b>43.</b> Não façaes as vossas almas abominaveis por nenhum reptil que se arrasta, nem n'elles vos contamineis, para ser immundos por elles;</p>
+<p><b>44.</b> Porque eu sou o Senhor vosso Deus: portanto vós os sanctificareis, e sereis sanctos, porque eu sou sancto; e não contaminareis as vossas almas por nenhum reptil que se arrasta sobre a terra;</p>
+<p><b>45.</b> Porque eu sou o Senhor, que vos faço subir da terra do Egypto, para que eu seja vosso Deus, e para que sejaes sanctos; porque eu sou sancto.</p>
+<p><b>46.</b> Esta é a lei dos animaes, e das aves, e de toda a alma vivente que se move nas aguas, e de toda a alma que se arrasta sobre a terra;</p>
+<p><b>47.</b> Para fazer differença entre o immundo e o limpo; e entre os animaes que se podem comer e os animaes que não se podem comer.</p>
+<h3>Levítico 12</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos d'Israel, dizendo: Se uma mulher conceber e parir um macho, será immunda sete dias, assim como nos dias da separação da sua enfermidade será immunda.</p>
+<p><b>3.</b> E no dia oitavo se circumcidará ao menino a carne do seu prepucio.</p>
+<p><b>4.</b> Depois ficará ela trinta e tres dias no sangue da sua purificação; nenhuma coisa sancta tocará, e não virá ao sanctuario até que se cumpram os dias da sua purificação.</p>
+<p><b>5.</b> Mas, se parir uma femea, será immunda duas semanas, como na sua separação: depois ficará sessenta e seis dias no sangue da sua purificação.</p>
+<p><b>6.</b> E, quando forem cumpridos os dias da sua purificação por filho ou por filha, trará um cordeiro d'um anno por holocausto, e um pombinho ou uma rola para expiação do peccado, diante da porta da tenda da congregação, ao sacerdote,</p>
+<p><b>7.</b> O qual o offerecerá perante o Senhor, e por ela fará propiciação; e será limpa do fluxo do seu sangue: esta é a lei da que parir macho ou femea.</p>
+<p><b>8.</b> Mas, se a sua mão não alcançar assaz para um cordeiro, então tomará duas rolas, ou dois pombinhos, um para o holocausto e outro para a propiciação do peccado: assim o sacerdote por ela fará expiação, e será limpa.</p>
+<h3>Levítico 13</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>2.</b> O homem, quando na pelle da sua carne houver inchação, ou pustula, ou empola branca, que estiver na pelle de sua carne como praga da lepra, então será levado a Aarão o sacerdote, ou a um de seus filhos, os sacerdotes,</p>
+<p><b>3.</b> E o sacerdote examinará a praga na pelle da carne; se o pello na praga se tornou branco, e a praga parecer mais profunda do que a pelle da sua carne, praga da lepra é; o sacerdote, vendo-o, então o declarará por immundo.</p>
+<p><b>4.</b> Mas, se a empola na pelle de sua carne fôr branca, e não parecer mais profunda do que a pelle, e o pello não se tornou branco, então o sacerdote encerrará o que tem a praga por sete dias;</p>
+<p><b>5.</b> E ao setimo dia o sacerdote o examinará; e eis que, se a praga ao seu parecer parou, e a praga na pelle se não estendeu, então o sacerdote o encerrará por outros sete dias;</p>
+<p><b>6.</b> E o sacerdote ao setimo dia o examinará outra vez; e eis-que, se a praga se recolheu, e a praga na pelle se não estendeu, então o sacerdote o declarará por limpo: apostema é; e lavará os seus vestidos, e será limpo.</p>
+<p><b>7.</b> Mas, se a apostema na pelle se estende grandemente, depois que foi mostrado ao sacerdote para a sua purificação, outra vez será mostrado ao sacerdote,</p>
+<p><b>8.</b> E o sacerdote o examinará, e eis que, se a apostema na pelle se tem estendido, o sacerdote o declarará por immundo: lepra é.</p>
+<p><b>9.</b> Quando no homem houver praga de lepra, será levado ao sacerdote,</p>
+<p><b>10.</b> E o sacerdote o examinará, e eis que, se ha inchação branca na pelle, a qual tornou o pello em branco, e houver alguma vivificação da carne viva na inchação,</p>
+<p><b>11.</b> Lepra envelhecida é na pelle da sua carne: portanto o sacerdote o declarará por immundo: não o encerrará, porque immundo é.</p>
+<p><b>12.</b> E, se a lepra florescer de todo na pelle, e a lepra cobrir toda a pelle do que tem a praga, desde a sua cabeça até aos seus pés, quanto podem ver os olhos do sacerdote.</p>
+<p><b>13.</b> Então o sacerdote examinará, e eis-que, se a lepra tem coberto toda a sua carne, então declarará o que tem a praga por limpo: todo se tornou branco; limpo está.</p>
+<p><b>14.</b> Mas no dia em que apparecer n'ela carne viva será immundo.</p>
+<p><b>15.</b> Vendo pois o sacerdote a carne viva, declaral-o-ha por immundo: a carne é immunda: lepra é.</p>
+<p><b>16.</b> Ou, tornando a carne viva, e mudando-se em branca, então virá ao sacerdote,</p>
+<p><b>17.</b> E o sacerdote o examinará, e eis que, se a praga se tornou branca, então o sacerdote por limpo declarará o que tem a praga; limpo está.</p>
+<p><b>18.</b> Se também a carne, em cuja pelle houver alguma ulcera, se sarar,</p>
+<p><b>19.</b> E, em lugar da apostema, vier inchação branca ou empola branca, tirando a vermelho, mostrar-se-ha então ao sacerdote.</p>
+<p><b>20.</b> E o sacerdote examinará, e eis que, se ela parece mais funda do que a pelle, e o seu pello se tornou branco, o sacerdote o declarará por immundo: praga da lepra é; pela apostema brotou.</p>
+<p><b>21.</b> E o sacerdote, vendo-a, e eis que n'ela não apparece pello branco, nem estiver mais funda do que a pelle, mas encolhida, então o sacerdote o encerrará por sete dias.</p>
+<p><b>22.</b> Se depois grandemente se estender na pelle, o sacerdote o declarará por immundo; praga é.</p>
+<p><b>23.</b> Mas, se a empola parar no seu lugar, não se estendendo, inflammação da apostema é; o sacerdote pois o declarará por limpo.</p>
+<p><b>24.</b> Ou, quando na pelle da carne houver queimadura de fogo, e no que é sarado da queimadura houver empola branca, tirando a vermelho ou branco,</p>
+<p><b>25.</b> E o sacerdote vendo-a, e eis que o pello na empola se tornou branco, e ela parece mais funda do que a pelle, lepra é, que floresceu pela queimadura: portanto o sacerdote o declarará por immundo; praga de lepra é.</p>
+<p><b>26.</b> Mas, se o sacerdote, vendo-a, e eis que, na empola não apparecer pello branco, nem estiver mais funda do que a pelle, mas recolhida, o sacerdote o encerrará por sete dias.</p>
+<p><b>27.</b> Depois o sacerdote o examinará ao setimo dia; se grandemente se houver estendido na pelle, o sacerdote o declarará por immundo; praga de lepra é.</p>
+<p><b>28.</b> Mas se a empola parar no seu lugar, e na pelle não se estender, mas se recolher, inchação da queimadura é: portanto o sacerdote o declarará por limpo, porque signal é da queimadura.</p>
+<p><b>29.</b> E, quando homem ou mulher tiverem chaga na cabeça ou na barba,</p>
+<p><b>30.</b> E o sacerdote, examinando a chaga, e eis que, se ela parece mais funda do que a pelle, e pello amarello fino n'ela ha, o sacerdote o declarará por immundo; tinha é, lepra da cabeça ou da barba é.</p>
+<p><b>31.</b> Mas, se o sacerdote, havendo examinado a praga da tinha, e eis que, se ela não parece mais funda do que a pelle, e se n'ela não houver pello preto, então o sacerdote encerrará o que tem a praga da tinha por sete dias,</p>
+<p><b>32.</b> E o sacerdote examinará a praga ao setimo dia, e eis que se a tinha não fôr estendida, e n'ela não houver pello amarello, nem a tinha parecer mais funda do que a pelle,</p>
+<p><b>33.</b> Então se rapará; mas não rapará a tinha; e o sacerdote segunda vez encerrará o que a tinha por sete dias.</p>
+<p><b>34.</b> Depois o sacerdote examinará a tinha ao setimo dia; e eis que, se a tinha não se houver estendido na pelle, e ela não parecer mais funda do que a pelle, o sacerdote o declarará por limpo, e lavará os seus vestidos, e será limpo.</p>
+<p><b>35.</b> Mas, se a tinha, depois da sua purificação, se houver estendido grandemente na pelle,</p>
+<p><b>36.</b> Então o sacerdote o examinará, e eis que, se a tinha se tem estendido na pelle, o sacerdote não buscará pello amarello: immundo está.</p>
+<p><b>37.</b> Mas, se a tinha ao seu ver parou, e pello preto n'ela cresceu, a tinha está sã, limpo está: portanto o sacerdote o declarará por limpo.</p>
+<p><b>38.</b> E, quando homem ou mulher tiverem empolas brancas na pelle da sua carne,</p>
+<p><b>39.</b> Então o sacerdote olhará, e eis que, se na pelle da sua carne apparecem empolas recolhidas, brancas, bustela branca é, que floresceu na pelle; limpo está.</p>
+<p><b>40.</b> E, quando se pellar a cabeça do homem, calvo é, limpo está.</p>
+<p><b>41.</b> E, se se lhe pellar a frente da cabeça, meio calvo é; limpo está.</p>
+<p><b>42.</b> Porém, se na calva, ou na meia calva houver praga branca avermelhada, lepra é, florescendo na sua calva ou na sua meia calva.</p>
+<p><b>43.</b> Havendo pois o sacerdote examinado, e eis que, se a inchação da praga na sua calva ou meia calva está branca, tirando a vermelho, como parece a lepra na pelle da carne,</p>
+<p><b>44.</b> Leproso é aquelle homem, immundo está: o sacerdote o declarará totalmente por immundo, na sua cabeça tem a sua praga.</p>
+<p><b>45.</b> Tambem os vestidos do leproso, em quem está a praga, serão rasgados, e a sua cabeça será descoberta, e cobrirá o beiço superior, e clamará: Immundo, immundo.</p>
+<p><b>46.</b> Todos os dias em que a praga houver n'ele, será immundo; immundo está, habitará só: a sua habitação será fóra do arraial.</p>
+<p><b>47.</b> Quando também em algum vestido houver praga de lepra, em vestido de lã, ou em vestido de linho,</p>
+<p><b>48.</b> Ou no fio urdido, ou no fio tecido, seja de linho, ou seja de lã, ou em pelle, ou em qualquer obra de pelles,</p>
+<p><b>49.</b> E a praga no vestido, ou na pelle, ou no fio urdido, ou no fio tecido, ou em qualquer coisa de pelles apparecer verde ou vermelha, praga de lepra é, pelo que se mostrará ao sacerdote,</p>
+<p><b>50.</b> E o sacerdote examinará a praga, e encerrará a coisa que tem a praga por sete dias.</p>
+<p><b>51.</b> Então examinará a praga ao setimo dia; se a praga se houver estendido no vestido, ou no fio urdido, ou no fio tecido, ou na pelle, para qualquer obra que fôr feita da pelle, lepra roedora é, immunda está;</p>
+<p><b>52.</b> Pelo que se queimará aquelle vestido, ou fio urdido, ou fio tecido de lã, ou de linho, ou de qualquer obra de pelles, em que houver a praga, porque lepra roedora é; com fogo se queimará.</p>
+<p><b>53.</b> Mas, o sacerdote, vendo, e eis que, se a praga se não estendeu no vestido, ou no fio urdido, ou no tecido, ou em qualquer obra de pelles,</p>
+<p><b>54.</b> Então o sacerdote ordenará que se lave aquillo no qual havia a praga, e o encerrará segunda vez por sete dias;</p>
+<p><b>55.</b> E o sacerdote, examinando a praga, depois que fôr lavada, e eis que se a praga não mudou o seu parecer, nem a praga se estendeu, immundo está, com fogo o queimarás; praga penetrante é, seja raso em todo ou em parte.</p>
+<p><b>56.</b> Mas se o sacerdote vir que a praga se tem recolhido, depois que fôr lavada, então a rasgará do vestido, ou da pelle, ou do fio urdido ou tecido;</p>
+<p><b>57.</b> E, se ainda apparecer no vestido, ou no fio urdido ou tecido ou em qualquer coisa de pelles, lepra brotante é: com fogo queimarás aquillo em que ha a praga;</p>
+<p><b>58.</b> Mas o vestido, ou fio urdido ou tecido, ou qualquer coisa de pelles, que lavares, e de que a praga se retirar, se lavará segunda vez, e será limpo.</p>
+<p><b>59.</b> Esta é a lei da praga da lepra do vestido de lã, ou de linho, ou do fio urdido ou tecido, ou de qualquer coisa de pelles, para declaral-o por limpo, ou para declaral-o por immundo.</p>
+<h3>Levítico 14</h3>
+<p><b>1.</b> Depois fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Esta será a lei do leproso no dia da sua purificação: será levado ao sacerdote,</p>
+<p><b>3.</b> E o sacerdote sairá fóra do arraial, e o sacerdote, examinando, e eis que, se a praga da lepra do leproso fôr sarada,</p>
+<p><b>4.</b> Então o sacerdote ordenará que por aquelle que se houver de purificar se tomem duas aves vivas e limpas, e pau de cedro, e carmezim e hyssopo.</p>
+<p><b>5.</b> Mandará também o sacerdote que se degole uma ave n'um vaso de barro sobre aguas vivas,</p>
+<p><b>6.</b> E tomará a ave viva, e o pau de cedro, e o carmezim, e o hyssopo, e os molhará com a ave viva no sangue da ave que foi degolada sobre as aguas vivas.</p>
+<p><b>7.</b> E sobre aquelle que ha de purificar-se da lepra espargirá sete vezes; então o declarará por limpo, e soltará a ave viva sobre a face do campo.</p>
+<p><b>8.</b> E aquelle que tem a purificar-se lavará os seus vestidos, e rapará todo o seu pello, e se lavará com agua; assim será limpo: e depois entrará no arraial, porém ficará fóra da sua tenda por sete dias;</p>
+<p><b>9.</b> E será que ao setimo dia rapará todo o seu pello, a sua cabeça, e a sua barba, e as sobrancelhas dos seus olhos; e rapará todo o seu outro pello, e lavará os seus vestidos, e lavará a sua carne com agua, e será limpo.</p>
+<p><b>10.</b> E ao dia oitavo tomará dois cordeiros sem mancha, e uma cordeira sem mancha, de um anno, e tres dizimas de flor de farinha para offerta de manjares, amassada com azeite, e um log de azeite;</p>
+<p><b>11.</b> E o sacerdote que faz a purificação apresentará ao homem que houver de purificar-se com aquellas coisas perante o Senhor, á porta da tenda da congregação.</p>
+<p><b>12.</b> E o sacerdote tomará um dos cordeiros, e o offerecerá por expiação da culpa, e o log de azeite; e os moverá por offerta movida perante o Senhor.</p>
+<p><b>13.</b> Então degolará o cordeiro no lugar em que se degola a expiação do peccado e o holocausto, no lugar sancto; porque assim a expiação da culpa como a expiação do peccado é para o sacerdote; coisa sanctissima é.</p>
+<p><b>14.</b> E o sacerdote tomará do sangue da expiação da culpa, e o sacerdote o porá sobre a ponta da orelha direita d'aquelle que tem a purificar-se, e sobre o dedo pollegar da sua mão direita, e no dedo pollegar do seu pé direito.</p>
+<p><b>15.</b> Tambem o sacerdote tomará do log de azeite, e o derramará na palma da sua propria mão esquerda.</p>
+<p><b>16.</b> Então o sacerdote molhará o seu dedo direito no azeite que está na sua mão esquerda, e d'aquelle azeite com o seu dedo espargirá sete vezes perante o Senhor;</p>
+<p><b>17.</b> E o restante do azeite, que está na sua mão, o sacerdote porá sobre a ponta da orelha direita d'aquelle que tem a purificar-se, e sobre o dedo pollegar da sua mão direita, e sobre o dedo pollegar do seu pé direito, em cima do sangue da expiação da culpa;</p>
+<p><b>18.</b> E o restante do azeite que está na mão do sacerdote, o porá sobre a cabeça d'aquelle que tem a purificar-se: assim o sacerdote fará expiação por ele perante o Senhor.</p>
+<p><b>19.</b> Tambem o sacerdote fará a expiação do peccado, e fará expiação por aquelle que tem a purificar-se da sua immundicia; e depois degolará o holocausto;</p>
+<p><b>20.</b> E o sacerdote offerecerá o holocausto e a offerta de manjares sobre o altar: assim o sacerdote fará expiação por ele, e será limpo.</p>
+<p><b>21.</b> Porém se fôr pobre, e a sua mão não alcançar tanto, tomará um cordeiro para expiação da culpa em offerta de movimento, para fazer expiação por ele, e a dizima de flor de farinha, amassada com azeite, para offerta de manjares, e um log de azeite,</p>
+<p><b>22.</b> E duas rolas, ou dois pombinhos, conforme alcançar a sua mão, dos quaes um será para expiação do peccado, e o outro para holocausto.</p>
+<p><b>23.</b> E ao oitavo dia da sua purificação os trará ao sacerdote, á porta da tenda da congregação, perante o Senhor,</p>
+<p><b>24.</b> E o sacerdote tomará o cordeiro da expiação da culpa, e o log de azeite, e o sacerdote os moverá por offerta movida perante o Senhor.</p>
+<p><b>25.</b> Então degolará o cordeiro da expiação da culpa, e o sacerdote tomará do sangue da expiação da culpa, e o porá sobre a ponta da orelha direita d'aquelle que tem a purificar-se, e sobre o dedo pollegar da sua mão direita, e sobre o dedo pollegar do seu pé direito.</p>
+<p><b>26.</b> Tambem o sacerdote derramará do azeite na palma da sua propria mão esquerda;</p>
+<p><b>27.</b> Depois o sacerdote com o seu dedo direito espargirá do azeite que está na sua mão esquerda, sete vezes perante o Senhor,</p>
+<p><b>28.</b> E o sacerdote porá do azeite que está na sua mão na ponta da orelha direita d'aquelle que tem a purificar-se, e no dedo pollegar da sua mão direita, e no dedo pollegar do seu pé direito; no lugar do sangue da expiação da culpa.</p>
+<p><b>29.</b> E o que sobejar do azeite que está na mão do sacerdote porá sobre a cabeça do que tem a purificar-se, para fazer expiação por ele perante o Senhor.</p>
+<p><b>30.</b> Depois offerecerá uma das rolas ou dos pombinhos, conforme alcançar a sua mão.</p>
+<p><b>31.</b> Do que alcançar a sua mão, será um para expiação do peccado e o outro para holocausto com a offerta de manjares; e assim o sacerdote fará expiação por aquelle que tem a purificar-se perante o Senhor.</p>
+<p><b>32.</b> Esta é a lei d'aquelle em quem estiver a praga da lepra, cuja mão não alcançar aquillo para a sua purificação.</p>
+<p><b>33.</b> Fallou mais o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>34.</b> Quando tiverdes entrado na terra de Canaan que vos hei de dar por possessão, e eu enviar a praga da lepra em alguma casa da terra da vossa possessão,</p>
+<p><b>35.</b> Então virá aquelle, cuja fôr a casa, e o fará saber ao sacerdote, dizendo: Parece-me que ha como que praga em minha casa.</p>
+<p><b>36.</b> E o sacerdote ordenará que despejem a casa, antes que venha o sacerdote para examinar a praga, para que tudo o que está na casa não seja contaminado: e depois virá o sacerdote, para examinar a casa:</p>
+<p><b>37.</b> E, vendo a praga, e eis que se a praga nas paredes da casa tem covinhas verdes ou vermelhas, e parecem mais fundas do que a parede,</p>
+<p><b>38.</b> Então o sacerdote sairá d'aquella casa para fóra da porta da casa, e cerrará a casa por sete dias.</p>
+<p><b>39.</b> Depois tornará o sacerdote ao setimo dia, e examinará; e se vir que a praga nas paredes da casa se tem estendido,</p>
+<p><b>40.</b> Então o sacerdote ordenará que arranquem as pedras, em que estiver a praga, e que as lancem fóra da cidade n'um lugar immundo:</p>
+<p><b>41.</b> E fará raspar a casa por dentro ao redor, e o pó que houverem raspado lançarão fóra da cidade n'um lugar immundo.</p>
+<p><b>42.</b> Depois tomarão outras pedras, e as porão no lugar das primeiras pedras; o outro barro se tomará, e a casa se rebocará.</p>
+<p><b>43.</b> Porém, se a praga tornar, e brotar na casa, depois de se arrancarem as pedras, e depois da casa ser raspada, e depois de ser rebocada,</p>
+<p><b>44.</b> Então o sacerdote entrará, e, examinando, eis que, se a praga na casa se tem estendido, lepra roedora ha na casa: immunda está.</p>
+<p><b>45.</b> Portanto se derribará a casa, as suas pedras, e a sua madeira, como também todo o barro da casa; e se levará para fóra da cidade a um lugar immundo.</p>
+<p><b>46.</b> E o que entrar n'aquella casa, em qualquer dia em que estiver fechada, será immundo até á tarde.</p>
+<p><b>47.</b> Tambem o que se deitar a dormir em tal casa, lavará os seus vestidos: e o que comer em tal casa lavará os seus vestidos.</p>
+<p><b>48.</b> Porém, tornando o sacerdote a entrar, e, examinando, eis que, se a praga na casa se não tem estendido, depois que a casa foi rebocada, o sacerdote declarará a casa por limpa, porque a praga está curada.</p>
+<p><b>49.</b> Depois tomará para expiar a casa duas aves, e pau de cedro, e carmezim e hyssopo:</p>
+<p><b>50.</b> E degolará uma ave n'um vaso de barro sobre aguas vivas:</p>
+<p><b>51.</b> Então tomará pau de cedro, e o hyssopo, e o carmezim, e a ave viva, e o molhará na ave degolada e nas aguas vivas, e espargirá a casa sete vezes:</p>
+<p><b>52.</b> Assim expiará aquella casa com o sangue da avezinha, e com as aguas vivas, e com a avezinha viva, e com o pau de cedro, e com o hyssopo, e com o carmezim.</p>
+<p><b>53.</b> Então soltará a ave viva para fóra da cidade sobre a face do campo: assim fará expiação pela casa, e será limpa.</p>
+<p><b>54.</b> Esta é a lei de toda a praga da lepra, e da tinha,</p>
+<p><b>55.</b> E da lepra dos vestidos, e das casas,</p>
+<p><b>56.</b> E da inchação, e da apostema, e das empolas;</p>
+<p><b>57.</b> Para ensinar em que dia alguma coisa será immunda, e em que dia será limpa. Esta é a lei da lepra.</p>
   `
 
 };
