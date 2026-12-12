@@ -6108,6 +6108,185 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Então responderam a Josué, dizendo: Tudo quanto nos ordenaste faremos, e onde quer que nos enviares iremos.</p>
 <p><b>17.</b> Como em tudo ouvimos a Moysés, assim te ouviremos a ti: tão sómente que o Senhor teu Deus seja comtigo, como foi com Moysés.</p>
 <p><b>18.</b> Todo o homem, que fôr rebelde á tua bocca, e não ouvir as tuas palavras em tudo quanto lhe mandares, morrerá: tão sómente esforça-te, e tem bom animo.</p>
+  `,
+  59: `
+<h3>Josué 2</h3>
+<p><b>1.</b> E enviou Josué, filho de Nun, dois homens desde Sittim a espiar secretamente, dizendo: Andae, considerae a terra, e a Jericó. Foram pois, e entraram na casa d’uma mulher prostituta, cujo nome era Rahab, e dormiram ali.</p>
+<p><b>2.</b> Então deu-se noticia ao rei de Jericó, dizendo: Eis-que esta noite vieram aqui uns homens dos filhos d’Israel, para espiar a terra.</p>
+<p><b>3.</b> Pelo que enviou o rei de Jericó a Rahab, dizendo: Tira fóra os homens que vieram a ti, e entraram na tua casa, porque vieram espiar toda a terra.</p>
+<p><b>4.</b> Porém aquella mulher tomou a ambos aquelles homens, e os escondeu, e disse: É verdade que vieram homens a mim, porém eu não sabia d’onde eram.</p>
+<p><b>5.</b> E aconteceu que, havendo-se de fechar a porta, sendo já escuro, aquelles homens sairam; não sei para onde aquelles homens se foram: ide após d’elles depressa, porque vós os alcançareis.</p>
+<p><b>6.</b> Porém ella os tinha feito subir ao telhado, e os tinha escondido entre as canas do linho, que puzera em ordem sobre o telhado.</p>
+<p><b>7.</b> E foram-se aquelles homens após d’elles pelo caminho do Jordão, até aos váos: e fechou-se a porta, havendo saido os que iam após d’elles.</p>
+<p><b>8.</b> E, antes que elles dormissem, ella subiu a elles sobre o telhado;</p>
+<p><b>9.</b> E disse aos homens: Bem sei que o Senhor vos deu esta terra, e que o pavor de vós caiu sobre nós, e que todos os moradores da terra estão desmaiados diante de vós.</p>
+<p><b>10.</b> Porque temos ouvido que o Senhor seccou as aguas do Mar Vermelho diante de vós, quando saíeis do Egypto, e o que fizestes aos dois reis dos amorrheos, a Sehon e a Og, que estavam d’além do Jordão, os quaes destruistes.</p>
+<p><b>11.</b> O que ouvindo, desmaiou o nosso coração, e em ninguem mais ha animo algum, por causa da vossa presença: porque o Senhor vosso Deus é Deus em cima nos céus e em baixo na terra.</p>
+<p><b>12.</b> Agora pois, jurae-me, vos peço, pelo Senhor, pois que vos fiz beneficencia, que vós tambem fareis beneficencia á casa de meu pae, e dae-me um certo signal.</p>
+<p><b>13.</b> De que dareis a vida a meu pae e a minha mãe, como tambem a meus irmãos e a minhas irmãs, com tudo o que teem, e de que livrareis as nossas vidas da morte.</p>
+<p><b>14.</b> Então aquelles homens responderam-lhe: A nossa vida responderá pela vossa até ao ponto de morrer, se não denunciardes este nosso negocio, e será pois que, dando-nos o Senhor esta terra, usaremos comtigo de beneficencia e de fidelidade.</p>
+<p><b>15.</b> Ella então os fez descer por uma corda pela janella, porquanto a sua casa estava sobre o muro da cidade, e ella morava sobre o muro.</p>
+<p><b>16.</b> E disse-lhes: Ide-vos ao monte, para que, porventura, vos não encontrem os perseguidores, e escondei-vos lá tres dias, até que voltem os perseguidores, e depois ide pelo vosso caminho.</p>
+<p><b>17.</b> E disseram-lhe aquelles homens: Desobrigados seremos d’este teu juramento que nos fizeste jurar.</p>
+<p><b>18.</b> Eis que, vindo nós á terra, atarás este cordão de fio d’escarlata á janella por onde nos fizeste descer; e recolherás em casa comtigo a teu pae, e a tua mãe, e a teus irmãos e a toda a familia de teu pae.</p>
+<p><b>19.</b> Será pois que qualquer que sair fóra da porta da tua casa o seu sangue será sobre a sua cabeça, e nós seremos sem culpa; mas qualquer que estiver comtigo em casa o seu sangue seja sobre a nossa cabeça, se n’elle se puzer mão.</p>
+<p><b>20.</b> Porém, se tu denunciares este nosso negocio, seremos desobrigados do teu juramento, que nos fizeste jurar.</p>
+<p><b>21.</b> E ella disse: Conforme ás vossas palavras, assim seja. Então os despediu; e elles se foram; e ella atou o cordão d’escarlata á janella.</p>
+<p><b>22.</b> Foram-se pois, e chegaram ao monte, e ficaram ali tres dias, até que voltaram os perseguidores, porque os perseguidores os buscaram por todo o caminho, porém não os acharam.</p>
+<p><b>23.</b> Assim aquelles dois homens voltaram, e desceram do monte, e passaram, e vieram a Josué, filho de Nun, e contaram-lhe tudo quanto lhes acontecera;</p>
+<p><b>24.</b> E disseram a Josué: Certamente o Senhor tem dado toda esta terra nas nossas mãos, pois até todos os moradores estão desmaiados diante de nós.</p>
+<h3>Josué 3</h3>
+<p><b>1.</b> Levantou-se pois Josué de madrugada, e partiram de Sittim, e vieram até ao Jordão, elle e todos os filhos d’Israel: e pousaram ali, antes que passassem.</p>
+<p><b>2.</b> E succedeu, ao fim de tres dias, que os principes passaram pelo meio do arraial;</p>
+<p><b>3.</b> E ordenaram ao povo, dizendo: Quando virdes a arca do concerto do Senhor vosso Deus, e que os sacerdotes levitas a levam, parti vós tambem do vosso logar, e segui-a.</p>
+<p><b>4.</b> Haja comtudo distancia entre vós e ella, como da medida de dois mil covados: e não vos chegueis a ella, para que saibaes o caminho pelo qual haveis d’ir; porquanto por este caminho nunca passastes antes.</p>
+<p><b>5.</b> Disse Josué tambem ao povo: Sanctificae-vos, porque ámanhã fará o Senhor maravilhas no meio de vós.</p>
+<p><b>6.</b> E fallou Josué aos sacerdotes, dizendo: Levantae a arca do concerto, e passae adiante d’este povo. Levantaram pois a arca do concerto, e foram andando adiante do povo.</p>
+<p><b>7.</b> E o Senhor disse a Josué: Este dia começarei a engrandecer-te perante os olhos de todo o Israel, para que saibam, que assim como fui com Moysés assim serei comtigo.</p>
+<p><b>8.</b> Tu pois ordenarás aos sacerdotes que levam a arca do concerto, dizendo: Quando vierdes até á borda das aguas do Jordão, parareis no Jordão.</p>
+<p><b>9.</b> Então disse Josué aos filhos d’Israel: Chegae-vos para cá, e ouvi as palavras do Senhor vosso Deus.</p>
+<p><b>10.</b> Disse mais Josué: N’isto conhecereis que o Deus vivo está no meio de vós: e que de todo lançará de diante de vós aos cananeos, e aos hetheos, e aos heveos, e aos phereseos, e aos girgaseos, e aos amorrheos, e aos jebuseos.</p>
+<p><b>11.</b> Eis que a arca do concerto do Senhor de toda a terra passa o Jordão diante de vós.</p>
+<p><b>12.</b> Tomae-vos pois agora doze homens das tribus d’Israel, de cada tribu um homem;</p>
+<p><b>13.</b> Porque ha de acontecer que, assim que as plantas dos pés dos sacerdotes que levam a arca do Senhor, o Senhor de toda a terra, repousem nas aguas do Jordão, se separarão as aguas do Jordão, e as aguas que de cima descem pararão n’um montão.</p>
+<p><b>14.</b> E aconteceu que, partindo o povo das suas tendas, para passar o Jordão, levavam os sacerdotes a arca do concerto diante do povo.</p>
+<p><b>15.</b> E os que levavam a arca, quando chegaram até ao Jordão, e os pés dos sacerdotes que levavam a arca, se molharam na borda das aguas, (porque o Jordão trasbordava sobre todas as suas ribanceiras, todos os dias da sega),</p>
+<p><b>16.</b> Pararam-se as aguas, que vinham de cima; levantaram-se n’um montão, mui longe da cidade d’Adam, que está da banda de Santan; e as que desciam ao mar das campinas, que é o mar salgado, faltavam de todo e separaram-se: então passou o povo defronte de Jericó.</p>
+<p><b>17.</b> Porém os sacerdotes, que levavam a arca do concerto do Senhor, pararam firmes em secco no meio do Jordão: e todo o Israel passou em secco, até que todo o povo acabou de passar o Jordão.</p>
+<h3>Josué 4</h3>
+<p><b>1.</b> Succedeu pois que, acabando todo o povo de passar o Jordão, fallou o Senhor a Josué, dizendo:</p>
+<p><b>2.</b> Tomae-vos do povo doze homens, de cada tribu um homem;</p>
+<p><b>3.</b> E mandae-lhes, dizendo: Tomae-vos d’aqui, do meio do Jordão, do logar do assento dos pés dos sacerdotes, doze pedras; e levae-as comvosco á outra banda e depositae-as no alojamento em que haveis de passar esta noite.</p>
+<p><b>4.</b> Chamou pois Josué os doze homens, que escolhera dos filhos d’Israel: de cada tribu um homem;</p>
+<p><b>5.</b> E disse-lhes Josué: Passae diante da arca do Senhor vosso Deus, ao meio do Jordão; e levantae vós cada um uma pedra sobre o seu hombro, segundo o numero das tribus dos filhos de Israel;</p>
+<p><b>6.</b> Para que isto seja por signal entre vós; e quando vossos filhos no futuro perguntarem, dizendo: Que vos significam estas pedras?</p>
+<p><b>7.</b> Então lhes direis que as aguas do Jordão se separaram diante da arca do concerto do Senhor; passando ella pelo Jordão, separaram-se as aguas do Jordão: assim que estas pedras serão para sempre por memorial aos filhos de Israel.</p>
+<p><b>8.</b> Fizeram pois os filhos d’Israel assim como Josué tinha ordenado, e levantaram doze pedras do meio do Jordão, como o Senhor dissera a Josué, segundo o numero das tribus dos filhos de Israel: e levaram-n’as comsigo ao alojamento, e as depositaram ali.</p>
+<p><b>9.</b> Levantou Josué tambem doze pedras no meio do Jordão, do logar do assento dos pés dos sacerdotes, que levavam a arca do concerto: e ali estão até ao dia d’hoje.</p>
+<p><b>10.</b> Pararam pois os sacerdotes, que levavam a arca, no meio do Jordão, em pé, até que se cumpriu quanto o Senhor a Josué mandara dizer ao povo, conforme a tudo quanto Moysés tinha ordenado a Josué; e apressou-se o povo, e passou.</p>
+<p><b>11.</b> E succedeu que, assim que todo o povo acabou de passar, então passou a arca do Senhor, e os sacerdotes á vista do povo.</p>
+<p><b>12.</b> E passaram os filhos de Ruben, e os filhos de Gad, e a meia tribu de Manasseh, armados na frente dos filhos d’Israel, como Moysés lhes tinha dito;</p>
+<p><b>13.</b> Uns quarenta mil homens de guerra armados passaram diante do Senhor para batalha, ás campinas de Jericó.</p>
+<p><b>14.</b> N’aquelle dia o Senhor engrandeceu a Josué diante dos olhos de todo o Israel: e temeram-n’o, como haviam temido a Moysés, todos os dias da sua vida.</p>
+<p><b>15.</b> Fallou pois o Senhor a Josué, dizendo:</p>
+<p><b>16.</b> Dá ordem aos sacerdotes, que levam a arca do testemunho, que subam do Jordão.</p>
+<p><b>17.</b> E deu Josué ordem aos sacerdotes, dizendo: Subi do Jordão.</p>
+<p><b>18.</b> E aconteceu que, como os sacerdotes, que levavam a arca do concerto do Senhor, subiram do meio do Jordão, e as plantas dos pés dos sacerdotes se pozeram em secco, as aguas do Jordão se tornaram ao seu logar, e corriam, como antes, sobre todas as suas ribanceiras.</p>
+<p><b>19.</b> Subiu pois o povo do Jordão no dia dez do mez primeiro: e alojaram-se em Gilgal, da banda oriental de Jericó.</p>
+<p><b>20.</b> E as doze pedras, que tinham tomado do Jordão, levantou Josué em Gilgal.</p>
+<p><b>21.</b> E fallou aos filhos d’Israel, dizendo: Quando no futuro vossos filhos perguntarem a seus paes, dizendo: Que significam estas pedras?</p>
+<p><b>22.</b> Fareis saber a vossos filhos, dizendo: Israel passou em secco este Jordão.</p>
+<p><b>23.</b> Porque o Senhor vosso Deus fez seccar as aguas do Jordão diante de vós, até que passasseis; como o Senhor vosso Deus fez ao Mar Vermelho, que fez seccar perante nós, até que passámos.</p>
+<p><b>24.</b> Para que todos os povos da terra conheçam a mão do Senhor, que é forte: para que temaes ao Senhor vosso Deus todos os dias.</p>
+<h3>Josué 5</h3>
+<p><b>1.</b> E succedeu que, ouvindo todos os reis dos amorrheos, que habitavam d’esta banda do Jordão, ao occidente, e todos os reis dos cananeos, que estavam ao pé do mar, que o Senhor tinha seccado as aguas do Jordão, de diante dos filhos d’Israel, até que passámos, derreteu-se-lhes o coração, e não houve mais animo n’elles, por causa dos filhos d’Israel.</p>
+<p><b>2.</b> N’aquelle tempo disse o Senhor a Josué: Faze facas de pedra, e torna a circumcidar segunda vez aos filhos d’Israel.</p>
+<p><b>3.</b> Então Josué fez para si facas de pedra, e circumcidou aos filhos d’Israel no monte dos prepucios.</p>
+<p><b>4.</b> E foi esta a causa por que Josué os circumcidou: todo o povo que tinha saido do Egypto, os machos, todos os homens de guerra, eram já mortos no deserto, pelo caminho, depois que sairam do Egypto.</p>
+<p><b>5.</b> Porque todo o povo que saira estava circumcidado, mas a nenhum do povo que nascera no deserto, pelo caminho, depois de terem saido do Egypto, haviam circumcidado.</p>
+<p><b>6.</b> Porque quarenta annos andaram os filhos d’Israel pelo deserto, até se acabar toda a nação, os homens de guerra, que sairam do Egypto, e não obedeceram á voz do Senhor: aos quaes o Senhor tinha jurado que lhes não havia de deixar ver a terra que o Senhor jurara a seus paes dar-nos; terra que mana leite e mel.</p>
+<p><b>7.</b> Porém em seu logar poz a seus filhos; a estes Josué circumcidou: porquanto estavam incircumcisos, porque os não circumcidaram no caminho.</p>
+<p><b>8.</b> E aconteceu que, acabando de circumcidar a toda a nação, ficaram no seu logar no arraial, até que sararam.</p>
+<p><b>9.</b> Disse mais o Senhor a Josué: Hoje revolvi de sobre vós o opprobrio do Egypto; pelo que o nome d’aquelle logar se chamou Gilgal, até ao dia d’hoje.</p>
+<p><b>10.</b> Estando pois os filhos d’Israel alojados em Gilgal, celebraram a paschoa no dia quatorze do mez, á tarde, nas campinas de Jericó.</p>
+<p><b>11.</b> E comeram do trigo da terra do anno antecedente, ao outro dia depois da paschoa, pães asmos e espigas tostadas, no mesmo dia.</p>
+<p><b>12.</b> E cessou o manná no dia seguinte, depois que comeram do trigo da terra do anno antecedente; e os filhos d’Israel não tiveram mais manná; porém no mesmo anno comeram das novidades da terra de Canaan.</p>
+<p><b>13.</b> E succedeu que, estando Josué ao pé de Jericó, levantou os seus olhos, e olhou; e eis-que se poz em pé diante d’elle um homem que tinha na mão uma espada nua: e chegou-se Josué a elle, e disse-lhe: És tu dos nossos, ou dos nossos inimigos?</p>
+<p><b>14.</b> E disse elle: Não, mas venho agora como principe do exercito do Senhor. Então Josué se prostrou sobre o seu rosto na terra, e o adorou, e disse-lhe: Que diz meu senhor ao seu servo?</p>
+<p><b>15.</b> Então disse o principe do exercito do Senhor a Josué: Descalça os sapatos de teus pés, porque o logar em que estás é sancto. E fez Josué assim.</p>
+  `,
+  60: `
+<h3>Josué 6</h3>
+<p><b>1.</b> Ora Jericó cerrou-se, e estava cerrada por causa dos filhos d’Israel: nenhum sahia nem entrava.</p>
+<p><b>2.</b> Então disse o Senhor a Josué: Olha, tenho dado na tua mão a Jericó e ao seu rei, os seus valentes e valorosos.</p>
+<p><b>3.</b> Vós pois, todos os homens de guerra, rodeareis a cidade, cercando a cidade uma vez: assim fareis por seis dias.</p>
+<p><b>4.</b> E sete sacerdotes levarão sete buzinas de carneiros diante da arca, e no setimo dia rodeareis a cidade sete vezes: e os sacerdotes tocarão as buzinas.</p>
+<p><b>5.</b> E será que, tocando-se longamente a buzina de carneiro, ouvindo vós o sonido da buzina, todo o povo gritará com grande grita: e o muro da cidade cairá abaixo de si, e o povo subirá n’elle, cada qual em frente de si.</p>
+<p><b>6.</b> Então chamou Josué, filho de Nun, aos sacerdotes, e disse-lhes: Levae a arca do concerto; e sete sacerdotes levem sete buzinas de carneiros, diante da arca do Senhor.</p>
+<p><b>7.</b> E disse ao povo: Passae e rodeae a cidade; e quem estiver armado, passe diante da arca do Senhor.</p>
+<p><b>8.</b> E assim foi, como Josué dissera ao povo, que os sete sacerdotes, levando as sete buzinas de carneiros diante do Senhor, passaram, e tocaram as buzinas: e a arca do concerto do Senhor os seguia.</p>
+<p><b>9.</b> E os armados iam adiante dos sacerdotes, que tocavam as buzinas: e a rectaguarda seguia após da arca, andando e tocando as buzinas.</p>
+<p><b>10.</b> Porém ao povo Josué tinha dado ordem, dizendo: Não gritareis, nem fareis ouvir a vossa voz, nem sairá palavra alguma da vossa bocca, até ao dia que eu vos diga: Gritae. Então gritareis.</p>
+<p><b>11.</b> E fez a arca do Senhor rodeiar a cidade, rodeiando-a uma vez: e vieram ao arraial, e passaram a noite no arraial.</p>
+<p><b>12.</b> Depois Josué se levantou de madrugada, e os sacerdotes levaram a arca do Senhor.</p>
+<p><b>13.</b> E os sete sacerdotes, que levavam as sete buzinas de carneiros diante da arca do Senhor, iam andando, e tocavam as buzinas, e os armados iam adiante d’elles, e a rectaguarda seguia atraz da arca do Senhor; os sacerdotes iam andando e tocando as buzinas.</p>
+<p><b>14.</b> Assim rodeiaram outra vez a cidade no segundo dia e tornaram para o arraial: e assim fizeram seis dias.</p>
+<p><b>15.</b> E succedeu que ao setimo dia madrugaram ao subir da alva, e da mesma maneira rodeiaram a cidade sete vezes: n’aquelle dia sómente rodeiaram a cidade sete vezes.</p>
+<p><b>16.</b> E succedeu que, tocando os sacerdotes a setima vez as buzinas, disse Josué ao povo: Gritae; porque o Senhor vos tem dado a cidade.</p>
+<p><b>17.</b> Porém a cidade será anathema ao Senhor, ella e tudo quanto houver n’ella: sómente a prostituta Rahab viverá, ella e todos os que com ella estiverem em casa; porquanto escondeu os mensageiros que enviámos.</p>
+<p><b>18.</b> Tão sómente guardae-vos do anathema, para que não vos mettaes em anathema tomando d’ella, e assim façaes maldito o arraial de Israel, e o turbeis.</p>
+<p><b>19.</b> Porém toda a prata, e o oiro, e os vasos de metal, e de ferro, são consagrados ao Senhor: irão ao thesouro do Senhor.</p>
+<p><b>20.</b> Gritou pois o povo, tocando os sacerdotes as buzinas: e succedeu que, ouvindo o povo o sonido da buzina, gritou o povo com grande grita; e o muro caiu abaixo, e o povo subiu á cidade, cada qual em frente de si, e tomaram a cidade.</p>
+<p><b>21.</b> E, tudo quanto na cidade havia, destruiram totalmente ao fio da espada, desde o homem até á mulher, desde o menino até ao velho, e até ao boi e gado miudo, e ao jumento.</p>
+<p><b>22.</b> Josué, porém, disse aos dois homens que tinham espiado a terra: Entrae na casa da mulher prostituta, e tirae de lá a mulher com tudo quanto tiver, como lhe tendes jurado.</p>
+<p><b>23.</b> Então entraram os mancebos espias, e tiraram a Rahab, e a seu pae, e a sua mãe, e a seus irmãos, e a tudo quanto tinha; tiraram tambem a todas as suas familias, e pozeram-n’os fóra do arraial d’Israel.</p>
+<p><b>24.</b> Porém a cidade e tudo quanto havia n’ella queimaram-n’o a fogo: tão sómente a prata, e o oiro, e os vasos de metal e de ferro, deram para o thesouro da casa do Senhor.</p>
+<p><b>25.</b> Assim deu Josué vida á prostituta Rahab, e á familia de seu pae, e a tudo quanto tinha; e habitou no meio de Israel até ao dia de hoje: porquanto escondera os mensageiros que Josué tinha enviado a espiar a Jericó.</p>
+<p><b>26.</b> E n’aquelle tempo Josué os esconjurou, dizendo: Maldito diante do Senhor seja o homem que se levantar e reedificar esta cidade de Jericó: no seu primogenito a fundará, e no seu filho mais novo lhe porá as portas.</p>
+<p><b>27.</b> Assim era o Senhor com Josué: e corria a sua fama por toda a terra.</p>
+<h3>Josué 7</h3>
+<p><b>1.</b> E trespassaram os filhos de Israel no anathema: porque Acan, filho de Carmi, filho de Zabdi, filho de Sera, da tribu de Judah, tomou do anathema, e a ira do Senhor se accendeu contra os filhos d’Israel.</p>
+<p><b>2.</b> Enviando pois Josué de Jericó, alguns homens a Hai, que está junto a Bethaven, da banda do oriente de Beth-el, fallou-lhes, dizendo: Subi, e espiae a terra. Subiram pois aquelles homens, e espiaram a Hai.</p>
+<p><b>3.</b> E voltaram a Josué, e disseram-lhe: Não suba todo o povo; subam alguns dois mil, ou tres mil homens, a ferir a Hai: não fatigues ali a todo o povo, porque poucos são.</p>
+<p><b>4.</b> Assim, subiram lá do povo alguns tres mil homens, os quaes fugiram diante dos homens de Hai.</p>
+<p><b>5.</b> E os homens de Hai feriram d’elles alguns trinta e seis, e seguiram-n’os desde a porta até Shebarim, e feriram-n’os na descida; e o coração do povo se derreteu e se tornou como agua.</p>
+<p><b>6.</b> Então Josué rasgou os seus vestidos, e se prostrou em terra sobre o seu rosto perante a arca do Senhor até á tarde, elle e os anciãos de Israel: e deitaram pó sobre as suas cabeças.</p>
+<p><b>7.</b> E disse Josué: Ah Senhor Jehovah! porque, com effeito, fizeste passar a este povo o Jordão, para nos dares nas mãos dos amorrheos, para nos fazerem perecer? oxalá nos contentaramos com ficarmos d’além do Jordão.</p>
+<p><b>8.</b> Ah Senhor! que direi? pois Israel virou as costas diante dos seus inimigos!</p>
+<p><b>9.</b> Ouvindo isto, os cananeos, e todos os moradores da terra, nos cercarão e desarreigarão o nosso nome da terra: e então que farás ao teu grande nome?</p>
+<p><b>10.</b> Então disse o Senhor a Josué: Levanta-te: porque estás prostrado assim sobre o teu rosto?</p>
+<p><b>11.</b> Israel peccou, e até transgrediram o meu concerto que lhes tinha ordenado, e até tomaram do anathema, e tambem furtaram, e tambem mentiram, e até debaixo da sua bagagem o pozeram.</p>
+<p><b>12.</b> Pelo que os filhos de Israel não poderam subsistir perante os seus inimigos: viraram as costas diante dos seus inimigos; porquanto estão amaldiçoados: não serei mais comvosco, se não desarreigardes o anathema do meio de vós.</p>
+<p><b>13.</b> Levanta-te, sanctifica o povo, e dize: Sanctificae-vos para ámanhã, porque assim diz o Senhor, o Deus d’Israel: Anathema ha no meio de ti, Israel: diante dos teus inimigos não poderás suster-te, até que não tires o anathema do meio de vós.</p>
+<p><b>14.</b> Ámanhã pois vos chegareis, segundo as vossas tribus: e será que a tribu que o Senhor tomar se chegará, segundo as familias; e a familia que o Senhor tomar se chegará por casas; e a casa que o Senhor tomar se chegará homem por homem.</p>
+<p><b>15.</b> E será que aquelle que fôr tomado com o anathema será queimado a fogo, elle e tudo quanto tiver: porquanto transgrediu o concerto do Senhor, e fez uma loucura em Israel.</p>
+<p><b>16.</b> Então Josué se levantou de madrugada, e fez chegar a Israel, segundo as suas tribus: e a tribu de Judah foi tomada:</p>
+<p><b>17.</b> E, fazendo chegar a tribu de Judah, tomou a familia de Zarchi: e, fazendo chegar a familia de Zarchi, homem por homem, foi tomado Zabdi:</p>
+<p><b>18.</b> E, fazendo chegar a sua casa, homem por homem, foi tomado Acan, filho de Carmi, filho de Zabdi, filho de Serah, da tribu de Judah.</p>
+<p><b>19.</b> Então disse Josué a Acan: Filho meu, dá, peço-te, gloria ao Senhor Deus de Israel, e faze confissão perante elle; e declara-me agora o que fizeste, não m’o occultes.</p>
+<p><b>20.</b> E respondeu Acan a Josué, e disse: Verdadeiramente pequei contra o Senhor Deus de Israel, e fiz assim e assim.</p>
+<p><b>21.</b> Quando vi entre os despojos uma boa capa babylonica, e duzentos siclos de prata, e uma cunha d’oiro do peso de cincoenta siclos, cobicei-os e tomei-os: e eis que estão escondidos na terra, no meio da minha tenda, e a prata debaixo d’ella.</p>
+<p><b>22.</b> Então Josué enviou mensageiros, que foram correndo á tenda: e eis que estava escondido na sua tenda, e a prata debaixo d’ella.</p>
+<p><b>23.</b> Tomaram pois aquellas coisas do meio da tenda, e as trouxeram a Josué e a todos os filhos de Israel: e as deitaram perante o Senhor.</p>
+<p><b>24.</b> Então Josué e todo o Israel com elle tomaram a Acan, filho de Serah, e a prata, e a capa, e a cunha de oiro, e a seus filhos, e a suas filhas, e a seus bois, e a seus jumentos, e a suas ovelhas, e a sua tenda, e a tudo quanto tinha: e levaram-n’os ao valle de Acor.</p>
+<p><b>25.</b> E disse Josué: Como nos turbaste? o Senhor te turbará a ti este dia. E todo o Israel o apedrejou com pedras, e os queimaram a fogo, e os apedrejaram com pedras.</p>
+<p><b>26.</b> E levantaram sobre elle um grande montão de pedras, até o dia de hoje; assim o Senhor se tornou do ardor da sua ira: pelo que se chamou o nome d’aquelle logar o valle d’Acor, até ao dia de hoje.</p>
+<h3>Josué 8</h3>
+<p><b>1.</b> Então disse o Senhor a Josué: Não temas, e não te espantes; toma comtigo toda a gente de guerra, e levanta-te, sobe a Hai: olha que te tenho dado na tua mão o rei d’Hai, e o seu povo, e a sua cidade, e a sua terra.</p>
+<p><b>2.</b> Farás pois a Hai, e a seu rei, como fizeste a Jericó, e a seu rei: salvo que para vós saqueareis os seus despojos, e o seu gado: põe-te emboscadas á cidade, por detraz d’ella.</p>
+<p><b>3.</b> Então Josué levantou-se, e toda a gente de guerra, para subir contra Hai: e escolheu Josué trinta mil homens valentes e valorosos, e enviou-os de noite.</p>
+<p><b>4.</b> E deu-lhes ordem, dizendo: Olhae, poreis emboscadas á cidade, por detraz da cidade; não vos alongueis muito da cidade: e todos vós estareis apercebidos.</p>
+<p><b>5.</b> Porém eu e todo o povo que está comigo nos achegaremos á cidade: e será que, quando nos sairem ao encontro, como d’antes, fugiremos diante d’elles.</p>
+<p><b>6.</b> Deixae-os pois sair atraz de nós, até que os tiremos da cidade; porque dirão: Fogem diante de nós como d’antes. Assim fugiremos diante d’elles.</p>
+<p><b>7.</b> Então saireis vós da emboscada, e tomareis a cidade: porque o Senhor vosso Deus vol-a dará na vossa mão.</p>
+<p><b>8.</b> E será que, tomando vós a cidade, poreis a cidade a fogo; conforme a palavra do Senhor fareis; olhae que vol-o tenho mandado.</p>
+<p><b>9.</b> Assim Josué os enviou, e elles se foram á emboscada; e ficaram entre Bethel e Hai, ao occidente d’Hai: porém Josué passou aquella noite no meio do povo.</p>
+<p><b>10.</b> E levantou-se Josué de madrugada, e contou o povo: e subiram elle e os anciãos de Israel diante do povo contra Hai.</p>
+<p><b>11.</b> Subiu tambem toda a gente de guerra, que estava com elle, e chegaram-se, e vieram fronteiros á cidade: e alojaram-se da banda do norte d’Hai; e havia um valle entre elle e Hai.</p>
+<p><b>12.</b> Tomou tambem alguns cinco mil homens, e pôl-os entre Bethel e Hai em emboscada, ao occidente da cidade.</p>
+<p><b>13.</b> E pozeram o povo, todo o arraial que estava ao norte da cidade, e a sua emboscada ao occidente da cidade: e foi Josué aquella noite ao meio do valle.</p>
+<p><b>14.</b> E succedeu que, vendo-o o rei d’Hai, se apressaram, e se levantaram de madrugada, e os homens da cidade sairam ao encontro d’Israel ao combate, elle e todo o seu povo, ao tempo assignalado, perante as campinas: porque elle não sabia, que se lhe houvesse posto emboscada detraz da cidade.</p>
+<p><b>15.</b> Josué pois e todo o Israel se houveram como feridos diante d’elles, e fugiram pelo caminho do deserto.</p>
+<p><b>16.</b> Pelo que todo o povo, que estava na cidade, foi convocado para os seguir: e seguiram a Josué e foram attrahidos da cidade.</p>
+<p><b>17.</b> E nem um só homem ficou em Hai, nem em Bethel, que não saisse após Israel: e deixaram a cidade aberta, e seguiram a Israel.</p>
+<p><b>18.</b> Então o Senhor disse a Josué: Estende a lança que tens na tua mão, para Hai; porque a darei na tua mão. E Josué estendeu a lança, que estava na sua mão, para a cidade.</p>
+<p><b>19.</b> Então a emboscada se levantou do seu logar apressadamente, e correram, estendendo elle a sua mão, e vieram á cidade, e a tomaram: e apressaram-se, e pozeram a cidade a fogo.</p>
+<p><b>20.</b> E virando-se os homens de Hai para traz, olharam, e eis-que o fumo da cidade subia ao céu, e não tiveram logar para fugirem para uma parte nem outra: porque o povo, que fugia para o deserto, se tornou contra os que os seguiam.</p>
+<p><b>21.</b> E vendo Josué e todo o Israel que a emboscada tomara a cidade, e que o fumo da cidade subia, tornaram, e feriram os homens d’Hai.</p>
+<p><b>22.</b> Tambem aquelles da cidade lhes sairam ao encontro, e assim cairam no meio dos israelitas, uns de uma, e outros de outra parte: e feriram-n’os, até que nenhum d’elles ficou, o que escapasse.</p>
+<p><b>23.</b> Porém ao rei d’Hai tomaram vivo, e o trouxeram a Josué.</p>
+<p><b>24.</b> E succedeu que, acabando os israelitas de matar todos os moradores d’Hai no campo, no deserto onde os tinham seguido, e havendo todos caido ao fio da espada, até todos serem consumidos, todo o Israel se tornou a Hai, e a pozeram a fio de espada.</p>
+<p><b>25.</b> E todos os que cairam aquelle dia, assim homens como mulheres, foram doze mil: todos moradores d’Hai.</p>
+<p><b>26.</b> Porque Josué não retirou a sua mão, que estendera com a lança, até destruir totalmente a todos os moradores d’Hai.</p>
+<p><b>27.</b> Tão sómente os israelitas saquearam para si o gado e os despojos da cidade, conforme á palavra do Senhor, que tinha ordenado a Josué.</p>
+<p><b>28.</b> Queimou pois Josué a Hai: e a tornou n’um montão perpetuo, em assolamento, até ao dia d’hoje.</p>
+<p><b>29.</b> E ao rei d’Hai enforcou n’um madeiro, até á tarde: e ao pôr do sol ordenou Josué, que o seu corpo se tirasse do madeiro; e o lançaram á porta da cidade, e levantaram sobre elle um grande montão de pedras, até ao dia d’hoje.</p>
+<p><b>30.</b> Então Josué edificou um altar ao Senhor Deus d’Israel, no monte d’Ebal,</p>
+<p><b>31.</b> Como Moysés, servo do Senhor, ordenou aos filhos d’Israel, conforme ao que está escripto no livro da lei de Moysés, a saber: um altar de pedras inteiras, sobre o qual se não movera ferro: e offereceram sobre elle holocaustos ao Senhor, e sacrificaram sacrificios pacificos.</p>
+<p><b>32.</b> Tambem escreveu ali em pedras uma copia da lei de Moysés, que já tinha escripto diante dos filhos d’Israel.</p>
+<p><b>33.</b> E todo o Israel, com os seus anciãos, e os seus principes, e os seus juizes, estavam d’uma e outra banda da arca, perante os sacerdotes levitas, que levavam a arca do concerto do Senhor, assim estrangeiros como naturaes; metade d’elles em frente do monte Gerizim, e a outra metade em frente do monte Ebal; como Moysés, servo do Senhor, ordenara, para abençoar primeiramente o povo de Israel.</p>
+<p><b>34.</b> E depois leu em alta voz todas as palavras da lei, a benção e a maldição, conforme a tudo o que está escripto no livro da lei.</p>
+<p><b>35.</b> Palavra nenhuma houve, de tudo o que Moysés ordenara, que Josué não lesse perante toda a congregação d’Israel, e das mulheres, e dos meninos, e dos estrangeiros, que andavam no meio d’elles.</p>
   `
 
 };
