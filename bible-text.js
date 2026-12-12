@@ -1030,6 +1030,545 @@ window.BIBLE_READINGS = {
 <p><b>30.</b> E chamou Jacó o nome daquele lugar Peniel, porque dizia: Tenho visto a Deus face a face, e a minha alma foi salva.</p>
 <p><b>31.</b> E saiu-lhe o sol, quando passou a Penuel; e manquejava da sua côxa.</p>
 <p><b>32.</b> Por isso os filhos de Israel não comem o nervo encolhido, que está sobre a juntura da côxa, até o dia de hoje; porquanto tocara a juntura da côxa de Jacó no nervo encolhido.</p>
+  `,
+  11: `
+<h3>Gênesis 33</h3>
+<p><b>1.</b> E levantou Jacó os seus olhos, e olhou, e eis que vinha Esaú, e quatrocentos homens com ele. Então repartiu os filhos entre Lia e Raquel, e as duas servas.</p>
+<p><b>2.</b> E poz as servas e seus filhos na frente, e a Lia e seus filhos atraz: porém a Raquel e José os derradeiros.</p>
+<p><b>3.</b> E ele mesmo passou adiante d'elles, e inclinou-se á terra sete vezes, até que chegou a seu irmão.</p>
+<p><b>4.</b> Então Esaú correu-lhe ao encontro, e abraçou-o, e lançou-se sobre o seu pescoço, e beijou-o; e choraram.</p>
+<p><b>5.</b> Depois levantou os seus olhos, e viu as mulheres, e os meninos, e disse: Quem são estes contigo? E ele disse: Os filhos que Deus graciosamente tem dado a teu servo.</p>
+<p><b>6.</b> Então chegaram as servas; ellas, e os seus filhos, e inclinaram-se.</p>
+<p><b>7.</b> E chegou também Lia com seus filhos, e inclinaram-se: e depois chegou José e Raquel, e inclinaram-se.</p>
+<p><b>8.</b> E disse Esaú: De que te serve todo este bando que tenho encontrado? E ele disse: Para achar graça aos olhos de meu senhor.</p>
+<p><b>9.</b> Mas Esaú disse: Eu tenho bastante, meu irmão; seja para ti o que tens.</p>
+<p><b>10.</b> Então disse Jacó: Não, se agora tenho achado graça em teus olhos, peço-te que tomes o meu presente da minha mão: porquanto tenho visto o teu rosto, como se tivesse visto o rosto de Deus, e tomaste contentamento em mim.</p>
+<p><b>11.</b> Toma, peço-te, a minha benção, que te foi trazida; porque Deus graciosamente m'a tem dado; e porque tenho de tudo. E instou com ele, até que a tomou.</p>
+<p><b>12.</b> E disse: Caminhemos, e andemos, e eu partirei adiante de ti.</p>
+<p><b>13.</b> Porém ele lhe disse: Meu senhor sabe que estes filhos são tenros, e que tenho comigo ovelhas e vaccas de leite; se as afadigarem sómente um dia, todo o rebanho morrerá.</p>
+<p><b>14.</b> Ora passe o meu senhor diante da face de seu servo; e eu irei como guia pouco a pouco, conforme ao passo do gado que é adiante da minha face, e conforme ao passo dos meninos, até que chegue a meu senhor em Seir.</p>
+<p><b>15.</b> E Esaú disse: Deixarei logo contigo d'esta gente, que está comigo. E ele disse: Para que é isso? Basta que eu ache graça aos olhos de meu senhor.</p>
+<p><b>16.</b> Assim se tornou Esaú aquelle dia pelo seu caminho a Seir.</p>
+<p><b>17.</b> Jacó, porém, partiu para Succoth e edificou para si uma casa; e fez cabanas para o seu gado: por isso chamou o nome d'aquelle lugar Succoth.</p>
+<p><b>18.</b> E chegou Jacó salvo á cidade de Sichem, que está na terra de Canaan, quando vinha de Paddan-aram; e fez o seu assento diante da cidade.</p>
+<p><b>19.</b> E comprou uma parte do campo em que estendera a sua tenda, da mão dos filhos de Hemor, pai de Sichem, por cem peças de dinheiro.</p>
+<p><b>20.</b> E levantou ali um altar, e chamou-o Deus, o Deus d'Israel.</p>
+<h3>Gênesis 34</h3>
+<p><b>1.</b> E saiu Dinah filha de Lia, que parira a Jacó, para ver as filhas da terra.</p>
+<p><b>2.</b> E Sichem filho de Hemor heveo, principe d'aquella terra, viu-a, e tomou-a, e deitou-se com ela, e humilhou-a.</p>
+<p><b>3.</b> E apegou-se a sua alma com Dinah filha de Jacó, e amou a moça e fallou affectuosamente á moça.</p>
+<p><b>4.</b> Fallou também Sichem a Hemor seu pai, dizendo: Toma-me esta por mulher.</p>
+<p><b>5.</b> Quando Jacó ouviu que contaminara a Dinah sua filha, estavam os seus filhos no campo com o gado; e calou-se Jacó até que viessem.</p>
+<p><b>6.</b> E saiu Hemor pai de Sichem a Jacó, para fallar com ele.</p>
+<p><b>7.</b> E vieram os filhos de Jacó do campo, ouvindo isso, e entristeceram-se os varões, e iraram-se muito, porquanto fizera doidice em Israel, deitando-se com a filha de Jacó; o que não se devia fazer assim.</p>
+<p><b>8.</b> Então fallou Hemor com elles, dizendo: A alma de Sichem meu filho está namorada da vossa filha; dae-lh'a, peço-te, por mulher;</p>
+<p><b>9.</b> E aparentae-vos comnosco, dae-nos as vossas filhas, e tomae as nossas filhas para vós;</p>
+<p><b>10.</b> E habitareis comnosco; e a terra estará diante da vossa face: habitae e negociae n'ela, e tomae possessão n'ela.</p>
+<p><b>11.</b> E disse Sichem ao pai d'ela, e aos irmãos d'ela: Ache eu graça em vossos olhos, e darei o que me disserdes:</p>
+<p><b>12.</b> Augmentae muito sobre mim o dote e a dadiva, e darei o que me disserdes; dae-me sómente a moça por mulher.</p>
+<p><b>13.</b> Então responderam os filhos de Jacó a Sichem e a Hemor seu pai enganosamente, e fallaram, porquanto havia contaminado a Dinah sua irmã.</p>
+<p><b>14.</b> E disseram-lhes: Não podemos fazer isso, que déssemos a nossa irmã a um varão não circumcidado; porque isso seria uma vergonha para nós;</p>
+<p><b>15.</b> N'isso, porém, consentiremos a vós: se fôrdes como nós, que se circumcide todo o macho entre vós:</p>
+<p><b>16.</b> Então dar-vos-hemos as nossas filhas, e tomaremos nós as vossas filhas, e habitaremos comvosco, e seremos um povo;</p>
+<p><b>17.</b> Mas se não nos ouvirdes, e não vos circumcidardes, tomaremos a nossa filha e ir-nos-hemos.</p>
+<p><b>18.</b> E suas palavras foram boas aos olhos de Hemor, e aos olhos de Sichem filho de Hemor.</p>
+<p><b>19.</b> E não tardou o mancebo em fazer isto; porque a filha de Jacó lhe contentava: e ele era o mais honrado de toda a casa de seu pai.</p>
+<p><b>20.</b> Veiu pois Hemor e Sichem seu filho á porta da sua cidade, e fallaram aos varões da sua cidade, dizendo:</p>
+<p><b>21.</b> Estes varões são pacificos comnosco; portanto habitarão n'esta terra, e negociarão n'ela; eis que a terra é larga de espaço diante da sua face: tomaremos nós as suas filhas por mulheres, e lhes daremos as nossas filhas:</p>
+<p><b>22.</b> N'isto, porém, consentirão aquelles varões, de habitar comnosco, para que sejamos um povo, se todo o macho entre nós se circumcidar, como elles são circumcidados.</p>
+<p><b>23.</b> O seu gado, as suas possessões, e todos os seus animaes não serão nossos? consintamos sómente com elles, e habitarão comnosco.</p>
+<p><b>24.</b> E deram ouvidos a Hemor, e a Sichem seu filho todos os que sahiam da porta da cidade; e foi circumcidado todo o macho, de todos os que sahiam pela porta da sua cidade.</p>
+<p><b>25.</b> E aconteceu que, ao terceiro dia, quando estavam com a mais violenta dôr, os dois filhos de Jacó, Simeão e Levi, irmãos de Dinah, tomaram cada um a sua espada, e entraram afoitamente na cidade, e mataram todo o macho.</p>
+<p><b>26.</b> Mataram também ao fio da espada a Hemor, e a seu filho Sichem; e tomaram a Dinah da casa de Sichem, e sairam.</p>
+<p><b>27.</b> Vieram os filhos de Jacó aos mortos e saquearam a cidade; porquanto contaminaram a sua irmã.</p>
+<p><b>28.</b> As suas ovelhas, e as suas vaccas, e os seus jumentos, e o que na cidade, e o que no campo havia, tomaram,</p>
+<p><b>29.</b> E toda a sua fazenda, e todos os seus meninos, e as suas mulheres levaram presas, e despojaram-as, e tudo o que havia em casa.</p>
+<p><b>30.</b> Então disse Jacó a Simeão e a Levi: Tendes-me turbado, fazendo-me cheirar mal entre os moradores d'esta terra, entre os Cananeus e Phereseus, sendo eu pouco povo em numero; ajuntar-se-hão, e ficarei destruido, eu e minha casa.</p>
+<p><b>31.</b> E elles disseram: Faria pois ele a nossa irmã como a uma prostituta?</p>
+<h3>Gênesis 35</h3>
+<p><b>1.</b> Depois disse Deus a Jacó: Levanta-te, sobe a Bethel, e habita ali; e faz ali um altar ao Deus que te appareceu, quando fugiste diante da face de Esaú teu irmão.</p>
+<p><b>2.</b> Então disse Jacó á sua familia, e a todos os que com ele estavam: Tiras os deuses estranhos, que ha no meio de vós, e purificae-vos, e mudae os vossos vestidos.</p>
+<p><b>3.</b> E levantemo-nos, e subamos a Bethel; e ali farei um altar ao Deus que me respondeu no dia da minha angustia, e que foi comigo no caminho que tenho andado.</p>
+<p><b>4.</b> Então deram a Jacó todos os deuses estranhos, que tinham em suas mãos, e as arrecadas que estavam em suas orelhas; e Jacó os escondeu debaixo do carvalho que está junto a Sichem.</p>
+<p><b>5.</b> E partiram; e o terror de Deus foi sobre as cidades que estavam ao redor d'elles, e não seguiram após os filhos de Jacó.</p>
+<p><b>6.</b> Assim chegou Jacó a Luz, que está na terra de Canaan, (esta é Bethel), ele e todo o povo que com ele havia.</p>
+<p><b>7.</b> E edificou ali um altar, e chamou aquelle lugar El-beth-el: porquanto Deus ali se lhe tinha manifestado quando fugia diante da face de seu irmão.</p>
+<p><b>8.</b> E morreu Debora, a ama de Rebecca, e foi sepultada ao pé de Bethel, debaixo do carvalho cujo nome chamou Allonbachuth.</p>
+<p><b>9.</b> E appareceu Deus outra vez a Jacó, vindo de Paddan-aram, e abençoou-o.</p>
+<p><b>10.</b> E disse-lhe Deus: O teu nome é Jacó; não se chamará mais o teu nome Jacó, mas Israel será o teu nome. E chamou o seu nome Israel.</p>
+<p><b>11.</b> Disse-lhe mais Deus: Eu sou o Deus Todo-poderoso; fructifica e multiplica-te; uma nação e multidão de nações sairão de ti, e reis procederão dos teus lombos;</p>
+<p><b>12.</b> E te darei a ti a terra que tenho dado a Abrahão e a Isaac, e á tua semente depois de ti darei a terra.</p>
+<p><b>13.</b> E Deus subiu d'ele, do lugar onde fallara com ele.</p>
+<p><b>14.</b> E Jacó poz uma columna no lugar onde fallara com ele, uma columna de pedra; e derramou sobre ela uma libação, e deitou sobre ela azeite.</p>
+<p><b>15.</b> E chamou Jacó o nome d'aquelle lugar, onde Deus fallara com ele, Bethel.</p>
+<p><b>16.</b> E partiram de Bethel: e havia ainda um pequeno espaço de terra para chegar a Ephrata, e pariu Raquel, e ela teve trabalho em seu parto.</p>
+<p><b>17.</b> E aconteceu que, tendo ela trabalho em seu parto, lhe disse a parteira: Não temas, porque também este filho terás.</p>
+<p><b>18.</b> E aconteceu que, saindo-se-lhe a alma (porque morreu), chamou o seu nome Benoni; mas seu pai o chamou Benjamin.</p>
+<p><b>19.</b> Assim morreu Raquel; e foi sepultada no caminho d'Ephrata, este é Beth-lehem.</p>
+<p><b>20.</b> E Jacó poz uma columna sobre a sua sepultura; esta é a columna da sepultura de Raquel até ao dia de hoje.</p>
+<p><b>21.</b> Então partiu Israel, e estendeu a sua tenda d'além de Migdal Eder.</p>
+<p><b>22.</b> E aconteceu que, habitando Israel n'aquella terra, foi Ruben, e deitou-se com Bilhah, concubina de seu pai; e Israel ouviu-o. E eram doze os filhos de Jacó:</p>
+<p><b>23.</b> Os filhos de Lia: Ruben, o primogenito de Jacó, depois Simeão e Levi, e Judah, e Issacar e Zebulon;</p>
+<p><b>24.</b> Os filhos de Raquel: José e Benjamin;</p>
+<p><b>25.</b> E os filhos de Bilhah, serva de Raquel: Dan e Naphtali;</p>
+<p><b>26.</b> E os filhos de Zilpah, serva de Lia: Gad e Aser. Estes são os filhos de Jacó, que lhe nasceram em Paddan-aram.</p>
+<p><b>27.</b> E Jacó veiu a seu pai Isaac, a Mamre, a Kiriath-arba (que é Hebron), onde peregrinaram Abrahão e Isaac.</p>
+<p><b>28.</b> E foram os dias de Isaac cento e oitenta annos.</p>
+<p><b>29.</b> E Isaac expirou, e morreu, e foi recolhido aos seus povos, velho e farto de dias; e Esaú e Jacó, seus filhos, o sepultaram.</p>
+  `,
+  12: `
+<h3>Gênesis 36</h3>
+<p><b>1.</b> E estas são as gerações de Esaú ( que é Edom).</p>
+<p><b>2.</b> Esaú tomou suas mulheres das filhas de Canaan: a Adah, filha de Elon hetheo, e a Aholibamah, filha de Anah, filha de Zibeon heveo.</p>
+<p><b>3.</b> E a Basemath, filha de Ishmael, irmã de Nebajoth.</p>
+<p><b>4.</b> E Adah pariu a Esaú Eliphaz; e Basemath pariu a Rehuel;</p>
+<p><b>5.</b> E Aholibamah pariu a Jeush, e Jaelam e Corah: estes são os filhos de Esaú, que lhe nasceram na terra de Canaan.</p>
+<p><b>6.</b> E Esaú tomou suas mulheres, e seus filhos, e suas filhas, e todas as almas de sua casa, e seu gado, e todos os seus animaes, e toda a sua fazenda, que havia adquirido na terra de Canaan; e foi-se a outra terra de diante da face de Jacó seu irmão;</p>
+<p><b>7.</b> Porque a fazenda d'elles era muita para habitarem juntos; e a terra de suas peregrinações não os podia sustentar por causa do seu gado.</p>
+<p><b>8.</b> Portanto Esaú habitou na montanha de Seir; Esaú é Edom.</p>
+<p><b>9.</b> Estas pois são as gerações de Esaú, pai dos Idumeos, na montanha de Seir.</p>
+<p><b>10.</b> Estes são os nomes dos filhos de Esaú: Eliphaz, filho de Adah, mulher de Esaú; Rehuel, filho de Basemath, mulher de Esaú.</p>
+<p><b>11.</b> E os filhos de Eliphsz foram: Teman, Omar, Zepho, e Gaetam, e Kenaz.</p>
+<p><b>12.</b> E Timnah era concubina de Eliphaz, filho de Esaú, e pariu a Eliphaz Amelek: estes são os filhos de Adah, mulher de Esaú.</p>
+<p><b>13.</b> E estes foram os filhos de Rehuel: Nahath, e Zerah, Shammah, e Mizzah: estes foram os filhos de Basemath, mulher de Esaú.</p>
+<p><b>14.</b> E estes foram os filhos de Aholibamah, filha de Anah, filha de Zibeon, mulher de Esaú: e pariu a Esaú: Jeush, e Jalam, e Corah.</p>
+<p><b>15.</b> Estes são os principes dos filhos de Esaú; o filhos de Eliphaz, o primogenito de Esaú, foram: o principe Teman, o principe Omar, o principe Zepho, o principe Kenaz,</p>
+<p><b>16.</b> O principe Corah, o principe Gatam, o principe Amalek; estes são os principes de Eliphaz na terra de Edom, estes são os filhos de Adah.</p>
+<p><b>17.</b> E estes são os filhos de Rehuel, filho de Esaú: o principe Nahath, o principe Zerah, o principe Shammah, o principe Mizzah; estes são os principes de Rehuel, na terra de Edom, estes são os filhos de Besemath, mulher de Esaú.</p>
+<p><b>18.</b> E estes são os filhos de Aholibamah, mulher de Esaú: o principe Jeush, o principe Jalam, o principe Corah; estes são os principes do Aholibamah, filha de Anah, mulher de Esaú.</p>
+<p><b>19.</b> Estes são os filhos de Esaú, e estes são seus principes: ele é Edom.</p>
+<p><b>20.</b> Estes são os filhos de Seir horeo, moradores d'aquella terra: Lotan, e Sobal e Zibeon, e Anah.</p>
+<p><b>21.</b> E Dishon, e Eser, e Dishan; estes são os principes dos horeos, filhos de Seir, na terra de Edom.</p>
+<p><b>22.</b> E os filhos de Lotan foram: Hori e Hemam; e a irmã de Lotan era Timnah.</p>
+<p><b>23.</b> Estes são os filhos de Sobal: Alvan, e Manahath, e Ebal, e Shepho, e Onam.</p>
+<p><b>24.</b> E estes são os filhos de Zibeon: Ajah, e Anah; este é o Anah que achou os mulos no deserto, quando apascentava os jumentos de Zibeon seu pai.</p>
+<p><b>25.</b> E estes são os filhos de Anah: Dishon, e Aholibamah, a filha de Anah.</p>
+<p><b>26.</b> E estes são os filhos de Dishon: Hemdam, e Eshban, e Ithran, e Cheran.</p>
+<p><b>27.</b> Estes são os filhos de Eser: Bilhan, e Zaavan, e Akan.</p>
+<p><b>28.</b> Estes são os filhos de Dishan: Uz, e Aran.</p>
+<p><b>29.</b> Estes são os principes dos horeos: O principe Lotan, o principe Shobal, o principe Zibeon, o principe Anah,</p>
+<p><b>30.</b> O principe Dishon, o principe Eser, o principe Dishan; estes são os principes dos horeos segundo seus principes na terra de Seir.</p>
+<p><b>31.</b> E estes são os reis que reinaram na terra de Edom, antes que reinasse rei algum sobre os filhos d'Israel.</p>
+<p><b>32.</b> Reinou pois em Edom Bela, filho de Beor, e o nome da sua cidade foi Dinhaba.</p>
+<p><b>33.</b> E morreu Bela; e Jobab, filho de Zerah de Bosrah, reinou em seu lugar.</p>
+<p><b>34.</b> E morreu Jobab; e Husam, da terra dos Temanitas, reinou em seu lugar.</p>
+<p><b>35.</b> E morreu Husam, e em seu lugar reinou Hadad, filho de Bedad, o que feriu a Midian no campo de Moab; e o nome da sua cidade foi Avith.</p>
+<p><b>36.</b> E morreu Hadad: e Samlah de Masreca reinou em seu lugar.</p>
+<p><b>37.</b> E morreu Samlah; e Shaul de Rehoboth, pelo rio, reinou em seu lugar.</p>
+<p><b>38.</b> E morreu Shaul; e Baal-hanan, filho de Achbor, reinou em seu lugar.</p>
+<p><b>39.</b> E morreu Baal-hanan, filho de Achbor; e Hadar reinou em seu lugar, e o nome da sua cidade foi Pau; e o nome de sua mulher foi Mehetabel, filha de Matred, filha de Mezahab.</p>
+<p><b>40.</b> E estes são os nomes dos principes de Esaú; segundo as suas gerações, segundo os seus logares, com os seus nomes: o principe Timnah, o principe Alvah, o principe Jetheth,</p>
+<p><b>41.</b> O principe Aholibamah, o principe Elah o principe Pinon,</p>
+<p><b>42.</b> O principe Kenez, o principe Teman, o principe Mibzar,</p>
+<p><b>43.</b> O principe Magdiel, o principe Iram: estes são os principes de Edom, segundo as suas habitações, na terra da sua possessão; este é Esaú, pai de Edom.</p>
+<h3>Gênesis 37</h3>
+<p><b>1.</b> E Jacó habitou na terra das peregrinações de seu pai, na terra de Canaan.</p>
+<p><b>2.</b> Estas são as gerações de Jacó. Sendo José de dezesete annos, apascentava as ovelhas com seus irmãos, e estava este mancebo com os filhos de Bilhah, e com os filhos de Zilpah, mulheres de seu pai; e José trazia uma má fama d'elles a seu pai.</p>
+<p><b>3.</b> E Israel amava a José mais do que a todos os seus filhos, porque era filho da sua velhice; e fez-lhe uma tunica de varias côres.</p>
+<p><b>4.</b> Vendo pois seus irmãos que seu pai o amava mais do que a todos os seus irmãos, aborreceram-o, e não podiam fallar com ele pacificamente.</p>
+<p><b>5.</b> Sonhou também José um sonho, que contou a seus irmãos: por isso o aborreciam ainda mais.</p>
+<p><b>6.</b> E disse-lhes: Ouvi, peço-vos, este sonho, que tenho sonhado:</p>
+<p><b>7.</b> Eis que estavamos atando mólhos no meio do campo, e eis que o meu mólho se levantava, e também ficava em pé, e eis que os vossos mólhos o rodeavam, e se inclinavam ao meu mólho.</p>
+<p><b>8.</b> Então lhe disseram seus irmãos: Tu pois devéras reinarás sobre nós? Por isso tanto mais o aborreciam por seus sonhos e por suas palavras.</p>
+<p><b>9.</b> E sonhou ainda outro sonho, e o contou a seus irmãos, e disse: Eis que ainda sonhei um sonho; e eis que o sol, e a lua, e onze estrellas se inclinavam a mim.</p>
+<p><b>10.</b> E contando-o a seu pai e a seus irmãos, reprehendeu-o seu pai, e disse-lhe: Que sonho é este que sonhaste? porventura viremos, eu e tua mãe, e teus irmãos, para inclinar-nos a ti em terra?</p>
+<p><b>11.</b> Seus irmãos pois o invejavam; seu pai porém guardava este negocio no seu coração.</p>
+<p><b>12.</b> E seus irmãos foram apascentar o rebanho de seu pai, junto de Sichem.</p>
+<p><b>13.</b> Disse pois Israel a José: Não apascentam os teus irmãos junto de Sichem? vem, e enviar-te-hei a elles. E ele lhe disse: Eis-me aqui.</p>
+<p><b>14.</b> E ele lhe disse: Ora vai-te, vê como estão teus irmãos, e como está o rebanho, e traze-me resposta. Assim o enviou do valle de Hebron, e veiu a Sichem.</p>
+<p><b>15.</b> E achou-o um varão, porque eis que andava errado pelo campo, e perguntou-lhe o varão, dizendo: Que procuras?</p>
+<p><b>16.</b> E ele disse: Procuro meus irmãos; dize-me, peço-te, onde elles apascentam.</p>
+<p><b>17.</b> E disse aquelle varão: Foram-se d'aqui; porque ouvi-lhes dizer: Vamos a Dothan. José pois seguiu atraz de seus irmãos, e achou-os em Dothan.</p>
+<p><b>18.</b> E viram-o de longe, e, antes que chegasse a elles, conspiraram contra ele, para o matarem.</p>
+<p><b>19.</b> E disseram um ao outro: Eis lá vem o sonhador-mór!</p>
+<p><b>20.</b> Vinde pois agora, e matemel-o, e lancemol-o n'uma d'estas covas, e diremos: Uma besta fera o comeu; e veremos que será dos seus sonhos.</p>
+<p><b>21.</b> E ouvindo-o Ruben, livrou-o das suas mãos, e disse: Não lhe tiremos a vida.</p>
+<p><b>22.</b> Tambem lhes disse Ruben: Não derrameis sangue; lançae-o n'esta cova, que está no deserto, e não lanceis mãos n'ele; para livral-o das suas mãos, e para tornal-o a seu pai.</p>
+<p><b>23.</b> E aconteceu que, chegando José a seus irmãos, tiraram a José a sua tunica, a tunica de varias côres, que trazia.</p>
+<p><b>24.</b> E tomaram-o, e lançaram-o na cova; porém a cova estava vasia, não havia agua n'ela.</p>
+<p><b>25.</b> Depois assentaram-se a comer pão; e levantaram os seus olhos, e olharam, e eis que uma companhia de ishmaelitas vinha de Gilead; e seus camelos traziam especiarias, e balsamo, e myrrha, e iam leval-os ao Egypto.</p>
+<p><b>26.</b> Então Judah disse aos seus irmãos: Que proveito haverá que matemos a nosso irmão, e escondamos a sua morte?</p>
+<p><b>27.</b> Vinde, e vendamol-o a estes ishmaelitas, e não seja nossa mão sobre ele; porque ele é nosso irmão, nossa carne. E seus irmãos obedeceram.</p>
+<p><b>28.</b> Passando pois os mercadores midianitas, tiraram, e alçaram a José da cova, e venderam José por vinte moedas de prata aos ishmaelitas, os quaes levaram José ao Egypto.</p>
+<p><b>29.</b> Tornando pois Ruben á cova, eis que José não estava na cova; então rasgou os seus vestidos,</p>
+<p><b>30.</b> E tornou a seus irmãos, e disse: O moço não apparece; e eu aonde irei?</p>
+<p><b>31.</b> Então tomaram a tunica de José, e mataram um cabrito, e tingiram a tunica no sangue,</p>
+<p><b>32.</b> E enviaram a tunica de varias côres, e fizeram leval-a a seu pai, e disseram: Temos achado esta tunica; conhece agora se esta será ou não a tunica de teu filho.</p>
+<p><b>33.</b> E conheceu-a, e disse: É a tunica de meu filho; uma besta fera o comeu; certamente é despedaçado José.</p>
+<p><b>34.</b> Então Jacó rasgou os seus vestidos, e poz sacco sobre os seus lombos, e lamentou a seu filho muitos dias.</p>
+<p><b>35.</b> E levantaram-se todos os seus filhos e todas as suas filhas, para o consolarem; recusou porém ser consolado, e disse: Porquanto com chôro hei de descer ao meu filho até á sepultura. Assim o chorou seu pai.</p>
+<p><b>36.</b> E os midianitas venderam-o no Egypto a Potifar, eunucho de Pharaó, capitão da guarda.</p>
+<h3>Gênesis 38</h3>
+<p><b>1.</b> E aconteceu no mesmo tempo que Judah desceu de entre seus irmãos, e entrou na casa d'um varão de Adullam, cujo nome era Hirah,</p>
+<p><b>2.</b> E viu Judah ali a filha d'um varão cananeu, cujo nome era Shuah; e tomou-a, e entrou a ela.</p>
+<p><b>3.</b> E ela concebeu, e pariu um filho, e chamou o seu nome Er;</p>
+<p><b>4.</b> E tornou a conceber, e pariu um filho, e chamou o seu nome Onan;</p>
+<p><b>5.</b> E continuou ainda, e pariu um filho, e chamou o seu nome Selah; e ele estava em Chezib, quando ela o pariu.</p>
+<p><b>6.</b> Judah pois tomou uma mulher para Er, o seu primogenito, e o seu nome era Tamar.</p>
+<p><b>7.</b> Er, porém, o primogenito de Judah, era mau aos olhos do Senhor, pelo que o Senhor o matou.</p>
+<p><b>8.</b> Então disse Judah a Onan: Entra á mulher do teu irmão, e casa-te com ela, e suscita semente a teu irmão.</p>
+<p><b>9.</b> Onan, porém, soube que esta semente não havia de ser para ele; e aconteceu que, quando entrava á mulher de seu irmão, derramava-a na terra, para não dar semente a seu irmão.</p>
+<p><b>10.</b> E o que fazia era mau aos olhos do Senhor, pelo que também o matou.</p>
+<p><b>11.</b> Então disse Judah a Tamar sua nóra: Fica-te viuva na casa de teu pai, até que Selah, meu filho, seja grande. Porquanto disse: Para que porventura não morra também este, como seus irmãos. Assim foi-se Tamar, e ficou-se na casa de seu pai.</p>
+<p><b>12.</b> Passando-se pois muitos dias, morreu a filha de Shuah, mulher de Judah; e depois se consolou Judah, e subiu aos tosquiadores das suas ovelhas em Timnah, ele e Hirah seu amigo, o adullamita.</p>
+<p><b>13.</b> E deram aviso a Tamar, dizendo: Eis que o teu sogro sobe a Timnah, a tosquiar as suas ovelhas.</p>
+<p><b>14.</b> Então ela tirou de sobre si os vestidos da sua viuvez, e cobriu-se com o véu, e envolveu-se, e assentou-se á entrada das duas fontes que estão no caminho de Timnah, porque via que Selah já era grande, e ela lhe não fôra dada por mulher.</p>
+<p><b>15.</b> E vendo-a Judah, teve-a por uma prostituta; porque ela tinha coberto o seu rosto.</p>
+<p><b>16.</b> E apartou-se a ela ao caminho, e disse: Vem, peço-te, deixa-me entrar a ti. Porquanto não sabia que era sua nóra: e ela disse: Que darás, para que entres a mim?</p>
+<p><b>17.</b> E ele disse: Eu te enviarei um cabrito do rebanho. E ela disse: Dás-me penhor até que o envies?</p>
+<p><b>18.</b> Então ele disse: Que penhor é que te darei? E ela disse: O teu sello, e o teu lenço, e o cajado que está em tua mão. O que ele lhe deu, e entrou a ela, e ela concebeu d'ele.</p>
+<p><b>19.</b> E ela levantou-se, e foi-se, e tirou de sobre si o seu véu, e vestiu os vestidos da sua viuvez.</p>
+<p><b>20.</b> E Judah enviou o cabrito por mão do seu amigo o adullamita, para tomar o penhor da mão da mulher, porém não a achou.</p>
+<p><b>21.</b> E perguntou aos homens d'aquelle lugar, dizendo: Onde está a prostituta que estava no caminho junto ás duas fontes? E disseram: Aqui não esteve prostituta alguma.</p>
+<p><b>22.</b> E tornou-se a Judah, e disse: Não a achei; e também disseram os homens d'aquelle lugar: Aqui não esteve prostituta.</p>
+<p><b>23.</b> Então disse Judah: Tome-o para si, para que porventura não venhamos em desprezo; eis que tenho enviado este cabrito; mas tu não a achaste.</p>
+<p><b>24.</b> E aconteceu que, quasi tres mezes depois, deram aviso a Judah, dizendo: Tamar, tua nóra, tem fornicado, e eis que está pejada da fornicação. Então disse Judah: Tirae-a fóra para que seja queimada.</p>
+<p><b>25.</b> E tirando-a fóra, ela mandou dizer a seu sogro: Do varão de quem são estas coisas eu concebi. E ela disse mais: Conhece, peço-te, de quem é este sello, e estes lenços e este cajado.</p>
+<p><b>26.</b> E conheceu-os Judah, e disse: Mais justa é ela do que eu, porquanto não a tenho dado a Selah meu filho. E nunca mais a conheceu.</p>
+<p><b>27.</b> E aconteceu ao tempo de parir, eis que havia gemeos em seu ventre;</p>
+<p><b>28.</b> E aconteceu que, parindo ela, que um poz fóra a mão, e a parteira tomou-a, e atou em sua mão um fio de grã, dizendo: Este saiu primeiro.</p>
+<p><b>29.</b> Mas aconteceu que, tornando ele a recolher a sua mão, eis que saiu o seu irmão, e ela disse: Como tu tens rompido? sobre ti é a rotura. E chamaram o seu nome Perez;</p>
+<p><b>30.</b> E depois saiu o seu irmão, em cuja mão estava o fio de grã; e chamaram o seu nome Zerah.</p>
+<h3>Gênesis 39</h3>
+<p><b>1.</b> E José foi levado ao Egypto, e Potifar, eunucho de Pharaó, capitão da guarda, varão egypcio, comprou-o da mão dos ishmaelitas que o tinham levado lá.</p>
+<p><b>2.</b> E o Senhor estava com José, e foi varão prospero; e estava na casa de seu senhor egypcio.</p>
+<p><b>3.</b> Vendo pois o seu senhor que o Senhor estava com ele, e tudo o que fazia o Senhor prosperava em sua mão,</p>
+<p><b>4.</b> José achou graça em seus olhos, e servia-o; e ele o poz sobre a sua casa, e entregou na sua mão tudo o que tinha.</p>
+<p><b>5.</b> E aconteceu que, desde que o puzera sobre a sua casa, e sobre tudo o que tinha, o Senhor abençoou a casa do egypcio por amor de José; e a benção do Senhor foi sobre tudo o que tinha, na casa e no campo.</p>
+<p><b>6.</b> E deixou tudo o que tinha na mão de José, de maneira que de nada sabia do que estava com ele, mais do que do pão que comia. E José era formoso de parecer, e formoso á vista.</p>
+<p><b>7.</b> E aconteceu depois d'estas coisas que a mulher de seu senhor poz os seus olhos em José, e disse: Deita-te comigo.</p>
+<p><b>8.</b> Porém ele recusou, e disse á mulher do seu senhor: Eis que o meu senhor não sabe do que ha em casa comigo, e entregou em minha mão tudo o que tem;</p>
+<p><b>9.</b> Ninguem ha maior do que eu n'esta casa, e nenhuma coisa me vedou, senão a ti, porquanto tu és sua mulher; como pois faria eu este tamanho mal, e peccaria contra Deus?</p>
+<p><b>10.</b> E aconteceu que fallando ela cada dia a José, e não lhe dando ele ouvidos, para deitar-se com ela, e estar com ela,</p>
+<p><b>11.</b> Succedeu n'um certo dia que veiu á casa para fazer seu serviço; e nenhum dos da casa estava ali em casa;</p>
+<p><b>12.</b> E ela lhe pegou pelo seu vestido, dizendo: Deita-te comigo. E ele deixou o seu vestido na mão d'ela, e fugiu, e saiu para fóra.</p>
+<p><b>13.</b> E aconteceu que, vendo ela que deixara o seu vestido em sua mão, e fugira para fóra,</p>
+<p><b>14.</b> Chamou aos homens de sua casa, e fallou-lhes, dizendo: Vêde, trouxe-nos o varão hebreu, para escarnecer de nós; entrou a mim para deitar-se comigo, e eu gritei com grande voz,</p>
+<p><b>15.</b> E aconteceu que, ouvindo ele que eu levantava a minha voz e gritava, deixou o seu vestido comigo, e fugiu, e saiu para fóra.</p>
+<p><b>16.</b> E ela poz o seu vestido perto de si, até que o seu senhor veiu á sua casa.</p>
+<p><b>17.</b> Então fallou-lhe conforme as mesmas palavras, dizendo: Veiu a mim o servo hebreo, que nos trouxeste para escarnecer de nim;</p>
+<p><b>18.</b> E aconteceu que, levantando eu a minha voz e gritando, ele deixou o seu vestido comigo, e fugiu para fóra.</p>
+<p><b>19.</b> E aconteceu que, ouvindo o seu senhor as palavras de sua mulher, que lhe fallava, dizendo: Conforme a estas mesmas palavras me fez teu servo; a sua ira se acendeu.</p>
+<p><b>20.</b> E o senhor de José o tomou, e o entregou na casa do carcere, no lugar onde os presos do rei estavam presos; assim esteve ali na casa do carcere.</p>
+<p><b>21.</b> O Senhor, porém, estava com José, e estendeu sobre ele a sua benignidade, e deu-lhe graça aos olhos do carcereiro-mór.</p>
+<p><b>22.</b> E o carcereiro-mór entregou na mão de José todos os presos que estavam na casa do carcere, e ele fazia tudo o que se fazia ali.</p>
+<p><b>23.</b> E o carcereiro-mór não teve cuidado de nenhuma coisa que estava na mão d'ele; porquanto o Senhor estava com ele, e tudo o que fazia o Senhor prosperava.</p>
+  `,
+  13: `
+<h3>Gênesis 40</h3>
+<p><b>1.</b> E aconteceu depois d'estas coisas que peccaram o copeiro do rei do Egypto, e o padeiro, contra o seu senhor, o rei do Egypto.</p>
+<p><b>2.</b> E indignou-se Pharaó muito contra os seus dois eunuchos, contra o copeiro-mór e contra o padeiro-mór,</p>
+<p><b>3.</b> E entregou-os em guarda, na casa do capitão da guarda, na casa do carcere, no lugar onde José estava preso.</p>
+<p><b>4.</b> E o capitão da guarda deu cargo d'elles a José, para que os servisse; e estiveram muitos dias na prisão.</p>
+<p><b>5.</b> E ambos sonharam um sonho, cada um seu sonho na mesma noite, cada um conforme a interpretação do seu sonho, o copeiro e o padeiro do rei do Egypto, que estavam presos na casa do carcere.</p>
+<p><b>6.</b> E veiu José a elles pela manhã, e olhou para elles, e eis que estavam turbados.</p>
+<p><b>7.</b> Então perguntou aos eunuchos de Pharaó, que com ele estavam no carcere da casa de seu senhor, dizendo: Porque estão hoje tristes os vossos semblantes?</p>
+<p><b>8.</b> E elles lhe disseram: Temos sonhado um sonho, e ninguem ha que o interprete. E José disse-lhes: Não são de Deus as interpretações? contae-m'o, peço-vos.</p>
+<p><b>9.</b> Então contou o copeiro-mór o seu sonho a José, e disse-lhe: Eis que em meu sonho havia uma vide diante da minha face,</p>
+<p><b>10.</b> E na vide tres sarmentos, e estava como brotando; a sua flôr sahia, os seus cachos amadureciam em uvas:</p>
+<p><b>11.</b> E o copo de Pharaó estava na minha mão, e eu tomava as uvas, e as espremia no copo de Pharaó, e dava o copo na mão de Pharaó.</p>
+<p><b>12.</b> Então disse-lhe José: Esta é a sua interpretação: os tres sarmentos são tres dias;</p>
+<p><b>13.</b> Dentro ainda de tres dias Pharaó levantará a tua cabeça, e te restaurará ao teu estado, e darás o copo de Pharaó na sua mão, conforme o costume antigo, quando eras seu copeiro.</p>
+<p><b>14.</b> Porem lembra-te de mim, quando te fôr bem; e rogo-te que uses comigo de compaixão, e que faças menção de mim a Pharaó, e faze-me sair d'esta casa;</p>
+<p><b>15.</b> Porque, de facto, fui roubado da terra dos hebreus; e tão pouco aqui nada tenho feito para que me puzessem n'esta cova.</p>
+<p><b>16.</b> Vendo então o padeiro-mór que tinha interpretado bem, disse a José: Eu também sonhava, e eis que tres cestos brancos estavam sobre a minha cabeça;</p>
+<p><b>17.</b> E no cesto mais alto havia de todos os manjares de Pharaó, da obra de padeiro: e as aves o comiam do cesto de sobre a minha cabeça.</p>
+<p><b>18.</b> Então respondeu José, e disse: Esta é a sua interpretação: os tres cestos são tres dias;</p>
+<p><b>19.</b> Dentro ainda de tres dias Pharaó levantará a tua cabeça sobre ti, e te pendurará n'um pau, e as aves comerão a tua carne de sobre ti.</p>
+<p><b>20.</b> E aconteceu ao terceiro dia, o dia do nascimento de Pharaó, que fez um banquete a todos os seus servos; e levantou a cabeça do copeiro-mór, e a cabeça do padeiro-mór, no meio dos seus servos.</p>
+<p><b>21.</b> E fez tornar o copeiro-mór ao seu officio de copeiro, e deu o copo na mão de Pharaó,</p>
+<p><b>22.</b> Mas ao padeiro-mór enforcou, como José havia interpretado.</p>
+<p><b>23.</b> O copeiro-mór, porém, não se lembrou de José, antes esqueceu-se d'ele.</p>
+<h3>Gênesis 41</h3>
+<p><b>1.</b> E aconteceu que, ao fim de dois annos inteiros, Pharaó sonhou, e eis que estava em pé junto ao rio,</p>
+<p><b>2.</b> E eis que subiam do rio sete vaccas, formosas á vista e gordas de carne, e pastavam no prado.</p>
+<p><b>3.</b> E eis que subiam do rio após ellas outras sete vaccas, feias á vista e magras de carne; e paravam junto ás outras vaccas na praia do rio.</p>
+<p><b>4.</b> E as vaccas feias á vista, e magras de carne, comiam as sete vaccas formosas á vista e gordas. Então acordou Pharaó.</p>
+<p><b>5.</b> Depois dormiu, e sonhou outra vez, e eis que brotavam d'uma cana sete espigas cheias e boas,</p>
+<p><b>6.</b> E eis que sete espigas miudas, e queimadas do vento oriental, brotavam após ellas.</p>
+<p><b>7.</b> E as espigas miudas devoravam as sete espigas grandes e cheias. Então acordou Pharaó, e eis que era um sonho.</p>
+<p><b>8.</b> E aconteceu que pela manhã o seu espirito perturbou-se, e enviou e chamou todos os adivinhadores do Egypto, e todos os seus sabios; e Pharaó contou-lhes os seus sonhos, mas ninguem havia que os interpretasse a Pharaó.</p>
+<p><b>9.</b> Então fallou o copeiro-mór a Pharaó, dizendo: Dos meus peccados me lembro hoje:</p>
+<p><b>10.</b> Estando Pharaó mui indignado contra os seus servos, e pondo-me em guarda na casa do capitão da guarda, a mim e ao padeiro-mór,</p>
+<p><b>11.</b> Então sonhámos um sonho na mesma noite, eu e ele, cada um conforme a interpretação do seu sonho sonhámos.</p>
+<p><b>12.</b> E estava ali comnosco um mancebo hebreu, servo do capitão da guarda, e contámos-lh'os, e interpretou-nos os nossos sonhos, a cada um os interpretou conforme o seu sonho.</p>
+<p><b>13.</b> E como ele nos interpretou, assim mesmo foi feito: a mim me fez tornar ao meu estado, e a ele fez enforcar.</p>
+<p><b>14.</b> Então enviou Pharaó, e chamou a José, e o fizeram sair logo da cova; e barbeou-se e mudou os seus vestidos, e veiu a Pharaó.</p>
+<p><b>15.</b> E Pharaó disse a José: Eu sonhei um sonho, e ninguem ha que o interprete; mas de ti ouvi dizer que quando ouves um sonho o interpretas.</p>
+<p><b>16.</b> E respondeu José a Pharaó, dizendo: Sem mim é isso: Deus responderá paz a Pharaó.</p>
+<p><b>17.</b> Então disse Pharaó a José: Eis que em meu sonho estava eu em pé na praia do rio,</p>
+<p><b>18.</b> E eis que subiam do rio sete vaccas gordas de carne e formosas á vista, e pastavam no prado.</p>
+<p><b>19.</b> E eis que outras sete vaccas subiam após estas, muito feias á vista, e magras de carne; não tenho visto outras taes, emquanto á fealdade, em toda a terra do Egypto.</p>
+<p><b>20.</b> E as vaccas magras e feias comiam os primeiras sete vaccas gordas;</p>
+<p><b>21.</b> E entravam em suas entranhas, mas não se conhecia que houvessem entrado em suas entranhas: porque o seu parecer era feio como no principio. Então acordei.</p>
+<p><b>22.</b> Depois vi em meu sonho, e eis que d'uma cana subiam sete espigas cheias e boas;</p>
+<p><b>23.</b> E eis que sete espigas seccas, miudas e queimadas do vento oriental, brotavam após ellas.</p>
+<p><b>24.</b> E as sete espigas miudas devoravam as sete espigas boas. E eu disse-o aos magos, mas ninguem houve que m'o interpretasse.</p>
+<p><b>25.</b> Então disse José a Pharaó: O sonho de Pharaó é um só; o que Deus ha de fazer, notificou a Pharaó.</p>
+<p><b>26.</b> As sete vaccas formosas são sete annos; as sete espigas formosas também são sete annos: o sonho é um só.</p>
+<p><b>27.</b> E as sete vaccas feias á vista e magras, que subiam depois d'ellas, são sete annos; e as sete espigas miudas e queimadas do vento oriental, serão sete annos de fome.</p>
+<p><b>28.</b> Esta é a palavra que tenho dito a Pharaó; o que Deus ha de fazer, mostrou-o a Pharaó.</p>
+<p><b>29.</b> E eis que veem sete annos, e haverá grande fartura em toda a terra do Egypto.</p>
+<p><b>30.</b> E depois d'elles levantar-se-hão sete annos de fome, e toda aquella fartura será esquecida na terra do Egypto, e a fome consumirá a terra;</p>
+<p><b>31.</b> E não será conhecida a abundancia na terra, por causa d'aquella fome que haverá depois; porquanto será gravissima.</p>
+<p><b>32.</b> E que o sonho foi duplicado duas vezes a Pharaó, é porquanto esta coisa é determinada de Deus, e Deus se apressa a fazel-a.</p>
+<p><b>33.</b> Portanto Pharaó se proveja agora d'um varão entendido e sabio, e o ponha sobre a terra do Egypto:</p>
+<p><b>34.</b> Faça isso Pharaó, e ponha governadores sobre a terra, e tome a quinta parte da terra do Egypto nos sete annos de fartura,</p>
+<p><b>35.</b> E ajuntem toda a comida d'estes bons annos, que veem, e amontoem o trigo debaixo da mão de Pharaó, para mantimento nas cidades, e o guardem;</p>
+<p><b>36.</b> Assim será o mantimento para provimento da terra, para os sete annos de fome, que haverá na terra do Egypto; para que a terra não pereça de fome.</p>
+<p><b>37.</b> E esta palavra foi boa aos olhos de Pharaó, e aos olhos de todos os seus servos.</p>
+<p><b>38.</b> E disse Pharaó a seus servos: Achariamos um varão como este, em quem haja o espirito de Deus?</p>
+<p><b>39.</b> Depois disse Pharaó a José: Pois que Deus te fez saber tudo isto, ninguem ha tão entendido e sabio como tu:</p>
+<p><b>40.</b> Tu estarás sobre a minha casa, e por tua bocca se governará todo o meu povo, sómente no throno eu serei maior que tu.</p>
+<p><b>41.</b> Disse mais Pharaó a José: Vês aqui te tenho posto sobre toda a terra do Egypto.</p>
+<p><b>42.</b> E tirou Pharaó o seu annel da sua mão, e o poz na mão de José, e o fez vestir de vestidos de linho fino, e poz um collar d'oiro no seu pescoço,</p>
+<p><b>43.</b> E o fez subir no segundo carro que tinha, e clamavam diante d'ele: Ajoelhae; assim o poz sobre toda a terra do Egypto.</p>
+<p><b>44.</b> E disse Pharaó a José: Eu sou Pharaó; porém sem ti ninguem levantará a sua mão ou o seu pé em toda a terra do Egypto.</p>
+<p><b>45.</b> E chamou Pharaó o nome de José Zaphnath-paneah, e deu-lhe por mulher a Asenath, filha de Potiphera, sacerdote de On; e saiu José por toda a terra do Egypto.</p>
+<p><b>46.</b> E José era da edade de trinta annos quando esteve diante da face de Pharaó, rei do Egypto. E saiu José da face de Pharaó, e passou por toda a terra do Egypto.</p>
+<p><b>47.</b> E a terra produziu nos sete annos de fartura a mãos cheias.</p>
+<p><b>48.</b> E ajuntou todo o mantimento dos sete annos, que houve na terra do Egypto, e guardou o mantimento nas cidades, pondo nas cidades o mantimento do campo que estava ao redor de cada cidade.</p>
+<p><b>49.</b> Assim ajuntou José muitissimo trigo, como a areia do mar, até que cessou de contar; porquanto não havia numeração.</p>
+<p><b>50.</b> E nasceram a José dois filhos (antes que viesse um anno de fome), que lhe pariu Asenath, filha de Potiphera, sacerdote de On.</p>
+<p><b>51.</b> E chamou José o nome do primogenito Manasseh; porque disse: Deus me fez esquecer de todo o meu trabalho, e de toda a casa de meu pai.</p>
+<p><b>52.</b> E o nome do segundo chamou Ephraim; porque disse: Deus me fez crescer na terra da minha afflicção.</p>
+<p><b>53.</b> Então acabaram-se os sete annos de fartura que havia na terra do Egypto,</p>
+<p><b>54.</b> E começaram a vir os sete annos de fome, como José tinha dito; e havia fome em todas as terras, mas em toda a terra do Egypto havia pão.</p>
+<p><b>55.</b> E tendo toda a terra do Egypto fome, clamou o povo a Pharaó por pão; e Pharaó disse a todos os egypcios: Ide a José; o que ele vos disser, fazei.</p>
+<p><b>56.</b> Havendo pois fome sobre toda a terra, abriu José tudo em que havia mantimento, e vendeu aos egypcios; porque a fome prevaleceu na terra de Egypto.</p>
+<p><b>57.</b> E todas as terras vinham ao Egypto, para comprar de José; porquanto a fome prevaleceu em todas as terras.</p>
+<h3>Gênesis 42</h3>
+<p><b>1.</b> Vendo então Jacó que havia mantimento no Egypto, disse Jacó a seus filhos: Porque estaes olhando uns para os outros?</p>
+<p><b>2.</b> Disse mais: Eis que tenho ouvido que ha mantimentos no Egypto; descei para lá, e comprae-nos d'ali, para que vivamos e não morramos.</p>
+<p><b>3.</b> Então desceram os dez irmãos de José, para comprarem trigo do Egypto.</p>
+<p><b>4.</b> A Benjamin, porém, irmão de José não enviou Jacó com os seus irmãos, porque dizia: Para que lhe não succeda porventura algum desastre.</p>
+<p><b>5.</b> Assim vieram os filhos de Israel para comprar, entre os que vinham lá; porque havia fome na terra de Canaan.</p>
+<p><b>6.</b> José, pois, era o governador d'aquella terra; ele vendia a todo o povo da terra; e os irmãos de José vieram, e inclinaram-se a ele com a face na terra.</p>
+<p><b>7.</b> E José, vendo os seus irmãos, conheceu-os; porém mostrou-se estranho para com elles, e fallou com elles asperamente, e disse-lhes: D'onde vindes? E elles disseram: Da terra de Canaan, para comprarmos mantimento.</p>
+<p><b>8.</b> José, pois, conheceu os seus irmãos; mas elles não o conheceram.</p>
+<p><b>9.</b> Então José lembrou-se dos sonhos, que havia sonhado d'elles, e disse-lhes: Vós sois espias, e sois vindos para ver a nudez da terra.</p>
+<p><b>10.</b> E elles lhe disseram: Não, senhor meu; mas teus servos são vindos a comprar mantimento.</p>
+<p><b>11.</b> Todos nós somos filhos de um varão; somos homens de rectidão; os teus servos não são espias.</p>
+<p><b>12.</b> E ele lhes disse: Não; antes viestes para ver a nudez da terra.</p>
+<p><b>13.</b> E elles disseram: Nós, teus servos, somos doze irmãos, filhos de um varão na terra de Canaan; e eis que aqui o mais novo está com nosso pai hoje; mas um não está mais.</p>
+<p><b>14.</b> Então lhes disse José: Isso é o que vos tenho dito, dizendo que sois espias:</p>
+<p><b>15.</b> N'isto sereis provados; pela vida de Pharaó, não saireis d'aqui senão quando vosso irmão mais novo vier aqui.</p>
+<p><b>16.</b> Enviae um d'entre vós, que traga vosso irmão, mas vós ficareis presos, e vossas palavras sejam provadas, se ha verdade comvosco; e se não, pela vida de Pharaó, vós sois espias.</p>
+<p><b>17.</b> E pôl-os juntos em guarda tres dias.</p>
+<p><b>18.</b> E ao terceiro dia disse-lhes José: Fazei isso, e vivereis; porque eu temo a Deus.</p>
+<p><b>19.</b> Se sois homens de rectidão, que fique um de vossos irmãos preso na casa de vossa prisão; e vós ide, levae mantimento para a fome de vossa casa,</p>
+<p><b>20.</b> E trazei-me o vosso irmão mais novo, e serão verificadas vossas palavras, e não morrereis. E elles assim fizeram.</p>
+<p><b>21.</b> Então disseram uns aos outros: Na verdade, somos culpados ácerca de nosso irmão, pois vimos a angustia da sua alma, quando nos rogava; nós porém não ouvimos: por isso vem sobre nós esta angustia.</p>
+<p><b>22.</b> E Ruben respondeu-lhes, dizendo: Não vol-o dizia eu, dizendo: Não pequeis contra o moço; mas não ouvistes: e vêdes aqui, o seu sangue também á requerido.</p>
+<p><b>23.</b> E elles não sabiam que José os entendia, porque havia interprete entre elles.</p>
+<p><b>24.</b> E retirou-se d'elles, e chorou. Depois tornou a elles, e fallou-lhes, e tomou a Simeão d'elles, e amarrou-o perante os seus olhos.</p>
+<p><b>25.</b> E ordenou José, que enchessem os seus saccos de trigo, e que lhes restituissem o seu dinheiro a cada um no seu sacco, e lhes dessem comida para o caminho; e fizeram-lhes assim.</p>
+<p><b>26.</b> E carregaram o seu trigo sobre os seus jumentos, e partiram d'ali.</p>
+<p><b>27.</b> E, abrindo um d'elles o seu sacco, para dar pasto ao seu jumento na venda, viu o seu dinheiro; porque eis que estava na bocca do seu sacco.</p>
+<p><b>28.</b> E disse a seus irmãos: Tornou-se o meu dinheiro, e eil-o também aqui no meu sacco. Então lhes desfalleceu o coração, e pasmavam, dizendo um ao outro: Que é isto que Deus nos tem feito?</p>
+<p><b>29.</b> E vieram para Jacó, seu pai, na terra de Canaan; e contaram-lhe tudo o que lhes aconteceu, dizendo:</p>
+<p><b>30.</b> O varão, o senhor da terra, fallou comnosco asperamente, e tratou-nos como espias da terra;</p>
+<p><b>31.</b> Mas dissemos-lhe: Somos homens de rectidão: não somos espias:</p>
+<p><b>32.</b> Somos doze irmãos, filhos de nosso pai; um não é mais, e o mais novo está hoje com nosso pai na terra de Canaan.</p>
+<p><b>33.</b> E aquelle varão, o senhor da terra, nos disse: N'isto conhecerei que vós sois homens de rectidão; deixae comigo um de vossos irmãos, e tomae para a fome de vossas casas, e parti,</p>
+<p><b>34.</b> E trazei-me vosso irmão mais novo; assim saberei que não sois espias, mas homens de rectidão; então vos darei o vosso irmão e negociareis na terra.</p>
+<p><b>35.</b> E aconteceu que, despejando elles os seus saccos, eis que cada um tinha a trouxinha com seu dinheiro no seu sacco; e viram as trouxinhas com seu dinheiro, elles e seu pai, e temeram.</p>
+<p><b>36.</b> Então Jacó, seu pai, disse-lhes: Tendes-me desfilhado; José não está mais, e Simeão não está mais: agora levareis a Benjamin. Todas estas coisas vieram sobre mim.</p>
+<p><b>37.</b> Mas Ruben fallou a seu pai, dizendo: Mata os meus dois filhos, se t'o não tornar a trazer; dá-m'o em minha mão, e t'o tornarei a trazer.</p>
+<p><b>38.</b> Elle porém disse: Não descerá meu filho comvosco; porquanto o seu irmão é morto, e ele só ficou. Se lhe succedesse algum desastre no caminho que fordes, fareis descer minhas cãs com tristeza á sepultura.</p>
+  `,
+  14: `
+<h3>Gênesis 43</h3>
+<p><b>1.</b> E a fome era gravissima na terra.</p>
+<p><b>2.</b> E aconteceu que, como acabaram de comer o mantimento que trouxeram do Egypto, disse-lhes seu pai: Tornae, comprae-nos um pouco de alimento.</p>
+<p><b>3.</b> Mas Judah respondeu-lhe, dizendo: Fortemente nos protestou aquelle varão, dizendo: Não vereis a minha face, se o vosso irmão não vier comvosco.</p>
+<p><b>4.</b> Se enviares comnosco o nosso irmão, desceremos, e te compraremos alimento;</p>
+<p><b>5.</b> Mas se não o enviares, não desceremos; porquanto aquelle varão nos disse: Não vereis a minha face, se o vosso irmão não vier comvosco.</p>
+<p><b>6.</b> E disse Israel: Porque me fizestes tal mal, fazendo saber áquelle varão que tinheis ainda outro irmão?</p>
+<p><b>7.</b> E elles disseram: Aquelle varão particularmente nos perguntou por nós, e pela nossa parentela, dizendo: Vive ainda vosso pai? tendes mais um irmão? e respondemos-lhe conforme as mesmas palavras. Podiamos nós saber que diria: Trazei vosso irmão?</p>
+<p><b>8.</b> Então disse Judah a Israel, seu pai: Envia o mancebo comigo, e levantar-nos-hemos, e iremos, para que vivamos, e não morramos, nem nós, nem tu, nem os nossos filhos.</p>
+<p><b>9.</b> Eu serei fiador por ele, da minha mão o requererás; se eu não t'o trouxer, e não o pozer perante a tua face, serei réu de crime para contigo para sempre:</p>
+<p><b>10.</b> E se nós não nos tivessemos detido, certamente já estariamos segunda vez de volta.</p>
+<p><b>11.</b> Então disse-lhes Israel, seu pai: Pois que assim é, fazei isso; tomae do mais precioso d'esta terra em vossos vasos, e levae ao varão um presente: um pouco de balsamo, e um pouco de mel, especiarias, e myrrha, terebintho e amendoas;</p>
+<p><b>12.</b> E tomae em vossas mãos dinheiro dobrado, e o dinheiro que tornou na bocca dos vossos saccos tornae a levar em vossas mãos; bem pode ser que fosse erro;</p>
+<p><b>13.</b> Tomae também a vosso irmão, e levantae-vos, e voltae áquelle varão;</p>
+<p><b>14.</b> E Deus Todo-poderoso vos dê misericordia diante do varão, para que deixe vir comvosco vosso outro irmão, e Benjamin; e eu, se fôr desfilhado, desfilhado ficarei.</p>
+<p><b>15.</b> E os varões tomaram aquelle presente, e tomaram dinheiro dobrado em suas mãos, e a Benjamin: e levantaram-se, e desceram ao Egypto, e apresentaram-se diante da face de José.</p>
+<p><b>16.</b> Vendo pois José a Benjamin com elles, disse ao que estava sobre a sua casa: Leva estes varões á casa, e mata rezes, e apresta; porque estes varões comerão comigo ao meio dia.</p>
+<p><b>17.</b> E o varão fez como José dissera, e o varão levou aquelles varões á casa de José.</p>
+<p><b>18.</b> Então temeram aquelles varões, porquanto foram levados á casa de José, e diziam: Por causa do dinheiro que d'antes foi tornado nos nossos saccos, fomos levados aqui, para nos criminar e cair sobre nós, para que nos tome por servos, e a nossos jumentos.</p>
+<p><b>19.</b> Por isso chegaram-se ao varão que estava sobre a casa de José, e fallaram com ele á porta da casa,</p>
+<p><b>20.</b> E disseram: Ai! senhor meu, certamente descemos d'antes a comprar mantimento;</p>
+<p><b>21.</b> E aconteceu que, chegando nós á venda, e abrindo os nossos saccos, eis que o dinheiro de cada varão estava na bocca do seu sacco, nosso dinheiro por seu peso; e tornamos a trazel-o em nossas mãos;</p>
+<p><b>22.</b> Tambem trouxemos outro dinheiro em nossas mãos, para comprar mantimento; não sabemos quem tenha posto o nosso dinheiro nos nossos saccos.</p>
+<p><b>23.</b> E ele disse: Paz seja comvosco, não temaes; o vosso Deus, e o Deus de vosso pai, vos tem dado um thesoiro nos vossos saccos; o vosso dinheiro me chegou a mim. E trouxe-lhes fóra a Simeão.</p>
+<p><b>24.</b> Depois levou o varão aquelles varões á casa de José, e deu-lhes agua, e lavaram os seus pés; também deu pasto aos seus jumentos.</p>
+<p><b>25.</b> E prepararam o presente, para quando José viesse ao meio dia; porque tinham ouvido que ali haviam de comer pão.</p>
+<p><b>26.</b> Vindo pois José a casa, trouxeram-lhe a casa o presente, que estava na sua mão; e inclinaram-se a ele á terra.</p>
+<p><b>27.</b> E ele lhes perguntou como estavam, e disse: Vosso pai, o velho de quem fallastes, está bem? ainda vive?</p>
+<p><b>28.</b> E elles disseram: Bem está o teu servo, nosso pai vive ainda. E abaixaram a cabeça, e inclinaram-se.</p>
+<p><b>29.</b> E ele levantou os seus olhos, e viu a Benjamin, seu irmão, filho de sua mãe, e disse: Este é vosso irmão mais novo de quem me fallastes? Depois ele disse: Deus te dê a sua graça, meu filho.</p>
+<p><b>30.</b> E José apressou-se, porque as suas entranhas moveram-se para o seu irmão, e procurou onde chorar; e entrou na camara, e chorou ali.</p>
+<p><b>31.</b> Depois lavou o seu rosto, e saiu; e conteve-se, e disse: Ponde pão.</p>
+<p><b>32.</b> E pozeram-lhe a ele á parte, e a elles á parte, e aos egypcios, que comiam com ele, á parte; porque os egypcios não podem comer pão com os hebreus, porquanto é abominação para os egypcios.</p>
+<p><b>33.</b> E assentaram-se diante d'ele, o primogenito segundo a sua primogenitura, e o menor segundo a sua menoridade: do que os varões se maravilhavam entre si.</p>
+<p><b>34.</b> E apresentou-lhes as porções que estavam diante d'ele; porém a porção de Benjamin era cinco vezes maior do que as porções d'elles todos. E elles beberam, e se regalaram com ele.</p>
+<h3>Gênesis 44</h3>
+<p><b>1.</b> E deu ordem ao que estava sobre a sua casa, dizendo: Enche os saccos d'estes varões de mantimento, quanto poderem levar, e põe o dinheiro de cada varão na bocca do seu sacco.</p>
+<p><b>2.</b> E o meu copo, o copo de prata, porás na bocca do sacco do mais novo, com o dinheiro do seu trigo. E fez conforme a palavra de José, que tinha dito.</p>
+<p><b>3.</b> Vinda a luz da manhã, despediram-se estes varões, elles com os seus jumentos.</p>
+<p><b>4.</b> Saindo elles da cidade, e não se havendo ainda distanciado, disse José ao que estava sobre a sua casa: Levanta-te, e persegue aquelles varões: e, alcançando-os, lhes dirás: Porque pagastes mal por bem?</p>
+<p><b>5.</b> Não é este o copo por que bebe meu senhor? e em que ele bem attenta? fizestes mal no que fizestes.</p>
+<p><b>6.</b> E alcançou-os, e fallou-lhes as mesmas palavras.</p>
+<p><b>7.</b> E elles disseram-lhe: Porque diz meu senhor taes palavras? longe estejam teus servos de fazerem similhante coisa.</p>
+<p><b>8.</b> Eis que o dinheiro, que temos achado nas boccas dos nossos saccos, te tornámos a trazer desde a terra de Canaan: como pois furtariamos da casa do teu senhor prata ou oiro?</p>
+<p><b>9.</b> Aquelle, com quem de teus servos fôr achado, morra; e ainda nós seremos escravos do meu senhor.</p>
+<p><b>10.</b> E ele disse: Ora seja também assim conforme as vossas palavras; aquelle com quem se achar será meu escravo, porém vós sereis desculpados.</p>
+<p><b>11.</b> E elles apressaram-se, e cada um poz em terra o seu sacco, e cada um abriu o seu sacco.</p>
+<p><b>12.</b> E buscou, começando do maior, e acabando no mais novo: e achou-se o copo no sacco de Benjamin.</p>
+<p><b>13.</b> Então rasgaram os seus vestidos, e carregou cada um o seu jumento, e tornaram á cidade.</p>
+<p><b>14.</b> E veiu Judah com os seus irmãos á casa de José, porque ele ainda estava ali; e prostraram-se diante d'ele na terra.</p>
+<p><b>15.</b> E disse-lhes José: Que é isto que obrastes? não sabeis vós que tal homem como eu bem attentara?</p>
+<p><b>16.</b> Então disse Judah: Que diremos a meu senhor? que fallaremos? e como nos justificaremos? Achou Deus a iniquidade de teus servos; eis que somos escravos de meu senhor, tanto nós como aquelle em cuja mão foi achado o copo.</p>
+<p><b>17.</b> Mas ele disse: Longe de mim que eu tal faça; o varão em cuja mão o copo foi achado, aquelle será meu servo; porém vós subi em paz para vosso pai.</p>
+<p><b>18.</b> Então Judah se chegou a ele, e disse: Ai! senhor meu, deixa, peço-te, o teu servo dizer uma palavra aos ouvidos de meu senhor, e não se accenda a tua ira contra o teu servo; porque tu és como Pharaó.</p>
+<p><b>19.</b> Meu senhor perguntou a seus servos, dizendo: Tendes vós pai, ou irmão?</p>
+<p><b>20.</b> E dissemos a meu senhor: Temos um pai velho, e um moço da sua velhice, o mais novo, cujo irmão é morto; e ele ficou só de sua mãe, e seu pai o ama.</p>
+<p><b>21.</b> Então tu disseste a teus servos: Trazei-m'o a mim, e porei os meus olhos sobre ele.</p>
+<p><b>22.</b> E nós dissemos a meu senhor: Aquelle moço não poderá deixar a seu pai: se deixar a seu pai, morrerá.</p>
+<p><b>23.</b> Então tu disseste a teus servos: Se vosso irmão mais novo não descer comvosco, nunca mais vereis a minha face.</p>
+<p><b>24.</b> E aconteceu que, subindo nós a teu servo meu pai, e contando-lhe as palavras de meu senhor,</p>
+<p><b>25.</b> Disse nosso pai: Tornae, comprae-nos um pouco de mantimento.</p>
+<p><b>26.</b> E nós dissemos: Não poderemos descer; se nosso irmão menor fôr comnosco, desceremos; pois não poderemos ver a face do varão, se este nosso irmão menor não estiver comnosco.</p>
+<p><b>27.</b> Então disse-nos teu servo meu pai: Vós sabeis que minha mulher me pariu dois;</p>
+<p><b>28.</b> E um saiu de mim, e eu disse: Certamente foi despedaçado, e não o tenho visto até agora;</p>
+<p><b>29.</b> Se agora também tirardes a este da minha face, e lhe acontecesse algum desastre, farieis descer as minhas cãs com dôr á sepultura.</p>
+<p><b>30.</b> Agora pois, vindo eu a teu servo meu pai, e o moço não indo comnosco, pois que a sua alma está atada com a alma d'ele,</p>
+<p><b>31.</b> Acontecerá que, vendo ele que o moço ali não está, morrerá; e teus servos farão descer as cãs de teu servo, nosso pai, com tristeza á sepultura.</p>
+<p><b>32.</b> Porque teu servo se deu por fiador por este moço para com meu pai, dizendo: Se não t'o tornar, eu serei culpado a meu pai todos os dias.</p>
+<p><b>33.</b> Agora, pois, fique teu servo em lugar d'este moço por escravo de meu senhor, e que suba o moço com os seus irmãos.</p>
+<p><b>34.</b> Porque como subirei eu a meu pai, se o moço não fôr comigo? para que não veja eu o mal que sobrevirá a meu pai.</p>
+<h3>Gênesis 45</h3>
+<p><b>1.</b> Então José não se podia conter diante de todos os que estavam com ele; e clamou: Fazei sair de mim a todo o varão; e ninguem ficou com ele, quando José se deu a conhecer a seus irmãos.</p>
+<p><b>2.</b> E levantou a sua voz com chôro, de maneira que os egypcios o ouviam, e a casa de Pharaó o ouviu.</p>
+<p><b>3.</b> E disse José a seus irmãos: Eu sou José: vive ainda meu pai? E seus irmãos não lhe poderam responder, porque estavam pasmados diante da sua face.</p>
+<p><b>4.</b> E disse José a seus irmãos: Peço-vos, chegae-vos a mim. E chegaram-se; então disse ele: Eu sou José, vosso irmão, a quem vendestes para o Egypto.</p>
+<p><b>5.</b> Agora, pois, não vos entristeçaes, nem vos peze aos vossos olhos por me haverdes vendido para cá; porque para conservação da vida, Deus me enviou diante da vossa face.</p>
+<p><b>6.</b> Porque já houve dois annos de fome no meio da terra, e ainda restam cinco annos em que não haverá lavoura nem sega.</p>
+<p><b>7.</b> Pelo que Deus me enviou diante da vossa face, para que ficasseis um resto na terra, e para guardar-vos em vida por uma grande livração.</p>
+<p><b>8.</b> Assim não fostes vós que me enviastes para cá, senão Deus, que me tem posto por pai de Pharaó, e por senhor de toda a sua casa, e como regente em toda a terra do Egypto.</p>
+<p><b>9.</b> Apressae-vos, e subi a meu pai, e dizei-lhe: Assim tem dito o teu filho José: Deus me tem posto por senhor em toda a terra do Egypto; desce a mim, e não te demores;</p>
+<p><b>10.</b> E habitarás na terra de Gosen, e estarás perto de mim, tu e os teus filhos, e os filhos dos teus filhos, e as tuas ovelhas, e as tuas vaccas, e tudo o que tens.</p>
+<p><b>11.</b> E ali te sustentarei, porque ainda haverá cinco annos de fome, para que não pereças de pobreza, tu e tua casa, e tudo o que tens.</p>
+<p><b>12.</b> E eis que vossos olhos o vêem, e os olhos de meu irmão Benjamin, que é minha bocca que vos falla.</p>
+<p><b>13.</b> E fazei saber a meu pai toda a minha gloria no Egypto, e tudo o que tendes visto, e apressae-vos a fazer descer meu pai para cá.</p>
+<p><b>14.</b> E lançou-se ao pescoço de Benjamin seu irmão, e chorou; e Benjamin chorou também ao seu pescoço.</p>
+<p><b>15.</b> E beijou a todos os seus irmãos, e chorou sobre elles; e depois seus irmãos fallaram com ele.</p>
+<p><b>16.</b> E a fama ouviu-se na casa de Pharaó, dizendo: Os irmãos de José são vindos; e pareceu bem aos olhos de Pharaó, e aos olhos de seus servos.</p>
+<p><b>17.</b> E disse Pharaó a José: Dize a teus irmãos: Fazei isto, carregae as vossas bestas e parti, tornae á terra de Canaan,</p>
+<p><b>18.</b> E tornae a vosso pai, e a vossas familias, e vinde a mim; e eu vos farei o melhor da terra do Egypto, e comereis a gordura da terra.</p>
+<p><b>19.</b> A ti pois é ordenado; fazei isto, tomae vós da terra do Egypto carros para vossos meninos, para vossas mulheres, e para vosso pai, e vinde.</p>
+<p><b>20.</b> E não vos peze coisa alguma das vossas alfaias; porque o melhor de toda a terra do Egypto será vosso.</p>
+<p><b>21.</b> E os filhos de Israel fizeram assim. E José deu-lhes carros, conforme o mandado de Pharaó; também lhes deu comida para o caminho.</p>
+<p><b>22.</b> A todos lhes deu, a cada um, mudas de vestidos; mas a Benjamin deu trezentas peças de prata, e cinco mudas de vestidos.</p>
+<p><b>23.</b> E a seu pai enviou similhantemente dez jumentos carregados do melhor do Egypto, e dez jumentos carregados de trigo, e pão, e comida para seu pai, para o caminho.</p>
+<p><b>24.</b> E despediu os seus irmãos, e partiram; e disse-lhes: Não contendaes pelo caminho.</p>
+<p><b>25.</b> E subiram do Egypto, e vieram á terra de Canaan, a Jacó seu pai.</p>
+<p><b>26.</b> Então lhe annunciaram, dizendo: José ainda vive, e ele também é regente em toda a terra do Egypto. E o seu coração desmaiou-se, porque não os acreditava.</p>
+<p><b>27.</b> Porém, havendo-lhe elles contado todas as palavras de José, que ele lhes fallára, e vendo ele os carros que José enviara para leval-o, reviveu o espirito de Jacó seu pai.</p>
+<p><b>28.</b> E disse Israel: Basta; ainda vive meu filho José; eu irei, e o verei antes que morra.</p>
+  `,
+  15: `
+<h3>Gênesis 46</h3>
+<p><b>1.</b> E partiu Israel com tudo quanto tinha, e veiu a Berseba, e sacrificou sacrificios ao Deus de seu pai Isaac.</p>
+<p><b>2.</b> E fallou Deus a Israel em visões da noite, e disse: Jacó, Jacó! E ele disse: Eis-me aqui.</p>
+<p><b>3.</b> E disse: Eu sou o Deus, o Deus de teu pai; não temas de descer ao Egypto, porque eu te farei ali uma grande nação.</p>
+<p><b>4.</b> E descerei contigo ao Egypto, e certamente te farei tornar a subir, e José porá a sua mão sobro os teus olhos.</p>
+<p><b>5.</b> Então levantou-se Jacó de Berseba, e os filhos de Israel levaram a seu pai Jacó, e seus meninos, e as suas mulheres, nos carros que Pharaó enviara para o levar.</p>
+<p><b>6.</b> E tomaram o seu gado e a sua fazenda que tinham adquirido na terra de Canaan, e vieram ao Egypto, Jacó e toda a sua semente com ele,</p>
+<p><b>7.</b> Os seus filhos, e os filhos de seus filhos com ele, as suas filhas, e as filhas de seus filhos, e toda a sua semente levou comsigo ao Egypto.</p>
+<p><b>8.</b> E estes são os nomes dos filhos de Israel, que vieram ao Egypto, Jacó e seus filhos: Ruben, o primogenito de Jacó,</p>
+<p><b>9.</b> E os filhos de Ruben: Hanoch, e Pallu, e Hezron, e Carmi.</p>
+<p><b>10.</b> E os filhos de Simeão: Jemuel, e Jamin, e Ohad, e Jachin, e Zohar, e Shaul, filho de uma mulher cananea.</p>
+<p><b>11.</b> E os filhos de Levi: Gerson, Kohath, e Merari.</p>
+<p><b>12.</b> E os filhos de Judah: Er, e Onan, e Sela, e Perez, e Serah; Er e Onan, porém, morreram na terra de Canaan; e os filhos de Perez foram Hezron e Hamul.</p>
+<p><b>13.</b> E os filhos de Issacar: Tola, e Puah, e Iob, e Simron.</p>
+<p><b>14.</b> E os filhos de Zebulon: Sered, e Elon, e Jahleel.</p>
+<p><b>15.</b> Estes são os filhos de Lia, que pariu a Jacó em Paddan-aram, com Dinah, sua filha: todas as almas de seus filhos e de suas filhas foram trinta e tres.</p>
+<p><b>16.</b> E os filhos de Gad: Ziphion, e Haggi, Shuni, e Ezbon, Eri, e Arodi, e Areli.</p>
+<p><b>17.</b> E os filhos de Asher: Imnah, e Ischva, e Ischvi, e Beria, e Serah, a irmã d'elles: e os filhos de Beria: Heber e Malchiel.</p>
+<p><b>18.</b> Estes são os filhos de Zilpah, que Labão deu á sua filha Lia; e pariu a Jacó estas dezeseis almas.</p>
+<p><b>19.</b> Os filhos de Raquel, mulher de Jacó: José e Benjamin.</p>
+<p><b>20.</b> E nasceram a José na terra do Egypto Manasseh e Ephraim, que lhe pariu Asenath, filha de Potiphera, sacerdote de On.</p>
+<p><b>21.</b> E os filhos de Benjamin: Belah, Becher, e Asbel, Gera, e Naaman, Echi e Rosh, Muppim, e Huppim, e Ard.</p>
+<p><b>22.</b> Estes são os filhos de Raquel, que nasceram a Jacó, ao todo quatorze almas.</p>
+<p><b>23.</b> E os filhos de Dan: Husim.</p>
+<p><b>24.</b> E os filhos de Naphtali: Jahzeel, e Guni, e Jezer, e Shilem.</p>
+<p><b>25.</b> Estes são os filhos de Bilha, que Labão deu á sua filha Raquel; e pariu estes a Jacó; todas as almas foram sete.</p>
+<p><b>26.</b> Todas as almas que vieram com Jacó ao Egypto, que sairam da sua côxa, sem as mulheres dos filhos de Jacó, todas foram sessenta e seis almas.</p>
+<p><b>27.</b> E os filhos de José, que lhe nasceram no Egypto, eram duas almas. Todas as almas da casa de Jacó, que vieram ao Egypto, foram setenta.</p>
+<p><b>28.</b> E enviou a Judah diante da sua face a José, para o encaminhar a Gosen; e chegaram á terra de Gosen.</p>
+<p><b>29.</b> Então José apromptou o seu carro, e subiu ao encontro de Israel, seu pai, a Gosen. E, mostrando-se-lhe, lançou-se ao seu pescoço, e chorou sobre o seu pescoço longo tempo.</p>
+<p><b>30.</b> E Israel disse a José: Morra eu agora, pois já tenho visto o teu rosto, que ainda vives.</p>
+<p><b>31.</b> Depois disse José a seus irmãos, e á casa de seu pai: Eu subirei, e annunciarei a Pharaó, e lhe direi: Meus irmãos, e a casa de meu pai, que estavam na terra de Canaan, vieram a mim!</p>
+<p><b>32.</b> E os varões são pastores de ovelhas, porque são homens de gado, e trouxeram comsigo as suas ovelhas, e as suas vaccas, e tudo o que teem.</p>
+<p><b>33.</b> Quando pois acontecer que Pharaó vos chamar, e disser: Qual é vosso negocio?</p>
+<p><b>34.</b> Então direis: Teus servos foram homens de gado desde a nossa mocidade até agora, tanto nós como os nossos pais; para que habitemos na terra de Gosen; porque todo o pastor de ovelhas é abominação aos egypcios.</p>
+<h3>Gênesis 47</h3>
+<p><b>1.</b> Então veiu José, e annunciou a Pharaó, e disse: Meu pai, e os meus irmãos, e as suas ovelhas, e as suas vaccas, com tudo o que teem, são vindos da terra de Canaan, e eis que estão na terra de Gosen.</p>
+<p><b>2.</b> E tomou uma parte de seus irmãos, a saber cinco varões, e os poz diante de Pharaó.</p>
+<p><b>3.</b> Então disse Pharaó a seus irmãos: Qual é vosso negocio? E elles disseram a Pharaó: Teus servos são pastores de ovelhas, tanto nós como nossos pais.</p>
+<p><b>4.</b> Disseram mais a Pharaó: Viemos para peregrinar n'esta terra; porque não ha pasto para as ovelhas de teus servos, porquanto a fome é grave na terra de Canaan; agora pois rogamos-te que teus servos habitem na terra de Gosen.</p>
+<p><b>5.</b> Então fallou Pharaó a José, dizendo: Teu pai e teus irmãos vieram a ti:</p>
+<p><b>6.</b> A terra do Egypto está diante da tua face, no melhor da terra faze habitar teu pai e teus irmãos; habitem na terra de Gosen: e se sabes que entre elles ha homens valentes, os porás por maioraes do gado, sobre o que eu tenho.</p>
+<p><b>7.</b> E trouxe José a Jacó, seu pai, e o poz diante de Pharaó; e Jacó abençoou a Pharaó.</p>
+<p><b>8.</b> E Pharaó disse a Jacó: Quantos são os dias dos annos da tua vida?</p>
+<p><b>9.</b> E Jacó disse a Pharaó: Os dias dos annos das minhas peregrinações são cento e trinta annos; poucos e maus foram os dias dos annos da minha vida, e não chegaram aos dias dos annos da vida de meus pais nos dias das suas peregrinações.</p>
+<p><b>10.</b> E Jacó abençoou a Pharaó, e saiu de diante da face de Pharaó.</p>
+<p><b>11.</b> E José fez habitar a seu pai e seus irmãos, e deu-lhes possessão na terra do Egypto, no melhor da terra, na terra de Rameses, como Pharaó ordenara.</p>
+<p><b>12.</b> E José sustentou de pão a seu pai, e seus irmãos, e toda a casa de seu pai, segundo os seus meninos.</p>
+<p><b>13.</b> E não havia pão em toda a terra, porque a fome era mui grave; de maneira que a terra do Egypto e a terra de Canaan desfalleciam por causa da fome.</p>
+<p><b>14.</b> Então José recolheu todo o dinheiro que se achou na terra do Egypto, e na terra de Canaan, pelo trigo que compravam: e José trouxe o dinheiro á casa de Pharaó.</p>
+<p><b>15.</b> Acabando-se pois o dinheiro da terra do Egypto, e da terra de Canaan, vieram todos os egypcios a José, dizendo: Dá-nos pão; porque morreremos em tua presença? porquanto o dinheiro nos falta.</p>
+<p><b>16.</b> E José disse: Dae o vosso gado, e eu vol-o darei por vosso gado, se falta o dinheiro.</p>
+<p><b>17.</b> Então trouxeram o seu gado a José: e José deu-lhes pão em troca de cavallos, e do gado das ovelhas, e do gado das vaccas e dos jumentos; e os sustentou de pão aquelle anno por todo o seu gado.</p>
+<p><b>18.</b> E acabado aquelle anno, vieram a ele no segundo anno, e disseram-lhe: Não occultaremos ao meu senhor que o dinheiro é acabado, e meu senhor possue os animaes, e nenhuma outra coisa nos ficou diante da face de meu senhor, senão o nosso corpo e a nossa terra;</p>
+<p><b>19.</b> Porque morreremos diante dos teus olhos, tanto nós como a nossa terra? compra-nos a nós e á nossa terra por pão, e nós e a nossa terra seremos servos de Pharaó, e dá semente para que vivamos, e não morramos, e a terra não se desole.</p>
+<p><b>20.</b> Assim José comprou toda a terra do Egypto para Pharaó, porque os egypcios venderam cada um o seu campo, porquanto a fome prevaleceu sobre elles: e a terra ficou sendo de Pharaó.</p>
+<p><b>21.</b> E, quanto ao povo, fel-o passar ás cidades, desde uma extremidade da terra do Egypto até á outra extremidade.</p>
+<p><b>22.</b> Somente a terra dos sacerdotes não a comprou, porquanto os sacerdotes tinham porção de Pharaó, e elles comiam a sua porção que Pharaó lhes tinha dado; por isso não venderam a sua terra.</p>
+<p><b>23.</b> Então disse José ao povo: Eis que hoje tenho comprado a vós e a vossa terra para Pharaó; eis ahi tendes semente para vós, para que semeeis a terra.</p>
+<p><b>24.</b> Ha de ser, porém, que das colheitas dareis o quinto a Pharaó, e as quatro partes serão vossas, para semente do campo, e para o vosso mantimento, e dos que estão nas vossas casas, e para que comam vossos meninos.</p>
+<p><b>25.</b> E disseram: A vida nos tens dado; achemos graça nos olhos de meu senhor, e seremos servos de Pharaó.</p>
+<p><b>26.</b> José pois poz isto por estatuto até ao dia de hoje, sobre a terra do Egypto, que Pharaó tirasse o quinto: só a terra dos sacerdotes não ficou sendo de Pharaó.</p>
+<p><b>27.</b> Assim habitou Israel na terra do Egypto, na terra de Gosen, e n'ela tomaram possessão, e fructificaram, e multiplicaram-se muito.</p>
+<p><b>28.</b> E Jacó viveu na terra do Egypto dezesete annos: de sorte que os dias de Jacó, os annos da sua vida, foram cento e quarenta e sete annos.</p>
+<p><b>29.</b> Chegando-se pois o tempo da morte d'Israel, chamou a José seu filho, e disse-lhe: Se agora tenho achado graça em teus olhos, rogo-te que ponhas a tua mão debaixo da minha côxa, e usa comigo de beneficencia e verdade; rogo-te que me não enterres no Egypto.</p>
+<p><b>30.</b> Mas que eu jaza com os meus pais; por isso me levarás do Egypto, e me sepultarás na sepultura d'elles. E ele disse: Farei conforme a tua palavra.</p>
+<p><b>31.</b> E disse ele: Jura-me. E ele jurou-lhe; e Israel inclinou-se sobre a cabeceira da cama.</p>
+<h3>Gênesis 48</h3>
+<p><b>1.</b> E aconteceu pois depois d'estas coisas, que um disse a José: Eis que teu pai está enfermo. Então tomou comsigo os seus dois filhos Manasseh e Ephraim.</p>
+<p><b>2.</b> E um deu parte a Jacó, e disse: Eis que José teu filho vem a ti. E esforçou-se Israel, e assentou-se sobre a cama.</p>
+<p><b>3.</b> E Jacó disse a José: O Deus Todo-poderoso me appareceu em Luz, na terra de Canaan, e me abençoou,</p>
+<p><b>4.</b> E me disse: Eis que te farei fructificar e multiplicar, e te porei por multidão de povos, e darei esta terra á tua semente depois de ti, em possessão perpetua.</p>
+<p><b>5.</b> Agora, pois, os teus dois filhos, que te nasceram na terra do Egypto, antes que eu viesse a ti no Egypto, são meus: Ephraim e Manasseh serão meus, como Ruben e Simeão;</p>
+<p><b>6.</b> Mas a tua geração, que gerarás depois d'elles, será tua: segundo o nome de seus irmãos serão chamados na sua herança.</p>
+<p><b>7.</b> Vindo pois eu de Paddan, me morreu Raquel na terra de Canaan, no caminho, quando ainda ficava um pequeno espaço de terra para vir a Ephrata; e eu a sepultei ali, no caminho d'Ephrata, que é Beth-lehem.</p>
+<p><b>8.</b> E Israel viu os filhos de José, e disse: Quem são estes?</p>
+<p><b>9.</b> E José disse a seu pai: Elles são meus filhos, que Deus me tem dado aqui. E ele disse: Peço-te, traze-m'os aqui, para que os abençoe.</p>
+<p><b>10.</b> Os olhos porem d'Israel eram carregados de velhice, já não podia vêr; e fel-os chegar a ele, e beijou-os, e abraçou-os.</p>
+<p><b>11.</b> E Israel disse a José: Eu não cuidara vêr o teu rosto; e eis que Deus me fez vêr a tua semente também.</p>
+<p><b>12.</b> Então José os tirou de seus joelhos, e inclinou-se á terra diante da sua face.</p>
+<p><b>13.</b> E tomou José a ambos elles, a Ephraim na sua mão direita á esquerda d'Israel, e Manasseh na sua mão esquerda á direita d'Israel, e fel-os chegar a ele.</p>
+<p><b>14.</b> Mas Israel estendeu a sua mão direita, e a poz sobre a cabeça d'Ephraim, ainda que era o menor, e a sua esquerda sobre a cabeça de Manasseh, dirigindo as suas mãos avisadamente, ainda que Manasseh era o primogenito.</p>
+<p><b>15.</b> E abençoou a José, e disse: O Deus, em cuja presença andaram os meus pais Abrahão e Isaac, o Deus que me sustentou, desde que eu nasci até este dia:</p>
+<p><b>16.</b> O anjo que me livrou de todo o mal, abençôe estes rapazes, e seja chamado n'ele o meu nome, e o nome de meus pais Abrahão e Isaac, e multipliquem-se, como peixes, em multidão no meio da terra.</p>
+<p><b>17.</b> Vendo pois José que seu pai punha a sua mão direita sobre a cabeça d'Ephraim, foi máu aos seus olhos; e tomou a mão de seu pai, para a transpor de sobre a cabeça de Ephraim á cabeça de Manasseh.</p>
+<p><b>18.</b> E José disse a seu pai: Não assim, meu pai, porque este é o primogenito; põe a tua mão direita sobre a sua cabeça.</p>
+<p><b>19.</b> Mas seu pai o recusou, e disse: Eu o sei, filho meu, eu o sei: também ele será um povo, e também ele será grande: comtudo o seu irmão menor será maior que ele, e a sua semente será uma multidão de nações.</p>
+<p><b>20.</b> Assim os abençoou n'aquelle dia, dizendo: Em ti abençoará Israel, dizendo: Deus te ponha como a Ephraim e como a Manasseh. E poz a Ephraim diante de Manasseh.</p>
+<p><b>21.</b> Depois disse Israel a José: Eis que eu morro, mas Deus será comvosco, e vos fará tornar á terra de vossos pais.</p>
+<p><b>22.</b> E eu te tenho dado a ti um pedaço da terra sobre teus irmãos, que tomei com a minha espada e com o meu arco da mão dos amorrheos.</p>
   `
 
 };
