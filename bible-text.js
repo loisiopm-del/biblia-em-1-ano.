@@ -1384,14 +1384,14 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Mas Judah respondeu-lhe, dizendo: Fortemente nos protestou aquelle varão, dizendo: Não vereis a minha face, se o vosso irmão não vier comvosco.</p>
 <p><b>4.</b> Se enviares comnosco o nosso irmão, desceremos, e te compraremos alimento;</p>
 <p><b>5.</b> Mas se não o enviares, não desceremos; porquanto aquelle varão nos disse: Não vereis a minha face, se o vosso irmão não vier comvosco.</p>
-<p><b>6.</b> E disse Israel: Porque me fizestes tal mal, fazendo saber áquelle varão que tinheis ainda outro irmão?</p>
+<p><b>6.</b> E disse Israel: Porque me fizestes tal mal, fazendo saber àquele varão que tinheis ainda outro irmão?</p>
 <p><b>7.</b> E elles disseram: Aquelle varão particularmente nos perguntou por nós, e pela nossa parentela, dizendo: Vive ainda vosso pai? tendes mais um irmão? e respondemos-lhe conforme as mesmas palavras. Podiamos nós saber que diria: Trazei vosso irmão?</p>
 <p><b>8.</b> Então disse Judah a Israel, seu pai: Envia o mancebo comigo, e levantar-nos-hemos, e iremos, para que vivamos, e não morramos, nem nós, nem tu, nem os nossos filhos.</p>
 <p><b>9.</b> Eu serei fiador por ele, da minha mão o requererás; se eu não t'o trouxer, e não o pozer perante a tua face, serei réu de crime para contigo para sempre:</p>
 <p><b>10.</b> E se nós não nos tivessemos detido, certamente já estariamos segunda vez de volta.</p>
 <p><b>11.</b> Então disse-lhes Israel, seu pai: Pois que assim é, fazei isso; tomae do mais precioso d'esta terra em vossos vasos, e levae ao varão um presente: um pouco de balsamo, e um pouco de mel, especiarias, e myrrha, terebintho e amendoas;</p>
 <p><b>12.</b> E tomae em vossas mãos dinheiro dobrado, e o dinheiro que tornou na bocca dos vossos saccos tornae a levar em vossas mãos; bem pode ser que fosse erro;</p>
-<p><b>13.</b> Tomae também a vosso irmão, e levantae-vos, e voltae áquelle varão;</p>
+<p><b>13.</b> Tomae também a vosso irmão, e levantae-vos, e voltae àquele varão;</p>
 <p><b>14.</b> E Deus Todo-poderoso vos dê misericordia diante do varão, para que deixe vir comvosco vosso outro irmão, e Benjamin; e eu, se fôr desfilhado, desfilhado ficarei.</p>
 <p><b>15.</b> E os varões tomaram aquelle presente, e tomaram dinheiro dobrado em suas mãos, e a Benjamin: e levantaram-se, e desceram ao Egypto, e apresentaram-se diante da face de José.</p>
 <p><b>16.</b> Vendo pois José a Benjamin com elles, disse ao que estava sobre a sua casa: Leva estes varões á casa, e mata rezes, e apresta; porque estes varões comerão comigo ao meio dia.</p>
@@ -2301,7 +2301,7 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> Não offerecerás o sangue do meu sacrificio com pão levedado: nem ficará a gordura da minha festa de noite até á manhã.</p>
 <p><b>19.</b> As primicias dos primeiros fructos da tua terra trarás á casa do Senhor teu Deus: não cozerás o cabrito no leite de sua mãe.</p>
 <p><b>20.</b> Eis-que eu envio um anjo diante de ti, para que te guarde n'este caminho, e te leve ao lugar que te tenho apparelhado.</p>
-<p><b>21.</b> Guarda-te diante d'ele, e ouve a sua voz, e não o provoques á ira: porque não perdoará a vossa rebellião; porque o meu nome está n'ele.</p>
+<p><b>21.</b> Guarda-te diante d'ele, e ouve a sua voz, e não o provoques á ira: porque não perdoará a vossa rebelião; porque o meu nome está n'ele.</p>
 <p><b>22.</b> Mas se diligentemente ouvires a sua voz, e fizeres tudo o que eu disser, então serei inimigo dos teus inimigos, e adversario dos teus adversarios.</p>
 <p><b>23.</b> Porque o meu anjo irá diante de ti, e te levará aos amorrheos, e aos hetheos, e aos phereseos, e aos cananeos, heveos e jebuseos: e eu os destruirei.</p>
 <p><b>24.</b> Não te inclinarás diante dos seus deuses, nem os servirás, nem farás conforme ás suas obras: antes os destruirás totalmente, e quebrarás de todo as suas estatuas.</p>
@@ -2944,7 +2944,7 @@ window.BIBLE_READINGS = {
 <p><b>2.</b> Quando alguma pessoa peccar, e trespassar contra o Senhor, e negar ao seu proximo o que se lhe deu em guarda, ou o que depoz na sua mão, ou o roubo, ou o que retem violentamente ao seu proximo,</p>
 <p><b>3.</b> Ou que achou o perdido, e o negar com falso juramento, ou fizer alguma outra coisa de todas em que o homem costuma peccar;</p>
 <p><b>4.</b> Será pois que, porquanto peccou e ficou culpado, restituirá o roubo que roubou, ou o retido que retem violentamente, ou o deposito que lhe foi dado em guarda, ou o perdido que achou,</p>
-<p><b>5.</b> Ou tudo aquillo sobre que jurou falsamente; e o restituirá no seu cabedal, e ainda sobre isso accrescentará o quinto; áquelle de quem é o dará no dia de sua expiação.</p>
+<p><b>5.</b> Ou tudo aquillo sobre que jurou falsamente; e o restituirá no seu cabedal, e ainda sobre isso accrescentará o quinto; àquele de quem é o dará no dia de sua expiação.</p>
 <p><b>6.</b> E a sua expiação trará ao Senhor: um carneiro sem mancha do rebanho, conforme á tua estimação, para expiação da culpa, trará ao sacerdote:</p>
 <p><b>7.</b> E o sacerdote fará expiação por ela diante do Senhor, e será perdoada de qualquer de todas as coisas que fez, sendo culpada n'ellas.</p>
 <p><b>8.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
@@ -6716,9 +6716,9 @@ window.BIBLE_READINGS = {
 <p><b>13.</b> E enviaram os filhos de Israel aos filhos de Ruben, e aos filhos de Gad, e à meia tribo de Manassés, para a terra de Gilead, a Phineas, filho de Eleazar, o sacerdote;</p>
 <p><b>14.</b> E a dez príncipes com ele, de cada casa paterna um principe, de todas as tribos de Israel: e cada um era Cabeça da casa de seus pais nos milhares de Israel.</p>
 <p><b>15.</b> E, vindo eles, aos filhos de Ruben, e aos filhos de Gad, e à meia tribo de Manassés, à terra de Gilead, falaram com eles, dizendo:</p>
-<p><b>16.</b> Assim diz toda a congregação do Senhor: Que transgressão é esta, com que transgredistes contra o Deus de Israel, tornando-vos hoje de após do Senhor, edificando-vos um altar, para vos rebellardes contra o Senhor?</p>
+<p><b>16.</b> Assim diz toda a congregação do Senhor: Que transgressão é esta, com que transgredistes contra o Deus de Israel, tornando-vos hoje de após do Senhor, edificando-vos um altar, para vos rebelardes contra o Senhor?</p>
 <p><b>17.</b> Foi-nos pouco a iniquidade de Peor? de que ainda até ao dia de hoje não estamos purificados, ainda que houve castigo na congregação do Senhor?</p>
-<p><b>18.</b> E hoje vos tornaes de após do Senhor: será que, rebellando-vos hoje contra o Senhor, àmanhã se irará contra toda a congregação de Israel.</p>
+<p><b>18.</b> E hoje vos tornaes de após do Senhor: será que, rebelando-vos hoje contra o Senhor, àmanhã se irará contra toda a congregação de Israel.</p>
 <p><b>19.</b> Se é, porém, que a terra da vossa possessão é imunda, passae-vos para a terra da possessão do Senhor, onde habita o tabernaculo do Senhor, e tomae possessão entre nós: mas não vos rebeleis contra o Senhor, nem tão pouco vos rebeleis contra nós, edificando-vos um altar, afora do altar do Senhor nosso Deus.</p>
 <p><b>20.</b> Não commetteu Acan, filho de Zera, transgressão no tocante ao anathema? e não veio ira sobre toda a congregação de Israel? assim que aquele homem não morreu só na sua iniquidade.</p>
 <p><b>21.</b> Então responderam os filhos de Ruben, e os filhos de Gad, e a meia tribo de Manassés, e disseram aos Cabeças dos milhares de Israel:</p>
@@ -7925,7 +7925,7 @@ window.BIBLE_READINGS = {
 <p><b>20.</b> Então disse Saul a Samuel: Antes dei ouvidos à voz do Senhor, e caminhei no caminho pelo qual o Senhor me enviou; e trouxe a Agag, rei de Amalek, e os amalekitas destrui totalmente;</p>
 <p><b>21.</b> Mas o povo tomou do despojo ovelhas e vacas, o melhor do interdito, para oferecer ao Senhor teu Deus em Gilgal.</p>
 <p><b>22.</b> Porém Samuel disse: Tem porventura o Senhor tanto prazer em holocaustos e sacrificios, como em que se obedeça à palavra do Senhor? eis que o obedecer é melhor do que o sacrificar, e o attender melhor é do que a gordura de carneiros.</p>
-<p><b>23.</b> Porque a rebellião é como o pecados de feitiçaria, e o porfiar é como iniquidade e idolatria. Porquanto tu rejeitaste a palavra do Senhor, ele também te rejeitou a ti, para que não sejas rei.</p>
+<p><b>23.</b> Porque a rebelião é como o pecados de feitiçaria, e o porfiar é como iniquidade e idolatria. Porquanto tu rejeitaste a palavra do Senhor, ele também te rejeitou a ti, para que não sejas rei.</p>
 <p><b>24.</b> Então disse Saul a Samuel: Pequei, porquanto tenho traspassado o dito do Senhor e as tuas palavras: porque temi ao povo, e dei ouvidos à sua voz.</p>
 <p><b>25.</b> Agora pois, te rogo, perdoa-me o meu pecados: e torna-te comigo, para que adore ao Senhor.</p>
 <p><b>26.</b> Porém Samuel disse a Saul: Não tornarei contigo: porquanto rejeitaste a palavra do Senhor, já te rejeitou o Senhor, para que não sejas rei sobre Israel.</p>
@@ -9269,7 +9269,7 @@ window.BIBLE_READINGS = {
 <p><b>8.</b> sucedeu tambem um dia que, indo Eliseo a Sunem, havia ali uma mulher grave, a qual o reteve a comer pão: e sucedeu que todas as vezes que passava para ali se retirava a comer pão.</p>
 <p><b>9.</b> E ela disse a seu marido: Eis que tenho observado, que este que sempre passa por nós é um santo homem de Deus.</p>
 <p><b>10.</b> Façamos-lhe pois um pequeno quarto junto ao muro, e ali lhe ponhamos uma cama, e uma mesa, e uma cadeira e um candieiro: e ha de ser que, vindo ele a nós, para ali se retirará.</p>
-<p><b>11.</b> E sucedeu um dia que veio ali, e retirou-se áquelle quarto, e se deitou ali.</p>
+<p><b>11.</b> E sucedeu um dia que veio ali, e retirou-se àquele quarto, e se deitou ali.</p>
 <p><b>12.</b> Então disse ao seu moço Geazi: Chama esta sunamita. E chamando-a ele, ela se pôs diante dele.</p>
 <p><b>13.</b> Porque lhe tinha dito: Dize-lhe: Eis que tu nos tens tratado com todo o desvelo; que se ha de fazer por ti? haverá alguma coisa de que se fale por ti ao rei, ou ao chefe do exercito? E dissera ela: Eu habito no meio do meu povo.</p>
 <p><b>14.</b> Então disse ele: Que se ha de fazer pois por ela? E Geazi disse: Ora ela não tem filho, e seu marido é velho.</p>
