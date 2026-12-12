@@ -3728,6 +3728,262 @@ window.BIBLE_READINGS = {
 <p><b>32.</b> Tocante a todas as dizimas de vaccas e ovelhas, tudo o que passar debaixo da vara, o dizimo será sancto ao Senhor.</p>
 <p><b>33.</b> Não esquadrinhará entre o bom e o mau, nem o trocará: mas, se em alguma maneira o trocar, o tal e o trocado será sancto; não será resgatado.</p>
 <p><b>34.</b> Estes são os mandamentos que o Senhor ordenou a Moysés, para os filhos de Israel, no monte de Sinai.</p>
+  `,
+  37: `
+<h3>Números 1</h3>
+<p><b>1.</b> Fallou mais o Senhor a Moysés no deserto de Sinai, na tenda da congregação, no primeiro dia do mez segundo no segundo anno da sua saida da terra do Egypto, dizendo:</p>
+<p><b>2.</b> Tomae a somma de toda a congregação dos filhos d'Israel, segundo as suas gerações, segundo a casa de seus paes, no numero dos nomes de todo o macho, cabeça por cabeça;</p>
+<p><b>3.</b> Da edade de vinte annos e para cima, todos os que saem á guerra em Israel: a estes contareis segundo os seus exercitos, tu e Aarão.</p>
+<p><b>4.</b> Estará comvosco de cada tribu um homem que seja cabeça da casa de seus paes,</p>
+<p><b>5.</b> Estes pois são os nomes dos homens que estarão comvosco: De Ruben, Elizur, filho de Sedeur;</p>
+<p><b>6.</b> De Simeão, Selumiel, filho de Surisaddai;</p>
+<p><b>7.</b> De Judah, Naasson, filho de Amminadab;</p>
+<p><b>8.</b> D'Issacar, Nathanael, filho de Suhar;</p>
+<p><b>9.</b> De Zebulon, Eliab, filho de Helon;</p>
+<p><b>10.</b> Dos filhos de José: d'Ephraim; Elisama, filho d'Ammihud; de Manasseh, Gamaliel, filho de Pedazur;</p>
+<p><b>11.</b> De Benjamin, Abidan, filho de Gideoni;</p>
+<p><b>12.</b> De Dan, Ahieser, filho de Ammisaddai;</p>
+<p><b>13.</b> De Aser, Pagiel, filho d'Ochran;</p>
+<p><b>14.</b> De Gad, Eliasaph, filho de Dehuel;</p>
+<p><b>15.</b> De Naphtali, Ahira, filho d'Enan.</p>
+<p><b>16.</b> Estes foram os chamados da congregação, os principes das tribus de seus paes, os Cabeças dos milhares d'Israel.</p>
+<p><b>17.</b> Então tomaram Moysés e Aarão a estes homens, que foram declarados pelos seus nomes.</p>
+<p><b>18.</b> E ajuntaram toda a congregação no primeiro dia do mez segundo, e declararam a sua descendencia segundo as suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, cabeça por cabeça;</p>
+<p><b>19.</b> Como o Senhor ordenara a Moysés, assim os contou no deserto de Sinai.</p>
+<p><b>20.</b> Foram pois os filhos de Ruben, o primogenito d'Israel; as suas gerações pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes, cabeça por cabeça, todo o macho de vinte annos e para cima, todos os que podiam sair á guerra;</p>
+<p><b>21.</b> Foram contados d'elles, da tribu de Ruben, quarenta e seis mil e quinhentos.</p>
+<p><b>22.</b> Dos filhos de Simeão, as suas gerações pelas suas familias, segundo a casa dos seus paes; os seus contados, pelo numero dos nomes, cabeça por cabeça, todo o macho de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>23.</b> Foram contados d'elles, da tribu de Simeão, cincoenta e nove mil e trezentos.</p>
+<p><b>24.</b> Dos filhos de Gad, as suas gerações pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>25.</b> Foram contados d'elles, da tribu de Gad, quarenta e cinco mil e seiscentos e cincoenta.</p>
+<p><b>26.</b> Dos filhos de Judah, as suas gerações pelas suas familias, segundo a casa de seus paes; pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>27.</b> Foram contados d'elles, da tribu de Judah, setenta e quatro mil e seiscentos.</p>
+<p><b>28.</b> Dos filhos d'Issacar, as suas gerações pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>29.</b> Foram contados d'elles, da tribu d'Issacar, cincoenta e quatro mil e quatrocentos.</p>
+<p><b>30.</b> Dos filhos de Zebulon, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>31.</b> Foram contados d'elles, da tribu de Zebulon, cincoenta e sete mil e quatrocentos.</p>
+<p><b>32.</b> Dos filhos de José, dos filhos d'Ephraim, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>33.</b> Foram contados d'elles, da tribu d'Ephraim, quarenta mil e quinhentos.</p>
+<p><b>34.</b> Dos filhos de Manasseh, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>35.</b> Foram contados d'elles, da tribu de Manasseh, trinta e dois mil e duzentos.</p>
+<p><b>36.</b> Dos filhos de Benjamin, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>37.</b> Foram contados d'elles, da tribu de Benjamin, trinta e cinco mil e quatrocentos.</p>
+<p><b>38.</b> Dos filhos de Dan, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>39.</b> Foram contados d'elles, da tribu de Dan, sessenta e dois mil e setecentos.</p>
+<p><b>40.</b> Dos filhos d'Aser, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>41.</b> Foram contados d'elles, da tribu d'Aser, quarenta e um mil e quinhentos.</p>
+<p><b>42.</b> Dos filhos de Naphtali, as suas gerações, pelas suas familias, segundo a casa de seus paes, pelo numero dos nomes dos de vinte annos e para cima, todos os que podiam sair á guerra,</p>
+<p><b>43.</b> Foram contados d'elles, da tribu de Naphtali, cincoenta e tres mil e quatrocentos.</p>
+<p><b>44.</b> Estes foram os contados, que contou Moysés e Aarão, e os principes d'Israel, doze homens, cada um era pela casa de seus paes.</p>
+<p><b>45.</b> Assim foram todos os contados dos filhos d'Israel, segundo a casa de seus paes, de vinte annos e para cima, todos os que podiam sair á guerra em Israel;</p>
+<p><b>46.</b> Todos os contados pois foram seiscentos e tres mil e quinhentos e cincoenta.</p>
+<p><b>47.</b> Mas os levitas, segundo a tribu de seus paes, não foram contados entre elles,</p>
+<p><b>48.</b> Porquanto o Senhor tinha fallado a Moysés, dizendo:</p>
+<p><b>49.</b> Porém não contarás a tribu de Levi, nem tomarás a somma d'elles entre os filhos d'Israel:</p>
+<p><b>50.</b> Mas tu põe os levitas sobre o tabernaculo do testemunho, e sobre todos os seus vasos, e sobre tudo o que pertence a ele: elles levarão o tabernaculo e todos os seus vasos; e elles o administrarão, e assentarão o seu arraial ao redor do tabernaculo.</p>
+<p><b>51.</b> E, quando o tabernaculo partir, os levitas o desarmarão; e, quando o tabernaculo assentar no arraial, os levitas o armarão; e o estranho que se chegar morrerá.</p>
+<p><b>52.</b> E os filhos d'Israel assentarão as suas tendas, cada um no seu esquadrão, e cada um junto á sua bandeira, segundo os seus exercitos.</p>
+<p><b>53.</b> Mas os levitas assentarão as suas tendas ao redor do tabernaculo do testemunho, para que não haja indignação sobre a congregação dos filhos d'Israel, pelo que os levitas terão o cuidado da guarda do tabernaculo do testemunho.</p>
+<p><b>54.</b> Assim fizeram os filhos d'Israel: conforme a tudo o que o Senhor ordenara a Moysés, assim o fizeram.</p>
+<h3>Números 2</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>2.</b> Os filhos d'Israel assentarão as suas tendas, cada um debaixo da sua bandeira, segundo as insignias da casa de seus paes; ao redor, defronte da tenda da congregação, assentarão as suas tendas.</p>
+<p><b>3.</b> Os que assentarem as suas tendas da banda do oriente para o nascente serão os da bandeira do exército de Judah, segundo os seus esquadrões, e Naasson, filho d'Amminadab, será principe dos filhos de Judah.</p>
+<p><b>4.</b> E o seu exército, e os que foram contados d'elles, foram setenta e quatro mil e seiscentos.</p>
+<p><b>5.</b> E junto a ele assentará as suas tendas a tribu d'Issacar, e Nathanael, filho de Suhar, será principe dos filhos d'Issacar.</p>
+<p><b>6.</b> E o seu exército, e os que foram contados d'elles, foram cincoenta e quatro mil e quatrocentos.</p>
+<p><b>7.</b> Depois a tribu de Zebulon; e Eliab, filho de Helon, será principe dos filhos de Zebulon.</p>
+<p><b>8.</b> E o seu exército, e os que foram contados d'elles, foram cincoenta e sete mil e quatrocentos.</p>
+<p><b>9.</b> Todos os que foram contados do exército de Judah, cento e oitenta e seis mil e quatrocentos, segundo os seus esquadrões, estes marcharão os primeiros.</p>
+<p><b>10.</b> A bandeira do exército de Ruben, segundo os seus esquadrões, estará para a banda do sul: e Eliasur, filho de Sedeur, será principe dos filhos de Ruben.</p>
+<p><b>11.</b> E o seu exército, e os que foram contados d'elles foram quarenta e seis mil e quinhentos.</p>
+<p><b>12.</b> E junto a ele assentará as suas tendas a tribu de Simeão; e Selumiel, filho de Surisaddai, será principe dos filhos de Simeão.</p>
+<p><b>13.</b> E o seu exército, e os que foram contados d'elles, foram cincoenta e nove mil e trezentos.</p>
+<p><b>14.</b> Depois a tribu de Gad; e Eliasaph, filho de Rehuel, será principe dos filhos de Gad.</p>
+<p><b>15.</b> E o seu exército, e os que foram contados d'elles, foram quarenta e cinco mil e seiscentos e cincoenta.</p>
+<p><b>16.</b> Todos os que foram contados no exército de Ruben foram cento e cincoenta e um mil e quatrocentos e cincoenta, segundo os seus esquadrões: e estes marcharão, os segundos.</p>
+<p><b>17.</b> Então partirá a tenda da congregação com o exército dos levitas no meio dos exercitos: como assentaram as suas tendas, assim marcharão, cada um no seu lugar, segundo as suas bandeiras.</p>
+<p><b>18.</b> A bandeira do exército d'Ephraim, segundo os seus esquadrões, estará para a banda do occidente; e Elisama, filho d'Ammihud, será principe dos filhos d'Ephraim.</p>
+<p><b>19.</b> E o seu exército, e os que foram contados d'elles, foram quarenta mil e quinhentos.</p>
+<p><b>20.</b> E junto a ele a tribu de Manasseh: e Gamaliel, filho de Pedazur, será principe dos filhos de Manasseh.</p>
+<p><b>21.</b> E o seu exército, e os que foram contados d'elles, foram trinta e dois mil e duzentos.</p>
+<p><b>22.</b> Depois a tribu de Benjamin: e Abidan, filho de Gideoni, será principe dos filhos de Benjamin,</p>
+<p><b>23.</b> E o seu exército, e os que foram contados d'elles, foram trinta e cinco mil e quatrocentos.</p>
+<p><b>24.</b> Todos os que foram contados no exército de Ephraim foram cento e oito mil e cem, segundo os seus esquadrões: e estes marcharão os terceiros.</p>
+<p><b>25.</b> A bandeira do exército de Dan estará para o norte, segundo os seus esquadrões: e Ahiezer, filho de Ammisaddai, será principe dos filhos de Dan.</p>
+<p><b>26.</b> E o seu exército, e os que foram contados d'elles, foram sessenta e dois mil e setecentos.</p>
+<p><b>27.</b> E junto a ele assentará as suas tendas a tribu de Aser: e Pagiel, filho de Ochran, será principe dos filhos de Aser.</p>
+<p><b>28.</b> E o seu exército, e os que foram contados d'elles, foram quarenta e um mil e quinhentos.</p>
+<p><b>29.</b> Depois a tribu de Naphtali: e Ahira, filho de Enan, será principe dos filhos de Naphtali.</p>
+<p><b>30.</b> E o seu exército, e os que foram contados d'elles, foram cincoenta e tres mil e quatrocentos.</p>
+<p><b>31.</b> Todos os que foram contados no exército de Dan foram cento e cincoenta e sete mil e seiscentos: estes marcharão no ultimo lugar, segundo as suas bandeiras.</p>
+<p><b>32.</b> Estes são os que foram contados dos filhos de Israel, segundo a casa de seus paes: todos os que foram contados dos exercitos pelos seus esquadrões foram seiscentos e tres mil e quinhentos e cincoenta.</p>
+<p><b>33.</b> Mas os levitas não foram contados entre os filhos de Israel, como o Senhor ordenara a Moysés.</p>
+<p><b>34.</b> E os filhos de Israel fizeram conforme a tudo o que o Senhor ordenara a Moysés; assim assentaram o arraial segundo as suas bandeiras, e assim marcharam, cada qual segundo as suas gerações, segundo a casa de seus paes.</p>
+<h3>Números 3</h3>
+<p><b>1.</b> E estas são as gerações de Aarão e de Moysés, no dia em que o Senhor fallou com Moysés no monte de Sinai.</p>
+<p><b>2.</b> E estes são os nomes dos filhos de Aarão: o primogenito Nadab; depois Abihu, Eleasar e Ithamar.</p>
+<p><b>3.</b> Estes são os nomes dos filhos de Aarão, dos sacerdotes ungidos, cujas mãos foram sagradas para administrar o sacerdocio.</p>
+<p><b>4.</b> Mas Nadab e Abihu morreram perante o Senhor, quando offereceram fogo estranho perante o Senhor no deserto de Sinai, e não tiveram filhos: porém Eleasar e Ithamar administraram o sacerdocio diante de Aarão, seu pai.</p>
+<p><b>5.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>6.</b> Faze chegar a tribu de Levi, e põe-n'a diante de Aarão, o sacerdote, para que o sirvam,</p>
+<p><b>7.</b> E tenham cuidado da sua guarda, e da guarda de toda a congregação, diante da tenda da congregação, para administrar o ministerio do tabernaculo.</p>
+<p><b>8.</b> E tenham cuidado de todos os vasos da tenda da congregação, e da guarda dos filhos de Israel, para administrar o ministerio do tabernaculo.</p>
+<p><b>9.</b> Darás pois os levitas a Aarão e a seus filhos: d'entre os filhos de Israel lhes são dados em dadiva.</p>
+<p><b>10.</b> Mas a Aarão e a seus filhos ordenarás que guardem o seu sacerdocio, e estranho que chegar morrerá.</p>
+<p><b>11.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>12.</b> E eu, eis que, tenho tomado os levitas do meio dos filhos de Israel, em lugar de todo o primogenito, que abre a madre, entre os filhos de Israel: e os levitas serão meus.</p>
+<p><b>13.</b> Porque todo o primogenito meu é: desde o dia em que tenho ferido a todo o primogenito na terra do Egypto, sanctifiquei-me todo o primogenito em Israel, desde o homem até ao animal: meus serão; Eu sou o Senhor.</p>
+<p><b>14.</b> E fallou o Senhor a Moysés no deserto de Sinai, dizendo:</p>
+<p><b>15.</b> Conta os filhos de Levi, segundo a casa de seus paes, pelas suas gerações; contarás a todo o macho da edade de um anno e para cima.</p>
+<p><b>16.</b> E Moysés os contou conforme ao mandado do Senhor, como lhe foi ordenado.</p>
+<p><b>17.</b> Estes pois foram os filhos de Levi pelos seus nomes: Gerson, e Kohath e Merari.</p>
+<p><b>18.</b> E estes são os nomes dos filhos de Gerson pelas suas gerações; Libni e Simei.</p>
+<p><b>19.</b> E os filhos de Kohath pelas suas gerações: Amram, e Jizhar, Hebron e Uziel.</p>
+<p><b>20.</b> E os filhos de Merari pelas suas gerações: Maheli e Musi: estas são as gerações dos levitas, segundo a casa de seus paes.</p>
+<p><b>21.</b> De Gerson é a geração dos libnitas e a geração dos simeitas: estas são as gerações dos gersonitas.</p>
+<p><b>22.</b> Os que d'elles foram contados pelo numero de todo o macho da edade de um mez e para cima, os que d'elles foram contados foram sete mil e quinhentos.</p>
+<p><b>23.</b> As gerações dos gersonitas assentarão as suas tendas atraz do tabernaculo, ao occidente.</p>
+<p><b>24.</b> E o principe da casa paterna dos gersonitas será Eliasaph, filho de Lael.</p>
+<p><b>25.</b> E a guarda dos filhos de Gerson na tenda da congregação será o tabernaculo, e a tenda, a sua coberta, e o véu da porta da tenda da congregação,</p>
+<p><b>26.</b> E as cortinas do pateo, e o pavilhão da porta do pateo, que estão junto ao tabernaculo e junto ao altar, em redor: como também as suas cordas para todo o seu serviço.</p>
+<p><b>27.</b> E de Kohath é a geração dos amramitas, e a geração dos jiznaritas, e a geração dos hebronitas, e a geração dos hussielitas: estas são as gerações dos kohathitas.</p>
+<p><b>28.</b> Pelo numero contado de todo o macho da edade de um mez e para cima, foram cito mil e seiscentos, que tinham cuidado da guarda do sanctuario.</p>
+<p><b>29.</b> As gerações dos filhos de Kohath assentarão as suas tendas ao lado do tabernaculo, da banda do sul.</p>
+<p><b>30.</b> E o principe de casa paterna das gerações dos kohathitas será Elisaphan, filho de Ussiel.</p>
+<p><b>31.</b> E a sua guarda será a arca, e a mesa, e o castiçal, e os altares, e os vasos do sanctuario com que ministram, e o véu com todo o seu serviço.</p>
+<p><b>32.</b> E o principe dos principes de Levi será Eleasar, filho de Aarão, o sacerdote: terá a superintendencia sobre os que teem cuidado da guarda do sanctuario.</p>
+<p><b>33.</b> De Merari é a geração dos mahelitas e a geração dos musitas; estas são as gerações de Merari.</p>
+<p><b>34.</b> E os que d'elles foram contados pelo numero de todo o macho de um mez e para cima foram seis mil e duzentos.</p>
+<p><b>35.</b> E o principe da casa paterna das gerações de Merari será Suriel, filho de Abihail: assentarão as suas tendas ao lado do tabernaculo, da banda do norte.</p>
+<p><b>36.</b> E o cargo da guarda dos filhos de Merari serão as taboas do tabernaculo, e os seus varaes, e as suas columnas, e as suas bases, e todos os seus vasos, com todo o seu serviço,</p>
+<p><b>37.</b> E as columnas do pateo em redor, e as suas bases, e as suas estacas e as suas cordas.</p>
+<p><b>38.</b> E os que assentarão as suas tendas diante do tabernaculo, ao oriente, diante da tenda da congregação, para a banda do nascente, serão Moysés e Aarão, com seus filhos, tendo o cuidado da guarda do sanctuario, pela guarda dos filhos de Israel: e o estranho que se chegar morrerá.</p>
+<p><b>39.</b> Todos os que foram contados dos levitas, que contou Moysés e Aarão, por mandado do Senhor, segundo as suas gerações, todo o macho de um mez e para cima, foram vinte e dois mil.</p>
+<p><b>40.</b> E disse o Senhor a Moysés: Conta todo e primogenito macho dos filhos d'Israel, da edade d'um mez e para cima, e toma o numero dos seus nomes.</p>
+<p><b>41.</b> E para mim tomarás os levitas (Eu sou o Senhor), em lugar de todo o primogenito dos filhos d'Israel, e os animaes dos levitas, em lugar de todo o primogenito entre os animaes dos filhos d'Israel.</p>
+<p><b>42.</b> E contou Moysés, como o Senhor lhe ordenara, todo o primogenito entre os filhos d'Israel.</p>
+<p><b>43.</b> E todos os primogenitos dos machos, pelo numero dos nomes dos da edade d'um mez e para cima, segundo os que foram contados d'elles, foram vinte e dois mil e duzentos e sessenta e tres.</p>
+<p><b>44.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>45.</b> Toma os levitas em lugar de todo o primogenito entre os filhos d'Israel, e os animaes dos levitas em lugar dos seus animaes: porquanto os levitas serão meus: Eu sou o Senhor.</p>
+<p><b>46.</b> Quanto aos duzentos e setenta e tres, que se houverem de resgatar, que sobrepujam aos levitas dos primogenitos dos filhos d'Israel,</p>
+<p><b>47.</b> Tomarás por cada cabeça cinco siclos: conforme ao siclo do sanctuario os tomarás, a vinte geras o siclo.</p>
+<p><b>48.</b> E a Aarão e a seus filhos darás o dinheiro dos resgatados, dos que sobejam entre elles.</p>
+<p><b>49.</b> Então Moysés tomou o dinheiro do resgate dos que sobejaram sobre os resgatados pelos levitas.</p>
+<p><b>50.</b> Dos primogenitos dos filhos d'Israel tomou o dinheiro, mil e trezentos e sessenta e cinco siclos, segundo o siclo do sanctuario.</p>
+<p><b>51.</b> E Moysés deu o dinheiro dos resgatados a Aarão e a seus filhos, segundo o mandado do Senhor, como o Senhor ordenara a Moysés.</p>
+  `,
+  38: `
+<h3>Números 4</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>2.</b> Toma a somma dos filhos de Kohath, do meio dos filhos de Levi, pelas suas gerações, segundo a casa de seus paes;</p>
+<p><b>3.</b> Da edade de trinta annos e para cima até aos cincoenta annos será todo aquelle que entrar n'este exército, para fazer obra na tenda da congregação.</p>
+<p><b>4.</b> Este será o ministerio dos filhos de Kohath na tenda da congregação, nas coisas sanctissimas.</p>
+<p><b>5.</b> Quando partir o arraial, Aarão e seus filhos virão, e tirarão o véu da coberta, e com ele cobrirão a arca do testemunho;</p>
+<p><b>6.</b> E pôr-lhe-hão por cima uma coberta de pelles de teixugos, e sobre ela estenderão um panno, todo d'azul, e lhe metterão os varaes.</p>
+<p><b>7.</b> Tambem sobre a mesa da proposição estenderão um panno d'azul: e sobre ela porão os pratos os seus incensarios, e as taças e escudellas; também o pão continuo estará sobre ela.</p>
+<p><b>8.</b> Depois estenderão em cima d'elles um panno de carmezim, e com a coberta de pelles de teixugos o cobrirão, e lhe porão os seus varaes.</p>
+<p><b>9.</b> Então tomarão um panno d'azul, e cobrirão o castiçal da luminaria, e as suas lampadas, e os seus espivitadores, e os seus apagadores, e todos os seus vasos d'azeite, com que o servem.</p>
+<p><b>10.</b> E metterão, a ele e a todos os seus vasos, na coberta de pelles de teixugos: e o porão sobre os varaes.</p>
+<p><b>11.</b> E sobre o altar d'oiro estenderão um panno d'azul, e com a coberta de pelles de teixugos o cobrirão, e lhe porão os seus varaes.</p>
+<p><b>12.</b> Tambem tomarão todos os vasos do ministerio, com que servem no sanctuario; e os porão n'um panno d'azul, e os cobrirão com uma coberta de pelles de teixugos, e os porão sobre os varaes.</p>
+<p><b>13.</b> E tirarão as cinzas do altar, e por cima d'ele estenderão um panno de purpura.</p>
+<p><b>14.</b> E sobre ele porão todos os seus instrumentos com que o servem: os seus brazeiros, os garfos, e as pás, e as bacias; todos os vasos do altar: e por cima d'ele estenderão uma coberta de pelles de teixugos, e lhe porão os seus varaes.</p>
+<p><b>15.</b> Havendo pois Aarão e seus filhos, ao partir do arraial, acabado de cobrir o sanctuario, e todos os instrumentos do sanctuario, então os filhos de Kohath virão para leval-o; mas no sanctuario não tocarão, para que não morram: este é o cargo dos filhos de Kohath na tenda da congregação.</p>
+<p><b>16.</b> Porém o cargo d'Eleasar, filho d'Aarão, o sacerdote, será o azeite da luminaria, e o incenso aromatico, e a continua offerta dos manjares, e azeite da uncção, o cargo de todo o tabernaculo, e de tudo que n'ele ha, no sanctuario e nos seus vasos.</p>
+<p><b>17.</b> E fallou o Senhor a Moysés e a Aarão, dizendo:</p>
+<p><b>18.</b> Não deixareis extirpar a tribu das gerações dos kohatitas do meio dos levitas.</p>
+<p><b>19.</b> Mas isto lhes fareis, para que vivam e não morram, quando chegarem á Sanctidade das Sanctidades: Aarão e seus filhos virão, e a cada um porão no seu ministerio e no seu cargo.</p>
+<p><b>20.</b> Porem não entrarão a ver, quando cobrirem o sanctuario, para que não morram.</p>
+<p><b>21.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>22.</b> Toma também a somma dos filhos de Gerson, segundo a casa de seus paes, segundo as suas gerações;</p>
+<p><b>23.</b> Da edade de trinta annos e para cima, até aos cincoenta, contarás a todo aquelle que entrar a servir no seu serviço, para administrar o ministerio na tenda da congregação.</p>
+<p><b>24.</b> Este será o ministerio das gerações dos gersonitas, no serviço e no cargo.</p>
+<p><b>25.</b> Levarão pois as cortinas do tabernaculo, e a tenda da congregação, e a sua coberta, e a coberta de pelles de teixugos, que está em cima sobre ele, e o véu da porta da tenda da congregação,</p>
+<p><b>26.</b> E as cortinas do pateo, e o véu da porta do pateo, que está junto ao tabernaculo, e junto ao altar em redor, e as suas cordas, e todos os instrumentos do seu ministerio, com tudo o que se adereçar para elles, para que ministrem.</p>
+<p><b>27.</b> Todo o ministerio dos filhos dos gersonitas, em todo o seu cargo, e em todo o seu ministerio, será segundo o mandado d'Aarão e de seus filhos: e lhes encommendareis em guarda todo o seu cargo.</p>
+<p><b>28.</b> Este é o ministerio das gerações dos filhos dos gersonitas na tenda da congregação: e a sua guarda será debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
+<p><b>29.</b> Quanto aos filhos de Merari, segundo as suas gerações e segundo a casa de seus paes os contarás;</p>
+<p><b>30.</b> Da edade de trinta annos e para cima, até aos cincoenta, contarás a todo aquelle que entrar n'este serviço, para administrar o ministerio da tenda da congregação.</p>
+<p><b>31.</b> Esta pois será a guarda do seu cargo, segundo todo o seu ministerio, na tenda da congregação: as taboas do tabernaculo, e os seus varaes, e as suas columnas, e as suas bases;</p>
+<p><b>32.</b> Como também as columnas do pateo em redor, e as suas bases, e as suas estacas, e as suas cordas, com todos os seus instrumentos, e com todo o seu ministerio; e contareis os vasos da guarda do seu cargo, nome por nome.</p>
+<p><b>33.</b> Este é o ministerio das gerações dos filhos de Merari, segundo todo o seu ministerio, na tenda da congregação, debaixo da mão d'Ithamar, filho d'Aarão, o sacerdote.</p>
+<p><b>34.</b> Moysés, pois, e Aarão e os principes da congregação contaram os filhos dos kohathitas, segundo as suas gerações e segundo a casa de seus paes;</p>
+<p><b>35.</b> Da edade de trinta annos e para cima, até ao cincoenta, todo aquelle que entrou n'este serviço, para o ministerio da tenda da congregação.</p>
+<p><b>36.</b> Os que d'elles foram contados, pois, segundo as sua gerações, foram dois mil e setecentos e cincoenta.</p>
+<p><b>37.</b> Estes são os que foram contados das gerações dos kohathitas, de todo aquelle que ministrava na tenda da congregação, os quaes contaram Moysés e Aarão, conforme ao mandado do Senhor pela mão de Moysés.</p>
+<p><b>38.</b> Similhantemente os que foram contados dos filhos de Gerson, segundo as suas gerações, e segundo a casa de seus paes,</p>
+<p><b>39.</b> Da edade de trinta annos e para cima, até aos cincoenta, todo aquelle que entrou n'este serviço, para o ministerio na tenda da congregação.</p>
+<p><b>40.</b> Os que d'elles foram contados, segundo as suas gerações, segundo a casa de seus paes, foram dois mil e seiscentos e trinta.</p>
+<p><b>41.</b> Estes são os contados das gerações dos filhos de Gerson, de todo aquelle que ministrava na tenda da congregação: os quaes contaram Moysés e Aarão, conforme ao mandado do Senhor.</p>
+<p><b>42.</b> E os que foram contados das gerações dos filhos de Merari, segundo as suas gerações, segundo a casa de seus paes;</p>
+<p><b>43.</b> Da edade de trinta annos e para cima, até aos cincoenta, todo aquelle que entrou n'este serviço, para o ministerio na tenda da congregação.</p>
+<p><b>44.</b> Foram pois os que foram d'elles contados, segundo as suas gerações, tres mil e duzentos.</p>
+<p><b>45.</b> Estes são os contados das gerações dos filhos de Merari: os quaes contaram Moysés e Aarão, conforme ao mandado do Senhor, pela mão de Moysés.</p>
+<p><b>46.</b> Todos os que d'elles foram contados, que contaram Moysés e Aarão, e os principes de Israel, dos levitas, segundo as suas gerações, segundo a casa de seus paes;</p>
+<p><b>47.</b> Da edade de trinta annos e para cima, até aos cincoenta, todo aquelle que entrava a executar o ministerio da administração, e o ministerio do cargo na tenda da congregação.</p>
+<p><b>48.</b> Os que d'elles foram contados foram oito mil quinhentos e oitenta.</p>
+<p><b>49.</b> Conforme ao mandado do Senhor, pela mão de Moysés, foram contados, cada qual segundo o seu ministerio, e segundo o seu cargo: e foram, os que d'elles foram contados, aquelles que o Senhor ordenara a Moysés.</p>
+<h3>Números 5</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Ordena aos filhos de Israel que lancem fóra do arraial a todo o leproso, e a todo o que padece fluxo, e a todos os immundos por causa de contacto com algum morto.</p>
+<p><b>3.</b> Desde o[o?] homem até á mulher os lançareis: fóra do arraial os lançareis, para que não contaminem os seus arraiaes, no meio dos quaes eu habito.</p>
+<p><b>4.</b> E os filhos de Israel fizeram assim, e os lançaram fóra do arraial: como o Senhor fallara a Moysés, assim fizeram os filhos de Israel.</p>
+<p><b>5.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>6.</b> Dize aos filhos de Israel: Quando homem ou mulher fizer algum de todos os peccados humanos, trespassando contra o Senhor, tal alma culpada é.</p>
+<p><b>7.</b> E confessarão o seu peccado que fizeram; então restituirá a sua culpa, segundo a somma total, e lhe accrescentará o seu quinto, e o dará áquelle contra quem se fez culpado.</p>
+<p><b>8.</b> Mas, se aquelle homem não tiver resgatador, a quem se restitua a culpa, então a culpa que se restituir ao Senhor será do sacerdote, além do carneiro da expiação com que por ele fará expiação.</p>
+<p><b>9.</b> Similhantemente toda a offerta de todas as coisas sanctificadas dos filhos de Israel, que trouxerem ao sacerdote, será sua.</p>
+<p><b>10.</b> E as coisas sanctificadas de cada um serão suas: o que alguem der ao sacerdote será seu.</p>
+<p><b>11.</b> Fallou mais o Senhor a Moysés, dizendo:</p>
+<p><b>12.</b> Falla aos filhos de Israel, e dize-lhes; Quando a mulher de algum se desviar, e trespassar contra ele,</p>
+<p><b>13.</b> De maneira que algum homem se houver deitado com ela, e fôr occulto aos olhos de seu marido, e ela o tiver occultado, havendo-se ela contaminado, e contra ela não houver testemunha, e no feito não fôr apanhada,</p>
+<p><b>14.</b> E o espirito de ciumes vier sobre ele, e de sua mulher tiver ciumes, por ela se haver contaminado, ou sobre ele vier o espirito de ciumes, e de sua mulher tiver ciumes, não se havendo ela contaminado,</p>
+<p><b>15.</b> Então aquelle varão trará a sua mulher perante o sacerdote, e juntamente trará a sua offerta por ela: uma decima de epha de farinha de cevada, sobre a qual não deitará azeite, nem sobre ela porá incenso, porquanto é offerta de manjares de ciumes, offerta memorativa, que traz a iniquidade em memoria.</p>
+<p><b>16.</b> E o sacerdote a fará chegar, e a porá perante a face do Senhor.</p>
+<p><b>17.</b> E o sacerdote tomará agua sancta n'um vaso de barro; também tomará o sacerdote do pó que houver no chão do tabernaculo, e o deitará na agua.</p>
+<p><b>18.</b> Então o sacerdote apresentará a mulher perante o Senhor, e descobrirá a cabeça da mulher; e a offerta memorativa de manjares, que é a offerta de manjares dos ciumes, porá sobre as suas mãos, e a agua amarga, que traz comsigo a maldição, estará na mão do sacerdote.</p>
+<p><b>19.</b> E o sacerdote a conjurará, e dirá áquella mulher: Se ninguem contigo se deitou, e se não te apartaste de teu marido pela immundicia, d'estas aguas amargas, amaldiçoantes, serás livre.</p>
+<p><b>20.</b> Mas, se te apartaste de teu marido, e te contaminaste, e algum homem, fóra de teu marido, se deitou contigo;</p>
+<p><b>21.</b> Então o sacerdote conjurará á mulher com a conjuração da maldição; e o sacerdote dirá á mulher: O Senhor te ponha por maldição e por conjuração no meio do teu povo, fazendo-te o Senhor descair a côxa e inchar o ventre.</p>
+<p><b>22.</b> E esta agua amaldiçoante entre nas tuas entranhas, para te fazer inchar o ventre, e te fazer descair a côxa. Então a mulher dirá: Amen, Amen.</p>
+<p><b>23.</b> Depois o sacerdote escreverá estas mesmas maldições n'um livro, e com a agua amarga as apagará.</p>
+<p><b>24.</b> E a agua amarga, amaldiçoante, dará a beber á mulher, e a agua amaldiçoante entrará n'ela para amargurar.</p>
+<p><b>25.</b> E o sacerdote tomará a offerta de manjares dos ciumes da mão da mulher, e moverá a offerta de manjares perante o Senhor; e a offerecerá sobre o altar.</p>
+<p><b>26.</b> Tambem o sacerdote tomará um punhado da offerta de manjares, da offerta memorativa, e sobre o altar o queimará: e depois dará a beber a agua á mulher.</p>
+<p><b>27.</b> E, havendo-lhe dado a beber aquella agua, será que, se ela se tiver contaminado, e contra seu marido tiver trespassado, a agua amaldiçoante entrará n'ela para amargura, e o seu ventre se inchará, e a sua côxa descairá; e aquella mulher será por maldição no meio do seu povo.</p>
+<p><b>28.</b> E, se a mulher se não tiver contaminado, mas estiver limpa, então será livre, e conceberá semente.</p>
+<p><b>29.</b> Esta é a lei dos ciumes, quando a mulher, em poder de seu marido, se desviar e fôr contaminada;</p>
+<p><b>30.</b> Ou quando sobre o homem vier o espirito de ciumes, e tiver ciumes de sua mulher, apresente a mulher perante o Senhor, e o sacerdote n'ela execute toda esta lei.</p>
+<p><b>31.</b> E o homem será livre da iniquidade, porém a mulher levará a sua iniquidade.</p>
+<h3>Números 6</h3>
+<p><b>1.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>2.</b> Falla aos filhos d'Israel, e dize-lhes: Quando um homem ou mulher se tiver separado, fazendo voto de nazireo, para se separar ao Senhor,</p>
+<p><b>3.</b> De vinho e de bebida forte se apartará: vinagre de vinho, nem vinagre de bebida forte não beberá; nem beberá alguma beberagem d'uvas; nem uvas frescas nem seccas comerá.</p>
+<p><b>4.</b> Todos os dias do seu nazireado não comerá de coisa alguma, que se faz da vinha, desde os caroços até ás cascas.</p>
+<p><b>5.</b> Todos os dias do voto do seu nazireado sobre a sua cabeça não passará navalha: até que se cumpram os dias, que se separou ao Senhor, sancto será, deixando crescer as guedelhas do cabello da sua cabeça.</p>
+<p><b>6.</b> Todos os dias que se separar ao Senhor não se chegará a corpo d'um morto.</p>
+<p><b>7.</b> Por seu pai, ou por sua mãe, por seu irmão, ou por sua irmã, por elles se não contaminará, quando forem mortos; porquanto o nazireado do seu Deus está sobre a sua cabeça.</p>
+<p><b>8.</b> Todos os dias do seu nazireado sancto será ao Senhor.</p>
+<p><b>9.</b> E se o morto vier a morrer junto a ele por acaso, subitamente, que contaminasse a cabeça do seu nazireado, então no dia da sua purificação rapará a sua cabeça, e ao setimo dia a rapará.</p>
+<p><b>10.</b> E ao oitavo dia trará duas rolas, ou dois pombinhos, ao sacerdote, á porta da tenda da congregação:</p>
+<p><b>11.</b> E o sacerdote offerecerá um para expiação do peccado, e o outro para holocausto; e fará propiciação por ele, do que peccou no corpo morto: assim n'aquelle mesmo dia sanctificará a sua cabeça.</p>
+<p><b>12.</b> Então separará os dias do seu nazireado ao Senhor, e para expiação do trespasso trará um cordeiro d'um anno: e os dias antecedentes serão perdidos, porquanto o seu nazireado foi contaminado.</p>
+<p><b>13.</b> E esta é a lei do nazireo: no dia em que se cumprirem os dias do seu nazireado, tral-o-hão á porta da tenda da congregação:</p>
+<p><b>14.</b> E ele offerecerá a sua offerta ao Senhor, um cordeiro sem mancha d'um anno em holocausto, e uma cordeira sem mancha de um anno para expiação do peccado, e um carneiro sem mancha por offerta pacifica;</p>
+<p><b>15.</b> E um cesto de bolos asmos, bolos de flor de farinha com azeite, amassados, e coscorões asmos untados com azeite, como também a sua offerta de manjares, e as suas libações.</p>
+<p><b>16.</b> E o sacerdote os trará perante o Senhor, e sacrificará a sua expiação do peccado, e o seu holocausto:</p>
+<p><b>17.</b> Tambem sacrificará o carneiro em sacrificio pacifico ao Senhor, com o cesto dos bolos asmos: e o sacerdote offerecerá a sua offerta de manjares, e a sua libação.</p>
+<p><b>18.</b> Então o nazireo á porta da tenda da congregação rapará a cabeça do seu nazireado, e tomará o cabello da cabeça do seu nazireado, e o porá sobre o fogo que está debaixo do sacrificio pacifico.</p>
+<p><b>19.</b> Depois o sacerdote tomará a espadua cozida do carneiro, e um bolo asmo do cesto, e um coscorão asmo, e os porá nas mãos do nazireo, depois de haver rapado o seu nazireado.</p>
+<p><b>20.</b> E o sacerdote os moverá em offerta de movimento perante o Senhor; isto é sancto para o sacerdote, juntamente com o peito da offerta de movimento, e com a espadua da offerta alçada; e depois o nazireo beba vinho.</p>
+<p><b>21.</b> Esta é a lei do nazireo, que fizer voto da sua offerta ao Senhor pelo seu nazireado, além do que alcançar a sua mão: segundo o seu voto, que fizer, assim fará conforme á lei do seu nazireado.</p>
+<p><b>22.</b> E fallou o Senhor a Moysés, dizendo:</p>
+<p><b>23.</b> Falla a Aarão, e a seus filhos, dizendo: Assim abençoareis os filhos d'Israel, dizendo-lhes:</p>
+<p><b>24.</b> O Senhor te abençoe e te guarde:</p>
+<p><b>25.</b> O Senhor faça resplandecer o seu rosto sobre ti, e tenha misericordia de ti:</p>
+<p><b>26.</b> O Senhor sobre ti levante o seu rosto, e te dê a paz.</p>
+<p><b>27.</b> Assim porão o meu nome sobre os filhos d'Israel, e eu os abençoarei.</p>
   `
 
 };
