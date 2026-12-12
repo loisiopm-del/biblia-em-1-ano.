@@ -437,5 +437,110 @@ window.BIBLE_READINGS = {
 <p><b>15.</b> E Agar deu um filho a Abrão; e Abrão chamou o nome do seu filho que Agar dera à luz, Ismael.</p>
 <p><b>16.</b> E era Abrão da idade de oitenta e seis anos, quando Agar deu Ismael a Abrão.</p>
   `,
+  6: `
+<h3>Gênesis 17 — Deus estabelece sua aliança com Abraão</h3>
+<p><b>1.</b> Sendo pois Abrão da idade de noventa e nove anos, apareceu o Senhor a Abrão, e disse-lhe: Eu sou o Deus Todo-poderoso, anda em minha presença e sê perfeito:</p>
+<p><b>2.</b> E porei o meu concerto entre mim e ti, e te multiplicarei grandissimamente.</p>
+<p><b>3.</b> Então caiu Abrão sobre o seu rosto, e falou Deus com ele, dizendo:</p>
+<p><b>4.</b> Quanto a mim, eis o meu concerto, comtigo é e seràs o pai de uma multidão de nações;</p>
+<p><b>5.</b> E não se chamarà mais o teu nome Abrão, mas Abraão serà o teu nome; porque por pai da multidão de nações te tenho posto:</p>
+<p><b>6.</b> E te farei frutificar grandissimamente, e de ti farei nações, e reis sairão de ti:</p>
+<p><b>7.</b> E estabelecerei o meu concerto entre mim e ti e a tua semente depois de ti em suas gerações, por concerto perpétuo, para te ser a ti por Deus, e à tua semente depois de ti.</p>
+<p><b>8.</b> E te darei a ti, e à tua semente depois de ti, a terra de tuas peregrinações, toda a terra de Canaan em perpetua possessão, e ser-lhes-hei Deus.</p>
+<p><b>9.</b> Disse mais Deus a Abraão: Tu, porém, guardaràs o meu concerto, tu, e a tua semente depois de ti, nas suas gerações.</p>
+<p><b>10.</b> Este é o meu concerto, que guardareis entre mim e vós, e a tua semente depois de ti: Que todo o macho vos serà circuncidado.</p>
+<p><b>11.</b> E circuncidareis a carne do vosso prepúcio; e isto serà por signal do concerto entre mim e vós.</p>
+<p><b>12.</b> O filho de oito dias, pois, vos serà circuncidado, todo o macho nas vossas gerações: o nascido na casa, e o comprado por dinheiro a qualquer estrangeiro, que não for da tua semente.</p>
+<p><b>13.</b> Com effeito serà circuncidado o nascido em tua casa, e o comprado por teu dinheiro: e estarà o meu concerto na vossa carne por concerto perpétuo.</p>
+<p><b>14.</b> E o macho com prepúcio, cuja carne do prepúcio não estiver circuncidada, aquella alma serà extirpada dos seus povos; quebrantou o meu concerto.</p>
+<p><b>15.</b> Disse Deus mais a Abraão: A Sarai tua mulher não chamaràs mais pelo nome de Sarai, mas Sara serà o seu nome,</p>
+<p><b>16.</b> Porque eu a hei de abençoar, e te hei de dar a ti dela um filho; e a abençoarei, e serà mãe das nações; reis de povos sairão dela.</p>
+<p><b>17.</b> Então caiu Abraão sobre o seu rosto, e riu-se, e disse no seu coração: A um homem de cem anos ha de nascer um filho? e parirà Sara da idade de noventa anos?</p>
+<p><b>18.</b> E disse Abraão a Deus: Oxalà que viva Ismael diante de teu rosto!</p>
+<p><b>19.</b> E disse Deus: Na verdade, Sara tua mulher te parirà um filho, e chamaràs o seu nome Isaque, e com ele estabelecerei o meu concerto, por concerto perpétuo para a sua semente depois d'ele.</p>
+<p><b>20.</b> E emquanto a Ismael, também te tenho ouvido: eis aqui o tenho abençoado, e fal-o-hei frutificar, e fal-o-hei multiplicar grandissimamente: doze principes gerarà, e d'ele farei uma grande nação.</p>
+<p><b>21.</b> O meu concerto, porém, estabelecerei com Isaque, o qual Sara te parirà neste tempo determinado, no anno seguinte.</p>
+<p><b>22.</b> E acabou de fallar com ele, e saiu Deus de Abraão.</p>
+<p><b>23.</b> Então tomou Abraão a seu filho Ismael, e a todos os nascidos na sua casa, e a todos os comprados por seu dinheiro, todo o macho entre os homens da casa de Abraão; e circuncidou a carne do seu prepúcio, n'aquele mesmo dia, como Deus fallàra com ele.</p>
+<p><b>24.</b> E era Abraão da idade de noventa e nove anos, quando lhe foi circuncidada a carne do seu prepúcio.</p>
+<p><b>25.</b> E Ismael, seu filho, era da idade de treze anos, quando lhe foi circuncidada a carne do seu prepúcio.</p>
+<p><b>26.</b> N'este mesmo dia foi circuncidado Abraão e Ismael seu filho,</p>
+<p><b>27.</b> E todos os homens da sua casa, o nascido em casa, e o comprado por dinheiro do estrangeiro, foram circuncidados com ele.</p>
+
+<h3>Gênesis 18 — A visita dos três homens e a intercessão por Sodoma</h3>
+<p><b>1.</b> Depois apareceu-lhe o Senhor nos carvalhaes de Mamre, estando ele assentado à porta da tenda, quando tinha aquecido o dia.</p>
+<p><b>2.</b> E levantou os seus olhos, e olhou, e eis tres varões estavam em pé junto a ele. E vendo-os, correu da porta da tenda ao seu encontro, e inclinou-se à terra,</p>
+<p><b>3.</b> E disse; Meu Senhor, se agora tenho achado graça nos teus olhos, rogo-te que não passes de teu servo,</p>
+<p><b>4.</b> Que se traga jà uma pouca de àgua, e lavae os vossos pés, e recostae-vos debaixo desta arvore;</p>
+<p><b>5.</b> E trarei um bocado de pão, para que esforceis o vosso coração; depois passareis adiante, porquanto por isso chegastes até vosso servo. E disseram: Assim faze como tens dito.</p>
+<p><b>6.</b> E Abraão apressou-se em ir ter com Sara à tenda, e disse-lhe: Amassa depressa tres medidas de flor de farinha, e faze bolos.</p>
+<p><b>7.</b> E correu Abraão às vaccas, e tomou uma vitella tenra e boa, e deu-a ao moço, que se apressou era preparal-a.</p>
+<p><b>8.</b> E tomou manteiga e leite, e a vitella que tinha preparado, e poz tudo diante d'eles, e ele estava em pé junto a eles debaixo da arvore; e comeram.</p>
+<p><b>9.</b> E disseram-lhe: Onde està Sara, tua mulher? E ele disse: Eil-a ahi està na tenda.</p>
+<p><b>10.</b> E disse: Certamente tornarei a ti por este tempo da vida; e eis que Sara tua mulher terà um filho. E ouviu-o Sara à porta da tenda, que estava atrás d'ele.</p>
+<p><b>11.</b> E eram Abraão e Sara jà velhos, e adiantados em idade; jà a Sara havia cessado o costume das mulheres.</p>
+<p><b>12.</b> Assim pois riu-se Sara consigo, dizendo: Terei ainda deleite depois de haver envelhecido, sendo também o meu senhor jà velho?</p>
+<p><b>13.</b> E disse o Senhor a Abraão: Porque se riu Sara, dizendo: Na verdade parirei eu ainda, havendo jà envelhecido?</p>
+<p><b>14.</b> Haveria coisa alguma difícil ao Senhor? Ao tempo determinado tornarei a ti por este tempo da vida, e Sara terà um filho.</p>
+<p><b>15.</b> E Sara negou, dizendo: Não me ri: porquanto temeu. E ele disse: Não digas isso, porque te riste.</p>
+<p><b>16.</b> E levantaram-se aqueles varões d'ali, e olharam para a banda de Sodoma; e Abraão ia com eles, acompanhando-os.</p>
+<p><b>17.</b> E disse o Senhor: Occultarei eu a Abraão o que faço?</p>
+<p><b>18.</b> Visto que Abraão certamente virà a ser uma grande e poderosa nação, e n'ele serão bemditas todas as nações da terra.</p>
+<p><b>19.</b> Porque eu o tenho conhecido, que ele ha de ordenar a seus filhos e a sua casa depois d'ele, para que guardem o caminho do Senhor, para obrar com justiça e juízo: para que o Senhor faça vir sobre Abraão o que àcerca d'ele tem fallado.</p>
+<p><b>20.</b> Disse mais o Senhor: Porquanto o clamor de Sodoma e Gomorra se tem multiplicado, e porquanto o seu peccado se tem aggravado muito,</p>
+<p><b>21.</b> Descerei agora, e verei se com effeito tem praticado segundo o seu clamor, que é vindo até mim; e se não, sabel-o-hei.</p>
+<p><b>22.</b> Então viraram aqueles varões o rosto d'ali, e foram-se para Sodoma; mas Abraão ficou ainda em pé diante da face do Senhor.</p>
+<p><b>23.</b> E chegou-se Abraão, dizendo: Destruiràs também o justo com o impio?</p>
+<p><b>24.</b> Se porventura houver cincoenta justos na cidade, destruil-os-has também, e não pouparàs o lugar por causa dos cincoenta justos que estão dentro dela?</p>
+<p><b>25.</b> Longe de ti que faças tal coisa, que mates o justo com o impio: que o justo seja como o impio, longe de ti seja. Não faria justiça o Juiz de toda a terra?</p>
+<p><b>26.</b> Então disse o Senhor: Se eu em Sodoma achar cincoenta justos dentro da cidade, pouparei a todo o lugar por amor d'eles.</p>
+<p><b>27.</b> E respondeu Abraão, dizendo: Eis que agora me atrevi a fallar ao Senhor, ainda que sou pó e cinza:</p>
+<p><b>28.</b> Porventura faltarão de cincoenta justos cinco; destruiràs por aqueles cinco toda a cidade? E disse: Não a destruirei, se eu achar ali quarenta e cinco.</p>
+<p><b>29.</b> E continuou ainda a fallar-lhe, e disse: Porventura se acharão ali quarenta. E disse: Não o farei por amor dos quarenta.</p>
+<p><b>30.</b> Disse mais: Ora não se ire o Senhor, se eu ainda fallar: Porventura se acharão ali trinta. E disse: Não o farei se achar ali trinta.</p>
+<p><b>31.</b> E disse: Eis que agora me atrevi a fallar ao Senhor: Porventura se acharão ali vinte. E disse: Não a destruirei por amor dos vinte.</p>
+<p><b>32.</b> Disse mais: Ora não se ire o Senhor, que ainda só mais esta vez fallo: Porventura se acharão ali dez. E disse: Não a destruirei por amor dos dez.</p>
+<p><b>33.</b> E foi-se o Senhor, quando acabou de fallar a Abraão: e Abraão tornou-se ao seu lugar.</p>
+
+<h3>Gênesis 19 — A destruição de Sodoma e Gomorra</h3>
+<p><b>1.</b> E vieram os dois anjos a Sodoma à tarde, e estava Ló assentado à porta de Sodoma; e vendo-os Ló, levantou-se ao seu encontro, e inclinou-se com o rosto à terra;</p>
+<p><b>2.</b> E disse: Eis agora, meus senhores, entrae, peço-vos, em casa de vosso servo, e passae nela a noite, e lavae os vossos pés; e de madrugada vos levantareis, e ireis vosso caminho. E eles disseram: Não, antes na rua passaremos a noite.</p>
+<p><b>3.</b> E porfiou com eles muito, e vieram com ele, e entraram em sua casa: e fez-lhes banquete, e cozeu bolos sem levadura, e comeram.</p>
+<p><b>4.</b> E antes que se deitassem, cercaram a casa, os varões daquela cidade, os varões de Sodoma, desde o moço até ao velho; todo o povo de todos os bairros.</p>
+<p><b>5.</b> E chamaram a Ló, e disseram-lhe: Onde estão os varões que a ti vieram n'esta noite? Tral-os fora a nós, para que os conheçamos.</p>
+<p><b>6.</b> Então saiu Ló a eles à porta, e fechou a porta atrás de si,</p>
+<p><b>7.</b> E disse: Meus irmãos, rogo-vos que não façaes mal:</p>
+<p><b>8.</b> Eis aqui, duas filhas tenho, que ainda não conheceram varão; fora vol-as trarei, e fareis delas como bom for nos vossos olhos; sómente nada façaes a estes varões, porque por isso vieram à sombra do meu telhado.</p>
+<p><b>9.</b> Elles porém disseram: Sae d'ali. Disseram mais: Como estrangeiro este individuo veio aqui habitar, e quereria ser juiz em tudo? Agora te faremos mais mal a ti do que a eles. E arremessaram-se sobre o varão, sobre Ló, e aproximaram-se para arrombar a porta.</p>
+<p><b>10.</b> Aqueles varões porém estenderam a sua mão, e fizeram entrar a Ló consigo na casa, e fecharam a porta;</p>
+<p><b>11.</b> E feriram de cegueira os varões que estavam à porta da casa, desde o menor até ao maior, de maneira que se cansaram para achar a porta.</p>
+<p><b>12.</b> Então disseram aqueles varões a Ló: Tens alguem mais aqui? teu genro, e teus filhos, e tuas filhas, e todos quantos tens n'esta cidade, tira-os fora deste lugar;</p>
+<p><b>13.</b> Porque nós vamos destruir este lugar, porque o seu clamor tem engrossado diante da face do Senhor, e o Senhor nos enviou a destruil-o.</p>
+<p><b>14.</b> Então saiu Ló, e falou a seus genros, aos que haviam de tomar as suas filhas, e disse: Levantae-vos, saí deste lugar; porque o Senhor ha de destruir a cidade. Foi tido porém por zombador aos olhos de seus genros.</p>
+<p><b>15.</b> E ao amanhecer os anjos apertaram com Ló, dizendo: Levanta-te, toma tua mulher, e tuas duas filhas que aqui estão, para que não pereças na injustiça desta cidade.</p>
+<p><b>16.</b> Elle porém demorava-se, e aqueles varões lhe pegaram pela mão, e pela mão de sua mulher, e pela mão de suas duas filhas, sendo-lhe o Senhor misericordioso, e tiraram-o, e puzeram-o fora da cidade.</p>
+<p><b>17.</b> E aconteceu que, tirando-os fora, disse: Escapa-te por tua vida; não olhes para trás de ti, e não pares em toda esta campina; escapa là para o monte, para que não pereças.</p>
+<p><b>18.</b> E Ló disse-lhe: Ora não, Senhor!</p>
+<p><b>19.</b> Eis que agora o teu servo tem achado graça aos teus olhos, e engrandeceste a tua misericórdia que a mim me fizeste, para guardar a minha alma em vida: e eu não posso escapar no monte, para que porventura não me apanhe este mal, e eu morra.</p>
+<p><b>20.</b> Eis que agora esta cidade està perto, para fugir para là, e é pequena: ora para ali me escaparei (não é pequena?), para que minha alma viva.</p>
+<p><b>21.</b> E disse-lhe: Eis aqui, tenho-te acceitado também neste negocio, para não derribar esta cidade, de que fallaste:</p>
+<p><b>22.</b> Apressa-te, escapa-te para ali; porque nada poderei fazer, emquanto não tiveres ali chegado. Por isso se chamou o nome da cidade Zoar.</p>
+<p><b>23.</b> Saiu o sol sobre a terra, quando Ló entrou em Zoar.</p>
+<p><b>24.</b> Então o Senhor fez chover enxofre e fogo, do Senhor desde os céus, sobre Sodoma e Gomorra;</p>
+<p><b>25.</b> E derribou aquellas cidades, e toda aquella campina, e todos os moradores daquelas cidades, e o que nascia da terra.</p>
+<p><b>26.</b> E a mulher de Ló olhou para trás d'ele, e ficou convertida numa estatua de sal.</p>
+<p><b>27.</b> E Abraão levantou-se aquella mesma manhã, de madrugada, e foi para aquele lugar onde estivera diante da face do Senhor;</p>
+<p><b>28.</b> E olhou para Sodoma e Gomorra, e para toda a terra da campina; e viu, e eis que o fumo da terra subia, como o fumo de uma fornalha.</p>
+<p><b>29.</b> E aconteceu que, destruindo Deus as cidades da campina, Deus se lembrou de Abraão, e tirou a Ló do meio da destruição, derribando aquellas cidades em que Ló habitara.</p>
+<p><b>30.</b> E subiu Ló de Zoar, e habitou no monte, e as suas duas filhas com ele; porque temia de habitar em Zoar; e habitou numa caverna, ele e as suas duas filhas.</p>
+<p><b>31.</b> Então a primogênita disse à menor: Nosso pai é jà velho, e não ha varão na terra que entre a nós, segundo o costume de toda a terra;</p>
+<p><b>32.</b> Vem, demos de beber vinho a nosso pai, e deitemo-nos com ele, para que em vida conservemos semente de nosso pai.</p>
+<p><b>33.</b> E deram de beber vinho a seu pai n'aquella noite; e veio a primogênita, e deitou-se com seu pai, e não sentiu ele quando ella se deitou, nem quando se levantou.</p>
+<p><b>34.</b> E sucedeu, no outro dia, que a primogênita disse à menor: Vês aqui, eu jà hontem à noite me deitei com meu pai: demos-lhe de beber vinho também esta noite, e então entra tu, deita-te com ele, para que em vida conservemos semente de nosso pai.</p>
+<p><b>35.</b> E deram de beber vinho a seu pai, também n'aquella noite; e levantou-se a menor, e deitou-se com ele; e não sentiu ele quando ella se deitou, nem quando se levantou.</p>
+<p><b>36.</b> E conceberam as duas filhas de Ló de seu pai.</p>
+<p><b>37.</b> E pariu a primogênita um filho, e chamou o seu nome Moabe; este é o pai dos moabitas, até ao dia d'hoje.</p>
+<p><b>38.</b> E a menor também pariu um filho, e chamou o seu nome Benammi; este é o pai dos filhos de Amom, até o dia d'hoje.</p>
+  `,
 
 };
