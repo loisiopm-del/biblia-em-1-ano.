@@ -750,6 +750,151 @@ window.BIBLE_READINGS = {
   <p><b>32.</b> E disse Esaú: Eis que estou a ponto de morrer, e para que me servirá logo a primogenitura?</p>
   <p><b>33.</b> Então disse Jacó: Jura-me hoje. E jurou-lhe e vendeu a sua primogenitura a Jacó.</p>
   <p><b>34.</b> E Jacó deu pão a Esaú e o guisado das lentilhas; e comeu, e bebeu, e levantou-se, e foi-se. Assim desprezou Esaú a sua primogenitura.</p>
+<h3>Gênesis 26 — Isaac vae a Gerar por causa da fome</h3>
+<p><b>1.</b> E havia fome na terra, além da primeira fome, que foi nos dias de Abraão: por isso foi-se Isaque a Abimelech, rei dos filisteus, em Gerar.</p>
+<p><b>2.</b> E apareceu-lhe o Senhor, e disse: Não desças ao Egito; habita na terra que eu te disser:</p>
+<p><b>3.</b> Peregrina n’esta terra, e serei contigo, e te abençoarei; porque a ti e à tua semente darei todas estas terras, e confirmarei o juramento que tenho jurado a Abraão teu pae;</p>
+<p><b>4.</b> E multiplicarei a tua semente como as estrelas dos céus, e darei à tua semente todas estas terras; e em tua semente serão bemditas todas as nações da terra;</p>
+<p><b>5.</b> Porquanto Abraão obedeceu à minha voz, e guardou o meu mandado, os meus preceitos, os meus estatutos, e as minhas leis.</p>
+<p><b>6.</b> Assim habitou Isaque em Gerar.</p>
+<p><b>7.</b> E perguntando-lhe os homens d’aquele lugar ácerca de sua mulher, disse: É minha irmã; porque temia de dizer: É minha mulher; para que porventura (dizia ele) me não matem os homens d’aquele lugar por amor de Rebeca; porque era formosa à vista.</p>
+<p><b>8.</b> E aconteceu que, como ele esteve ali muitoto tempo, Abimelech rei dos filisteus olhou por uma janela, e viu, e eis que Isaque estava brincando com Rebeca sua mulher.</p>
+<p><b>9.</b> Então chamou Abimelech a Isaque, e disse: Eis que na verdade é tua mulher; como pois disseste: É minha irmã? E disse-lhe Isaque: Porque eu dizia: Para que eu porventura não morra por causa dela.</p>
+<p><b>10.</b> E disse Abimelech: Que é isto que nos fizeste? Facilmente se teria deitado alguem deste povo com a tua mulher, e tu terias trazido sobre nós um delicto.</p>
+<p><b>11.</b> E mandou Abimelech a todo o povo, dizendo: Qualquer que tocar a este homem ou a sua mulher, certamente morrerà.</p>
+<p><b>12.</b> E semeou Isaque n’aquela mesma terra, e achou naquele mesmo anno cem medidas, porque o Senhor o abençoava.</p>
+<p><b>13.</b> E engrandeceu-se o homem, e ia-se engrandecendo, até que se tornou muito grande;</p>
+<p><b>14.</b> E tinha possessão d’ovelhas, e possessão de vaccas, e muitota gente de serviço, de maneira que os filisteus o invejavam.</p>
+<p><b>15.</b> E todos os poços, que os servos de seu pae tinham cavado nos dias de seu pae Abraão, os filisteus entulharam e encheram de terra.</p>
+<p><b>16.</b> Disse tambem Abimelech a Isaque: Aparta-te de nós; porque muitoto mais poderoso te tens feito do que nós.</p>
+<p><b>17.</b> Então Isaque foi-se dali e fez o seu assento no valle de Gerar, e habitou là.</p>
+<p><b>18.</b> E tornou Isaque, e cavou os poços de água que cavaram nos dias de Abraão seu pae, e que os filisteus taparam depois da morte de Abraão, e chamou-os pelos nomes que os chamara seu pae.</p>
+<p><b>19.</b> Cavaram pois os servos de Isaque naquele valle, e acharam ali um poço de águas vivas.</p>
+<p><b>20.</b> E os pastores de Gerar porfiaram com os pastores de Isaque, dizendo. Esta agua é nossa. Por isso chamou o nome d’aquele poço Esek, porque contenderam com ele.</p>
+<p><b>21.</b> Então cavaram outro poço, e tambem porfiaram sobre ele: por isso chamou o seu nome Sitnah.</p>
+<p><b>22.</b> E partiu dali, e cavou outro poço, e não porfiaram sobre ele: por isso chamou o seu nome Rehoboth, e disse: Porque agora nos alargou o Senhor, e crescemos n’esta terra.</p>
+<p><b>23.</b> Depois subiu dali a Berseba,</p>
+<p><b>24.</b> E apareceu-lhe o Senhor n’aquela mesma noite, e disse: Eu sou o Deus de Abraão teu pae: não temas, porque eu sou contigo, e abençoar-te-hei, e multiplicarei a tua semente por amor de Abraão meu servo.</p>
+<p><b>25.</b> Então edificou ali um altar, e invocou o nome do Senhor, e armou ali a sua tenda; e os servos de Isaque cavaram ali um poço.</p>
+<p><b>26.</b> E Abimelech veio a ele de Gerar, com Ahuzzath seu amigo, e Phichol, principe do seu exercito.</p>
+<p><b>27.</b> E disse-lhes Isaque: Porque viestes a mim, pois que vós me aborreceis, e me enviastes de vós?</p>
+<p><b>28.</b> E eles disseram: Havemos visto, na verdade, que o Senhor é contigo, pelo que dissemos: Haja agora juramento entre nós, entre nós e ti; e façamos concerto contigo,</p>
+<p><b>29.</b> Que nos não faças mal, como nós te não temos tocado, e como te fizemos somente bem, e te deixámos ir em paz. Agora tu és o bendito do Senhor.</p>
+<p><b>30.</b> Então lhes fez um banquete, e comeram e beberam;</p>
+<p><b>31.</b> E levantaram-se de madrugada, e juraram um ao outro; depois os despediu Isaque, e despediram-se d’ele em paz.</p>
+<p><b>32.</b> E aconteceu naquele mesmo dia que vieram os servos de Isaque, e anunciaram-lhe ácerca do negocio do peço, que tinham cavado; e disseram-lhe: Temos achado agua.</p>
+<p><b>33.</b> E chamou-o Seba: por isso é o nome d’aquela cidade Berseba até o dia de hoje.</p>
+<p><b>34.</b> Ora sendo Esaú da idade de quarenta annos, tomou por mulher a Judith, filha de Beeri, hetheo, e a Basmath filha de Elon, hetheo.</p>
+<p><b>35.</b> E estas foram a Isaque e a Rebeca uma amargura de espirito.</p>
+
+  `,
+  9: `
+<h3>Gênesis 27 — Isaac manda Esaú fazer-lhe um guisado</h3>
+<p><b>1.</b> E aconteceu que, como Isaque envelheceu, e os seus olhos se escureceram, de maneira que não podia ver, chamou a Esaú, seu filho mais velho, e disse-lhe: Meu filho. E ele lhe disse: Eis-me aqui.</p>
+<p><b>2.</b> E ele disse: Eis que jà agora estou velho, e não sei o dia da minha morte;</p>
+<p><b>3.</b> Agora pois, toma as tuas armas, a tua aljava e o teu arco, e sae ao campo, e apanha para mim alguma caça,</p>
+<p><b>4.</b> E faze-me um guisado saboroso, como eu o amo, e traze-m’o, para que eu coma; para que minha alma te abençoe, antes que morra.</p>
+<p><b>5.</b> E Rebeca escutou quando Isaque falava ao seu filho Esaú: e foi-se Esaú ao campo, para apanhar caça que havia de trazer.</p>
+<p><b>6.</b> Então falou Rebeca a Jacó seu filho, dizendo: Eis que tenho ouvido o teu pae que falava com Esaú teu irmão, dizendo:</p>
+<p><b>7.</b> Traze-me caça, e faze-me um guisado saboroso, para que eu coma, e te abençoe diante da face do Senhor, antes da minha morte.</p>
+<p><b>8.</b> Agora pois, filho meu, ouve a minha voz n’aquillo que eu te mando:</p>
+<p><b>9.</b> Vae agora ao rebanho, e traze-me de là dois bons cabritos das cabras, e eu farei d’eles um guisado saboroso para teu pae, como ele ama,</p>
+<p><b>10.</b> E leval-o-has a teu pae, para que o coma; para que te abençoe antes da sua morte.</p>
+<p><b>11.</b> Então disse Jacó a Rebeca, sua mãe: Eis que Esaú meu irmão é homem cabelludo, e eu homem liso;</p>
+<p><b>12.</b> Porventura me apalparà o meu pae, e serei em seus olhos enganador: assim trarei eu sobre mim maldição, e não bênção.</p>
+<p><b>13.</b> E disse-lhe sua mãe: Meu filho, sobre mim seja a tua maldição; somente obedece à minha voz, e vai, traze-m’os.</p>
+<p><b>14.</b> E foi, e tomou-os, e trouxe-os a sua mãe; e sua mãe fez um guisado saboroso, como seu pae amava.</p>
+<p><b>15.</b> Depois tomou Rebeca os vestidos de gala de Esaú, seu filho mais velho, que tinha comsigo em casa, e vestiu a Jacó, seu filho menor;</p>
+<p><b>16.</b> E com as peles dos cabritos das cabras cobriu as suas mãos e a lisura do seu pescoço;</p>
+<p><b>17.</b> E deu o guisado saboroso, e o pão que tinha preparado, na mão de Jacó seu filho.</p>
+<p><b>18.</b> E veio ele a seu pae, e disse: Meu pae! E ele disse: Eis-me aqui; quem és tu, meu filho?</p>
+<p><b>19.</b> E Jacó disse a seu pae: Eu sou Esaú, teu primogênito; tenho feito como me disseste: levanta-te agora, assenta-te, e come da minha caça, para que a tua alma me abençoe.</p>
+<p><b>20.</b> Então disse Isaque a seu filho: Como é isto, que tão cedo a achaste, filho meu? E ele disse: Porque o Senhor teu Deus a mandou ao meu encontro.</p>
+<p><b>21.</b> E disse Isaque a Jacó: Chega-te agora, para que te apalpe, meu filho, se és meu filho Esaú mesmo, ou não.</p>
+<p><b>22.</b> Então se chegou Jacó a Isaque seu pae, que o apalpou, e disse: A voz é a voz de Jacó, porém as mãos são as mãos de Esaú.</p>
+<p><b>23.</b> E não o conheceu, porquanto as suas mãos estavam cabelludas, como as mãos de Esaú seu irmão: e abençoou-o.</p>
+<p><b>24.</b> E disse: És tu meu filho Esaú mesmo? E ele disse: Eu sou.</p>
+<p><b>25.</b> Então disse: Faze chegar isso perto de mim, para que coma da caça de meu filho; para que a minha alma te abençoe. E chegou-lh’o, e comeu; trouxe-lhe tambem vinho, e bebeu.</p>
+<p><b>26.</b> E disse-lhe Isaque seu pae: Ora chega-te, e beija-me, filho meu.</p>
+<p><b>27.</b> E chegou-se, e beijou-o; então cheirou o cheiro dos seus vestidos, e abençoou-o, e disse: Eis que o cheiro do meu filho é como o cheiro do campo, que o Senhor abençoou:</p>
+<p><b>28.</b> Assim pois te dê Deus do orvalho dos céus, e das gorduras da terra, e abundância de trigo e de mosto:</p>
+<p><b>29.</b> Sirvam-te povos, e nações se incurvem a ti: sê senhor de teus irmãos, e os filhos da tua mãe se incurvem a ti: malditos sejam os que te amaldiçoarem, e benditos sejam os que te abençoarem.</p>
+<p><b>30.</b> E aconteceu que, acabando Isaque de abençoar a Jacó, apenas Jacó acabava de sair da face de Isaque seu pae, veio Esaú, seu irmão, da sua caça;</p>
+<p><b>31.</b> E fez tambem ele um guisado saboroso, e trouxe-o a seu pae; e disse a seu pae: Levanta-te, meu pae, e come da caça de teu filho, para que me abençoe a tua alma.</p>
+<p><b>32.</b> E disse-lhe Isaque seu pae: Quem és tu? E ele disse: Eu sou teu filho, o teu primogênito, Esaú.</p>
+<p><b>33.</b> Então estremeceu Isaque de um estremecimento muitoto grande; e disse: Quem, pois, é aquele que apanhou a caça, e m’a trouxe? e comi de tudo, antes que tu viesses, e abençoei-o: tambem serà bendito.</p>
+<p><b>34.</b> Esaú, ouvindo as palavras de seu pae, bradou com grande e muito amargo brado, e disse a seu pae: Abençoa-me tambem a mim, meu pae.</p>
+<p><b>35.</b> E ele disse: Veiu o teu irmão com subtileza, e tomou a tua bênção.</p>
+<p><b>36.</b> Então disse ele: Não foi o seu nome justamente chamado Jacó, por isso que jà duas vezes me enganou? a minha primogenitura me tomou, e eis que agora me tomou a minha bênção. Mais disse: Não reservaste pois para mim bênção alguma?</p>
+<p><b>37.</b> Então respondeu Isaque, e disse a Esaú: Eis que o tenho posto por senhor sobre ti, e todos os seus irmãos lhe tenho dado por servos: e de trigo e de mosto o tenho fortalecido;—que te farei pois agora a ti, meu filho?</p>
+<p><b>38.</b> E disse Esaú a seu pae: Tens uma só bênção, meu pae? abençoa-me tambem a mim, meu pae. E levantou Esaú a sua voz, e chorou.</p>
+<p><b>39.</b> Então respondeu Isaque seu pae, e disse-lhe: Eis que nas gorduras da terra serà a tua habitação, e do orvalho dos céus do alto serás abençoado,</p>
+<p><b>40.</b> E pela tua espada viverás, e ao teu irmão servirás. Acontecerà, porém, que quando te senhoreares, então sacudirás o seu jugo do teu pescoço.</p>
+<p><b>41.</b> E aborreceu Esaú a Jacó por causa d’aquela bênção, com que seu pae o tinha abençoado; e Esaú disse no seu coração: Chegar-se-hão os dias de luto de meu pae: e matarei a Jacó meu irmão.</p>
+<p><b>42.</b> E foram denunciadas a Rebeca estas palavras de Esaú, seu filho mais velho; e ela enviou, e chamou a Jacó seu filho menor, e disse-lhe: Eis que Esaú teu irmão se consola a teu respeito, propondo-se matar-te.</p>
+<p><b>43.</b> Agora pois, meu filho, ouve a minha voz, e levanta-te; acolhe-te a Labão meu irmão, em Harã,</p>
+<p><b>44.</b> E mora com ele alguns dias, até que passe o furor de teu irmão;</p>
+<p><b>45.</b> Até que se desvie de ti a ira de teu irmão, e se esqueça do que lhe fizeste: então enviarei, e te farei vir de lá; porque seria eu desfilhada tambem de vós ambos n’um mesmo dia?</p>
+<p><b>46.</b> E disse Rebeca a Isaque: Enfadada estou da minha vida, por causa das filhas de Heth; se Jacó tomar mulher das filhas de Heth, como estas são das filhas d’esta terra, para que me serà a vida?</p>
+<h3>Gênesis 28 — Isaac manda Jacob a Paddan-aram</h3>
+<p><b>1.</b> E Isaque chamou a Jacó, e abençoou-o, e ordenou-lhe, e disse-lhe: Não tomes mulher de entre as filhas de Canaã:</p>
+<p><b>2.</b> Levanta-te, vai a Paddan-aram, à casa de Betuel, pae de tua mãe, e toma de là uma mulher das filhas de Labão, irmão de tua mãe;</p>
+<p><b>3.</b> E Deus Todo-poderoso te abençoe, e te faça frutificar, e te multiplique, para que sejas uma multidão de povos;</p>
+<p><b>4.</b> E te dê abênção de Abraão, a ti e à tua semente contigo, para que em herança possuas a terra de tuas peregrinações, que Deus deu a Abraão.</p>
+<p><b>5.</b> Assim enviou Isaque a Jacó, o qual se foi a Paddan-aram, a Labão, filho de Betuel arameo, irmão de Rebeca, mãe de Jacó e de Esaú.</p>
+<p><b>6.</b> Vendo pois Esaú que Isaque abençoára a Jacó, e o enviára a Paddan-aram, para tomar mulher para si dali, e que, abençoando-o, lhe ordenara, dizendo: Não tomes mulher das filhas de Canaã;</p>
+<p><b>7.</b> E que Jacó obedecera a seu pae e a sua mãe, e se fora a Paddan-aram;</p>
+<p><b>8.</b> Vendo tambem Esaú que as filhas de Canaã eram más aos olhos de Isaque seu pae,</p>
+<p><b>9.</b> Foi-se Esaú a Ishmael, e tomou para si por mulher, além das suas mulheres, a Mahalath filha de Ishmael, filho de Abraão, irmã de Nebajoth.</p>
+<p><b>10.</b> Partiu pois Jacó de Berseba, e foi-se a Harã;</p>
+<p><b>11.</b> E chegou a um lugar onde passou a noite, porque jà o sol era posto; e tomou uma das pedras d’aquele lugar, e a poz por sua cabeceira, e deitou-se naquele lugar,</p>
+<p><b>12.</b> E sonhou: e eis uma escada era posta na terra, cujo topo tocava nos céus: e eis que os anjos de Deus subiam e desciam por ela;</p>
+<p><b>13.</b> E eis que o Senhor estava em cima dela, e disse: Eu sou o Senhor, o Deus de Abraão teu pae, e o Deus de Isaque: esta terra, em que estás deitado, t’a darei a ti e à tua semente:</p>
+<p><b>14.</b> E a tua semente serà como o pó da terra, e estender-se-ha ao occidente, e ao oriente, e ao norte, e ao sul, e em ti e na tua semente serão bemditas todas as famílias da terra:</p>
+<p><b>15.</b> E eis que estou contigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra: porque te não deixarei, até que te haja feito o que te tenho dito.</p>
+<p><b>16.</b> Acordado pois Jacó do seu somno, disse: Na verdade o Senhor està neste lugar; e eu não o sabia.</p>
+<p><b>17.</b> E temeu, e disse: Quão terrivel é este lugar! Este não é outro lugar senão a casa de Deus; e este é a porta dos céus.</p>
+<p><b>18.</b> Então levantou-se Jacó pela manhã de madrugada, e tomou a pedra que tinha posto por sua cabeceira, e a poz por columna, e derramou azeite em cima dela.</p>
+<p><b>19.</b> E chamou o nome d’aquele lugar Bethel: o nome porém d’aquela cidade d’antes era Luz.</p>
+<p><b>20.</b> E Jacó votou um voto, dizendo: Se Deus for comigo, e me guardar n’esta viagem que faço, e me der pão para comer, e vestidos para vestir;</p>
+<p><b>21.</b> E eu em paz tornar à casa de meu pae, o Senhor me serà por Deus;</p>
+<p><b>22.</b> E esta pedra que tenho posto por columna serà casa de Deus; e de tudo quanto me deres, certamente te darei o dizimo.</p>
+<h3>Gênesis 29 — Jacob chega ao poço de Haran</h3>
+<p><b>1.</b> Então poz-se Jacó a pé, e foi-se à terra dos filhos de oriente;</p>
+<p><b>2.</b> E olhou, e eis um poço no campo, e eis tres rebanhos d’ovelhas que estavam deitados junto a ele; porque d’aquele poço davam de beber aos rebanhos: e havia uma grande pedra sobre a bocca do poço.</p>
+<p><b>3.</b> E ajuntavam ali todos os rebanhos, e removiam a pedra de sobre a bocca do poço, e davam de beber ás ovelhas: e tornavam a pôr a pedra sobre a bocca do poço, no seu lugar.</p>
+<p><b>4.</b> E disse-lhes Jacó: Meus irmãos, d’onde sois? E disseram: Somos de Harã.</p>
+<p><b>5.</b> E ele lhes disse: Conheceis a Labão, filho de Nachor? E disseram: Conhecemos.</p>
+<p><b>6.</b> Disse-lhes mais: Està ele bem? E disseram: Està bem, e eis aqui Raquel sua filha, que vem com as ovelhas.</p>
+<p><b>7.</b> E ele disse: Eis que ainda é muitoto dia, não é tempo de ajuntar o gado; dae de beber ás ovelhas, e ide, apascentae-as.</p>
+<p><b>8.</b> E disseram: Não podemos, até que todos os rebanhos se ajuntem, e removam a pedra de sobre a bocca do poço, para que demos de beber ás ovelhas.</p>
+<p><b>9.</b> Estando ele ainda falando com eles, veio Raquel com as ovelhas de seu pae: porque ela era pastora.</p>
+<p><b>10.</b> E aconteceu que, vendo Jacó a Raquel, filha de Labão, irmão de sua mãe, e as ovelhas de Labão, irmão de sua mãe, chegou Jacó, e revolveu a pedra de sobre a bocca do poço, e deu de beber ás ovelhas de Labão, irmão de sua mãe.</p>
+<p><b>11.</b> E Jacó beijou a Raquel, e levantou a sua voz, e chorou.</p>
+<p><b>12.</b> E Jacó anunciou a Raquel que era irmão de seu pae, e que era filho de Rebeca: então ela correu, e o anunciou a seu pae.</p>
+<p><b>13.</b> E aconteceu que, ouvindo Labão as novas de Jacó, filho de sua irmã, correu-lhe ao encontro, e abraçou-o, e beijou-o, e levou-o à sua casa: e contou ele a Labão todas estas coisas.</p>
+<p><b>14.</b> Então Labão disse-lhe: Verdadeiramente és tu o meu osso e a minha carne. E ficou com ele um mez inteiro.</p>
+<p><b>15.</b> Depois disse Labão a Jacó: Porque tu és meu irmão, has de servir-me de graça? declara-me qual serà o teu salario.</p>
+<p><b>16.</b> E Labão tinha duas filhas; o nome da mais velha era Lia, e o nome da menor Raquel.</p>
+<p><b>17.</b> Lia porém tinha olhos tenros, mas Raquel era de formoso semblante e formosa à vista.</p>
+<p><b>18.</b> E Jacó amava a Raquel, e disse: Sete annos te servirei por Raquel, tua filha menor.</p>
+<p><b>19.</b> Então disse Labão: Melhor é que eu t’a dê, do que eu a dê a outro homem: fica comigo.</p>
+<p><b>20.</b> Assim serviu Jacó sete annos por Raquel; e foram aos seus olhos como poucos dias, pelo muitoto que a amava.</p>
+<p><b>21.</b> E disse Jacó a Labão: Dá-me minha mulher, porque meus dias são cumpridos, para que eu entre a ela.</p>
+<p><b>22.</b> Então ajuntou Labão a todos os homens d’aquele lugar, e fez um banquete.</p>
+<p><b>23.</b> E aconteceu, à tarde, que tomou Lia sua filha, e trouxe-lh’a: e entrou a ela.</p>
+<p><b>24.</b> E Labão deu sua serva Zilpah a Lia sua filha por serva.</p>
+<p><b>25.</b> E aconteceu pela manhã, eis que era Lia; pelo que disse a Labão: Porque me fizeste isso? não te tenho servido por Raquel? porque pois me enganaste?</p>
+<p><b>26.</b> E disse Labão: Não se faz assim no nosso lugar, que a menor se dê antes da primogenita.</p>
+<p><b>27.</b> Cumpre a semana d’esta; então te daremos tambem a outra, pelo serviço que ainda outros sete annos servires comigo.</p>
+<p><b>28.</b> E Jacó fez assim: e cumpriu a semana d’esta: então lhe deu por mulher Raquel sua filha.</p>
+<p><b>29.</b> E Labão deu sua serva Bilha por serva a Raquel, sua filha.</p>
+<p><b>30.</b> E entrou tambem a Raquel, e amou tambem a Raquel mais do que a Lia; e serviu com ele ainda outros sete annos.</p>
+<p><b>31.</b> Vendo pois o Senhor que Lia era aborrecida, abriu a sua madre; porém Raquel era esteril.</p>
+<p><b>32.</b> E concebeu Lia, e pariu um filho, e chamou o seu nome Ruben, porque disse: Porque o Senhor attendeu à minha afflicção, por isso agora me amarà o meu marido.</p>
+<p><b>33.</b> E concebeu outra vez, e pariu um filho, dizendo: Porquanto o Senhor ouviu que eu era aborrecida, me deu tambem este; e chamou o seu nome Simeão.</p>
+<p><b>34.</b> E concebeu outra vez, e pariu um filho, dizendo: Agora esta vez se ajuntarà meu marido comigo, porque tres filhos lhe tenho parido: por isso chamou o seu nome Levi.</p>
+<p><b>35.</b> E concebeu outra vez, e pariu um filho, dizendo: Esta vez louvarei ao Senhor. Por isso chamou o seu nome Judah: e cessou de parir.</p>
   `
 
 };
