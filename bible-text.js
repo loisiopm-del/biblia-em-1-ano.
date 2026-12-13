@@ -9227,115 +9227,90 @@ window.BIBLE_READINGS = {
 <p><b>46.</b> E o rei mandou a Benaia, filho de Joiada, o qual saiu, e deu sobre ele, e morreu: assim foi confirmado o reino na mão de Salomão.</p>
   `,
   91: `
-<h3>2 Reis 3</h3>
-<h4>Eliseu salva três reis com os seus exércitos.</h4>
-<p><b>1.</b> E Jorão, filho de Acabe, começou a reinar sobre Israel em Samaria no décimo oitavo ano de Josafá, rei de Judá: e reinou doze anos.</p>
-<p><b>2.</b> E fez o que era mau aos olhos do Senhor; porém não como seu pai, nem como sua mãe; porque tirou a estátua de Baal, que seu pai fizera.</p>
-<p><b>3.</b> Contudo aderiu aos pecados de Jeroboão, filho de Nebate, que fizera pecar a Israel; não se apartou deles.</p>
-<p><b>4.</b> Então Mesa, rei dos moabitas, era criador de gado, e pagava ao rei de Israel cem mil cordeiros, e cem mil carneiros com a sua lã.</p>
-<p><b>5.</b> Sucedeu porém que, morrendo Acabe, se rebelou o rei dos moabitas contra o rei de Israel.</p>
-<p><b>6.</b> Por isso Jorão ao mesmo tempo saiu de Samaria, e fez revista de todo o Israel.</p>
-<p><b>7.</b> E foi, e enviou a Josafá, rei de Judá, dizendo: O rei dos moabitas se rebelou contra mim; irás tu comigo à guerra contra os moabitas? E disse ele: Subirei; e eu serei como tu, o meu povo como o teu povo, e os meus cavalos como os teus cavalos.</p>
-<p><b>8.</b> E ele disse: Por que caminho subiremos? Então disse ele: Pelo caminho do deserto de Edom.</p>
-<p><b>9.</b> E partiu o rei de Israel, e o rei de Judá, e o rei de Edom; e andaram rodeando com uma marcha de sete dias, e o exército, e o gado que os seguia não tinham água.</p>
-<p><b>10.</b> Então disse o rei de Israel: Ah! que o Senhor chamou a estes três reis, para os entregar nas mãos dos moabitas.</p>
-<p><b>11.</b> E disse Josafá: Não há aqui algum profeta do Senhor, para que consultemos ao Senhor por ele? Então respondeu um dos servos do rei de Israel, e disse: Aqui está Eliseu, filho de Safate, que derramava água sobre as mãos de Elias.</p>
-<p><b>12.</b> E disse Josafá: Está com ele a palavra do Senhor. Então o rei de Israel, e Josafá e o rei de Edom desceram a ele.</p>
-<p><b>13.</b> Mas Eliseu disse ao rei de Israel: Que tenho eu contigo? vai aos profetas de teu pai e aos profetas de tua mãe. Porém o rei de Israel lhe disse: Não, porque o Senhor chamou a estes três reis para os entregar nas mãos dos moabitas.</p>
-<p><b>14.</b> E disse Eliseu: Vive o Senhor dos exércitos, em cuja presença estou, que se eu não respeitasse a presença de Josafá, rei de Judá, não olharia para ti nem te veria.</p>
-<p><b>15.</b> Ora, pois, trazei-me um tangedor. E sucedeu que, tangendo o tangedor, veio sobre ele a mão do Senhor.</p>
-<p><b>16.</b> E disse: Assim diz o Senhor: Fazei neste vale muitas covas;</p>
-<p><b>17.</b> Porque assim diz o Senhor: Não vereis vento, e não vereis chuva; todavia este vale se encherá de tanta água, que bebereis vós, e o vosso gado e os vossos animais.</p>
-<p><b>18.</b> E ainda isto é pouco aos olhos do Senhor: também entregará ele os moabitas nas vossas mãos.</p>
-<p><b>19.</b> E ferireis a todas as cidades fortes, e a todas as cidades escolhidas, e todas as boas árvores cortareis, e entupireis todas as fontes de água, e danificareis com pedras todos os bons campos.</p>
-<p><b>20.</b> E sucedeu que pela manhã, oferecendo-se a oferta de manjares, eis que vinham as águas pelo caminho de Edom: e a terra se encheu de água.</p>
-<p><b>21.</b> Ouvindo pois todos os moabitas que os reis tinham subido para pelejarem contra eles, convocaram a todos os que cingiam cinto e de aí para cima, e puseram-se ás fronteiras.</p>
-<p><b>22.</b> E, levantando-se de madrugada, e saindo o sol sobre as águas, viram os moabitas defronte deles as águas vermelhas como o sangue.</p>
-<p><b>23.</b> E disseram: Isto é sangue; certamente que os reis se destruíram à espada e se mataram um ao outro! agora pois à preza, moabitas!</p>
-<p><b>24.</b> Porém, chegando eles ao arraial de Israel, os israelitas se levantaram, e feriram os moabitas, os quais fugiram diante deles; e ainda os feriram nas suas terras, ferindo ali também os moabitas.</p>
-<p><b>25.</b> E arrazaram as cidades, e cada um lançou a sua pedra em todos os bons campos, e os entulharam, e entupiram todas as fontes de águas, e cortaram todas as boas árvores, até que só em Kir-hareseth deixaram ficar as pedras, mas os fundeiros a cercaram e a feriram.</p>
-<p><b>26.</b> Mas, vendo o rei dos moabitas que a peleja prevalecia contra ele, tomou consigo setecentos homens que arrancavam espada, para romperem contra o rei de Edom, porém não puderam.</p>
-<p><b>27.</b> Então tomou a seu filho primogênito, que havia de reinar em seu lugar, e o ofereceu em holocausto sobre o muro; pelo que houve grande indignação em Israel: por isso retiraram-se dele, e voltaram para a sua terra.</p>
-<h3>2 Reis 4</h3>
-<h4>Eliseu aumenta o azeite da viúva.</h4>
-<p><b>1.</b> E uma mulher das mulheres dos filhos dos profetas, clamou a Eliseu, dizendo: Meu marido, teu servo, morreu; e tu sabes que o teu servo temia ao Senhor; e veio o credor, a levar-me os meus dois filhos para serem servos.</p>
-<p><b>2.</b> E Eliseu lhe disse: Que te hei de eu fazer? declara-me que é o que tens em casa. E ela disse: Tua serva não tem nada em casa, senão uma botija de azeite.</p>
-<p><b>3.</b> Então disse ele: vai, pede para ti vasos emprestados, a todos os teus vizinhos, vasos vazios, não poucos.</p>
-<p><b>4.</b> Então entra, e fecha a porta sobre ti, e sobre teus filhos, e deita o azeite em todos aqueles vasos, e põe à parte o que estiver cheio.</p>
-<p><b>5.</b> Partiu pois dele, e fechou a porta sobre si e sobre seus filhos; e eles lhe traziam os vasos, e ela os enchia.</p>
-<p><b>6.</b> E sucedeu que, cheios que foram os vasos, disse a seu filho: Traze-me ainda um vaso. Porém ele lhe disse: Não há mais vaso nenhum. Então o azeite parou.</p>
-<p><b>7.</b> Então veio ela, e o fez saber ao homem de Deus; e disse ele: vai, vende o azeite, e paga a tua dívida; e tu e teus filhos vivei do resto.</p>
-<h4>A sunamita e o seu filho.</h4>
-<p><b>8.</b> Sucedeu também um dia que, indo Eliseu a Sunem, havia ali uma mulher grave, a qual o reteve a comer pão: e sucedeu que todas as vezes que passava para ali se retirava a comer pão.</p>
-<p><b>9.</b> E ela disse a seu marido: Eis que tenho observado, que este que sempre passa por nós é um santo homem de Deus.</p>
-<p><b>10.</b> Façamos-lhe pois um pequeno quarto junto ao muro, e ali lhe ponhamos uma cama, e uma mesa, e uma cadeira e um candeeiro: e há de ser que, vindo ele a nós, para ali se retirará.</p>
-<p><b>11.</b> E sucedeu um dia que veio ali, e retirou-se àquele quarto, e se deitou ali.</p>
-<p><b>12.</b> Então disse ao seu moço Geazi: Chama esta sunamita. E chamando-a ele, ela se pôs diante dele.</p>
-<p><b>13.</b> Porque lhe tinha dito: Dize-lhe: Eis que tu nos tens tratado com todo o cuidado; que se há de fazer por ti? haverá alguma coisa de que se fale por ti ao rei, ou ao chefe do exército? E dissera ela: Eu habito no meio do meu povo.</p>
-<p><b>14.</b> Então disse ele: Que se há de fazer pois por ela? E Geazi disse: Ora ela não tem filho, e seu marido é velho.</p>
-<p><b>15.</b> Pelo que disse ele: Chama-a. E, chamando-a ele, ela se pôs à porta.</p>
-<p><b>16.</b> E ele disse: A este tempo determinado, segundo o tempo da vida, abraçaràs um filho. E disse ela: Não, meu senhor, homem de Deus, não mintas à tua serva.</p>
-<p><b>17.</b> E concebeu a mulher, e deu à luz um filho, ao tal tempo determinado, segundo o tempo da vida que Eliseu lhe dissera.</p>
-<p><b>18.</b> E, crescendo o filho, sucedeu que um dia saiu para seu pai que estava com os segadores.</p>
-<p><b>19.</b> E disse a seu pai: Ai, a minha cabeça! ai, a minha cabeça! Então disse a um moço: Leva-o a sua mãe.</p>
-<p><b>20.</b> E ele o tomou, e o levou a sua mãe: e esteve sobre os seus joelhos até ao meio dia, e morreu.</p>
-<p><b>21.</b> E subiu ela, e o deitou sobre a cama do homem de Deus; e fechou sobre ele a porta, e saiu.</p>
-<p><b>22.</b> E chamou a seu marido, e disse: Manda-me já um dos moços, e uma das jumentas, para que corra ao homem de Deus, e para que volte.</p>
-<p><b>23.</b> E disse ele: Porque vaes a ele hoje? não é lua nova nem sàbado. E ela disse: Tudo vai bem.</p>
-<p><b>24.</b> Então albardou a jumenta, e disse ao seu moço: Guia e anda, e não te detenhas no caminhar, senão quando eu to disser.</p>
-<p><b>25.</b> Partiu ela pois e veio ao homem de Deus, ao monte Carmelo: e sucedeu que, vendo-a o homem de Deus de longe, disse a Geazi, seu moço: Eis aí a sunamita.</p>
-<p><b>26.</b> Agora pois corre-lhe ao encontro e dize-lhe: vai bem contigo? vai bem com teu marido? vai bem com teu filho? E ela disse: vai bem.</p>
-<p><b>27.</b> Chegando ela pois ao homem de Deus, ao monte, pegou nos seus pés; mas chegou Geazi para empurrá-la: disse porém o homem de Deus: Deixa-a, porque a sua alma nela está triste de amargura, e o Senhor mo encobriu, e não mo manifestou.</p>
-<p><b>28.</b> E disse ela: Pedi eu a meu senhor algum filho? Não disse eu: Não me enganes?</p>
-<p><b>29.</b> E ele disse a Geazi: Cinge os teus lombos, e toma o meu bordão na tua mão, e vai; se encontrares alguém, não o saúdes; e se alguém te saudar, não lhe respondas: e põe o meu bordão sobre o rosto do menino.</p>
-<p><b>30.</b> Porém disse a mãe do menino: Vive o Senhor, e vive a tua alma, que não te hei de deixar. Então ele se levantou, e a seguiu.</p>
-<p><b>31.</b> E Geazi passou diante deles, e pôs o bordão sobre o rosto do menino; porém não havia nele voz nem sentido; e voltou a encontrar-se com ele, e lhe trouxe aviso, dizendo: Não despertou o menino.</p>
-<p><b>32.</b> E, chegando Eliseu áquella casa, eis que o menino jazia morto sobre a sua cama.</p>
-<p><b>33.</b> Então entrou ele, e fechou a porta sobre eles ambos, e orou ao Senhor.</p>
-<p><b>34.</b> E subiu, e deitou-se sobre o menino, e, pondo a sua boca sobre a boca dele, e os seus olhos sobre os olhos dele, e as suas mãos sobre as mãos dele, se estendeu sobre ele: e a carne do menino aqueceu.</p>
-<p><b>35.</b> Depois voltou, e passeou naquela casa de uma parte para a outra, e tornou a subir, e se estendeu sobre ele; então o menino espirrou sete vezes, e o menino abriu os olhos.</p>
-<p><b>36.</b> Então chamou a Geazi, e disse: Chama esta sunamita. E chamou-a, e veio a ele. E disse ele: Toma o teu filho.</p>
-<p><b>37.</b> E veio ela, e se prostrou a seus pés, e se inclinou à terra; e tomou o seu filho, e saiu.</p>
-<h4>A morte que havia na panela é tirada.</h4>
-<p><b>38.</b> E, voltando Eliseu a Gilgal, havia fome naquela terra, e os filhos dos profetas estavam assentados na sua presença: e disse ao seu moço: Põe a panela grande ao lume, e faze um caldo de ervas para os filhos dos profetas.</p>
-<p><b>39.</b> Então um saiu ao campo a apanhar ervas, e achou uma parra brava, e colheu dela a sua capa cheia de coloquintidas: e veio, e as cortou na panela do caldo; porque as não conheciam.</p>
-<p><b>40.</b> Assim tiraram de comer para os homens. E sucedeu que, comendo eles daquele caldo, clamaram e disseram: Homem de Deus, há morte na panela. Não puderam comer.</p>
-<p><b>41.</b> Porém ele disse: Trazei pois farinha. E deitou-a na panela, e disse: Tirae de comer para o povo. Então não havia mal nenhum na panela.</p>
-<h4>Vinte pães satisfazem cem homens.</h4>
-<p><b>42.</b> E um homem veio de Baal-salisha, e trouxe ao homem de Deus pães das primícias, vinte pães de cevada, e espigas verdes na sua palha, e disse: Dá ao povo, para que coma.</p>
-<p><b>43.</b> Porém seu servo disse: Como hei de eu pôr isto diante de cem homens? E disse ele: Dá-o ao povo, para que coma; porque assim diz o Senhor: Comer-se-há, e sobejará.</p>
-<p><b>44.</b> Então lhos pôs diante, e comeram, e deixaram sobras, conforme a palavra do Senhor.</p>
-<h3>2 Reis 5</h3>
-<h4>Naamã é curado da lepra.</h4>
-<p><b>1.</b> E Naamã, chefe do exército do rei da Síria, era um grande homem diante do seu senhor, e de muito respeito; porque por ele o Senhor dera livremente aos sírios: e era este varão homem valoroso, porém leproso.</p>
-<p><b>2.</b> E saíram tropas da Síria, da terra de Israel e, levaram presa uma menina que ficou ao serviço da mulher de Naamã.</p>
-<p><b>3.</b> E disse esta à sua senhora: Oxalá que o meu senhor estivesse diante do profeta que está em Samaria: ele o restauraria da sua lepra.</p>
-<p><b>4.</b> Então entrou Naamã e o notificou a seu senhor, dizendo: Assim e assim falou a menina que é da terra de Israel.</p>
-<p><b>5.</b> Então disse o rei da Síria: vai, anda, e enviarei a carta ao rei de Israel. E foi, e tomou na sua mão dez talentos de prata, e seis mil siclos de ouro e dez mudas de vestidos.</p>
-<p><b>6.</b> E levou a carta ao rei de Israel, dizendo: Logo, em chegando a ti esta carta, saibas que eu te enviei Naamã, meu servo, para que o restaures da sua lepra.</p>
-<p><b>7.</b> E sucedeu que, lendo o rei de Israel a carta, rasgou os seus vestidos, e disse: Sou eu Deus, para matar e para vivificar, para que este envie a mim, para eu restaurar a um homem da sua lepra? Pelo que deveras notai, peço-vos, e vede que busca ocasião contra mim.</p>
-<p><b>8.</b> Sucedeu, porém que, ouvindo Eliseu, homem de Deus, que o rei de Israel rasgara os seus vestidos, mandou dizer ao rei: Porque rasgaste os teus vestidos? deixa-o vir a mim, e saberá que há profeta em Israel.</p>
-<p><b>9.</b> Veio, pois Naamã com os seus cavalos, e com o seu carro, e parou à porta da casa de Eliseu.</p>
-<p><b>10.</b> Então Eliseu lhe mandou um mensageiro, dizendo: vai, e lava-te sete vezes no Jordão, e a tua carne te tornará, e ficaràs purificado.</p>
-<p><b>11.</b> Porém Naamã muito se indignou, e se foi dizendo: Eis que eu dizia comigo: Certamente ele sairá, pôr-se-há em pé, e invocará o nome do Senhor seu Deus, e passará a sua mão sobre o lugar, e restaurará o leproso.</p>
-<p><b>12.</b> Não são porventura Abana e Farfar, rios de Damasco, melhores do que todas as águas de Israel? Não me poderia eu lavar neles, e ficar purificado? E voltou-se, e se foi com indignação.</p>
-<p><b>13.</b> Então chegaram-se a ele os seus servos, e lhe falaram, e disseram: Meu pai, se o profeta te dissera alguma grande coisa, porventura não a farias? Quanto mais, dizendo-te ele: Lava-te, e ficaràs purificado.</p>
-<p><b>14.</b> Então desceu, e mergulhou no Jordão sete vezes, conforme a palavra do homem de Deus: e a sua carne tornou, como a carne de um menino, e ficou purificado.</p>
-<p><b>15.</b> Então voltou ao homem de Deus, ele e toda a sua comitiva, e veio, e pôs-se diante dele, e disse: Eis que tenho conhecido que em toda a terra não há Deus senão em Israel: agora pois te peço que tomes uma bênção do teu servo.</p>
-<p><b>16.</b> Porém ele disse: Vive o Senhor, em cuja presença estou, que a não tomarei. E instou com ele para que a tomasse, mas ele recusou.</p>
-<p><b>17.</b> E disse Naamã: Quando não, contudo dê-se a este teu servo uma carga de terra de um jugo de mulas; porque nunca mais oferecerá este teu servo holocausto nem sacrificio a outros deuses, senão ao Senhor.</p>
-<p><b>18.</b> Nisto perdoe o Senhor a teu servo: quando meu senhor entra na casa de Rimom para ali se encurvar, e ele se encosta na minha mão, e eu também me hei de encurvar na casa de Rimom; quando assim me encurvar na casa de Rimom, nisto perdoe o Senhor a teu servo.</p>
-<p><b>19.</b> E ele lhe disse: vai em paz. E foi-se dele a uma pequena distancia.</p>
-<h4>Geazi é atacado de lepra.</h4>
-<p><b>20.</b> Então Geazi, moço de Eliseu, homem de Deus, disse: Eis que meu senhor impediu a este sírio Naamã que da sua mão se désse alguma coisa do que trazia; porém, vive o Senhor que hei de correr atràs dele, e tomar dele alguma coisa.</p>
-<p><b>21.</b> E foi Geazi em alcance de Naamã; e Naamã, vendo que corria atràs dele, saltou do carro a encontral-o, e disse-lhe: vai tudo bem?</p>
-<p><b>22.</b> E ele disse: Tudo vai bem; meu senhor me mandou dizer: Eis que agora mesmo vieram a mim dois rapazes dos filhos dos profetas da montanha de Efraim; dá-lhes pois um talento de prata e duas mudas de vestidos.</p>
-<p><b>23.</b> E disse Naamã: Sê servido tomar dois talentos. E instou com ele, e amarrou dois talentos de prata em dois sacos, com duas mudas de vestidos; e pô-los sobre dois dos seus moços, os quais os levaram diante dele.</p>
-<p><b>24.</b> E, chegando ele à altura, tomou-os das suas mãos, e os depositou na casa: e despediu aqueles homens, e foram-se.</p>
-<p><b>25.</b> Então ele entrou, e pôs-se diante de seu senhor. E disse-lhe Eliseu: de onde vens, Geazi? E disse: Teu servo não foi nem a uma nem a outra parte.</p>
-<p><b>26.</b> Porém ele lhe disse: Porventura não foi contigo o meu coração, quando aquele homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
-<p><b>27.</b> Portanto a lepra de Naamã se pegará a ti e à tua semente para sempre. Então saiu de diante dele leproso, branco como a neve.</p>
-  `,
+<h3>1 Reis 3</h3>
+<p><b>1.</b> E Salomão se aparentou com Pharaó, rei do Egypto: e tomou a filha de Pharaó, e a trouxe á cidade de David, até que acabasse de edificar a sua casa, e a casa do Senhor, e a muralha de Jerusalem em roda</p>
+<p><b>2.</b> Sómente que o povo sacrificava sobre os altos: porque até áquelles dias ainda se não tinha edificado casa ao nome do Senhor.</p>
+<p><b>3.</b> E Salomão amava ao Senhor, andando nos estatutos de David seu pae: sómente que nos altos sacrificava, e queimava incenso.</p>
+<p><b>4.</b> E foi o rei a Gibeon para lá sacrificar, porque aquelle era o alto grande: mil holocaustos sacrificou Salomão n'aquelle altar.</p>
+<p><b>5.</b> E em Gibeon appareceu o Senhor a Salomão de noite em sonhos: e disse-lhe Deus: Pede o que quizeres que te dê.</p>
+<p><b>6.</b> E disse Salomão: De grande beneficencia usaste tu com teu servo David meu pae, como tambem elle andou comtigo em verdade, e em justiça, e em rectidão de coração, perante a tua face: e guardaste-lhe esta grande beneficencia, e lhe déste um filho que se assentasse no seu throno, como se vê n'este dia.</p>
+<p><b>7.</b> Agora pois, ó Senhor meu Deus, tu fizeste reinar a teu servo em logar de David meu pae: e sou ainda menino pequeno; nem sei sair, nem entrar.</p>
+<p><b>8.</b> E teu servo está no meio do teu povo que elegeste: povo grande, que nem se pode contar, nem numerar, pela sua multidão.</p>
+<p><b>9.</b> A teu servo pois dá um coração entendido para julgar a teu povo, para que prudentemente discerna entre o bem e o mal: porque quem poderia julgar a este teu tão grande povo?</p>
+<p><b>10.</b> E esta palavra pareceu boa aos olhos do Senhor, de que Salomão pedisse esta coisa.</p>
+<p><b>11.</b> E disse-lhe Deus: Porquanto pediste esta coisa, e não pediste para ti riquezas, nem pediste a vida de teus inimigos; mas pediste para ti entendimento, para ouvir causas de juizo;</p>
+<p><b>12.</b> Eis que fiz segundo as tuas palavras: eis que te dei um coração tão sabio e entendido, que antes de ti teu egual não houve, e depois de ti teu egual se não levantará.</p>
+<p><b>13.</b> E tambem até o que não pediste te dei, assim riquezas como gloria: que não haja teu egual entre os reis, por todos os teus dias.</p>
+<p><b>14.</b> E, se andares nos meus caminhos, guardando os meus estatutos, e os meus mandamentos, como andou David teu pae, tambem prolongarei os teus dias.</p>
+<p><b>15.</b> E acordou Salomão, e eis que era sonho. E veiu a Jerusalem, e poz-se perante a arca do concerto do Senhor, e sacrificou holocaustos, e preparou sacrificios pacificos, e fez um banquete a todos os seus servos.</p>
+<p><b>16.</b> Então vieram duas mulheres prostitutas ao rei, e se pozeram perante elle.</p>
+<p><b>17.</b> E disse-lhe uma das mulheres: Ah! senhor meu, eu e esta mulher moramos n'uma casa; e pari, morando com ella n'aquella casa.</p>
+<p><b>18.</b> E succedeu que, ao terceiro dia depois do meu parto, pariu tambem esta mulher: estavamos juntas; estranho nenhum estava comnosco na casa, senão nós ambas n'aquella casa.</p>
+<p><b>19.</b> E de noite morreu o filho d'esta mulher, porquanto se deitara sobre elle.</p>
+<p><b>20.</b> E levantou-se á meia noite, e me tirou a meu filho do meu lado, dormindo a tua serva, e o deitou no seu seio: e a seu filho morto deitou no meu seio.</p>
+<p><b>21.</b> E, levantando-me eu pela manhã, para dar de mamar a meu filho, eis que estava morto: mas, attentando pela manhã para elle, eis que não era meu filho, que eu havia parido.</p>
+<p><b>22.</b> Então disse a outra mulher: Não, mas o vivo é meu filho, e teu filho o morto. Porém esta disse: Não, por certo, o morto é teu filho, e meu filho o vivo. Assim fallaram perante o rei</p>
+<p><b>23.</b> Então disse o rei: Esta diz: Este que vive é meu filho, e teu filho o morto; e esta outra diz: Não, por certo; o morto é teu filho e meu filho o vivo.</p>
+<p><b>24.</b> Disse mais o rei: Trazei-me uma espada. E trouxeram uma espada diante do rei.</p>
+<p><b>25.</b> E disse o rei: Dividi em duas partes o menino vivo: e dae metade a uma, e metade a outra.</p>
+<p><b>26.</b> Mas a mulher, cujo filho era o vivo, fallou ao rei (porque as suas entranhas se lhe enterneceram por seu filho), e disse: Ah! senhor meu, dae-lhe o menino vivo, e por modo nenhum o mateis. Porém a outra dizia: Nem teu nem meu seja; dividi-o antes.</p>
+<p><b>27.</b> Então respondeu o rei, e disse: Dae a esta o menino vivo, e de maneira nenhuma o mateis, porque esta é sua mãe.</p>
+<p><b>28.</b> E todo o Israel ouviu o juizo que julgara o rei, e temeu ao rei: porque viram que havia n'elle a sabedoria de Deus, para fazer justiça.</p>
+<h3>1 Reis 4</h3>
+<p><b>1.</b> Assim foi Salomão rei sobre todo o Israel.</p>
+<p><b>2.</b> E estes eram os principes que tinha: Azarias, filho de Zadok, sacerdote;</p>
+<p><b>3.</b> Elihoreph e Ahia, filhos de Sisa, secretarios; Josaphat, filho de Ahilud, chanceller;</p>
+<p><b>4.</b> Benaia, filho de Joiada, sobre o exercito; e Zadok e Abiathar eram sacerdotes;</p>
+<p><b>5.</b> E Azarias, filho de Nathan, sobre os provedores; e Zabud, filho de Nathan, official-mór, amigo do rei;</p>
+<p><b>6.</b> E Ahisar, mordomo; Adoniram, filho d'Abda, sobre o tributo.</p>
+<p><b>7.</b> E tinha Salomão doze provedores sobre todo o Israel, que proviam ao rei e á sua casa: e cada um tinha a prover um mez no anno.</p>
+<p><b>8.</b> E estes são os seus nomes: Ben-hur, nas montanhas de Ephraim;</p>
+<p><b>9.</b> Ben-deker em Makas, e em Saalbim, e em Beth-semes, e em Elon, e em Bethanan:</p>
+<p><b>10.</b> Ben-hesed em Arubboth; tambem este tinha a Sochó e a toda a terra de Hepher;</p>
+<p><b>11.</b> Ben-abinadab em todo o termo de Dor: tinha este a Taphath, filha de Salomão, por mulher;</p>
+<p><b>12.</b> Baana, filho d'Ahilud, tinha a Tanach, e a Megiddo, e a toda a Beth-sean, que está junto a Zartana, abaixo de Jezreel, desde Beth-sean até Abel-meola, até d'além de Jokneam;</p>
+<p><b>13.</b> O filho de Geber em Ramoth-gilead; tinha este as aldeias de Jair, filho de Manassés, as quaes estão em Gilead; tambem tinha o termo de Argob, o qual está em Basan, sessenta grandes cidades com muros e ferrolhos de cobre;</p>
+<p><b>14.</b> Ahinadab, filho d'Iddo, em Mahanaim;</p>
+<p><b>15.</b> Ahimaas em Nafthali; tambem este tomou a Basmath, filha de Salomão, por mulher;</p>
+<p><b>16.</b> Baana, filho de Husai, em Aser e em Aloth;</p>
+<p><b>17.</b> Josaphat, filho de Paruah, em Issacar;</p>
+<p><b>18.</b> Simei, filho de Ela, em Benjamin;</p>
+<p><b>19.</b> Geber, filho de Uri, na terra de Gilead, a terra de Sihon, rei dos amorrheos, e de Og, rei de Basan; e só uma guarnição havia n'aquella terra.</p>
+<p><b>20.</b> Eram pois os de Judah e Israel muitos, como a areia que está ao pé do mar em multidão, comendo, e bebendo, e alegrando-se.</p>
+<p><b>21.</b> E dominava Salomão sobre todos os reinos desde o rio até á terra dos philisteos, e até ao termo do Egypto; os quaes traziam presentes, e serviram a Salomão todos os dias da sua vida</p>
+<p><b>22.</b> Era pois o provimento de Salomão, cada dia, trinta coros de flor de farinha, e sessenta coros de farinha:</p>
+<p><b>23.</b> Dez vaccas gordas, e vinte vaccas de pasto, e cem carneiros; afóra os veados e as cabras montezes, e os corços, e aves cevadas.</p>
+<p><b>24.</b> Porque dominava sobre tudo quanto havia da banda de cá do rio de Tiphsah até Gaza, sobre todos os reis da banda de cá do rio: e tinha paz de todas a bandas em roda d'elle.</p>
+<p><b>25.</b> E Judah e Israel habitavam seguros, cada um debaixo da sua videira, e debaixo da sua figueira, desde Dan até Berseba, todos os dias de Salomão.</p>
+<p><b>26.</b> Tinha tambem Salomão quarenta mil estrebarias de cavallos para os seus carros, e doze mil cavalleiros.</p>
+<p><b>27.</b> Proviam pois estes provedores, cada um no seu mez, ao rei Salomão e a todos quantos se chegavam á mesa do rei Salomão: coisa nenhuma deixavam faltar.</p>
+<p><b>28.</b> E traziam a cevada e a palha para os cavallos e para os ginetes, para o logar onde estava, cada um segundo o seu cargo.</p>
+<p><b>29.</b> E deu Deus a Salomão sabedoria, e muitissimo entendimento, e largueza de coração, como a areia que está na praia do mar</p>
+<p><b>30.</b> E era a sabedoria de Salomão maior do que a sabedoria de todos os do oriente e do que toda a sabedoria dos egypcios.</p>
+<p><b>31.</b> E era elle ainda mais sabio do que todos os homens, e do que Ethan, ezrahita, e Heman, e Calcal, e Darda, filho de Mahol: e correu o seu nome por todas as nações em redor.</p>
+<p><b>32.</b> E disse tres mil proverbios, e foram os seus canticos mil e cinco.</p>
+<p><b>33.</b> Tambem fallou das arvores, desde o cedro que está no Libano até ao hyssopo que nasce na parede: tambem fallou dos animaes e das aves, e dos reptis e dos peixes.</p>
+<p><b>34.</b> E vinham de todos os povos a ouvir a sabedoria de Salomão, e de todos os reis da terra que tinham ouvido da sua sabedoria.</p>
+<h3>1 Reis 5</h3>
+<p><b>1.</b> E enviou Hirão, rei de Tyro, os seus servos a Salomão (porque ouvira que ungiram a Salomão rei em logar de seu pae), porquanto Hirão sempre tinha amado a David.</p>
+<p><b>2.</b> Então Salomão enviou a Hirão, dizendo:</p>
+<p><b>3.</b> Bem sabes tu que David, meu pae, não poude edificar uma casa ao nome do Senhor seu Deus, por causa da guerra com que o cercaram, até que o Senhor os poz debaixo das plantas dos pés.</p>
+<p><b>4.</b> Porém agora o Senhor meu Deus me tem dado descanço de todos os lados: adversario não ha, nem algum mau encontro.</p>
+<p><b>5.</b> E eis que eu, meu Deus, intento edificar uma casa ao nome do Senhor, como fallou o Senhor a David, meu pae, dizendo: Teu filho, que porei em teu logar no teu throno, elle edificará uma casa ao meu nome.</p>
+<p><b>6.</b> Dá ordem pois agora que do Libano me cortem cedros, e os meus servos estarão com os teus servos, e eu te darei a soldada dos teus servos, conforme a tudo o que disseres; porque bem sabes tu que entre nós ninguem ha que saiba cortar a madeira como os sidonios.</p>
+<p><b>7.</b> E aconteceu que, ouvindo Hirão as palavras de Salomão, muito se alegrou, e disse: Bemdito seja hoje o Senhor, que deu a David um filho sabio sobre este tão grande povo.</p>
+<p><b>8.</b> E enviou Hirão a Salomão, dizendo: Ouvi o que me mandaste dizer. Eu farei toda a tua vontade ácerca dos cedros e ácerca das faias.</p>
+<p><b>9.</b> Os meus servos os levarão desde o Libano até ao mar, e eu os farei conduzir em jangadas pelo mar até ao logar que me designares, e ali os desamarrarei; e tu os tomarás: tu tambem farás a minha vontade, dando sustento á minha casa.</p>
+<p><b>10.</b> Assim deu Hirão a Salomão madeira de cedros e madeira de faias, conforme a toda a sua vontade.</p>
+<p><b>11.</b> E Salomão deu a Hirão vinte mil coros de trigo, para sustento da sua casa, e vinte coros de azeite batido: isto dava Salomão a Hirão de anno em anno.</p>
+<p><b>12.</b> Deu pois o Senhor a Salomão sabedoria, como lhe tinha dito: e houve paz entre Hirão e Salomão, e ambos fizeram alliança.</p>
+<p><b>13.</b> E o rei Salomão fez subir leva de gente d'entre todo o Israel: e foi a leva de gente trinta mil homens.</p>
+<p><b>14.</b> E os enviou ao Libano, cada mez dez mil por suas vezes: um mez estavam no Libano, e dois mezes cada um em sua casa: e Adoniram estava sobre a leva de gente.</p>
+<p><b>15.</b> Tinha tambem Salomão setenta mil que levavam as cargas, e oitenta mil que cortavam nas montanhas,</p>
+<p><b>16.</b> Afóra os chefes dos officiaes de Salomão, os quaes estavam sobre aquella obra, tres mil e trezentos que davam as ordens ao povo que fazia aquella obra.</p>
+<p><b>17.</b> E mandou o rei que trouxessem pedras grandes, e pedras preciosas, pedras lavradas, para fundarem a casa.</p>
+<p><b>18.</b> E as lavravam os edificadores de Hirão e os giblitas: e preparavam a madeira e as pedras para edificar a casa.</p>
+`,
   92: `
 <h3>1 Reis 6 — Salomão edifica o templo.</h3>
 <p><b>1.</b> E sucedeu que no ano de quatrocentos e oitenta, depois de saírem os filhos de Israel do Egito, no ano quarto do reinado de Salomão sobre Israel, no mês de Ziv (este é o mês segundo), começou a edificar a casa do Senhor.</p>
@@ -9499,4 +9474,212 @@ window.BIBLE_READINGS = {
 <p><b>66.</b> E no oitavo dia despediu o povo, e eles abençoaram o rei: então se foram às suas tendas, alegres e gozosos de coração, por causa de todo o bem que o Senhor fizera a Davi seu servo, e a Israel seu povo.</p>
   `,
   93: "<h3>O Senhor apparece a Salomão pela segunda vez.</h3>\n  <p><b>1.</b> Sucedeu pois que, acabando Salomão de edificar a casa do Senhor, e a casa do rei, e todo o desejo de Salomão, que lhe veio á vontade fazer,</p>\n  <p><b>2.</b> O Senhor tornou a apparecer a Salomão; como lhe tinha apparecido em Gibeon.</p>\n  <p><b>3.</b> E o Senhor lhe disse: Ouvi a tua oração, e a tua súplica que supplicando fizeste perante mim; sanctifiquei a casa que edificaste, afim de pôr ali o meu nome para sempre: e os meus olhos e o meu coração estarão ali todos os dias.</p>\n  <p><b>4.</b> E se tu andares perante mim como andou Davi teu pae, com inteireza de coração e com sinceridade, para fazeres segundo tudo o que te mandei, e guardares os meus estatutos e os meus juizos,</p>\n  <p><b>5.</b> Então confirmarei o throno de teu reino sobre Israel para sempre: como falei ácerca de teu pae Davi, dizendo: Não te faltará varão sobre o throno d’Israel:</p>\n  <p><b>6.</b> Porém se vós e vossos filhos de qualquer maneira vos apartardes de apoz mim, e não guardardes os meus mandamentos, e os meus estatutos, que vos tenho proposto, mas fôrdes, e servirdes a outros deuses, e vos curvardes perante eles,</p>\n  <p><b>7.</b> Então destruirei a Israel da terra que lhes dei; e a esta casa, que sanctifiquei a meu nome, lançarei longe da minha presença: e Israel será por ditado e mote, entre todos os povos.</p>\n  <p><b>8.</b> E esta casa será tão exaltada, que todo aquelle que por ela passar pasmará, e assobiará, e dirá: Porque fez o Senhor assim a esta terra e a esta casa?</p>\n  <p><b>9.</b> E dirão: Porque deixaram ao Senhor seu Deus, que tirou da terra do Egito a seus pais, e se apegaram a deuses alheios, e se encurvaram perante eles, e os serviram: por isso trouxe o Senhor sobre eles todo este mal.</p>\n  <p><b>10.</b> E sucedeu, ao fim de vinte anos, que Salomão edificara as duas casas; a casa do Senhor e a casa do rei</p>\n  <p><b>11.</b> (Para o que Hirão, rei de Tiro, trouxera a Salomão madeira de cedro e de faia, e ouro, segundo todo o seu desejo): então deu o rei Salomão a Hirão vinte cidades na terra de Galiléa.</p>\n  <p><b>12.</b> E saiu Hirão de Tiro a ver as cidades que Salomão lhe déra, porém não foram boas aos seus olhos.</p>\n  <p><b>13.</b> Pelo que disse: Que cidades são estas que me déste, irmão meu? E chamaram-n’as: Terra de Cabuli, até hoje.</p>\n  <p><b>14.</b> E enviara Hirão ao rei cento e vinte talentos de ouro.</p>\n  <h3>O tributo que Salomão impoz.</h3>\n  <p><b>15.</b> E esta é a causa do tributo que impoz o rei Salomão, para edificar a casa do Senhor e a sua casa e Millo, e o muro de Jerusalém, como também a Hasor, e a Megiddo, e a Gezer.</p>\n  <p><b>16.</b> Porque Pharaó, rei do Egito, subiu e tomou a Gezer, e a queimou a fogo, e matou os cananeos que moravam na cidade, e a deu em dote a sua filha, mulher de Salomão.</p>\n  <p><b>17.</b> Assim edificou Salomão a Gezer, e Beth-horon, a baixa,</p>\n  <p><b>18.</b> E a Baalath, e a Tadmor, no deserto d’aquella terra,</p>\n  <p><b>19.</b> E a todas as cidades das munições que Salomão tinha, e as cidades dos carros, e as cidades dos cavalleiros, e o que o desejo de Salomão quiz edificar em Jerusalém, e no Libano, e em toda a terra do seu dominio.</p>\n  <p><b>20.</b> Quanto a todo o povo que restou dos amorrheos, hetheos, pherezeos, heveos, e jebuseos, e que não eram dos filhos de Israel,</p>\n  <p><b>21.</b> A seus filhos, que restaram depois d’eles na terra, os quaes os filhos de Israel não poderam destruir totalmente, Salomão os reduziu a tributo servil, até hoje.</p>\n  <p><b>22.</b> Porém dos filhos de Israel não fez Salomão servo algum: porém eram homens de guerra, e seus creados, e seus príncipes, e seus capitães, e chefes dos seus carros e dos seus cavalleiros.</p>\n  <p><b>23.</b> Estes eram os chefes dos officiaes que estavam sobre a obra de Salomão, quinhentos e cincoenta, que davam ordens ao povo que trabalhava na obra.</p>\n  <p><b>24.</b> Subiu porém a filha de Pharaó da cidade de Davi á sua casa, que Salomão lhe edificara; então edificou a Millo.</p>\n  <p><b>25.</b> E offerecia Salomão três vezes cada ano holocaustos e sacrifícios pacificos sobre o altar que edificaram ao Senhor, e queimava incenso sobre o que estava perante o Senhor: e assim acabou a casa.</p>\n  <p><b>26.</b> Também o rei Salomão fez náos em Eseon-geber, que está junto a Eloth, á praia do mar de Suph, na terra de Edom.</p>\n  <p><b>27.</b> E mandou Hirão com aquellas náos a seus servos, marinheiros, que sabiam do mar, com os servos de Salomão.</p>\n  <p><b>28.</b> E vieram a Ophir, e tomaram de lá quatrocentos e vinte talentos de ouro, e o trouxeram ao rei Salomão.</p>\n\n  <h3>A rainha de Saba vem visitar Salomão.</h3>\n  <p><b>1.</b> E ouvindo a rainha de Saba a fama de Salomão, ácerca do nome do Senhor, veio proval-o por enigmas.</p>\n  <p><b>2.</b> E veio a Jerusalém com um mui grande exercito; com camelos carregados de especiarias, e muitissimo ouro, e pedras preciosas: e veio a Salomão, e disse-lhe tudo quanto tinha no seu coração.</p>\n  <p><b>3.</b> E Salomão lhe declarou todas as suas palavras: nenhuma coisa se escondeu ao rei, que não lhe declarasse.</p>\n  <p><b>4.</b> Vendo pois a rainha de Saba toda a sabedoria de Salomão, e a casa que edificara,</p>\n  <p><b>5.</b> E a comida da sua mesa, e o assentar de seus servos, e o estar de seus creados, e os vestidos d’eles, e os seus copeiros, e a sua subida, pela qual subia á casa do Senhor, não houve mais espirito n’ela.</p>\n  <p><b>6.</b> E disse ao rei: Foi verdade a palavra que ouvi na minha terra, das tuas coisas e da tua sabedoria.</p>\n  <p><b>7.</b> E eu não cria n’aquellas palavras, até que vim, e os meus olhos o viram; eis que me não disseram metade; sobrepujaste em sabedoria e bens a fama que ouvi.</p>\n  <p><b>8.</b> Bemaventurados os teus homens, bemaventurados estes teus servos, que estão sempre diante de ti, que ouvem a tua sabedoria!</p>\n  <p><b>9.</b> Bendito seja o Senhor teu Deus, que teve agrado em ti, para te pôr no throno de Israel: porque o Senhor ama a Israel para sempre, por isso te estabeleceu rei, para fazeres juizo e justiça.</p>\n  <p><b>10.</b> E deu ao rei cento e vinte talentos de ouro, e muitissimas especiarias, e pedras preciosas: nunca veio especiaria em tanta abundancia, como a que a rainha de Saba deu ao rei Salomão.</p>\n  <p><b>11.</b> Também as náos d’Hirão, que de Ophir levavam ouro, traziam de Ophir muitissima madeira de Almug, e pedras preciosas.</p>\n  <p><b>12.</b> E d’esta madeira d’Almug fez o rei balaustres para a casa do Senhor, e para a casa do rei, como também harpas e alaúdes para os cantores: nunca veio tal madeira de Almug, nem se viu até o dia d’hoje.</p>\n  <p><b>13.</b> E o rei Salomão deu á rainha de Saba tudo quanto lhe pediu o seu desejo, de mais do que lhe deu, segundo a largueza do rei Salomão: então voltou e partiu para a sua terra, ela e os seus servos.</p>\n  <h3>As riquezas de Salomão.</h3>\n  <p><b>14.</b> E era o peso do ouro que se trazia a Salomão cada ano seiscentos e sessenta e seis talentos de ouro;</p>\n  <p><b>15.</b> Além do dos negociantes, e do contracto dos especieiros, e de todos os reis da Arabia, e dos governadores da mesma terra.</p>\n  <p><b>16.</b> Também o rei Salomão fez duzentos pavezes de ouro batido; seiscentos siclos de ouro mandou pesar para cada pavez;</p>\n  <p><b>17.</b> Assim mesmo trezentos escudos de ouro batido; três arrateis de ouro mandou pesar para cada escudo; e o rei os pôs na casa do bosque do Libano.</p>\n  <p><b>18.</b> Fez mais o rei um grande throno de marfim, e o cobriu de ouro purissimo.</p>\n  <p><b>19.</b> Tinha este throno seis degraus, e era a cabeça do throno por detraz redonda, e de ambas as bandas tinha encostos até ao assento: e dois leões estavam junto aos encostos.</p>\n  <p><b>20.</b> Também doze leões estavam ali sobre os seis degraus de ambas as bandas: nunca se tinha feito obra semelhante em nenhum dos reinos.</p>\n  <p><b>21.</b> Também todos os vasos de beber do rei Salomão eram de ouro, e todos os vasos da casa do bosque do Libano eram de ouro puro; não havia n’eles prata; porque nos dias de Salomão não tinha estimação alguma.</p>\n  <p><b>22.</b> Porque o rei tinha no mar as náos de Tarsis, com as náos de Hirão: uma vez em três anos tornavam as náos de Tarsis, e traziam ouro e prata, marfim, e bugios, e pavões.</p>\n  <p><b>23.</b> Assim o rei Salomão excedeu a todos os reis da terra: tanto em riquezas como em sabedoria.</p>\n  <p><b>24.</b> E toda a terra buscava a face de Salomão, para ouvir a sua sabedoria, que Deus tinha posto no seu coração.</p>\n  <p><b>25.</b> E traziam cada um por seu presente vasos de prata e vasos de ouro, e vestidos, e armaduras, e especiarias, cavallos e mulas: cada coisa de ano em ano.</p>\n  <p><b>26.</b> Também ajuntou Salomão carros e cavalleiros, de sorte que tinha mil e quatrocentos carros e doze mil cavalleiros: e os levou ás cidades dos carros, e junto ao rei em Jerusalém.</p>\n  <p><b>27.</b> E fez o rei que em Jerusalém houvesse prata como pedras: e cedros em abundancia como figueiras bravas que estão nas planicies.</p>\n  <p><b>28.</b> E tiravam cavallos do Egito para Salomão: e ás manadas as recebiam os mercadores do rei, cada manada por um certo preço.</p>\n  <p><b>29.</b> E subia e sahia o carro do Egito por seiscentos siclos de prata, e o cavallo por cento e cincoenta: e assim, por meio d’eles, os tiravam para todos os reis dos hetheos e para os reis da Syria.</p>\n\n  <h3>A idolatria de Salomão e a ira de Deus contra ele.</h3>\n  <p><b>1.</b> E o rei Salomão amou muitas mulheres estranhas, e isso além da filha de Pharaó, moabitas, ammonitas, idumeas, zidonias e hetheas.</p>\n  <p><b>2.</b> Das nações de que o Senhor tinha dito aos filhos de Israel: Não entrareis a ellas, e ellas não entrarão a vós; d’outra maneira perverterão o vosso coração para seguirdes os seus deuses. A estas se uniu Salomão com amor.</p>\n  <p><b>3.</b> E tinha setecentas mulheres, princezas, e trezentas concubinas: e suas mulheres lhe perverteram o seu coração.</p>\n  <p><b>4.</b> Porque sucedeu que, no tempo da velhice de Salomão, suas mulheres lhe perverteram o seu coração para seguir outros deuses: e o seu coração não era inteiro para com o Senhor seu Deus, como o coração de Davi, seu pae,</p>\n  <p><b>5.</b> Porque Salomão andou em seguimento de Astaroth, deus dos zidonios, e em seguimento de Milkom, a abominação dos ammonitas.</p>\n  <p><b>6.</b> Assim fez Salomão o que parecia mal aos olhos do Senhor: e não perseverou em seguir ao Senhor, como Davi seu pae.</p>\n  <p><b>7.</b> Então edificou Salomão um alto a Camos, a abominação dos moabitas, sobre o monte que está diante de Jerusalém, e a Molech, a abominação dos filhos d’Ammon.</p>\n  <p><b>8.</b> E assim fez para com todas as suas mulheres estranhas; as quaes queimavam incenso e sacrificavam a seus deuses.</p>\n  <p><b>9.</b> Pelo que o Senhor se indignou contra Salomão: porquanto desviara o seu coração do Senhor Deus de Israel, o qual duas vezes lhe apparecera.</p>\n  <p><b>10.</b> E ácerca d’esta materia lhe tinha dado ordem que não andasse em seguimento d’outros deuses: porém não guardou o que o Senhor lhe ordenara.</p>\n  <p><b>11.</b> Pelo que disse o Senhor a Salomão: Pois que houve isto em ti, que não guardaste o meu concerto e os meus estatutos que te mandei, certamente rasgarei de ti este reino, e o darei a teu servo.</p>\n  <p><b>12.</b> Todavia nos teus dias não o farei, por amor de Davi teu pae: da mão de teu filho o rasgarei:</p>\n  <p><b>13.</b> Porém todo o reino não rasgarei; uma tribu darei a teu filho, por amor de meu servo Davi, e por amor de Jerusalém, que tenho elegido.</p>\n  <h3>Deus excita adversarios contra Salomão.</h3>\n  <p><b>14.</b> Levantou pois o Senhor a Salomão um adversario, a Hadad, o idumeo: ele era da semente do rei em Edom.</p>\n  <p><b>15.</b> Porque sucedeu que, estando Davi em Edom, e subindo Joab, o chefe do exercito, a enterrar os mortos, feriu a todo o varão em Edom.</p>\n  <p><b>16.</b> (Porque Joab ficou ali seis mezes com todo o Israel, até que destruiu a todo o varão em Edom.)</p>\n  <p><b>17.</b> Hadad porém fugiu, ele e alguns homens idumeos, dos servos de seu pae, com ele, para ir ao Egito: era porém Hadad um rapaz pequeno.</p>\n  <p><b>18.</b> E levantaram-se de Midian, e vieram a Paran, e tomaram comsigo homens de Paran, e vieram ao Egito a Pharaó, rei do Egito, o qual lhe deu uma casa, e lhe prometteu sustento, e lhe deu uma terra.</p>\n  <p><b>19.</b> E achou Hadad grande graça aos olhos de Pharaó: de maneira que a irmã de sua mulher lhe deu por mulher, a irmã de Tachpenes, a rainha.</p>\n  <p><b>20.</b> E a irmã de Tachpenes lhe pariu a seu filho Genubath, o qual Tachpenes criou na casa de Pharaó: e Genubath estava na casa de Pharaó, entre os filhos de Pharaó.</p>\n  <p><b>21.</b> Ouvindo pois Hadad no Egito que Davi adormecera com seus pais, e que Joab, chefe do exercito, era morto, disse Hadad a Pharaó: Despede-me, para que vá á minha terra.</p>\n  <p><b>22.</b> Porém Pharaó lhe disse: Pois que te falta comigo, que eis que procuras partir para a tua terra? E disse ele: Nada, mas todavia despede-me.</p>\n  <p><b>23.</b> Também Deus lhe levantou outro adversario, a Rezon, filho de Eliada, que tinha fugido de seu senhor Hadadezer, rei de Zoba,</p>\n  <p><b>24.</b> Contra quem também ajuntou homens, e foi capitão d’um esquadrão, quando Davi os matou: e indo-se para Damasco, habitaram ali, e reinaram em Damasco.</p>\n  <p><b>25.</b> E foi adversario de Israel por todos os dias de Salomão, e isto além do mal que Hadad fazia: porque detestava a Israel, e reinava sobre a Syria.</p>\n  <p><b>26.</b> Até Jeroboão, filho de Nebat, ephrateo, de Zereda, servo de Salomão (cuja mãe era mulher viúva, por nome Zerua), também levantou a mão contra o rei.</p>\n  <p><b>27.</b> E esta foi a causa, por que levantou a mão contra o rei: Salomão tinha edificado a Millo, e cerrou as aberturas da cidade de Davi, seu pae.</p>\n  <p><b>28.</b> E o homem Jeroboão era varão valente; e, vendo Salomão a este mancebo, que era laborioso, ele o pôs sobre todo o cargo da casa de José.</p>\n  <p><b>29.</b> Sucedeu pois n’aquelle tempo que, saindo Jeroboão de Jerusalém, o encontrou o propheta Ahias, o silonita, no caminho, e ele se tinha vestido d’um vestido novo, e sós estavam os dois no campo.</p>\n  <p><b>30.</b> E Ahias pegou no vestido novo que sobre si tinha, e o rasgou em doze pedaços.</p>\n  <p><b>31.</b> E disse a Jeroboão: Toma para ti os dez pedaços, porque assim diz o Senhor Deus de Israel: Eis que rasgarei o reino da mão de Salomão, e a ti darei as dez tribos.</p>\n  <p><b>32.</b> Porém ele terá uma tribu, por amor de Davi, meu servo, e por amor de Jerusalém, a cidade que elegi de todas as tribos de Israel.</p>\n  <p><b>33.</b> Porque me deixaram, e se encurvaram a Astaroth, deus dos sidonios, a Camos, deus dos moabitas, e a Milkom, deus dos filhos d’Ammon; e não andaram pelos meus caminhos, para fazerem o que parece recto aos meus olhos, a saber, os meus estatutos e os meus juizos, como Davi, seu pae.</p>\n  <p><b>34.</b> Porém não tomarei nada d’este reino da sua mão: mas por principe o ponho por todos os dias da sua vida, por amor de Davi, meu servo, a quem elegi, o qual guardou os meus mandamentos e os meus estatutos.</p>\n  <p><b>35.</b> Mas da mão de seu filho tomarei o reino, e t’o darei a ti, as dez tribos d’ele.</p>\n  <p><b>36.</b> E a seu filho darei uma tribu; para que Davi, meu servo, sempre tenha uma lampada diante de mim em Jerusalém, a cidade que elegi para pôr ali o meu nome.</p>\n  <p><b>37.</b> E te tomarei, e reinarás sobre tudo o que desejar a tua alma; e serás rei sobre Israel.</p>\n  <p><b>38.</b> E ha de ser que, se ouvires tudo o que eu te mandar, e andares pelos meus caminhos, e fizeres o que é recto aos meus olhos, guardando os meus estatutos e os meus mandamentos, como fez Davi, meu servo, eu serei comtigo, e te edificarei uma casa firme, como edifiquei a Davi, e te darei Israel.</p>\n  <p><b>39.</b> E por isso affligirei a semente de Davi; todavia não para sempre.</p>\n  <p><b>40.</b> Pelo que Salomão procurou matar Jeroboão; porém Jeroboão se levantou, e fugiu para o Egito, a Sisak, rei do Egito: e esteve no Egito até que Salomão morreu.</p>\n  <h3>A morte de Salomão.</h3>\n  <p><b>41.</b> Quanto ao mais dos successos de Salomão, e a tudo quanto fez, e á sua sabedoria, porventura não está escripto no livro dos successos de Salomão?</p>\n  <p><b>42.</b> E o tempo que reinou Salomão em Jerusalém sobre todo o Israel foram quarenta anos.</p>\n  <p><b>43.</b> E adormeceu Salomão com seus pais, e foi sepultado na cidade de Davi, seu pae: e Roboão, seu filho, reinou em seu lugar.</p>"
+  93: `
+<h3>1 Reis 9</h3>
+<p><b>1.</b> Succedeu pois que, acabando Salomão de edificar a casa do Senhor, e a casa do rei, e todo o desejo de Salomão, que lhe veiu á vontade fazer,</p>
+<p><b>2.</b> O Senhor tornou a apparecer a Salomão; como lhe tinha apparecido em Gibeon.</p>
+<p><b>3.</b> E o Senhor lhe disse: Ouvi a tua oração, e a tua supplica que supplicando fizeste perante mim; sanctifiquei a casa que edificaste, afim de pôr ali o meu nome para sempre: e os meus olhos e o meu coração estarão ali todos os dias.</p>
+<p><b>4.</b> E se tu andares perante mim como andou David teu pae, com inteireza de coração e com sinceridade, para fazeres segundo tudo o que te mandei, e guardares os meus estatutos e os meus juizos,</p>
+<p><b>5.</b> Então confirmarei o throno de teu reino sobre Israel para sempre: como fallei ácerca de teu pae David, dizendo: Não te faltará varão sobre o throno d'Israel:</p>
+<p><b>6.</b> Porém se vós e vossos filhos de qualquer maneira vos apartardes de apoz mim, e não guardardes os meus mandamentos, e os meus estatutos, que vos tenho proposto, mas fôrdes, e servirdes a outros deuses, e vos curvardes perante elles,</p>
+<p><b>7.</b> Então destruirei a Israel da terra que lhes dei; e a esta casa, que sanctifiquei a meu nome, lançarei longe da minha presença: e Israel será por ditado e mote, entre todos os povos.</p>
+<p><b>8.</b> E esta casa será tão exaltada, que todo aquelle que por ella passar pasmará, e assobiará, e dirá: Porque fez o Senhor assim a esta terra e a esta casa</p>
+<p><b>9.</b> E dirão: Porque deixaram ao Senhor seu Deus, que tirou da terra do Egypto a seus paes, e se apegaram a deuses alheios, e se encurvaram perante elles, e os serviram: por isso trouxe o Senhor sobre elles todo este mal.</p>
+<p><b>10.</b> E succedeu, ao fim de vinte annos, que Salomão edificara as duas casas; a casa do Senhor e a casa do rei</p>
+<p><b>11.</b> (Para o que Hirão, rei de Tyro, trouxera a Salomão madeira de cedro e de faia, e oiro, segundo todo o seu desejo): então deu o rei Salomão a Hirão vinte cidades na terra de Galiléa.</p>
+<p><b>12.</b> E saiu Hirão de Tyro a ver as cidades que Salomão lhe déra, porém não foram boas aos seus olhos.</p>
+<p><b>13.</b> Pelo que disse: Que cidades são estas que me déste, irmão meu? E chamaram-n'as: Terra de Cabuli, até hoje.</p>
+<p><b>14.</b> E enviara Hirão ao rei cento e vinte talentos de oiro.</p>
+<p><b>15.</b> E esta é a causa do tributo que impoz o rei Salomão, para edificar a casa do Senhor e a sua casa e Millo, e o muro de Jerusalem, como tambem a Hasor, e a Megiddo, e a Gezer.</p>
+<p><b>16.</b> Porque Pharaó, rei do Egypto, subiu e tomou a Gezer, e a queimou a fogo, e matou os cananeos que moravam na cidade, e a deu em dote a sua filha, mulher de Salomão.</p>
+<p><b>17.</b> Assim edificou Salomão a Gezer, e Beth-horon, a baixa,</p>
+<p><b>18.</b> E a Baalath, e a Tadmor, no deserto d'aquella terra,</p>
+<p><b>19.</b> E a todas as cidades das munições que Salomão tinha, e as cidades dos carros, e as cidades dos cavalleiros, e o que o desejo de Salomão quiz edificar em Jerusalem, e no Libano, e em toda a terra do seu dominio.</p>
+<p><b>20.</b> Quanto a todo o povo que restou dos amorrheos, hetheos, pherezeos, heveos, e jebuseos, e que não eram dos filhos de Israel,</p>
+<p><b>21.</b> A seus filhos, que restaram depois d'elles na terra, os quaes os filhos de Israel não poderam destruir totalmente, Salomão os reduziu a tributo servil, até hoje.</p>
+<p><b>22.</b> Porém dos filhos de Israel não fez Salomão servo algum: porém eram homens de guerra, e seus creados, e seus principes, e seus capitães, e chefes dos seus carros e dos seus cavalleiros.</p>
+<p><b>23.</b> Estes eram os chefes dos officiaes que estavam sobre a obra de Salomão, quinhentos e cincoenta, que davam ordens ao povo que trabalhava na obra.</p>
+<p><b>24.</b> Subiu porém a filha de Pharaó da cidade de David á sua casa, que Salomão lhe edificara; então edificou a Millo.</p>
+<p><b>25.</b> E offerecia Salomão tres vezes cada anno holocaustos e sacrificios pacificos sobre o altar que edificaram ao Senhor, e queimava incenso sobre o que estava perante o Senhor: e assim acabou a casa.</p>
+<p><b>26.</b> Tambem o rei Salomão fez náos em Eseon-geber, que está junto a Eloth, á praia do mar de Suph, na terra de Edom.</p>
+<p><b>27.</b> E mandou Hirão com aquellas náos a seus servos, marinheiros, que sabiam do mar, com os servos de Salomão.</p>
+<p><b>28.</b> E vieram a Ophir, e tomaram de lá quatrocentos e vinte talentos de oiro, e o trouxeram ao rei Salomão.</p>
+<h3>1 Reis 10</h3>
+<p><b>1.</b> E ouvindo a rainha de Saba a fama de Salomão, ácerca do nome do Senhor, veiu proval-o por enigmas.</p>
+<p><b>2.</b> E veiu a Jerusalem com um mui grande exercito; com camelos carregados de especiarias, e muitissimo oiro, e pedras preciosas: e veiu a Salom o, e disse-lhe tudo quanto tinha no seu coração.</p>
+<p><b>3.</b> E Salomão lhe declarou todas as suas palavras: nenhuma coisa se escondeu ao rei, que não lhe declarasse.</p>
+<p><b>4.</b> Vendo pois a rainha de Saba toda a sabedoria de Salomão, e a casa que edificara,</p>
+<p><b>5.</b> E a comida da sua mesa, e o assentar de seus servos, e o estar de seus creados, e os vestidos d'elles, e os seus copeiros, e a sua subida, pela qual subia á casa do Senhor, não houve mais espirito n'ella.</p>
+<p><b>6.</b> E disse ao rei: Foi verdade a palavra que ouvi na minha terra, das tuas coisas e da tua sabedoria.</p>
+<p><b>7.</b> E eu não cria n'aquellas palavras, até que vim, e os meus olhos o viram; eis que me não disseram metade; sobre-*pujaste em sabedoria e bens a fama que ouvi.</p>
+<p><b>8.</b> Bemaventurados os teus homens, bemaventurados estes teus servos, que estão sempre diante de ti, que ouvem a tua sabedoria!</p>
+<p><b>9.</b> Bemdito seja o Senhor teu Deus, que teve agrado em ti, para te pôr no throno de Israel: porque o Senhor ama a Israel para sempre, por isso te estabeleceu rei, para fazeres juizo e justiça.</p>
+<p><b>10.</b> E deu ao rei cento e vinte talentos de oiro, e muitissimas especiarias, e pedras preciosas: nunca veiu especiaria em tanta abundancia, como a que a rainha de Saba deu ao rei Salomão.</p>
+<p><b>11.</b> Tambem as náos d'Hirão, que de Ophir levavam oiro, traziam de Ophir muitissima madeira de Almug, e pedras preciosas.</p>
+<p><b>12.</b> E d'esta madeira d'Almug fez o rei balaustres para a casa do Senhor, e para a casa do rei, como tambem harpas e alaúdes para os cantores: nunca veiu tal madeira de Almug, nem se viu até o dia d'hoje.</p>
+<p><b>13.</b> E o rei Salomão deu á rainha de Saba tudo quanto lhe pediu o seu desejo, de mais do que lhe deu, segundo a largueza do rei Salomão: então voltou e partiu para a sua terra, ella e os seus servos.</p>
+<p><b>14.</b> E era o peso do oiro que se trazia a Salomão cada anno seiscentos e sessenta e seis talentos de oiro;</p>
+<p><b>15.</b> Além do dos negociantes, e do contracto dos especieiros, e de todos os reis da Arabia, e dos governadores da mesma terra.</p>
+<p><b>16.</b> Tambem o rei Salomão fez duzentos pavezes de oiro batido; seiscentos siclos de oiro mandou pesar para cada pavez;</p>
+<p><b>17.</b> Assim mesmo trezentos escudos de oiro batido; tres arrateis de oiro mandou pesar para cada escudo; e o rei os poz na casa do bosque do Libano.</p>
+<p><b>18.</b> Fez mais o rei um grande throno de marfim, e o cobriu de oiro purissimo.</p>
+<p><b>19.</b> Tinha este throno seis degraus, e era a cabeça do throno por detraz redonda, e de ambas as bandas tinha encostos até ao assento: e dois leões estavam junto aos encostos.</p>
+<p><b>20.</b> Tambem doze leões estavam ali sobre os seis degraus de ambas as bandas: nunca se tinha feito obra similhante em nenhum dos reinos.</p>
+<p><b>21.</b> Tambem todos os vasos de beber do rei Salomão eram de oiro, e todos os vasos da casa do bosque do Libano eram de oiro puro: não havia n'elles prata; porque nos dias de Salomão não tinha estimação alguma.</p>
+<p><b>22.</b> Porque o rei tinha no mar as náos de Tarsis, com as náos de Hirão: uma vez em tres annos tornavam as náos de Tarsis, e traziam oiro e prata, marfim, e bugios, e pavões.</p>
+<p><b>23.</b> Assim o rei Salomão excedeu a todos os reis da terra: tanto em riquezas como em sabedoria.</p>
+<p><b>24.</b> E toda a terra buscava a face de Salomão, para ouvir a sua sabedoria, que Deus tinha posto no seu coração.</p>
+<p><b>25.</b> E traziam cada um por seu presente vasos de prata e vasos de oiro, e vestidos, e armaduras, e especiarias, cavallos e mulas: cada coisa de anno em anno.</p>
+<p><b>26.</b> Tambem ajuntou Salomão carros e cavalleiros, de sorte que tinha mil e quatrocentos carros e doze mil cavalleiros: e os levou ás cidades dos carros, e junto ao rei em Jerusalem.</p>
+<p><b>27.</b> E fez o rei que em Jerusalem houvesse prata como pedras: e cedros em abundancia como figueiras bravas que estão nas planicies.</p>
+<p><b>28.</b> E tiravam cavallos do Egypto para Salomão: e ás manadas as recebiam os mercadores do rei, cada manada por um certo preço.</p>
+<p><b>29.</b> E subia e sahia o carro do Egypto por seiscentos siclos de prata, e o cavallo por cento e cincoenta: e assim, por meio d'elles, os tiravam para todos os reis dos hetheos e para os reis da Syria.</p>
+<h3>1 Reis 11</h3>
+<p><b>1.</b> E o rei Salomão amou muitas mulheres estranhas, e isso além da filha de Pharaó, moabitas, ammonitas, idumeas, zidonias e hetheas.</p>
+<p><b>2.</b> Das nações de que o Senhor tinha dito aos filhos de Israel: Não entrareis a ellas, e ellas não entrarão a vós; d'outra maneira perverterão o vosso coração para seguirdes os seus deuses. A estas se uniu Salomão com amor.</p>
+<p><b>3.</b> E tinha setecentas mulheres, princezas, e trezentas concubinas: e suas mulheres lhe perverteram o seu coração.</p>
+<p><b>4.</b> Porque succedeu que, no tempo da velhice de Salomão, suas mulheres lhe perverteram o seu coração para seguir outros deuses: e o seu coração não era inteiro para com o Senhor seu Deus, como o coração de David, seu pae</p>
+<p><b>5.</b> Porque Salomão andou em seguimento de Astaroth, deus dos zidonios, e em seguimento de Milkom, a abominação dos ammonitas.</p>
+<p><b>6.</b> Assim fez Salomão o que parecia mal aos olhos do Senhor: e não perseverou em seguir ao Senhor, como David seu pae.</p>
+<p><b>7.</b> Então edificou Salomão um alto a Camos, a abominação dos moabitas, sobre o monte que está diante de Jerusalem, e a Molech, a abominação dos filhos d'Ammon.</p>
+<p><b>8.</b> E assim fez para com todas as suas mulheres estranhas; as quaes queimavam incenso e sacrificavam a seus deuses.</p>
+<p><b>9.</b> Pelo que o Senhor se indignou contra Salomão: porquanto desviara o seu coração do Senhor Deus de Israel, o qual duas vezes lhe apparecera.</p>
+<p><b>10.</b> E ácerca d'esta materia lhe tinha dado ordem que não andasse em seguimento d'outros deuses: porém não guardou o que o Senhor lhe ordenara.</p>
+<p><b>11.</b> Pelo que disse o Senhor a Salomão: Pois que houve isto em ti, que não guardaste o meu concerto e os meus estatutos que te mandei, certamente rasgarei de ti este reino, e o darei a teu servo.</p>
+<p><b>12.</b> Todavia nos teus dias não o farei, por amor de David teu pae: da mão de teu filho o rasgarei:</p>
+<p><b>13.</b> Porém todo o reino não rasgarei; uma tribu darei a teu filho, por amor de meu servo David, e por amor de Jerusalem, que tenho elegido.</p>
+<p><b>14.</b> Levantou pois o Senhor a Salomão um adversario, a Hadad, o idumeo: elle era da semente do rei em Edom.</p>
+<p><b>15.</b> Porque succedeu que, estando David em Edom, e subindo Joab, o chefe do exercito, a enterrar os mortos, feriu a todo o varão em Edom.</p>
+<p><b>16.</b> (Porque Joab ficou ali seis mezes com todo o Israel, até que destruiu a todo o varão em Edom.)</p>
+<p><b>17.</b> Hadad porém fugiu, elle e alguns homens idumeos, dos servos de seu pae, com elle, para ir ao Egypto: era porém Hadad um rapaz pequeno.</p>
+<p><b>18.</b> E levantaram-se de Midian, e vieram a Paran, e tomaram comsigo homens de Paran, e vieram ao Egypto a Pharaó, rei do Egypto, o qual lhe deu uma casa, e lhe prometteu sustento, e lhe deu uma terra.</p>
+<p><b>19.</b> E achou Hadad grande graça aos olhos de Pharaó: de maneira que a irmã de sua mulher lhe deu por mulher, a irmã de Tachpenes, a rainha.</p>
+<p><b>20.</b> E a irmã de Tachpenes lhe pariu a seu filho Genubath, o qual Tachpenes criou na casa de Pharaó: a Genubath estava na casa de Pharaó, entre os filhos de Pharaó.</p>
+<p><b>21.</b> Ouvindo pois Hadad no Egypto que David adormecera com seus paes, e que Joab, chefe do exercito, era morto, disse Hadad a Pharaó: Despede-me, para que vá á minha terra.</p>
+<p><b>22.</b> Porém Pharaó lhe disse: Pois que te falta comigo, que eis que procuras partir para a tua terra? E disse elle: Nada, mas todavia despede-me.</p>
+<p><b>23.</b> Tambem Deus lhe levantou outro adversario, a Rezon, filho de Eliada, que tinha fugido de seu senhor Hadad-ezer, rei de Zoba,</p>
+<p><b>24.</b> Contra quem tambem ajuntou homens, e foi capitão d'um esquadrão, quando David os matou: e indo-se para Damasco, habitaram ali, e reinaram em Damasco.</p>
+<p><b>25.</b> E foi adversario de Israel por todos os dias de Salomão, e isto além do mal que Hadad fazia: porque detestava a Israel, e reinava sobre a Syria.</p>
+<p><b>26.</b> Até Jeroboão, filho de Nebat, ephrateo, de Zereda, servo de Salomão (cuja mãe era mulher viuva, por nome Zerua), tambem levantou a mão contra o rei.</p>
+<p><b>27.</b> E esta foi a causa, por que levantou a mão contra o rei: Salomão tinha edificado a Millo, e cerrou as aberturas da cidade de David, seu pae.</p>
+<p><b>28.</b> E o homem Jeroboão era varão valente; e, vendo Salomão a este mancebo, que era laborioso, elle o poz sobre todo o cargo da casa de José.</p>
+<p><b>29.</b> Succedeu pois n'aquelle tempo que, saindo Jeroboão de Jerusalem, o encontrou o propheta Ahias, o silonita, no caminho, e elle se tinha vestido d'um vestido novo, e sós estavam os dois no campo.</p>
+<p><b>30.</b> E Ahias pegou no vestido novo que sobre si tinha, e o rasgou em doze pedaços.</p>
+<p><b>31.</b> E disse a Jeroboão: Toma para ti os dez pedaços, porque assim diz o Senhor Deus de Israel: Eis que rasgarei o reino da mão de Salomão, e a ti darei as dez tribus.</p>
+<p><b>32.</b> Porém elle terá uma tribu, por amor de David, meu servo, e por amor de Jerusalem, a cidade que elegi de todas as tribus de Israel.</p>
+<p><b>33.</b> Porque me deixaram, e se encurvaram a Astaroth, deus dos sidonios, a Camos, deus dos moabitas, e a Milkom, deus dos filhos d'Ammon; e não andaram pelos meus caminhos, para fazerem o que parece recto aos meus olhos, a saber, os meus estatutos e os meus juizos, como David, seu pae.</p>
+<p><b>34.</b> Porém não tomarei nada d'este reino da sua mão: mas por principe o ponho por todos os dias da sua vida, por amor de David, meu servo, a quem elegi, o qual guardou os meus mandamentos e os meus estatutos.</p>
+<p><b>35.</b> Mas da mão de seu filho tomarei o reino, e t'o darei a ti, as dez tribus d'elle.</p>
+<p><b>36.</b> E a seu filho darei uma tribu; para que David, meu servo, sempre tenha uma lampada diante de mim em Jerusalem, a cidade que elegi para pôr ali o meu nome.</p>
+<p><b>37.</b> E te tomarei, e reinarás sobre tudo o que desejar a tua alma; e serás rei sobre Israel.</p>
+<p><b>38.</b> E ha de ser que, se ouvires tudo o que eu te mandar, e andares pelos meus caminhos, e fizeres o que é recto aos meus olhos, guardando os meus estatutos e os meus mandamentos, como fez David, meu servo, eu serei comtigo, e te edificarei uma casa firme, como edifiquei a David, e te darei Israel.</p>
+<p><b>39.</b> E por isso affligirei a semente de David; todavia não para sempre.</p>
+<p><b>40.</b> Pelo que Salomão procurou matar Jeroboão; porém Jeroboão se levantou, e fugiu para o Egypto, a Sisak, rei do Egypto: e esteve no Egypto até que Salomão morreu.</p>
+<p><b>41.</b> Quanto ao mais dos successos de Salomão, e a tudo quanto fez, e á sua sabedoria, porventura não está escripto no livro dos successos de Salomão?</p>
+<p><b>42.</b> E o tempo que reinou Salomão em Jerusalem sobre todo o Israel foram quarenta annos.</p>
+<p><b>43.</b> E adormeceu Salomão com seus paes, e foi sepultado na cidade de David, seu pae: e Roboão, seu filho, reinou em seu logar.</p>
+`,
+  94: `
+<h3>1 Reis 12</h3>
+<p><b>1.</b> E foi Roboão para Sichem; porque todo o Israel veiu a Sichem, para o fazerem rei.</p>
+<p><b>2.</b> Succedeu pois que, ouvindo-o Jeroboão, filho de Nebat, estando ainda no Egypto (porque fugira de diante do rei Salomão, e habitava Jeroboão no Egypto),</p>
+<p><b>3.</b> Enviaram, e o mandaram chamar; e Jeroboão e toda a congregação d'Israel vieram, e fallaram a Roboão, dizendo:</p>
+<p><b>4.</b> Teu pae aggravou o nosso jugo; agora, pois, allivia tu a dura servidão de teu pae, e o seu pesado jugo que nos impoz, e nós te serviremos.</p>
+<p><b>5.</b> E elle lhes disse: Ide-vos até ao terceiro dia, e voltae a mim. E o povo se foi.</p>
+<p><b>6.</b> E teve o rei Roboão conselho com os anciãos que estavam na presença de Salomão, seu pae, quando este ainda vivia, dizendo: Como aconselhaes vós que se responda a este povo</p>
+<p><b>7.</b> E elles lhe fallaram, dizendo: Se hoje fores servo d'este povo, e o servires, e, respondendo-lhe, lhe fallares boas palavras, todos os dias teus servos serão.</p>
+<p><b>8.</b> Porém elle deixou o conselho que os anciãos lhe tinham aconselhado, e teve conselho com os mancebos que haviam crescido com elle, que estavam diante d'elle.</p>
+<p><b>9.</b> E disse-lhes: Que aconselhaes vós que respondamos a este povo, que me fallou, dizéndo: Allivia o jugo que teu pae nos impoz?</p>
+<p><b>10.</b> E os mancebos que haviam crescido com elle lhe fallaram, dizendo: Assim fallarás a este povo que te fallou, dizendo: Teu pae fez pesadissimo o nosso jugo, mas tu o allivia de sobre nós; assim lhe fallarás: Meu dedo minimo é mais grosso do que os lombos de meu pae</p>
+<p><b>11.</b> Assim que, se meu pae vos carregou d'um jugo pesado, ainda eu augmentarei o vosso jugo: meu pae vos castigou com açoites, porém eu vos castigarei com escorpiões.</p>
+<p><b>12.</b> Veiu pois Jeroboão e todo o povo, ao terceiro dia, a Roboão, como o rei havia fallado, dizendo: Voltae a mim ao terceiro dia.</p>
+<p><b>13.</b> E o rei respondeu ao povo duramente; porque deixara o conselho que os anciãos lhe haviam aconselhado.</p>
+<p><b>14.</b> E lhe fallou conforme ao conselho dos mancebos, dizendo: Meu pae aggravou o vosso jugo, porém eu ainda augmentarei o vosso jugo; meu pae vos castigou com açoites, porém eu vos castigarei com escorpiões.</p>
+<p><b>15.</b> O rei pois não deu ouvidos ao povo; porque esta revolta vinha do Senhor, para confirmar a sua palavra que o Senhor tinha dito pelo ministerio de Ahias, o silonita, a Jeroboão, filho de Nebat.</p>
+<p><b>16.</b> Vendo pois todo o Israel que o rei não lhe dava ouvidos, tornou-lhe o povo a responder, dizendo: Que parte temos nós com David? e não ha para nós herança no filho de Jessé. Ás tuas tendas, ó Israel! Provê agora a tua casa, ó David. Então Israel se foi ás suas tendas</p>
+<p><b>17.</b> No tocante porém aos filhos d'Israel que habitavam nas cidades de Judah, tambem sobre elles reinou Roboão.</p>
+<p><b>18.</b> Então o rei Roboão enviou a Adoram, que estava sobre os tributos; e todo o Israel o apedrejou com pedras, e morreu: mas o rei Roboão se animou a subir ao carro para fugir para Jerusalem.</p>
+<p><b>19.</b> Assim descairam os israelitas da casa de David até ao dia de hoje.</p>
+<p><b>20.</b> E succedeu que, ouvindo todo o Israel que Jeroboão tinha voltado, enviaram, e o chamaram para a congregação, e o fizeram rei sobre todo o Israel: e ninguem seguiu a casa de David senão sómente a tribu de Judah.</p>
+<p><b>21.</b> Vindo pois Roboão a Jerusalem, ajuntou toda a casa de Judah e a tribu de Benjamin, cento e oitenta mil escolhidos, destros para a guerra, para pelejar contra a casa d'Israel, para restituir o reino a Roboão, filho de Salomão.</p>
+<p><b>22.</b> Porém veiu a palavra de Deus a Semaias, homem de Deus, dizendo:</p>
+<p><b>23.</b> Falla a Roboão, filho de Salomão, rei de Judah, e a toda a casa de Judah, e a Benjamin, e ao resto do povo, dizendo:</p>
+<p><b>24.</b> Assim diz o Senhor: Não subireis nem pelejareis contra vossos irmãos, os filhos d'Israel; volte cada um para a sua casa, porque eu é que fiz esta obra. E ouviram a palavra do Senhor, e voltaram segundo a palavra do Senhor.</p>
+<p><b>25.</b> E Jeroboão edificou a Sichem, no monte de Ephraim, e habitou ali; e saiu d'ali, e edificou a Penuel.</p>
+<p><b>26.</b> E disse Jeroboão no seu coração: Agora tornará o reino á casa de David.</p>
+<p><b>27.</b> Se este povo subir para fazer sacrificios na casa do Senhor, em Jerusalem, o coração d'este povo se tornará a seu senhor, a Roboão, rei de Judah: e me matarão, e tornarão a Roboão, rei de Judah.</p>
+<p><b>28.</b> Pelo que o rei tomou conselho, e fez dois bezerros de oiro; e lhes disse: Muito trabalho vos será o subir a Jerusalem; vês aqui teus deuses, ó Israel, que te fizeram subir da terra do Egypto.</p>
+<p><b>29.</b> E poz um em Bethel, e collocou o outro em Dan.</p>
+<p><b>30.</b> E este feito se tornou em peccado: pois que o povo ia até Dan cada um a adorar.</p>
+<p><b>31.</b> Tambem fez casa dos altos: e fez sacerdotes dos mais baixos do povo, que não eram dos filhos de Levi.</p>
+<p><b>32.</b> E fez Jeroboão uma festa no oitavo mez, no dia decimo quinto do mez, como a festa que se fazia em Judah, e sacrificou no altar; similhantemente fez em Bethel, sacrificando os bezerros que fizera: tambem em Bethel estabeleceu sacerdotes dos altos que fizera.</p>
+<p><b>33.</b> E sacrificou no altar que fizera em Bethel, no dia decimo quinto do oitavo mez, que elle tinha imaginado no seu coração: assim fez a festa aos filhos de Israel, e sacrificou no altar, queimando incenso.</p>
+<h3>1 Reis 13</h3>
+<p><b>1.</b> E eis que um homem de Deus veiu de Judah com a palavra do Senhor a Bethel: e Jeroboão estava junto ao altar, para queimar incenso.</p>
+<p><b>2.</b> E clamou contra o altar com a palavra do Senhor, e disse: Altar, altar! assim diz o Senhor: Eis que um filho nascerá á casa de David, cujo nome será Josias, o qual sacrificará sobre ti os sacerdotes dos altos que queimam sobre ti incenso, e ossos de homens se queimarão sobre ti.</p>
+<p><b>3.</b> E deu n'aquelle mesmo dia um signal, dizendo: Este é o signal de que o Senhor fallou: Eis que o altar se fenderá, e a cinza, que n'elle está, se derramará.</p>
+<p><b>4.</b> Succedeu pois, que, ouvindo o rei a palavra do homem de Deus, que clamara contra o altar de Bethel, Jeroboão estendeu a sua mão de sobre o altar, dizendo: Pegae d'elle. Mas a sua mão, que estendera contra elle, se seccou, e não a podia tornar a trazer a si.</p>
+<p><b>5.</b> E o altar se fendeu, e a cinza se derramou do altar; segundo o signal que o homem de Deus apontara pela palavra do Senhor.</p>
+<p><b>6.</b> Então respondeu o rei, e disse ao homem de Deus: Ora á face do Senhor teu Deus, e roga por mim, que a minha mão se me restitua. Então o homem de Deus orou á face do Senhor, e a mão do rei se lhe restituiu, e ficou como d'antes.</p>
+<p><b>7.</b> E o rei disse ao homem de Deus: Vem comigo a casa, e conforta-te; e dar-te-hei um presente.</p>
+<p><b>8.</b> Porém o homem de Deus disse ao rei: Ainda que me désses metade da tua casa, não iria comtigo, nem comeria pão nem beberia agua n'este logar.</p>
+<p><b>9.</b> Porque assim me ordenou o Senhor pela sua palavra, dizendo: Não comerás pão nem beberás agua; e não voltarás pelo caminho por onde foste</p>
+<p><b>10.</b> E foi-se por outro caminho; e não voltou pelo caminho, por onde viera a Bethel.</p>
+<p><b>11.</b> E morava em Bethel um propheta velho; e veiu seu filho, e contou-lhe tudo o que o homem de Deus fizera aquelle dia em Bethel, e as palavras que dissera ao rei; e as contaram a seu pae.</p>
+<p><b>12.</b> E disse-lhes seu pae: Por que caminho se foi? E viram seus filhos o caminho por onde fôra o homem de Deus que viera de Judah.</p>
+<p><b>13.</b> Então disse a seus filhos: Albardae-me um jumento. E albardaram-lhe o jumento, e montou n'elle.</p>
+<p><b>14.</b> E foi-se apoz o homem de Deus, e o achou assentado debaixo d'um carvalho: e disse-lhe: És tu o homem de Deus que vieste de Judah? E elle disse: Eu sou.</p>
+<p><b>15.</b> Então lhe disse: Vem comigo a casa, e come pão.</p>
+<p><b>16.</b> Porém elle disse: Não posso voltar comtigo, nem entrarei comtigo; nem tão pouco comerei pão, nem beberei comtigo agua n'este logar.</p>
+<p><b>17.</b> Porque me foi mandado pela palavra do Senhor: Ali nem comerás pão, nem beberás agua; nem tornarás a ir pelo caminho por que foste.</p>
+<p><b>18.</b> E elle lhe disse: Tambem eu sou propheta como tu, e um anjo me fallou pela palavra do Senhor, dizendo: Faze-o voltar comtigo a tua casa, para que coma pão e beba agua (Porém mentiu-lhe).</p>
+<p><b>19.</b> E tornou elle, e comeu pão em sua casa e bebeu agua.</p>
+<p><b>20.</b> E succedeu que, estando elles á mesa, a palavra do Senhor veiu ao propheta que o tinha feito voltar.</p>
+<p><b>21.</b> E clamou ao homem de Deus, que viera de Judah, dizendo: Assim diz o Senhor: Porquanto foste rebelde á bocca do Senhor, e não guardaste o mandamento que o Senhor teu Deus te mandara;</p>
+<p><b>22.</b> Antes voltaste, e comeste pão e bebeste agua no logar de que te dissera: Não comerás pão nem beberás agua; o teu cadaver não entrará no sepulchro de teus paes.</p>
+<p><b>23.</b> E succedeu que, depois que comeu pão, e depois que bebeu, albardou elle o jumento para o propheta que fizera voltar.</p>
+<p><b>24.</b> Foi-se pois, e um leão o encontrou no caminho, e o matou: e o seu cadaver estava lançado no caminho, e o jumento estava parado junto a elle, e o leão estava junto ao cadaver.</p>
+<p><b>25.</b> E eis que os homens passaram, e viram o corpo lançado no caminho, como tambem o leão, que estava junto ao corpo: e vieram, e o disseram na cidade onde o propheta velho habitava.</p>
+<p><b>26.</b> E, ouvindo-o o propheta que o fizera voltar do caminho, disse: É o homem de Deus, que foi rebelde á bocca do Senhor: por isso o Senhor o entregou ao leão, que o despedaçou e matou, segundo a palavra que o Senhor lhe tinha dito.</p>
+<p><b>27.</b> Então disse a seus filhos: Albardae-me o jumento. Elles o albardaram.</p>
+<p><b>28.</b> Então foi, e achou o seu cadaver lançado no caminho, e o jumento e o leão, que estavam parados junto ao cadaver: o leão não tinha devorado o corpo, nem tinha despedaçado o jumento.</p>
+<p><b>29.</b> Então o propheta levantou o cadaver do homem de Deus, e pôl-o em cima do jumento e o tornou a levar assim veiu o propheta velho á cidade, para o chorar e enterrar.</p>
+<p><b>30.</b> E metteu o seu cadaver no seu proprio sepulchro; e prantearam sobre elle, dizendo: Ah irmão meu!</p>
+<p><b>31.</b> E succedeu que, depois de o haver sepultado, fallou a seus filhos, dizendo: Morrendo eu, sepultae-me no sepulchro em que o homem de Deus está sepultado: ponde os meus ossos junto aos ossos d'elle.</p>
+<p><b>32.</b> Porque certamente se cumprirá o que pela palavra do Senhor exclamou contra o altar que está em Bethel, como tambem contra todas as casas dos altos que estão nas cidades de Samaria.</p>
+<p><b>33.</b> Depois d'estas coisas, Jeroboão não tornou do seu máu caminho; antes dos mais baixos do povo tornou a fazer sacerdotes dos logares altos; a quem queria lhe enchia a mão, e assim era um dos sacerdotes dos logares altos.</p>
+<p><b>34.</b> E isso foi causa de peccado á casa de Jeroboão, para destruil-a e extinguil-a da terra.</p>
+<h3>1 Reis 14</h3>
+<p><b>1.</b> N'aquelle tempo adoeceu Ahias filho de Jeroboão.</p>
+<p><b>2.</b> E disse Jeroboão a sua mulher: Levanta-te agora, e disfarça-te, para que não conheçam que és mulher de Jeroboão: e vae a Silo. Eis que lá está o propheta Ahias, o qual fallou de mim, que eu seria rei sobre este povo.</p>
+<p><b>3.</b> E toma na tua mão dez pães, e bolos, e uma botija de mel, e vae a elle: elle te declarará o que ha de succeder a este menino.</p>
+<p><b>4.</b> E a mulher de Jeroboão assim fez, e se levantou, e foi a Silo, e entrou na casa de Ahias: e já Ahias não podia ver, porque os seus olhos estavam já escurecidos por causa da sua velhice.</p>
+<p><b>5.</b> Porém o Senhor disse a Ahias: Eis que a mulher de Jeroboão vem consultar-te sobre seu filho, porque está doente: assim e assim lhe fallarás: e ha de ser que, entrando ella, fingirá ser outra.</p>
+<p><b>6.</b> E succedeu que, ouvindo Ahias o ruido de seus pés, entrando ella pela porta, disse elle: Entra, mulher de Jeroboão: porque te disfarças assim? pois eu sou enviado a ti com duras novas.</p>
+<p><b>7.</b> Vae, dize a Jeroboão: Assim diz o Senhor Deus d'Israel: Porquanto te levantei do meio do povo, e te puz por chefe sobre o meu povo d'Israel,</p>
+<p><b>8.</b> E rasguei o reino da casa de David, e a ti t'o dei, e tu não foste como o meu servo David, que guardou os meus mandamentos e que andou após mim com todo o seu coração para fazer sómente o que parecia recto aos meus olhos,</p>
+<p><b>9.</b> Antes tu fizeste o mal, peior do que todos os que foram antes de ti; e foste, e fizeste outros deuses e imagens de fundição, para provocar-me á ira, e me lançaste para traz das tuas costas;</p>
+<p><b>10.</b> Portanto, eis que trarei mal sobre a casa de Jeroboão, e destruirei de Jeroboão todo o homem até ao menino, tanto o encerrado como o desamparado em Israel; e lançarei fóra os descendentes da casa de Jeroboão, como se lança fóra o esterco, até que de todo se acabe</p>
+<p><b>11.</b> Quem morrer a Jeroboão na cidade os cães o comerão, e o que morrer no campo as aves do céu o comerão, porque o Senhor o disse.</p>
+<p><b>12.</b> Tu pois levanta-te, e vae-te para tua casa: entrando os teus pés na cidade, o menino morrerá.</p>
+<p><b>13.</b> E todo o Israel o pranteará, e o sepultará; porque este só entrará em sepultura de Jeroboão, porquanto se achou n'elle coisa boa para com o Senhor Deus de Israel em casa de Jeroboão.</p>
+<p><b>14.</b> O Senhor porém levantará para si um rei sobre Israel, que destruirá a casa de Jeroboão no mesmo dia: mas que será tambem agora?</p>
+<p><b>15.</b> Tambem o Senhor ferirá a Israel como se move a cana nas aguas; e arrancará a Israel d'esta boa terra que tinha dado a seus paes, e o espargirá para além do rio; porquanto fizeram os seus bosques, provocando o Senhor á ira.</p>
+<p><b>16.</b> E entregará a Israel por causa dos peccados de Jeroboão, o qual peccou, e fez peccar a Israel.</p>
+<p><b>17.</b> Então a mulher de Jeroboão se levantou, e foi, e veiu a Tirza: chegando ella ao lumiar da porta, morreu o menino.</p>
+<p><b>18.</b> E o sepultaram, e todo o Israel o pranteou, conforme á palavra do Senhor, a qual dissera pelo ministerio de seu servo Ahias, o propheta.</p>
+<p><b>19.</b> Quanto ao mais dos successos de Jeroboão, como guerreou, e como reinou, eis que está escripto no livro das chronicas dos reis d'Israel.</p>
+<p><b>20.</b> E foram os dias que Jeroboão reinou vinte e dois annos: e dormiu com seus paes; e Nadab, seu filho, reinou em seu logar.</p>
+<p><b>21.</b> E Roboão, filho de Salomão, reinava em Judah: de quarenta e um annos de edade era Roboão quando começou a reinar, e dezesete annos reinou em Jerusalem, na cidade que o Senhor elegera de todas as tribus de Israel para pôr ali o seu nome: e era o nome de sua mãe Naama, ammonita.</p>
+<p><b>22.</b> E fez Judah o que parecia mal aos olhos do Senhor; e o provocaram a zelo, mais do que todos os seus paes fizeram, com os seus peccados que commetteram.</p>
+<p><b>23.</b> Porque tambem elles edificaram altos, e estatuas, e imagens do bosque sobre todo o alto outeiro e debaixo de toda a arvore verde.</p>
+<p><b>24.</b> Havia tambem rapazes escandalosos na terra: fizeram conforme a todas as abominações das nações que o Senhor tinha lançado da sua possessão de diante dos filhos d'Israel.</p>
+<p><b>25.</b> Succedeu pois que, no quinto anno do rei Roboão, Sisak, rei do Egypto, subiu contra Jerusalem,</p>
+<p><b>26.</b> E tomou os thesouros da casa do Senhor e os thesouros da casa do rei; e ainda tomou tudo; tambem tomou todos os escudos de oiro que Salomão tinha feito.</p>
+<p><b>27.</b> E em logar d'elles fez o rei Roboão escudos de cobre, e os entregou nas mãos dos capitães da guarda que guardavam a porta da casa do rei.</p>
+<p><b>28.</b> E succedeu que, quando o rei entrava na casa do Senhor, os da guarda os levavam, e os tornavam á camara dos da guarda.</p>
+<p><b>29.</b> Quanto ao mais dos successos de Roboão, e a tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>30.</b> E houve guerra entre Roboão e Jeroboão todos os seus dias.</p>
+<p><b>31.</b> E Roboão dormiu com seus paes, e foi sepultado com seus paes na cidade de David: e era o nome de sua mãe Naama, ammonita: e Abião, seu filho, reinou em seu logar.</p>
+`
 };
