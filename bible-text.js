@@ -5657,7 +5657,7 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Porém, se ela não fizer paz contigo, mas antes te fizer guerra, então a sitiarás.</p>
 <p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver nela passarás ao fio da espada,</p>
 <p><b>14.</b> Salvo somente as mulheres, e as crianças, e os animais; e tudo o que houver na cidade, todo o seu despojo, tomarás para ti; e comerás o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
-<p><b>15.</b> Assim faràs a todas as cidades que estiverem mui longe de ti, que não forem das cidades destas nações.</p>
+<p><b>15.</b> Assim faràás a todas as cidades que estiverem mui longe de ti, que não forem das cidades destas nações.</p>
 <p><b>16.</b> Porém, das cidades destas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem fôlego deixarás com vida;</p>
 <p><b>17.</b> Antes destruí-las-ás totalmente: aos heteus, e aos amorreus, e aos cananeus, e aos ferezeus, e aos heveus, e aos jebuseus, como te ordenou o Senhor teu Deus.</p>
 <p><b>18.</b> Para que vos não ensinem a fazer conforme a todas as suas abominações, que fizeram a seus deuses, e pequeis contra o Senhor vosso Deus.</p>
@@ -5672,10 +5672,10 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E todos os anciãos da mesma cidade, mais chegados ao morto, lavarão as suas mãos sobre a bezerra degolada no vale;</p>
 <p><b>7.</b> E protestarão, e dirão: As nossas mãos não derramaram este sangue, e os nossos olhos o não viram.</p>
 <p><b>8.</b> Sê propício ao teu povo Israel, que tu, ó Senhor, resgataste, e não ponhas o sangue inocente no meio do teu povo Israel. E aquele sangue lhes será expiado.</p>
-<p><b>9.</b> Assim tirarás o sangue inocente do meio de ti: pois faràs o que é reto aos olhos do Senhor.</p>
+<p><b>9.</b> Assim tirarás o sangue inocente do meio de ti: pois faràás o que é reto aos olhos do Senhor.</p>
 <p><b>10.</b> Quando saíres à peleja contra os teus inimigos, e o Senhor teu Deus os entregar nas tuas mãos, e tu deles levares prisioneiros,</p>
 <p><b>11.</b> E tu entre os presos vires uma mulher formosa à vista, e a cobiçares, e a tomares por mulher,</p>
-<p><b>12.</b> Então a traràs para a tua casa: e ela se rapará a cabeça e cortará as suas unhas,</p>
+<p><b>12.</b> Então a traràás para a tua casa: e ela se rapará a cabeça e cortará as suas unhas,</p>
 <p><b>13.</b> E despirá o vestido do seu cativeiro, e se assentará na tua casa, e chorará a seu pai e a sua mãe um mês inteiro: e depois entrarás a ela, e tu serás seu marido e ela tua mulher.</p>
 <p><b>14.</b> E será que, se te não contentares dela, a deixarás ir à sua vontade; mas de sorte nenhuma a venderás por dinheiro, nem com ela mercadejarás, pois a tens humilhado.</p>
 <p><b>15.</b> Quando um homem tiver duas mulheres, uma a quem ama e outra a quem aborrece, e a amada e a aborrecida lhe parirem filhos, e o filho primogênito for da aborrecida,</p>
@@ -5690,12 +5690,12 @@ window.BIBLE_READINGS = {
 <h3>Deuteronômio 22</h3>
 <p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderás deles: restituí-los-ás sem falta a teu irmão.</p>
 <p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhê-los-ás na tua casa, para que fiquem contigo, até que teu irmão os busque, e tu lh’os tornarás a dar.</p>
-<p><b>3.</b> Assim também faràs com o seu jumento, e assim faràs com os seus vestidos; assim faràs também com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderás esconder.</p>
+<p><b>3.</b> Assim também faràás com o seu jumento, e assim faràás com os seus vestidos; assim faràás também com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderás esconder.</p>
 <p><b>4.</b> O jumento de teu irmão, ou o seu boi, não verás caídos no caminho, e deles te esconderás: com ele os levantarás sem falta.</p>
 <p><b>5.</b> Não haverá trajo de homem na mulher, e não vestirá o homem vestido de mulher: porque, qualquer que faz isto, abominação é ao Senhor teu Deus.</p>
 <p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma árvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomarás a mãe com os filhos;</p>
-<p><b>7.</b> Deixaràs ir livremente a mãe, e os filhos tomarás para ti; para que bem te vá, e para que te prolongue os dias.</p>
-<p><b>8.</b> Quando edificares uma casa nova, faràs no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguém de alguma maneira cair dela.</p>
+<p><b>7.</b> Deixarás ir livremente a mãe, e os filhos tomarás para ti; para que bem te vá, e para que te prolongue os dias.</p>
+<p><b>8.</b> Quando edificares uma casa nova, faràás no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguém de alguma maneira cair dela.</p>
 <p><b>9.</b> Não semearás a tua vinha de diferentes espécies de semente, para que se não profane o fruto da semente que semeares, e a novidade da vinha.</p>
 <p><b>10.</b> Com boi e com jumento juntamente não lavrarás.</p>
 <p><b>11.</b> Não te vestirás de diversos estofos de lã e linho juntamente.</p>
@@ -5713,7 +5713,7 @@ window.BIBLE_READINGS = {
 <p><b>23.</b> Quando houver moça virgem, desposada com algum homem, e um homem a achar na cidade, e se deitar com ela,</p>
 <p><b>24.</b> Então tirareis ambos à porta daquela cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu próximo: assim tirarás o mal do meio de ti.</p>
 <p><b>25.</b> E se algum homem no campo achar uma moça desposada, e o homem a forçar, e se deitar com ela, então morrerá só o homem que se deitou com ela;</p>
-<p><b>26.</b> Porém à moça não faràs nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu próximo, e lhe tira a vida, assim é este negócio.</p>
+<p><b>26.</b> Porém à moça não faràás nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu próximo, e lhe tira a vida, assim é este negócio.</p>
 <p><b>27.</b> Pois a achou no campo: a moça desposada gritou, e não houve quem a livrasse.</p>
 <p><b>28.</b> Quando um homem achar uma moça virgem, que não for desposada, e pegar nela, e se deitar com ela, e forem apanhados,</p>
 <p><b>29.</b> Então o homem que se deitou com ela dará ao pai da moça cinquenta siclos de prata: e porquanto a humilhou, lhe será por mulher; não a poderá despedir em todos os seus dias.</p>
