@@ -8160,9 +8160,9 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> E disse o rei aos da sua guarda que estavam com ele: Virae-vos, e matae os sacerdotes do Senhor, porque também a sua mão é com Davi, e porque souberam que fugiu e não mo fizeram saber. Porém os creados do rei não quizeram estender as suas mãos para arremetter contra os sacerdotes do Senhor.</p>
 <p><b>18.</b> Então disse o rei a Doeg: Vira-te tu, e arremette contra os sacerdotes. Então se virou Doeg, o idumeo, e arremetteu contra os sacerdotes, e matou naquele dia oitenta e cinco homens que vestiam ephod de linho.</p>
 <p><b>19.</b> também a Nob, cidade destes sacerdotes, passou a fio de espada, desde o homem até à mulher, desde os meninos até aos de mama, e até os bois, jumentos e ovelhas passou a fio de espada.</p>
-<p><b>20.</b> Porém escapou um dos filhos de Achimelech, filho de Ahitub, cujo nome era Abiathar, o qual fugiu atraz de Davi.</p>
-<p><b>21.</b> E Abiathar anunciou a Davi que Saul tinha matado os sacerdotes do Senhor.</p>
-<p><b>22.</b> Então Davi disse a Abiathar: Bem sabia eu naquele dia que, estando ali Doeg, o idumeo, não deixaria de o denunciar a Saul: eu dei ocasião contra todas as almas da casa de teu pai.</p>
+<p><b>20.</b> Porém escapou um dos filhos de Achimelech, filho de Ahitub, cujo nome era Abiatar, o qual fugiu atraz de Davi.</p>
+<p><b>21.</b> E Abiatar anunciou a Davi que Saul tinha matado os sacerdotes do Senhor.</p>
+<p><b>22.</b> Então Davi disse a Abiatar: Bem sabia eu naquele dia que, estando ali Doeg, o idumeo, não deixaria de o denunciar a Saul: eu dei ocasião contra todas as almas da casa de teu pai.</p>
 <p><b>23.</b> Fica comigo, não temas, porque quem procurar a minha morte também procurará a tua, pois estarás salvo comigo.</p>
 <h3>I Samuel 23</h3>
 <p><b>1.</b> E foi anunciado a Davi, dizendo: Eis que os filisteus pelejam contra Keila, e saqueiam as eiras.</p>
@@ -8170,10 +8170,10 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Porém os homens de Davi lhe disseram: Eis que tememos aqui em Judá, quanto mais indo a Keila contra os esquadrões dos filisteus.</p>
 <p><b>4.</b> Então Davi tornou a consultar ao Senhor, e o Senhor lhe respondeu, e disse: Levanta-te, desce a Keila, porque te dou os filisteus na tua mão.</p>
 <p><b>5.</b> Então Davi partiu com os seus homens a Keila, e pelejou contra os filisteus, e levou os gados, e fez grande estrago entre eles: e Davi livrou os moradores de Keila.</p>
-<p><b>6.</b> E sucedeu que, quando Abiathar, filho de Achimelech, fugiu para Davi, a Keila, desceu com o ephod na mão.</p>
+<p><b>6.</b> E sucedeu que, quando Abiatar, filho de Achimelech, fugiu para Davi, a Keila, desceu com o ephod na mão.</p>
 <p><b>7.</b> E foi anunciado a Saul que Davi era vindo a Keila, e disse Saul: Deus o entregou nas minhas mãos, pois está encerrado, entrando numa cidade de portas e ferrolhos.</p>
 <p><b>8.</b> Então Saul mandou chamar a todo o povo à peleja, para que descessem a Keila, para cercar a Davi e os seus homens.</p>
-<p><b>9.</b> Sabendo pois Davi, que Saul maquinava este mal contra ele, disse a Abiathar, sacerdote: Traze aqui o ephod.</p>
+<p><b>9.</b> Sabendo pois Davi, que Saul maquinava este mal contra ele, disse a Abiatar, sacerdote: Traze aqui o ephod.</p>
 <p><b>10.</b> E disse Davi: Ó Senhor, Deus de Israel, teu servo decerto tem ouvido que Saul procura vir a Keila, para destruir a cidade por causa de mim.</p>
 <p><b>11.</b> Entregar-me-hão os cidadãos de Keila na sua mão? descerá Saul, como o teu servo tem ouvido? ah Senhor Deus de Israel! fal-o saber ao teu servo. E disse o Senhor: Descerá.</p>
 <p><b>12.</b> Disse mais Davi: Entregar-me-hiam os cidadãos de Keila, a mim e aos meus homens, nas mãos de Saul? E disse o Senhor: Entregariam.</p>
@@ -8350,7 +8350,7 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Então Davi e o povo que se achava com ele alçaram a sua voz, e choraram, até que neles não houve mais força para chorar.</p>
 <p><b>5.</b> também as duas mulheres de Davi foram levadas captivas; Achinoam, a jizreelita, e Abigail, a mulher de Nabal, o carmelita.</p>
 <p><b>6.</b> E Davi muito se angustiou, porque o povo falava de apedrejal-o, porque o animo de todo o povo estava em amargura, cada um por causa dos seus filhos e das suas filhas: todavia Davi se esforçou no Senhor seu Deus.</p>
-<p><b>7.</b> E disse Davi a Abiathar, o sacerdote, filho de Achimelech: Traze-me, peço-te, aqui o ephod. E Abiathar trouxe o ephod a Davi.</p>
+<p><b>7.</b> E disse Davi a Abiatar, o sacerdote, filho de Achimelech: Traze-me, peço-te, aqui o ephod. E Abiatar trouxe o ephod a Davi.</p>
 <p><b>8.</b> Então consultou Davi ao Senhor, dizendo: Perseguirei eu a esta tropa? alcançal-a-hei? E o Senhor lhe disse: Persegue-a, porque decerto a alcançarás, e tudo libertarás.</p>
 <p><b>9.</b> Partiu pois Davi, ele e os seiscentos homens que com ele se achavam, e chegaram ao ribeiro de Besor, onde os que ficaram atraz pararam.</p>
 <p><b>10.</b> E seguiu-os Davi, ele e os quatrocentos homens, pois que duzentos homens ficaram, por não poderem, de cançados que estavam, passar o ribeiro de Besor.</p>
@@ -8605,8 +8605,8 @@ window.BIBLE_READINGS = {
 <p><b>13.</b> também Davi ganhou nome, voltando ele de ferir os sírios no vale do sal, a saber, a dezoito mil.</p>
 <p><b>14.</b> E pôs guarnições em Edom, em todo o Edom pôs guarnições, e todos os idumeos ficaram por servos de Davi: e o Senhor ajudava a Davi por onde quer que ia.</p>
 <p><b>15.</b> Reinou pois Davi sobre todo o Israel: e Davi fazia direito e justiça a todo o seu povo.</p>
-<p><b>16.</b> E Joab, filho de Zeruia, era sobre o exército; e Josaphat, filho de Ahilud, era chronista.</p>
-<p><b>17.</b> E Zadok, filho de Ahitub, e Ahimelek, filho de Abiathar, eram sacerdotes, e Seraias escrivão,</p>
+<p><b>16.</b> E Joab, filho de Zeruia, era sobre o exército; e Josafá, filho de Ailude, era chronista.</p>
+<p><b>17.</b> E Zadoque, filho de Ahitub, e Ahimelek, filho de Abiatar, eram sacerdotes, e Seraias escrivão,</p>
 <p><b>18.</b> também Benaia, filho de Joiada, estava com os cheretheos e peletheos: porém os filhos de Davi eram príncipes.</p>
 <h3>II Samuel 9</h3>
 <p><b>1.</b> E disse Davi: Ha ainda alguém que ficasse da casa de Saul, para que lhe faça beneficência por amor de Jonathan?</p>
@@ -8804,19 +8804,19 @@ window.BIBLE_READINGS = {
 <p><b>21.</b> Respondeu porém Ittai ao rei, e disse: Vive o Senhor, e vive o rei meu senhor, que no lugar em que estiver o rei meu senhor, seja para morte seja para vida, aí certamente estará também o teu servidor.</p>
 <p><b>22.</b> Então Davi disse a Ittai: Vem pois, e passa adiante. Assim passou Ittai, o getheo, e todos os seus homens, e todas as creanças que havia com ele.</p>
 <p><b>23.</b> E toda a terra chorava a grandes vozes, passando todo o povo: também o rei passou o ribeiro de Cedron, e passou todo o povo na direcção do caminho do deserto.</p>
-<p><b>24.</b> Eis que também Zadok ali estava, e com ele todos os levitas que levavam a arca do concerto de Deus; e puseram ali a arca de Deus, e subiu Abiathar, até que todo o povo acabou de passar da cidade.</p>
-<p><b>25.</b> Então disse o rei a Zadok: Torna a levar a arca de Deus à cidade; que, se achar graça nos olhos do Senhor, ele me tornará a trazer para lá, e me deixará vêr a ela e a sua habitação.</p>
+<p><b>24.</b> Eis que também Zadoque ali estava, e com ele todos os levitas que levavam a arca do concerto de Deus; e puseram ali a arca de Deus, e subiu Abiatar, até que todo o povo acabou de passar da cidade.</p>
+<p><b>25.</b> Então disse o rei a Zadoque: Torna a levar a arca de Deus à cidade; que, se achar graça nos olhos do Senhor, ele me tornará a trazer para lá, e me deixará vêr a ela e a sua habitação.</p>
 <p><b>26.</b> Se porém disser assim: Não tenho prazer em ti; eis-me aqui, faça de mim como parecer bem aos seus olhos.</p>
-<p><b>27.</b> Disse mais o rei a Zadok, o sacerdote: Não és tu porventura o vidente? torna pois em paz para a cidade, e convosco também vossos dois filhos, Ahimaas, teu filho, e Jonathan, filho de Abiathar.</p>
+<p><b>27.</b> Disse mais o rei a Zadoque, o sacerdote: Não és tu porventura o vidente? torna pois em paz para a cidade, e convosco também vossos dois filhos, Ahimaas, teu filho, e Jonathan, filho de Abiatar.</p>
 <p><b>28.</b> Olhae que me demorarei nas campinas do deserto até que tenha novas vossas.</p>
-<p><b>29.</b> Zadok pois e Abiathar tornaram a levar para Jerusalém a arca de Deus: e ficaram ali.</p>
+<p><b>29.</b> Zadoque pois e Abiatar tornaram a levar para Jerusalém a arca de Deus: e ficaram ali.</p>
 <p><b>30.</b> E subiu Davi pela subida das oliveiras, subindo e chorando, e com a cabeça coberta; e caminhava com os pés descalços: e todo o povo que ia com ele cobria cada um a sua cabeça, e subiam chorando sem cessar.</p>
 <p><b>31.</b> Então fizeram saber a Davi, dizendo: também Achitophel está entre os que se conjuraram com Absalão. Pelo que disse Davi: Ó Senhor, enlouquece o conselho de Achitophel.</p>
 <p><b>32.</b> E aconteceu, que chegando Davi ao cume, para adorar ali a Deus, eis que Husai, o archita, veio encontrar-se com ele com o vestido rasgado e terra sobre a cabeça.</p>
 <p><b>33.</b> E disse-lhe Davi: Se passares comigo, ser-me-has pesado.</p>
 <p><b>34.</b> Porém se voltares para a cidade, e disseres a Absalão: Eu serei, ó rei, teu servo; bem fui antes servo de teu pai, mas agora serei teu servo: dissipar-me-has então o conselho de Achitophel.</p>
-<p><b>35.</b> E não estão ali contigo Zadok e Abiathar, sacerdotes? E será que todas as coisas que ouvires da casa do rei, farás saber a Zadok e a Abiathar, sacerdotes.</p>
-<p><b>36.</b> Eis que estão também ali com eles seus dois filhos, Ahimaas filho de Zadok, e Jonathan filho de Abiathar: pela mão deles aviso me mandareis pois de todas as coisas que ouvirdes.</p>
+<p><b>35.</b> E não estão ali contigo Zadoque e Abiatar, sacerdotes? E será que todas as coisas que ouvires da casa do rei, farás saber a Zadoque e a Abiatar, sacerdotes.</p>
+<p><b>36.</b> Eis que estão também ali com eles seus dois filhos, Ahimaas filho de Zadoque, e Jonathan filho de Abiatar: pela mão deles aviso me mandareis pois de todas as coisas que ouvirdes.</p>
 <p><b>37.</b> Husai pois, amigo de Davi, veio para a cidade: e Absalão entrou em Jerusalém.</p>
 <h3>II Samuel 16</h3>
 <p><b>1.</b> E passando Davi um pouco mais adiante do cume, eis que Ziba, o moço de Mephiboseth, veio encontrar-se com ele, com um par de jumentos albardados, e sobre eles duzentos pães, com cem cachos de passas, e cem de frutas de verão e um odre de vinho.</p>
@@ -8859,7 +8859,7 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Então viremos a ele, em qualquer lugar que se achar, e facilmente viremos sobre ele, como o orvalho cae sobre a terra: e não ficará dele e de todos os homens que estão com ele nem ainda um só.</p>
 <p><b>13.</b> E, se ele se retirar para alguma cidade, todo o Israel trará cordas àquela cidade: e arrastal-a-hemos até ao ribeiro, até que não se ache ali nem uma só pedrinha.</p>
 <p><b>14.</b> Então disse Absalão e todos os homens de Israel: Melhor é o conselho de Husai, o archita, do que o conselho de Achitophel (porém assim o Senhor o ordenara, para aniquilar o bom conselho de Achitophel, para que o Senhor trouxesse o mal sobre Absalão).</p>
-<p><b>15.</b> E disse Husai a Zadok e a Abiathar, sacerdotes: Assim e assim aconselhou Achitophel a Absalão e aos anciãos de Israel; porém assim e assim aconselhei eu.</p>
+<p><b>15.</b> E disse Husai a Zadoque e a Abiatar, sacerdotes: Assim e assim aconselhou Achitophel a Absalão e aos anciãos de Israel; porém assim e assim aconselhei eu.</p>
 <p><b>16.</b> Agora, pois, enviae apressadamente, e avisae a Davi, dizendo: Não passes esta noite nas campinas do deserto, e logo também passa à outra banda, para que o rei e todo o povo que com ele está não seja devorado.</p>
 <p><b>17.</b> Estavam pois Jonathan e Ahimaas junto à fonte de Rogel: e foi uma creada, e lho disse, e eles foram, e o disseram ao rei Davi, porque não podiam ser vistos entrar na cidade,</p>
 <p><b>18.</b> Mas viu-os todavia um moço, e avisou a Absalão; porém ambos logo partiram apressadamente, e entraram em casa de um homem, em Bahurim, o qual tinha um poço no seu pateo, e ali dentro desceram.</p>
@@ -8893,15 +8893,15 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Então tocou Joab a buzina, e voltou o povo de perseguir a Israel, porque Joab deteve o povo.</p>
 <p><b>17.</b> E tomaram a Absalão, e o lançaram no bosque, numa grande cova, e levantaram sobre ele um mui grande montão de pedras: e todo o Israel fugiu, cada um para a sua tenda.</p>
 <p><b>18.</b> Ora Absalão, quando ainda vivia, tinha tomado e levantado para si uma columna, que está no vale do rei, porque dizia: Filho nenhum tenho para conservar a memoria do meu nome. E chamou aquela columna pelo seu proprio nome; pelo que até ao dia de hoje se chama o Pilar de Absalão.</p>
-<p><b>19.</b> Então disse Ahimaas, filho de Zadok: Deixa-me correr, e denunciarei ao rei que já o Senhor o vingou da mão de seus inimigos.</p>
+<p><b>19.</b> Então disse Ahimaas, filho de Zadoque: Deixa-me correr, e denunciarei ao rei que já o Senhor o vingou da mão de seus inimigos.</p>
 <p><b>20.</b> Mas Joab lhe disse: Tu não serás hoje o portador de novas, porém outro dia as levarás; mas hoje não darás a nova, porque é morto o filho do rei.</p>
 <p><b>21.</b> E disse Joab a Cusi: vai tu, e dize ao rei o que viste. E Cusi se inclinou a Joab, e correu.</p>
-<p><b>22.</b> E proseguiu Ahimaas, filho de Zadok, e disse a Joab: Seja o que fôr, deixa-me também correr após Cusi. E disse Joab: Para que agora correrias tu, meu filho, pois não tens mensagem conveniente?</p>
+<p><b>22.</b> E proseguiu Ahimaas, filho de Zadoque, e disse a Joab: Seja o que fôr, deixa-me também correr após Cusi. E disse Joab: Para que agora correrias tu, meu filho, pois não tens mensagem conveniente?</p>
 <p><b>23.</b> Seja o que fôr, disse Ahimaas, correrei. E Joab lhe disse: Corre. E Ahimaas correu pelo caminho da planicie, e passou a Cusi.</p>
 <p><b>24.</b> E Davi estava assentado entre as duas portas; e a sentinela subiu ao terraço da porta junto ao muro: e levantou os olhos, e olhou, e eis que um homem corria só.</p>
 <p><b>25.</b> Gritou pois a sentinela, e o disse ao rei: Se vem só, ha novas em sua boca. E vinha andando e chegando.</p>
 <p><b>26.</b> Então viu a sentinela outro homem que corria, e a sentinela gritou ao porteiro, e disse: Eis que lá vem outro homem correndo só. Então disse o rei: também traz este novas.</p>
-<p><b>27.</b> Disse mais a sentinela: Vejo o correr do primeiro, que parece ser o correr de Ahimaas, filho de Zadok. Então disse o rei: Este é homem de bem, e virá com boas novas.</p>
+<p><b>27.</b> Disse mais a sentinela: Vejo o correr do primeiro, que parece ser o correr de Ahimaas, filho de Zadoque. Então disse o rei: Este é homem de bem, e virá com boas novas.</p>
 <p><b>28.</b> Gritou pois Ahimaas, e disse ao rei: Paz. E inclinou-se ao rei com o rosto em terra, e disse: Bemdito seja o Senhor, que entregou os homens que levantaram a mão contra o rei meu senhor.</p>
 <p><b>29.</b> Então disse o rei: vai bem com o rapaz, com Absalão? E disse Ahimaas: Vi um grande alvoroço, quando Joab mandou o servo do rei, e a mim teu servo; porém não sei o que era.</p>
 <p><b>30.</b> E disse o rei: Vira-te, e põe-te aqui. E virou-se, e parou.</p>
@@ -8919,7 +8919,7 @@ window.BIBLE_READINGS = {
 <p><b>8.</b> Então o rei se levantou, e se assentou à porta: e fizeram saber a todo o povo, dizendo: Eis que o rei está assentado à porta. Então todo o povo veio apresentar-se diante do rei; porém Israel fugiu cada um para as suas tendas.</p>
 <p><b>9.</b> E todo o povo, em todas as tribos de Israel, andava porfiando entre si, dizendo: O rei nos tirou das mãos de nossos inimigos, e ele nos livrou das mãos dos filisteus; e agora fugiu da terra por causa de Absalão.</p>
 <p><b>10.</b> E Absalão, a quem ungimos sobre nós, já morreu na peleja: agora, pois, porque vos calaes, e não fazeis voltar o rei?</p>
-<p><b>11.</b> Então o rei Davi enviou a Zadok e a Abiathar, sacerdotes, dizendo: falai aos anciãos de Judá, dizendo: Porque serieis vós os ultimos em tornar a trazer o rei para a sua casa? (porque as palavras de todo o Israel chegaram ao rei, até à sua casa.)</p>
+<p><b>11.</b> Então o rei Davi enviou a Zadoque e a Abiatar, sacerdotes, dizendo: falai aos anciãos de Judá, dizendo: Porque serieis vós os ultimos em tornar a trazer o rei para a sua casa? (porque as palavras de todo o Israel chegaram ao rei, até à sua casa.)</p>
 <p><b>12.</b> Vós sois meus irmãos, meus ossos e minha carne sois vós: porque pois serieis os ultimos em tornar a trazer o rei?</p>
 <p><b>13.</b> E a Amasa direis: Porventura não és tu meu osso e minha carne? assim me faça Deus, e outro tanto, se não fores chefe do arraial diante de mim para sempre, em lugar de Joab.</p>
 <p><b>14.</b> Assim moveu o coração de todos os homens de Judá, como o de um só homem: e enviaram ao rei, dizendo: Volta tu com todos os teus servos.</p>
@@ -8978,8 +8978,8 @@ window.BIBLE_READINGS = {
 <p><b>21.</b> A coisa não é assim; porém um só homem do monte de Efraim, cujo nome é Seba, filho de Bichri, levantou a mão contra o rei, contra Davi; entregae-me só este, e retirar-me-hei da cidade. Então disse a mulher a Joab; Eis que te será lançada a sua cabeça pelo muro.</p>
 <p><b>22.</b> E a mulher, na sua sabedoria, entrou a todo o povo, e cortaram a cabeça de Seba, filho de Bichri, e a lançaram a Joab; então tocou a buzina, e se retiraram da cidade, cada um para as suas tendas, e Joab voltou a Jerusalém, ao rei.</p>
 <p><b>23.</b> E Joab estava sobre todo o exército de Israel; e Benaia, filho de Joiada, sobre os cheretheos e sobre os peletheos;</p>
-<p><b>24.</b> E Adoram sobre os tributos; e Josaphat, filho de Ahilud, era o chanceler;</p>
-<p><b>25.</b> E Seva o escrivão; e Zadok e Abiathar os sacerdotes;</p>
+<p><b>24.</b> E Adoram sobre os tributos; e Josafá, filho de Ailude, era o chanceler;</p>
+<p><b>25.</b> E Seva o escrivão; e Zadoque e Abiatar os sacerdotes;</p>
 <p><b>26.</b> E também Ira, o jairita, era o oficial-mor de Davi.</p>
 <h3>II Samuel 21</h3>
 <p><b>1.</b> E houve em dias de Davi uma fome de três anos, de ano em ano; e Davi consultou ao Senhor, e o Senhor lhe disse: É por causa de Saul e da sua casa sanguinaria, porque matou os gibeonitas.</p>
@@ -9131,8 +9131,8 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> E era a moça sobre maneira formosa: e tinha cuidado do rei, e o servia; porém o rei não a conheceu.</p>
 <p><b>5.</b> Então Adonias, filho de Haggith, se levantou, dizendo: Eu reinarei. E preparou carros, e cavaleiros, e cinquenta homens, que corressem diante dele.</p>
 <p><b>6.</b> E nunca seu pai o tinha contrariado, dizendo: Porque fizeste assim? E era ele também mui formoso de parecer; e Haggith o parira depois de Absalão.</p>
-<p><b>7.</b> E tinha inteligência com Joab, filho de Zeruia, e com Abiathar o sacerdote; os quaes o ajudavam, seguindo a Adonias.</p>
-<p><b>8.</b> Porém Zadok o sacerdote, e Benaia, filho de Joiada, e Nathan, o profeta, e Simei, e Rei, e os valentes que Davi tinha, não estavam com Adonias,</p>
+<p><b>7.</b> E tinha inteligência com Joab, filho de Zeruia, e com Abiatar o sacerdote; os quaes o ajudavam, seguindo a Adonias.</p>
+<p><b>8.</b> Porém Zadoque o sacerdote, e Benaia, filho de Joiada, e Nathan, o profeta, e Simei, e Rei, e os valentes que Davi tinha, não estavam com Adonias,</p>
 <p><b>9.</b> E matou Adonias ovelhas, e vacas, e bestas cevadas, junto à pedra de Zoheleth, que está junto à fonte de Rogel: e convidou a todos os seus irmãos, os filhos do rei, e a todos os homens de Judá, servos do rei.</p>
 <p><b>10.</b> Porém a Nathan, profeta, e a Benaia, e aos valentes, e a Salomão, seu irmão, não convidou.</p>
 <p><b>11.</b> Então falou Nathan a Bath-seba, mãe de Salomão, dizendo: Não ouviste que Adonias, filho de Haggith, reina? e que nosso senhor Davi não o sabe?</p>
@@ -9143,33 +9143,33 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> E Bath-seba inclinou a cabeça, e se prostrou perante o rei: e disse o rei: Que tens?</p>
 <p><b>17.</b> E ela lhe disse: Senhor meu, tu juraste à tua serva pelo Senhor teu Deus, dizendo: Salomão, teu filho, reinará depois de mim, e ele se assentará no meu trono.</p>
 <p><b>18.</b> E agora eis que Adonias reina: e agora, ó rei meu senhor, tu não o sabes.</p>
-<p><b>19.</b> E matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e a Abiathar, o sacerdote, e a Joab, general do exército, mas a teu servo Salomão não convidou.</p>
+<p><b>19.</b> E matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e a Abiatar, o sacerdote, e a Joab, general do exército, mas a teu servo Salomão não convidou.</p>
 <p><b>20.</b> Porém tu, ó rei meu senhor, os olhos de todo o Israel estão sobre ti, para que lhes declares quem se assentará sobre o trono do rei meu senhor, depois dele.</p>
 <p><b>21.</b> de outro modo sucederá que, quando o rei meu senhor dormir com seus pais, eu e Salomão meu filho seremos os pecantes.</p>
 <p><b>22.</b> E, estando ela ainda falando com o rei, eis que entra o profeta Nathan.</p>
 <p><b>23.</b> E o fizeram saber ao rei, dizendo: Eis ali está o profeta Nathan. E entrou à presença do rei, e prostrou-se diante do rei com o rosto em terra.</p>
 <p><b>24.</b> E disse Nathan: Ó rei meu senhor, disseste tu: Adonias reinará depois de mim, e ele se assentará sobre o meu trono?</p>
-<p><b>25.</b> Porque hoje desceu, e matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e aos capitães do exército, e a Abiathar, o sacerdote, e eis que estão comendo e bebendo perante ele: e dizem: Viva o rei Adonias!</p>
-<p><b>26.</b> Porém a mim, sendo eu teu servo, e a Zadok, o sacerdote, e a Benaia, filho de Joiada, e a Salomão, teu servo, não convidou.</p>
+<p><b>25.</b> Porque hoje desceu, e matou vacas, e bestas cevadas, e ovelhas em abundancia, e convidou a todos os filhos do rei, e aos capitães do exército, e a Abiatar, o sacerdote, e eis que estão comendo e bebendo perante ele: e dizem: Viva o rei Adonias!</p>
+<p><b>26.</b> Porém a mim, sendo eu teu servo, e a Zadoque, o sacerdote, e a Benaia, filho de Joiada, e a Salomão, teu servo, não convidou.</p>
 <p><b>27.</b> Foi feito isto da parte do rei meu senhor? e não fizeste saber a teu servo quem se assentaria no trono do rei meu senhor depois dele?</p>
 <p><b>28.</b> E respondeu o rei Davi, e disse: Chamae-me a Bath-seba. E ela entrou à presença do rei; e estava em pé diante do rei.</p>
 <p><b>29.</b> Então jurou o rei e disse: Vive o Senhor, o qual remiu a minha alma de toda a angustia,</p>
 <p><b>30.</b> Que, como te jurei pelo Senhor Deus de Israel, dizendo: Certamente teu filho Salomão reinará depois de mim, e ele se assentará no meu trono, em meu lugar, assim o farei no dia de hoje.</p>
 <p><b>31.</b> Então Bath-seba se inclinou com o rosto em terra, e se prostrou diante do rei, e disse: Viva o rei Davi meu senhor para sempre!</p>
-<p><b>32.</b> E disse o rei Davi: Chamae-me a Zadok, o sacerdote, e a Nathan, o profeta, e a Benaia, filho de Joiada. E entraram à presença do rei.</p>
+<p><b>32.</b> E disse o rei Davi: Chamae-me a Zadoque, o sacerdote, e a Nathan, o profeta, e a Benaia, filho de Joiada. E entraram à presença do rei.</p>
 <p><b>33.</b> E o rei lhes disse: Tomae convosco os servos de vosso senhor, e fazei subir a meu filho Salomão na mula que é minha; e fazei-o descer a Gihon.</p>
-<p><b>34.</b> E Zadok, o sacerdote, com Nathan, o profeta, ali o ungirão rei sobre Israel: então tocareis a trombeta, e direis: Viva o rei Salomão!</p>
+<p><b>34.</b> E Zadoque, o sacerdote, com Nathan, o profeta, ali o ungirão rei sobre Israel: então tocareis a trombeta, e direis: Viva o rei Salomão!</p>
 <p><b>35.</b> Então subireis apoz ele, e virá e se assentará no meu trono, e ele reinará em meu lugar: porque tenho ordenado que ele seja guia sobre Israel e sobre Judá.</p>
 <p><b>36.</b> Então Benaia, filho de Joiada, respondeu ao rei, e disse: Amen: assim o diga o Senhor Deus do rei meu senhor.</p>
 <p><b>37.</b> Como o Senhor foi com o rei meu senhor, assim o seja com Salomão, e faça que o seu trono seja maior do que o trono do rei Davi meu senhor.</p>
-<p><b>38.</b> Então desceu Zadok, o sacerdote, e Nathan, o profeta, e Benaia, filho de Joiada, e os cheretheos, e os peletheos, e fizeram montar a Salomão na mula do rei Davi, e o levaram a Gihon.</p>
-<p><b>39.</b> E Zadok, o sacerdote tomou o vaso do azeite do tabernaculo, e ungiu a Salomão: e tocaram a, trombeta, e todo o povo disse: Viva o rei Salomão!</p>
+<p><b>38.</b> Então desceu Zadoque, o sacerdote, e Nathan, o profeta, e Benaia, filho de Joiada, e os cheretheos, e os peletheos, e fizeram montar a Salomão na mula do rei Davi, e o levaram a Gihon.</p>
+<p><b>39.</b> E Zadoque, o sacerdote tomou o vaso do azeite do tabernaculo, e ungiu a Salomão: e tocaram a, trombeta, e todo o povo disse: Viva o rei Salomão!</p>
 <p><b>40.</b> E todo o povo subiu apoz ele, e o povo tangia com gaitas, e alegrava-se com grande alegria: de maneira que com o seu clamor a terra retiniu.</p>
 <p><b>41.</b> E o ouviu Adonias, e todos os convidados que estavam com ele, que tinham acabado de comer: também Joab ouviu o sonido das trombetas, e disse: Porque ha tal ruido na cidade alvoroçada?</p>
-<p><b>42.</b> Estando ele ainda falando, eis que vem Jonathan, filho de Abiathar, o sacerdote, e disse Adonias: Entra, porque és homem valente, e trarás boas novas.</p>
+<p><b>42.</b> Estando ele ainda falando, eis que vem Jonathan, filho de Abiatar, o sacerdote, e disse Adonias: Entra, porque és homem valente, e trarás boas novas.</p>
 <p><b>43.</b> E respondeu Jonathan, e disse a Adonias: Certamente nosso senhor rei Davi constituiu rei a Salomão.</p>
-<p><b>44.</b> E o rei enviou com ele a Zadok, o sacerdote, e a Nathan, o profeta, e a Benaia, filho de Joiada, e aos cheretheos e aos peletheos: e o fizeram montar na mula do rei.</p>
-<p><b>45.</b> E Zadok, o sacerdote, e Nathan, o profeta, o ungiram rei em Gihon, e de ali subiram alegres, e a cidade está alvoroçada: este é o clamor que ouviste.</p>
+<p><b>44.</b> E o rei enviou com ele a Zadoque, o sacerdote, e a Nathan, o profeta, e a Benaia, filho de Joiada, e aos cheretheos e aos peletheos: e o fizeram montar na mula do rei.</p>
+<p><b>45.</b> E Zadoque, o sacerdote, e Nathan, o profeta, o ungiram rei em Gihon, e de ali subiram alegres, e a cidade está alvoroçada: este é o clamor que ouviste.</p>
 <p><b>46.</b> E também Salomão está assentado no trono do reino.</p>
 <p><b>47.</b> E também os servos do rei vieram abençoar a nosso senhor, o rei Davi, dizendo: Faça teu Deus que o nome de Salomão seja melhor do que o teu nome; e faça que o seu trono seja maior do que o teu trono. E o rei se inclinou no leito.</p>
 <p><b>48.</b> E também disse o rei assim: Bemdito o Senhor Deus de Israel, que hoje tem dado quem se assente no meu trono, e que os meus olhos o vissem.</p>
@@ -9200,12 +9200,12 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> Assim veio Bath-seba ao rei Salomão, a falar-lhe por Adonias: e o rei se levantou a encontrar-se com ela, e se inclinou diante dela; então se assentou no seu trono, e fez pôr uma cadeira para a mãe do rei, e ela se assentou à sua mão direita.</p>
 <p><b>20.</b> Então disse ela: Só uma pequena petição te faço; não ma rejeites. E o rei lhe disse: Pede, minha mãe, porque te não farei virar o rosto.</p>
 <p><b>21.</b> E ela disse: Dê-se Abisag, a sunamita, a Adonias, teu irmão, por mulher.</p>
-<p><b>22.</b> Então respondeu o rei Salomão, e disse a sua mãe: E porque pedes a Abisag, a sunamita, para Adonias? pede também para ele o reino (porque é meu irmão maior), para ele, digo, e também para Abiathar, sacerdote, e para Joab, filho de Zeruia.</p>
+<p><b>22.</b> Então respondeu o rei Salomão, e disse a sua mãe: E porque pedes a Abisag, a sunamita, para Adonias? pede também para ele o reino (porque é meu irmão maior), para ele, digo, e também para Abiatar, sacerdote, e para Joab, filho de Zeruia.</p>
 <p><b>23.</b> E jurou o rei Salomão pelo Senhor, dizendo: Assim Deus me faça, e outro tanto, se não falou Adonias esta palavra contra a sua vida.</p>
 <p><b>24.</b> Agora, pois, vive o Senhor, que me confirmou, e me fez assentar no trono de Davi, meu pai, e que me tem feito casa, como tinha dito, que hoje morrerá Adonias.</p>
 <p><b>25.</b> E enviou o rei Salomão pela mão de Benaia, filho de Joiada, o qual deu sobre ele, e morreu.</p>
-<p><b>26.</b> E a Abiathar, o sacerdote, disse o rei; Para Anathoth vai, para os teus campos, porque és homem digno de morte: porém hoje te não matarei, porquanto levaste a arca do Senhor Deus diante de Davi, meu pai, e porquanto foste aflicto em tudo quanto meu pai foi aflicto.</p>
-<p><b>27.</b> Lançou pois Salomão fora a Abiathar, para que não fosse sacerdote do Senhor, para cumprir a palavra do Senhor, que tinha dito sobre a casa de Eli em Silo.</p>
+<p><b>26.</b> E a Abiatar, o sacerdote, disse o rei; Para Anathoth vai, para os teus campos, porque és homem digno de morte: porém hoje te não matarei, porquanto levaste a arca do Senhor Deus diante de Davi, meu pai, e porquanto foste aflicto em tudo quanto meu pai foi aflicto.</p>
+<p><b>27.</b> Lançou pois Salomão fora a Abiatar, para que não fosse sacerdote do Senhor, para cumprir a palavra do Senhor, que tinha dito sobre a casa de Eli em Silo.</p>
 <p><b>28.</b> E veio a fama até Joab (porque Joab se tinha desviado seguindo a Adonias, ainda que se não tinha desviado seguindo a Absalão), e Joab fugiu para o tabernaculo do Senhor, e pegou dos cornos do altar.</p>
 <p><b>29.</b> E disseram ao rei Salomão que Joab tinha fugido para o tabernaculo do Senhor; e eis que está junto ao altar: então enviou Salomão Benaia, filho de Joiada, dizendo: vai, dá sobre ele.</p>
 <p><b>30.</b> E veio Benaia ao tabernaculo do Senhor, e lhe disse: Assim diz o rei: Sai de aí. E disse ele: Não, porém aqui morrerei. E Benaia tornou com a resposta ao rei, dizendo: Assim falou Joab, e assim me respondeu.</p>
@@ -9213,7 +9213,7 @@ window.BIBLE_READINGS = {
 <p><b>32.</b> Assim o Senhor fará recair o sangue dele sobre a sua cabeça, porque deu sobre dois homens mais justos e melhores do que ele, e os matou à espada, sem que meu pai Davi o soubesse, a saber: a Abner, filho de Ner, chefe do exército de Israel, e a Amasa, filho de Jether, chefe do exército de Judá.</p>
 <p><b>33.</b> Assim recairá o sangue destes sobre a cabeça de Joab e sobre a cabeça da sua semente para sempre; mas a Davi, e à sua semente, e à sua casa, e ao seu trono, dará o Senhor paz para todo o sempre.</p>
 <p><b>34.</b> E subiu Benaia, filho de Joiada, e deu sobre ele, e o matou: e foi sepultado em sua casa, no deserto.</p>
-<p><b>35.</b> E o rei pôs a Benaia, filho de Joiada, em seu lugar sobre o exército, e a Zadok, o sacerdote, pôs o rei em lugar de Abiathar.</p>
+<p><b>35.</b> E o rei pôs a Benaia, filho de Joiada, em seu lugar sobre o exército, e a Zadoque, o sacerdote, pôs o rei em lugar de Abiatar.</p>
 <p><b>36.</b> Depois enviou o rei, e chamou a Simei, e disse-lhe: Edifica-te uma casa em Jerusalém, e habita aí, e de aí não saias, nem para uma nem para outra parte.</p>
 <p><b>37.</b> Porque ha de ser que no dia em que saires e passares o ribeiro de Cedron, saibas de certo que certamente morrerás: o teu sangue será sobre a tua cabeça.</p>
 <p><b>38.</b> E Simei disse ao rei: Boa é essa palavra; como tem dito o rei meu senhor, assim fará o teu servo. E Simei habitou em Jerusalém muitos dias.</p>
@@ -9258,9 +9258,9 @@ window.BIBLE_READINGS = {
 <p><b>28.</b> E todo o Israel ouviu o juízo que julgara o rei, e temeu ao rei: porque viram que havia nele a sabedoria de Deus, para fazer justiça.</p>
 <h3>1 Reis 4</h3>
 <p><b>1.</b> Assim foi Salomão rei sobre todo o Israel.</p>
-<p><b>2.</b> E estes eram os príncipes que tinha: Azarias, filho de Zadok, sacerdote;</p>
-<p><b>3.</b> Elihoreph e Ahia, filhos de Sisa, secretários; Josaphat, filho de Ahilud, chanceler;</p>
-<p><b>4.</b> Benaia, filho de Joiada, sobre o exército; e Zadok e Abiathar eram sacerdotes;</p>
+<p><b>2.</b> E estes eram os príncipes que tinha: Azarias, filho de Zadoque, sacerdote;</p>
+<p><b>3.</b> Eliorefe e Aías, filhos de Sisa, secretários; Josafá, filho de Ailude, chanceler;</p>
+<p><b>4.</b> Benaia, filho de Joiada, sobre o exército; e Zadoque e Abiatar eram sacerdotes;</p>
 <p><b>5.</b> E Azarias, filho de Nathan, sobre os provedores; e Zabud, filho de Nathan, oficial-mor, amigo do rei;</p>
 <p><b>6.</b> E Ahisar, mordomo; Adoniram, filho d'Abda, sobre o tributo.</p>
 <p><b>7.</b> E tinha Salomão doze provedores sobre todo o Israel, que proviam ao rei e à sua casa: e cada um tinha a prover um mês no ano.</p>
@@ -9268,12 +9268,12 @@ window.BIBLE_READINGS = {
 <p><b>9.</b> Ben-deker em Makas, e em Saalbim, e em Beth-semes, e em Elon, e em Bethanan:</p>
 <p><b>10.</b> Ben-hesed em Arubboth; também este tinha a Sochó e a toda a terra de Hepher;</p>
 <p><b>11.</b> Ben-abinadab em todo o termo de Dor: tinha este a Taphath, filha de Salomão, por mulher;</p>
-<p><b>12.</b> Baana, filho d'Ahilud, tinha a Tanach, e a Megiddo, e a toda a Beth-sean, que está junto a Zartana, abaixo de Jezreel, desde Beth-sean até Abel-meola, até de além de Jokneam;</p>
+<p><b>12.</b> Baana, filho d'Ailude, tinha a Tanach, e a Megiddo, e a toda a Beth-sean, que está junto a Zartana, abaixo de Jezreel, desde Beth-sean até Abel-meola, até de além de Jokneam;</p>
 <p><b>13.</b> O filho de Geber em Ramoth-gilead; tinha este as aldeias de Jair, filho de Manassés, as quais estão em Gilead; também tinha o termo de Argob, o qual está em Basan, sessenta grandes cidades com muros e ferrolhos de cobre;</p>
 <p><b>14.</b> Ahinadab, filho d'Iddo, em Mahanaim;</p>
 <p><b>15.</b> Ahimaas em Nafthali; também este tomou a Basmath, filha de Salomão, por mulher;</p>
 <p><b>16.</b> Baana, filho de Husai, em Aser e em Aloth;</p>
-<p><b>17.</b> Josaphat, filho de Paruah, em Issacar;</p>
+<p><b>17.</b> Josafá, filho de Paruah, em Issacar;</p>
 <p><b>18.</b> Simei, filho de Ela, em Benjamin;</p>
 <p><b>19.</b> Geber, filho de Uri, na terra de Gilead, a terra de Sihon, rei dos amorreus, e de Og, rei de Basan; e só uma guarnição havia naquela terra.</p>
 <p><b>20.</b> Eram pois os de Judá e Israel muitos, como a areia que está ao pé do mar em multidão, comendo, e bebendo, e alegrando-se.</p>
@@ -9706,7 +9706,7 @@ window.BIBLE_READINGS = {
 <p><b>21.</b> E sucedeu que, ouvindo-o Baása, deixou de edificar a Rama: e ficou-se em Tirza.</p>
 <p><b>22.</b> Então o rei Asa fez apregoar por toda a Judá que todos, sem excepção, trouxessem as pedras de Rama, e a sua madeira com que Baása edificara: e com elas edificou o rei Asa a Geba de Benjamin e a Mispah.</p>
 <p><b>23.</b> Quanto ao mais de todos os successos de Asa, e a todo o seu poder, e a tudo quanto fez, e as cidades que edificou, porventura não está escrito no livro das chronicas dos reis de Judá? Porém, no tempo da sua velhice, padeceu dos pés.</p>
-<p><b>24.</b> E Asa dormiu com seus pais, e foi sepultado com seus pais na cidade de Davi, seu pai: e Josaphat, seu filho, reinou em seu lugar.</p>
+<p><b>24.</b> E Asa dormiu com seus pais, e foi sepultado com seus pais na cidade de Davi, seu pai: e Josafá, seu filho, reinou em seu lugar.</p>
 <p><b>25.</b> E Nadab, filho de Jeroboão, começou a reinar sobre Israel no ano segundo d'Asa, rei de Judá: e reinou sobre Israel dois anos.</p>
 <p><b>26.</b> E fez o que parecia mal aos olhos do Senhor: e andou nos caminhos de seu pai, e no seu pecado com que tinha feito pecar a Israel.</p>
 <p><b>27.</b> E conspirou contra ele Baása, filho d'Ahias, da casa de Issacar, e feriu-o Baása em Gibbethon, que era dos filisteus, quando Nadab e todo o Israel cercavam a Gibbethon.</p>
