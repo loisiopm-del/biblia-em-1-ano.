@@ -1,4 +1,4 @@
-// Texto da Almeida Revista e Corrigida de 1911, com ortografia atualizada.
+// Texto da Almeida Revista e Corrigida de 1911; ortografia em modernização e revisão.
 // Fonte: Netmundi.org, edição gratuita; transcrição baseada no Projeto Gutenberg nº 62383.
 // A leitura do Dia 1 corresponde a Gênesis 1–3.
 window.BIBLE_READINGS = {
@@ -592,7 +592,7 @@ window.BIBLE_READINGS = {
   <p><b>26.</b> Então disse Abimeleque: Eu não sei quem fez isto; e tambem tu mo não fizeste saber, nem eu o ouvi senão hoje.</p>
   <p><b>27.</b> E tomou Abraão ovelhas e vaccas, e deu-as a Abimeleque; e fizeram ambos concerto.</p>
   <p><b>28.</b> Pôs Abraão, porém, á parte sete cordeiras do rebanho.</p>
-  <p><b>29.</b> E Abimeleque disse a Abraão: Para que estão aqui estas sete cordeiras, que pozeste á parte?</p>
+  <p><b>29.</b> E Abimeleque disse a Abraão: Para que estão aqui estas sete cordeiras, que puseste á parte?</p>
   <p><b>30.</b> E disse: Tomaràs estas sete cordeiras de minha mão, para que sejam em testemunho que eu cavei este poço.</p>
   <p><b>31.</b> Por isso se chamou aquele lugar Berseba, porquanto ambos juraram ali.</p>
   <p><b>32.</b> Assim fizeram concerto em Berseba. Depois se levantou Abimeleque e Phichol, príncipe do seu exército, e tornaram-se para a terra dos filisteus.</p>
@@ -1387,7 +1387,7 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E disse Israel: Porque me fizestes tal mal, fazendo saber àquele varão que tinheis ainda outro irmão?</p>
 <p><b>7.</b> E elles disseram: Aquelle varão particularmente nos perguntou por nós, e pela nossa parentela, dizendo: Vive ainda vosso pai? tendes mais um irmão? e respondemos-lhe conforme as mesmas palavras. Podiamos nós saber que diria: Trazei vosso irmão?</p>
 <p><b>8.</b> Então disse Judá a Israel, seu pai: Envia o mancebo comigo, e levantar-nos-hemos, e iremos, para que vivamos, e não morramos, nem nós, nem tu, nem os nossos filhos.</p>
-<p><b>9.</b> Eu serei fiador por ele, da minha mão o requererás; se eu não t'o trouxer, e não o pozer perante a tua face, serei réu de crime para contigo para sempre:</p>
+<p><b>9.</b> Eu serei fiador por ele, da minha mão o requererás; se eu não t'o trouxer, e não o puser perante a tua face, serei réu de crime para contigo para sempre:</p>
 <p><b>10.</b> E se nós não nos tivessemos detido, certamente já estariamos segunda vez de volta.</p>
 <p><b>11.</b> Então disse-lhes Israel, seu pai: Pois que assim é, fazei isso; tomae do mais precioso d'esta terra em vossos vasos, e levae ao varão um presente: um pouco de balsamo, e um pouco de mel, especiarias, e myrrha, terebintho e amendoas;</p>
 <p><b>12.</b> E tomae em vossas mãos dinheiro dobrado, e o dinheiro que tornou na bocca dos vossos saccos tornae a levar em vossas mãos; bem pode ser que fosse erro;</p>
@@ -2562,7 +2562,7 @@ window.BIBLE_READINGS = {
 <p><b>30.</b> Tambem ungirás a Aarão e seus filhos, e os sanctificarás para me administrarem o sacerdocio.</p>
 <p><b>31.</b> E fallarás aos filhos d'Israel, dizendo: Este me será o azeite da sancta uncção nas vossas gerações.</p>
 <p><b>32.</b> Não se ungirá com ele a carne do homem, nem fareis outro similhante conforme á sua composição: sancto é, e será sancto para vós.</p>
-<p><b>33.</b> O homem que compozer tal perfume como este, ou que d'ele pozer sobre um estranho, será extirpado dos seus povos.</p>
+<p><b>33.</b> O homem que compozer tal perfume como este, ou que d'ele puser sobre um estranho, será extirpado dos seus povos.</p>
 <p><b>34.</b> Disse mais o Senhor a Moysés: Toma-te especiarias aromaticas, estoraque, e onicha, e galbano; estas especiarias aromaticas e o incenso puro de egual peso;</p>
 <p><b>35.</b> E d'isto farás incenso, um perfume segundo a arte do perfumista, temperado, puro e sancto;</p>
 <p><b>36.</b> E d'ele moendo o pizarás, e d'ele porás diante do testemunho, na tenda da congregação, onde eu virei a ti: coisa sanctissima vos será.</p>
@@ -4327,7 +4327,7 @@ window.BIBLE_READINGS = {
 <p><b>23.</b> Tudo quanto o Senhor vos tem mandado por mão de Moisés, desde o dia que o Senhor ordenou, e d’ali em diante, nas vossas gerações;</p>
 <p><b>24.</b> Será que, quando se fizer alguma coisa por erro, e fôr encoberto aos olhos da congregação, toda a congregação oferecerá um novilho para holocausto em cheiro suave ao Senhor, com a sua oferta de manjares e libação conforme ao estatuto, e um bode para expiação do pecado.</p>
 <p><b>25.</b> E o sacerdote fará propiciação por toda a congregação dos filhos de Israel, e lhes será perdoado, porquanto foi erro: e trouxeram a sua oferta, oferta queimada ao Senhor, e a sua expiação do pecado perante o Senhor, por causa do seu erro.</p>
-<p><b>26.</b> Será pois perdoado a toda a congregação dos filhos de Israel, e mais ao estrangeiro que peregrina no meio deles, porquanto por erro sobreveiu a todo o povo.</p>
+<p><b>26.</b> Será pois perdoado a toda a congregação dos filhos de Israel, e mais ao estrangeiro que peregrina no meio deles, porquanto por erro sobreveio a todo o povo.</p>
 <p><b>27.</b> E, se alguma alma pecar por erro, para expiação do pecado oferecerá uma cabra d’um ano.</p>
 <p><b>28.</b> E o sacerdote fará expiação pela alma errante, quando pecar por erro, perante o Senhor, fazendo expiação por ela, e lhe será perdoado.</p>
 <p><b>29.</b> Para o natural dos filhos de Israel, e para o estrangeiro que no meio deles peregrina, uma mesma lei vos será, para aquele que isso fizer por erro.</p>
@@ -4482,7 +4482,7 @@ window.BIBLE_READINGS = {
 <p><b>11.</b> Então Moisés levantou a sua mão, e feriu a rocha duas vezes com a sua vara, e sairam muitas águas; e bebeu a congregação e os seus animais.</p>
 <p><b>12.</b> E o Senhor disse a Moisés e a Aarão: Porquanto não me crestes a mim, para me santificar diante dos filhos de Israel, por isso não metereis esta congregação na terra que lhes tenho dado.</p>
 <p><b>13.</b> Estas são as águas de Meribah, porque os filhos de Israel contenderam com o Senhor: e se santificou n’eles.</p>
-<p><b>14.</b> Depois Moisés desde Cades mandou mensageiros ao rei d’Edom, dizendo: Assim diz teu irmão Israel: sabes todo o trabalho que nos sobreveiu:</p>
+<p><b>14.</b> Depois Moisés desde Cades mandou mensageiros ao rei d’Edom, dizendo: Assim diz teu irmão Israel: sabes todo o trabalho que nos sobreveio:</p>
 <p><b>15.</b> Como nossos pães desceram ao Egito, e nós no Egito habitámos muitos dias; e como os egípcios nos maltrataram, a nós e a nossos pães:</p>
 <p><b>16.</b> E clamámos ao Senhor, e ele ouviu a nossa voz, e mandou um anjo, e nos tirou do Egito: e eis que estamos em Cades, cidade na extremidade dos teus termos.</p>
 <p><b>17.</b> Deixa-nos pois passar pela tua terra; não passaremos pelo campo, nem pelas vinhas, nem beberemos a água dos poços: iremos pela estrada real; não nos desviaremos para a direita nem para a esquerda, até que passemos pelos teus termos.</p>
@@ -8335,7 +8335,7 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> E ajuntaram os philisteos todos os seus exércitos em Aphek: e acamparam-se os israelitas junto à fonte que está em Jizreel.</p>
 <p><b>2.</b> E os príncipes dos philisteos se foram para lá com centenas e com milhares: porém Davi e os seus homens iam com Achis na rectáguarda.</p>
 <p><b>3.</b> Disseram então os príncipes dos philisteos: Que fazem aqui estes hebreos? E disse Achis aos príncipes dos philisteos: Não é este Davi, o creado de Saul, rei de Israel, que esteve comigo ha alguns dias ou anos? e coisa nenhuma achei nele desde o dia em que se revoltou, até ao dia de hoje.</p>
-<p><b>4.</b> Porém os príncipes dos philisteus muito se indignaram contra ele; e disseram-lhe os príncipes dos philisteus: Faze voltar a este homem, e torne ao seu lugar em que tu o pozeste, e não desça conosco à batalha, para que não se nos torne na batalha em adversario: porque com que aplacaria este a seu senhor? porventura não seria com as cabeças destes homens?</p>
+<p><b>4.</b> Porém os príncipes dos philisteus muito se indignaram contra ele; e disseram-lhe os príncipes dos philisteus: Faze voltar a este homem, e torne ao seu lugar em que tu o puseste, e não desça conosco à batalha, para que não se nos torne na batalha em adversario: porque com que aplacaria este a seu senhor? porventura não seria com as cabeças destes homens?</p>
 <p><b>5.</b> Não é este aquele Davi, de quem uns aos outros respondiam nas danças, dizendo: Saul feriu os seus milhares, porém Davi as suas dezenas de milhares?</p>
 <p><b>6.</b> Então Achis chamou a Davi e disse-lhe: Vive o Senhor, que tu és reto, e que a tua entrada e a tua saida comigo no arraial é boa aos meus olhos; porque nenhum mal em ti achei, desde o dia em que a mim vieste, até ao dia de hoje; porém aos olhos dos príncipes não agradas.</p>
 <p><b>7.</b> Volta pois agora, e volta em paz: para que não faças mal aos olhos dos príncipes dos philisteos.</p>
@@ -9477,13 +9477,13 @@ window.BIBLE_READINGS = {
 <h3>1 Reis 9</h3>
 <p><b>1.</b> Sucedeu pois que, acabando Salomão de edificar a casa do Senhor, e a casa do rei, e todo o desejo de Salomão, que lhe veio á vontade fazer,</p>
 <p><b>2.</b> O Senhor tornou a aparecer a Salomão; como lhe tinha apparecido em Gibeon.</p>
-<p><b>3.</b> E o Senhor lhe disse: Ouvi a tua oração, e a tua súplica que supplicando fizeste perante mim; santifiquei a casa que edificaste, afim de pôr ali o meu nome para sempre: e os meus olhos e o meu coração estarão ali todos os dias.</p>
+<p><b>3.</b> E o Senhor lhe disse: Ouvi a tua oração, e a tua súplica que suplicando fizeste perante mim; santifiquei a casa que edificaste, afim de pôr ali o meu nome para sempre: e os meus olhos e o meu coração estarão ali todos os dias.</p>
 <p><b>4.</b> E se tu andares perante mim como andou Davi teu pai, com inteireza de coração e com sinceridade, para fazeres segundo tudo o que te mandei, e guardares os meus estatutos e os meus juizos,</p>
 <p><b>5.</b> Então confirmarei o trono de teu reino sobre Israel para sempre: como fallei ácerca de teu pai Davi, dizendo: Não te faltará varão sobre o trono d'Israel:</p>
 <p><b>6.</b> Porém se vós e vossos filhos de qualquer maneira vos apartardes de apoz mim, e não guardardes os meus mandamentos, e os meus estatutos, que vos tenho proposto, mas fôrdes, e servirdes a outros deuses, e vos curvardes perante elles,</p>
 <p><b>7.</b> Então destruirei a Israel da terra que lhes dei; e a esta casa, que santifiquei a meu nome, lançarei longe da minha presença: e Israel será por ditado e mote, entre todos os povos.</p>
 <p><b>8.</b> E esta casa será tão exaltada, que todo aquelle que por ella passar pasmará, e assobiará, e dirá: Porque fez o Senhor assim a esta terra e a esta casa</p>
-<p><b>9.</b> E dirão: Porque deixaram ao Senhor seu Deus, que tirou da terra do Egito a seus paes, e se apegaram a deuses alheios, e se encurvaram perante elles, e os serviram: por isso trouxe o Senhor sobre elles todo este mal.</p>
+<p><b>9.</b> E dirão: Porque deixaram ao Senhor seu Deus, que tirou da terra do Egito a seus pais, e se apegaram a deuses alheios, e se encurvaram perante elles, e os serviram: por isso trouxe o Senhor sobre elles todo este mal.</p>
 <p><b>10.</b> E sucedeu, ao fim de vinte annos, que Salomão edificara as duas casas; a casa do Senhor e a casa do rei</p>
 <p><b>11.</b> (Para o que Hirão, rei de Tyro, trouxera a Salomão madeira de cedro e de faia, e oiro, segundo todo o seu desejo): então deu o rei Salomão a Hirão vinte cidades na terra de Galiléa.</p>
 <p><b>12.</b> E saiu Hirão de Tyro a ver as cidades que Salomão lhe déra, porém não foram boas aos seus olhos.</p>
@@ -9554,7 +9554,7 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> E levantaram-se de Midian, e vieram a Paran, e tomaram comsigo homens de Paran, e vieram ao Egito a Faraó, rei do Egito, o qual lhe deu uma casa, e lhe prometteu sustento, e lhe deu uma terra.</p>
 <p><b>19.</b> E achou Hadad grande graça aos olhos de Faraó: de maneira que a irmã de sua mulher lhe deu por mulher, a irmã de Tachpenes, a rainha.</p>
 <p><b>20.</b> E a irmã de Tachpenes lhe pariu a seu filho Genubath, o qual Tachpenes criou na casa de Faraó: a Genubath estava na casa de Faraó, entre os filhos de Faraó.</p>
-<p><b>21.</b> Ouvindo pois Hadad no Egito que Davi adormecera com seus paes, e que Joab, chefe do exercito, era morto, disse Hadad a Faraó: Despede-me, para que vá á minha terra.</p>
+<p><b>21.</b> Ouvindo pois Hadad no Egito que Davi adormecera com seus pais, e que Joab, chefe do exercito, era morto, disse Hadad a Faraó: Despede-me, para que vá á minha terra.</p>
 <p><b>22.</b> Porém Faraó lhe disse: Pois que te falta comigo, que eis que procuras partir para a tua terra? E disse elle: Nada, mas todavia despede-me.</p>
 <p><b>23.</b> Tambem Deus lhe levantou outro adversario, a Rezon, filho de Eliada, que tinha fugido de seu senhor Hadad-ezer, rei de Zoba,</p>
 <p><b>24.</b> Contra quem tambem ajuntou homens, e foi capitão d'um esquadrão, quando Davi os matou: e indo-se para Damasco, habitaram ali, e reinaram em Damasco.</p>
@@ -9576,7 +9576,7 @@ window.BIBLE_READINGS = {
 <p><b>40.</b> Pelo que Salomão procurou matar Jeroboão; porém Jeroboão se levantou, e fugiu para o Egito, a Sisak, rei do Egito: e esteve no Egito até que Salomão morreu.</p>
 <p><b>41.</b> Quanto ao mais dos successos de Salomão, e a tudo quanto fez, e á sua sabedoria, porventura não está escrito no livro dos successos de Salomão?</p>
 <p><b>42.</b> E o tempo que reinou Salomão em Jerusalém sobre todo o Israel foram quarenta annos.</p>
-<p><b>43.</b> E adormeceu Salomão com seus paes, e foi sepultado na cidade de Davi, seu pai: e Roboão, seu filho, reinou em seu logar.</p>
+<p><b>43.</b> E adormeceu Salomão com seus pais, e foi sepultado na cidade de Davi, seu pai: e Roboão, seu filho, reinou em seu logar.</p>
 `,
   94: `
 <h3>1 Reis 12</h3>
@@ -9635,7 +9635,7 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> E tornou elle, e comeu pão em sua casa e bebeu agua.</p>
 <p><b>20.</b> E sucedeu que, estando elles á mesa, a palavra do Senhor veio ao propheta que o tinha feito voltar.</p>
 <p><b>21.</b> E clamou ao homem de Deus, que viera de Judá, dizendo: Assim diz o Senhor: Porquanto foste rebelde á bocca do Senhor, e não guardaste o mandamento que o Senhor teu Deus te mandara;</p>
-<p><b>22.</b> Antes voltaste, e comeste pão e bebeste agua no logar de que te dissera: Não comerás pão nem beberás agua; o teu cadaver não entrará no sepulchro de teus paes.</p>
+<p><b>22.</b> Antes voltaste, e comeste pão e bebeste agua no logar de que te dissera: Não comerás pão nem beberás agua; o teu cadaver não entrará no sepulchro de teus pais.</p>
 <p><b>23.</b> E sucedeu que, depois que comeu pão, e depois que bebeu, albardou elle o jumento para o propheta que fizera voltar.</p>
 <p><b>24.</b> Foi-se pois, e um leão o encontrou no caminho, e o matou: e o seu cadaver estava lançado no caminho, e o jumento estava parado junto a elle, e o leão estava junto ao cadaver.</p>
 <p><b>25.</b> E eis que os homens passaram, e viram o corpo lançado no caminho, como tambem o leão, que estava junto ao corpo: e vieram, e o disseram na cidade onde o propheta velho habitava.</p>
@@ -9663,14 +9663,14 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Tu pois levanta-te, e vai-te para tua casa: entrando os teus pés na cidade, o menino morrerá.</p>
 <p><b>13.</b> E todo o Israel o pranteará, e o sepultará; porque este só entrará em sepultura de Jeroboão, porquanto se achou nele coisa boa para com o Senhor Deus de Israel em casa de Jeroboão.</p>
 <p><b>14.</b> O Senhor porém levantará para si um rei sobre Israel, que destruirá a casa de Jeroboão no mesmo dia: mas que será tambem agora?</p>
-<p><b>15.</b> Tambem o Senhor ferirá a Israel como se move a cana nas aguas; e arrancará a Israel d'esta boa terra que tinha dado a seus paes, e o espargirá para além do rio; porquanto fizeram os seus bosques, provocando o Senhor á ira.</p>
+<p><b>15.</b> Tambem o Senhor ferirá a Israel como se move a cana nas aguas; e arrancará a Israel d'esta boa terra que tinha dado a seus pais, e o espargirá para além do rio; porquanto fizeram os seus bosques, provocando o Senhor á ira.</p>
 <p><b>16.</b> E entregará a Israel por causa dos pecados de Jeroboão, o qual peccou, e fez peccar a Israel.</p>
 <p><b>17.</b> Então a mulher de Jeroboão se levantou, e foi, e veio a Tirza: chegando ella ao lumiar da porta, morreu o menino.</p>
 <p><b>18.</b> E o sepultaram, e todo o Israel o pranteou, conforme á palavra do Senhor, a qual dissera pelo ministerio de seu servo Ahias, o propheta.</p>
 <p><b>19.</b> Quanto ao mais dos successos de Jeroboão, como guerreou, e como reinou, eis que está escrito no livro das chronicas dos reis d'Israel.</p>
-<p><b>20.</b> E foram os dias que Jeroboão reinou vinte e dois annos: e dormiu com seus paes; e Nadab, seu filho, reinou em seu logar.</p>
+<p><b>20.</b> E foram os dias que Jeroboão reinou vinte e dois annos: e dormiu com seus pais; e Nadab, seu filho, reinou em seu logar.</p>
 <p><b>21.</b> E Roboão, filho de Salomão, reinava em Judá: de quarenta e um annos de edade era Roboão quando começou a reinar, e dezesete annos reinou em Jerusalém, na cidade que o Senhor elegera de todas as tribus de Israel para pôr ali o seu nome: e era o nome de sua mãe Naama, ammonita.</p>
-<p><b>22.</b> E fez Judá o que parecia mal aos olhos do Senhor; e o provocaram a zelo, mais do que todos os seus paes fizeram, com os seus pecados que commetteram.</p>
+<p><b>22.</b> E fez Judá o que parecia mal aos olhos do Senhor; e o provocaram a zelo, mais do que todos os seus pais fizeram, com os seus pecados que commetteram.</p>
 <p><b>23.</b> Porque tambem elles edificaram altos, e estatuas, e imagens do bosque sobre todo o alto outeiro e debaixo de toda a arvore verde.</p>
 <p><b>24.</b> Havia tambem rapazes escandalosos na terra: fizeram conforme a todas as abominações das nações que o Senhor tinha lançado da sua possessão de diante dos filhos d'Israel.</p>
 <p><b>25.</b> Sucedeu pois que, no quinto anno do rei Roboão, Sisak, rei do Egito, subiu contra Jerusalém,</p>
@@ -9679,7 +9679,7 @@ window.BIBLE_READINGS = {
 <p><b>28.</b> E sucedeu que, quando o rei entrava na casa do Senhor, os da guarda os levavam, e os tornavam á camara dos da guarda.</p>
 <p><b>29.</b> Quanto ao mais dos successos de Roboão, e a tudo quanto fez, porventura não está escrito no livro das chronicas dos reis de Judá?</p>
 <p><b>30.</b> E houve guerra entre Roboão e Jeroboão todos os seus dias.</p>
-<p><b>31.</b> E Roboão dormiu com seus paes, e foi sepultado com seus paes na cidade de Davi: e era o nome de sua mãe Naama, ammonita: e Abião, seu filho, reinou em seu logar.</p>
+<p><b>31.</b> E Roboão dormiu com seus pais, e foi sepultado com seus pais na cidade de Davi: e era o nome de sua mãe Naama, ammonita: e Abião, seu filho, reinou em seu logar.</p>
 `,
   95: `
 <h3>1 Reis 15</h3>
@@ -9690,11 +9690,11 @@ window.BIBLE_READINGS = {
 <p><b>5.</b> Porquanto Davi tinha feito o que parecia reto aos olhos do Senhor, e não se tinha desviado de tudo o que lhe ordenara em todos os dias da sua vida, senão só no negocio de Urias, o hetheo.</p>
 <p><b>6.</b> E houve guerra entre Roboão e Jeroboão todos os dias da sua vida.</p>
 <p><b>7.</b> Quanto ao mais dos successos de Abião, e a tudo quanto fez, porventura não está escrito no livro das chronicas dos reis de Judá? Tambem houve guerra entre Abião e Jeroboão.</p>
-<p><b>8.</b> E Abião dormiu com seus paes, e o sepultaram na cidade de Davi: e Asa, seu filho, reinou em seu logar.</p>
+<p><b>8.</b> E Abião dormiu com seus pais, e o sepultaram na cidade de Davi: e Asa, seu filho, reinou em seu logar.</p>
 <p><b>9.</b> E no vigesimo anno de Jeroboão, rei d'Israel, começou Asa a reinar em Judá.</p>
 <p><b>10.</b> E quarenta e um annos reinou em Jerusalém: e era o nome de sua mãe Maaca, filha de Abisalom.</p>
 <p><b>11.</b> E Asa fez o que parecia reto aos olhos do Senhor, como Davi, seu pai.</p>
-<p><b>12.</b> Porque tirou da terra os rapazes escandalosos, e tirou todos os idolos que seus paes fizeram.</p>
+<p><b>12.</b> Porque tirou da terra os rapazes escandalosos, e tirou todos os idolos que seus pais fizeram.</p>
 <p><b>13.</b> E até a Maaca, sua mãe, removeu para que não fosse rainha, porquanto tinha feito um horrivel idolo a Asera: tambem Asa desfez o seu idolo horrivel, e o queimou junto ao ribeiro de Cedron.</p>
 <p><b>14.</b> Os altos porém se não tiraram: todavia foi o coração de Asa reto para com o Senhor todos os seus dias.</p>
 <p><b>15.</b> E á casa do Senhor trouxe as coisas consagradas de seu pai, e as coisas que elle mesmo consagrara: prata e oiro, e vasos.</p>
@@ -9706,7 +9706,7 @@ window.BIBLE_READINGS = {
 <p><b>21.</b> E sucedeu que, ouvindo-o Baása, deixou de edificar a Rama: e ficou-se em Tirza.</p>
 <p><b>22.</b> Então o rei Asa fez apregoar por toda a Judá que todos, sem excepção, trouxessem as pedras de Rama, e a sua madeira com que Baása edificara: e com ellas edificou o rei Asa a Geba de Benjamin e a Mispah.</p>
 <p><b>23.</b> Quanto ao mais de todos os successos de Asa, e a todo o seu poder, e a tudo quanto fez, e as cidades que edificou, porventura não está escrito no livro das chronicas dos reis de Judá? Porém, no tempo da sua velhice, padeceu dos pés.</p>
-<p><b>24.</b> E Asa dormiu com seus paes, e foi sepultado com seus paes na cidade de Davi, seu pai: e Josaphat, seu filho, reinou em seu logar.</p>
+<p><b>24.</b> E Asa dormiu com seus pais, e foi sepultado com seus pais na cidade de Davi, seu pai: e Josaphat, seu filho, reinou em seu logar.</p>
 <p><b>25.</b> E Nadab, filho de Jeroboão, começou a reinar sobre Israel no anno segundo d'Asa, rei de Judá: e reinou sobre Israel dois annos.</p>
 <p><b>26.</b> E fez o que parecia mal aos olhos do Senhor: e andou nos caminhos de seu pai, e no seu peccado com que tinha feito peccar a Israel.</p>
 <p><b>27.</b> E conspirou contra elle Baása, filho d'Ahias, da casa de Issacar, e feriu-o Baása em Gibbethon, que era dos philisteos, quando Nadab e todo o Israel cercavam a Gibbethon.</p>
@@ -9723,7 +9723,7 @@ window.BIBLE_READINGS = {
 <p><b>3.</b> Eis que tirarei os descendentes de Baása, e os descendentes da sua casa, e farei a tua casa como a casa de Jeroboão, filho de Nebat.</p>
 <p><b>4.</b> Quem morrer a Baása na cidade os cães o comerão; e o que dele morrer no campo as aves do céu o comerão.</p>
 <p><b>5.</b> Quanto ao mais dos successos de Baása, e ao que fez, e a seu poder, porventura não está escrito no livro das chronicas dos reis d'Israel?</p>
-<p><b>6.</b> E Baása dormiu com seus paes, e foi sepultado em Tirza: e Ela, seu filho, reinou em seu logar.</p>
+<p><b>6.</b> E Baása dormiu com seus pais, e foi sepultado em Tirza: e Ela, seu filho, reinou em seu logar.</p>
 <p><b>7.</b> Assim veio tambem a palavra do Senhor, pelo ministerio do propheta Jehu, filho de Hanani, contra Baása e contra a sua casa; e isso por todo o mal que fizera aos olhos do Senhor, irritando-o com a obra de suas mãos, para ser como a casa de Jeroboão; e porquanto o ferira.</p>
 <p><b>8.</b> No anno vinte e seis d'Asa, rei de Judá, Ela, filho de Baása, começou a reinar em Tirza sobre Israel: e reinou dois annos.</p>
 <p><b>9.</b> E Zimri, seu servo, chefe de metade dos carros, conspirou contra elle, estando elle em Tirza bebendo e embriagando-se em casa d'Arsa, mordomo em Tirza.</p>
@@ -9745,7 +9745,7 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> E fez Omri o que parecia mal aos olhos do Senhor; e fez peior do que todos quantos foram antes dele.</p>
 <p><b>26.</b> E andou em todos os caminhos de Jeroboão, filho de Nebat, como tambem nos seus pecados com que tinha feito peccar a Israel, irritando ao Senhor Deus d'Israel com as suas vaidades.</p>
 <p><b>27.</b> Quanto ao mais dos successos de Omri, ao que fez, e ao seu poder que manifestou, porventura não está escrito no livro das chronicas dos reis d'Israel?</p>
-<p><b>28.</b> E Omri dormiu com seus paes, e foi sepultado em Samaria: e Achab, seu filho, reinou em seu logar.</p>
+<p><b>28.</b> E Omri dormiu com seus pais, e foi sepultado em Samaria: e Achab, seu filho, reinou em seu logar.</p>
 <p><b>29.</b> E Achab, filho de Omri, começou a reinar sobre Israel no anno trigesimo oitavo d'Asa, rei de Judá: e reinou Achab, filho de Omri, sobre Israel em Samaria vinte e dois annos.</p>
 <p><b>30.</b> E fez Achab, filho de Omri, o que parecia mal aos olhos do Senhor, mais do que todos os que foram antes dele.</p>
 <p><b>31.</b> E sucedeu que (como se fôra coisa leve andar nos pecados de Jeroboão, filho de Nebat) ainda tomou por mulher a Jezabel, filha de Ethbaal, rei dos sidonios: e foi e serviu a Baal, e se encurvou diante dele.</p>
