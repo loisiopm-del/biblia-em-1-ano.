@@ -9228,12 +9228,12 @@ window.BIBLE_READINGS = {
   `,
   91: `
 <h3>1 Reis 3</h3>
-<p><b>1.</b> E Salomão se aparentou com Faraó, rei do Egito: e tomou a filha de Faraó, e a trouxe á cidade de Davi, até que acabasse de edificar a sua casa, e a casa do Senhor, e a muralha de Jerusalém em roda</p>
-<p><b>2.</b> Somente que o povo sacrificava sobre os altos: porque até áquelles dias ainda se não tinha edificado casa ao nome do Senhor.</p>
+<p><b>1.</b> E Salomão se aparentou com Faraó, rei do Egito: e tomou a filha de Faraó, e a trouxe à cidade de Davi, até que acabasse de edificar a sua casa, e a casa do Senhor, e a muralha de Jerusalém em roda</p>
+<p><b>2.</b> Somente que o povo sacrificava sobre os altos: porque até àqueles dias ainda se não tinha edificado casa ao nome do Senhor.</p>
 <p><b>3.</b> E Salomão amava ao Senhor, andando nos estatutos de Davi seu pai: somente que nos altos sacrificava, e queimava incenso.</p>
-<p><b>4.</b> E foi o rei a Gibeon para lá sacrificar, porque aquele era o alto grande: mil holocaustos sacrificou Salomão n'aquele altar.</p>
+<p><b>4.</b> E foi o rei a Gibeon para lá sacrificar, porque aquele era o alto grande: mil holocaustos sacrificou Salomão naquele altar.</p>
 <p><b>5.</b> E em Gibeon apareceu o Senhor a Salomão de noite em sonhos: e disse-lhe Deus: Pede o que quiseres que te dê.</p>
-<p><b>6.</b> E disse Salomão: De grande beneficência usaste tu com teu servo Davi meu pai, como também ele andou comtigo em verdade, e em justiça, e em retidão de coração, perante a tua face: e guardaste-lhe esta grande beneficência, e lhe déste um filho que se assentasse no seu trono, como se vê n'este dia.</p>
+<p><b>6.</b> E disse Salomão: De grande beneficência usaste tu com teu servo Davi meu pai, como também ele andou contigo em verdade, e em justiça, e em retidão de coração, perante a tua face: e guardaste-lhe esta grande beneficência, e lhe deste um filho que se assentasse no seu trono, como se vê neste dia.</p>
 <p><b>7.</b> Agora pois, ó Senhor meu Deus, tu fizeste reinar a teu servo em lugar de Davi meu pai: e sou ainda menino pequeno; nem sei sair, nem entrar.</p>
 <p><b>8.</b> E teu servo está no meio do teu povo que elegeste: povo grande, que nem se pode contar, nem numerar, pela sua multidão.</p>
 <p><b>9.</b> A teu servo pois dá um coração entendido para julgar a teu povo, para que prudentemente discerna entre o bem e o mal: porque quem poderia julgar a este teu tão grande povo?</p>
@@ -9244,17 +9244,17 @@ window.BIBLE_READINGS = {
 <p><b>14.</b> E, se andares nos meus caminhos, guardando os meus estatutos, e os meus mandamentos, como andou Davi teu pai, também prolongarei os teus dias.</p>
 <p><b>15.</b> E acordou Salomão, e eis que era sonho. E veio a Jerusalém, e pôs-se perante a arca do concerto do Senhor, e sacrificou holocaustos, e preparou sacrifícios pacíficos, e fez um banquete a todos os seus servos.</p>
 <p><b>16.</b> Então vieram duas mulheres prostitutas ao rei, e se puseram perante ele.</p>
-<p><b>17.</b> E disse-lhe uma das mulheres: Ah! senhor meu, eu e esta mulher moramos n'uma casa; e pari, morando com ela n'aquela casa.</p>
-<p><b>18.</b> E sucedeu que, ao terceiro dia depois do meu parto, pariu também esta mulher: estavamos juntas; estranho nenhum estava conosco na casa, senão nós ambas n'aquela casa.</p>
-<p><b>19.</b> E de noite morreu o filho d'esta mulher, porquanto se deitara sobre ele.</p>
-<p><b>20.</b> E levantou-se á meia noite, e me tirou a meu filho do meu lado, dormindo a tua serva, e o deitou no seu seio: e a seu filho morto deitou no meu seio.</p>
-<p><b>21.</b> E, levantando-me eu pela manhã, para dar de mamar a meu filho, eis que estava morto: mas, attentando pela manhã para ele, eis que não era meu filho, que eu havia parido.</p>
+<p><b>17.</b> E disse-lhe uma das mulheres: Ah! senhor meu, eu e esta mulher moramos numa casa; e pari, morando com ela naquela casa.</p>
+<p><b>18.</b> E sucedeu que, ao terceiro dia depois do meu parto, pariu também esta mulher: estávamos juntas; estranho nenhum estava conosco na casa, senão nós ambas naquela casa.</p>
+<p><b>19.</b> E de noite morreu o filho desta mulher, porquanto se deitara sobre ele.</p>
+<p><b>20.</b> E levantou-se à meia-noite, e me tirou a meu filho do meu lado, dormindo a tua serva, e o deitou no seu seio: e a seu filho morto deitou no meu seio.</p>
+<p><b>21.</b> E, levantando-me eu pela manhã, para dar de mamar a meu filho, eis que estava morto: mas, atentando pela manhã para ele, eis que não era meu filho, que eu havia parido.</p>
 <p><b>22.</b> Então disse a outra mulher: Não, mas o vivo é meu filho, e teu filho o morto. Porém esta disse: Não, por certo, o morto é teu filho, e meu filho o vivo. Assim falaram perante o rei</p>
 <p><b>23.</b> Então disse o rei: Esta diz: Este que vive é meu filho, e teu filho o morto; e esta outra diz: Não, por certo; o morto é teu filho e meu filho o vivo.</p>
 <p><b>24.</b> Disse mais o rei: Trazei-me uma espada. E trouxeram uma espada diante do rei.</p>
-<p><b>25.</b> E disse o rei: Dividi em duas partes o menino vivo: e dae metade a uma, e metade a outra.</p>
-<p><b>26.</b> Mas a mulher, cujo filho era o vivo, falou ao rei (porque as suas entranhas se lhe enterneceram por seu filho), e disse: Ah! senhor meu, dae-lhe o menino vivo, e por modo nenhum o mateis. Porém a outra dizia: Nem teu nem meu seja; dividi-o antes.</p>
-<p><b>27.</b> Então respondeu o rei, e disse: Dae a esta o menino vivo, e de maneira nenhuma o mateis, porque esta é sua mãe.</p>
+<p><b>25.</b> E disse o rei: Dividi em duas partes o menino vivo: e dai metade a uma, e metade a outra.</p>
+<p><b>26.</b> Mas a mulher, cujo filho era o vivo, falou ao rei (porque as suas entranhas se lhe enterneceram por seu filho), e disse: Ah! senhor meu, dai-lhe o menino vivo, e por modo nenhum o mateis. Porém a outra dizia: Nem teu nem meu seja; dividi-o antes.</p>
+<p><b>27.</b> Então respondeu o rei, e disse: Dai a esta o menino vivo, e de maneira nenhuma o mateis, porque esta é sua mãe.</p>
 <p><b>28.</b> E todo o Israel ouviu o juízo que julgara o rei, e temeu ao rei: porque viram que havia nele a sabedoria de Deus, para fazer justiça.</p>
 <h3>1 Reis 4</h3>
 <p><b>1.</b> Assim foi Salomão rei sobre todo o Israel.</p>
@@ -9263,51 +9263,51 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> Benaia, filho de Joiada, sobre o exército; e Zadok e Abiathar eram sacerdotes;</p>
 <p><b>5.</b> E Azarias, filho de Nathan, sobre os provedores; e Zabud, filho de Nathan, oficial-mor, amigo do rei;</p>
 <p><b>6.</b> E Ahisar, mordomo; Adoniram, filho d'Abda, sobre o tributo.</p>
-<p><b>7.</b> E tinha Salomão doze provedores sobre todo o Israel, que proviam ao rei e á sua casa: e cada um tinha a prover um mês no ano.</p>
+<p><b>7.</b> E tinha Salomão doze provedores sobre todo o Israel, que proviam ao rei e à sua casa: e cada um tinha a prover um mês no ano.</p>
 <p><b>8.</b> E estes são os seus nomes: Ben-hur, nas montanhas de Ephraim;</p>
 <p><b>9.</b> Ben-deker em Makas, e em Saalbim, e em Beth-semes, e em Elon, e em Bethanan:</p>
 <p><b>10.</b> Ben-hesed em Arubboth; também este tinha a Sochó e a toda a terra de Hepher;</p>
 <p><b>11.</b> Ben-abinadab em todo o termo de Dor: tinha este a Taphath, filha de Salomão, por mulher;</p>
-<p><b>12.</b> Baana, filho d'Ahilud, tinha a Tanach, e a Megiddo, e a toda a Beth-sean, que está junto a Zartana, abaixo de Jezreel, desde Beth-sean até Abel-meola, até d'além de Jokneam;</p>
-<p><b>13.</b> O filho de Geber em Ramoth-gilead; tinha este as aldeias de Jair, filho de Manassés, as quaes estão em Gilead; também tinha o termo de Argob, o qual está em Basan, sessenta grandes cidades com muros e ferrolhos de cobre;</p>
+<p><b>12.</b> Baana, filho d'Ahilud, tinha a Tanach, e a Megiddo, e a toda a Beth-sean, que está junto a Zartana, abaixo de Jezreel, desde Beth-sean até Abel-meola, até de além de Jokneam;</p>
+<p><b>13.</b> O filho de Geber em Ramoth-gilead; tinha este as aldeias de Jair, filho de Manassés, as quais estão em Gilead; também tinha o termo de Argob, o qual está em Basan, sessenta grandes cidades com muros e ferrolhos de cobre;</p>
 <p><b>14.</b> Ahinadab, filho d'Iddo, em Mahanaim;</p>
 <p><b>15.</b> Ahimaas em Nafthali; também este tomou a Basmath, filha de Salomão, por mulher;</p>
 <p><b>16.</b> Baana, filho de Husai, em Aser e em Aloth;</p>
 <p><b>17.</b> Josaphat, filho de Paruah, em Issacar;</p>
 <p><b>18.</b> Simei, filho de Ela, em Benjamin;</p>
-<p><b>19.</b> Geber, filho de Uri, na terra de Gilead, a terra de Sihon, rei dos amorreus, e de Og, rei de Basan; e só uma guarnição havia n'aquela terra.</p>
+<p><b>19.</b> Geber, filho de Uri, na terra de Gilead, a terra de Sihon, rei dos amorreus, e de Og, rei de Basan; e só uma guarnição havia naquela terra.</p>
 <p><b>20.</b> Eram pois os de Judá e Israel muitos, como a areia que está ao pé do mar em multidão, comendo, e bebendo, e alegrando-se.</p>
-<p><b>21.</b> E dominava Salomão sobre todos os reinos desde o rio até á terra dos filisteus, e até ao termo do Egito; os quaes traziam presentes, e serviram a Salomão todos os dias da sua vida</p>
+<p><b>21.</b> E dominava Salomão sobre todos os reinos desde o rio até à terra dos filisteus, e até ao termo do Egito; os quais traziam presentes, e serviram a Salomão todos os dias da sua vida</p>
 <p><b>22.</b> Era pois o provimento de Salomão, cada dia, trinta coros de flor de farinha, e sessenta coros de farinha:</p>
-<p><b>23.</b> Dez vacas gordas, e vinte vacas de pasto, e cem carneiros; afora os veados e as cabras montezes, e os corços, e aves cevadas.</p>
+<p><b>23.</b> Dez vacas gordas, e vinte vacas de pasto, e cem carneiros; afora os veados e as cabras monteses, e os corços, e aves cevadas.</p>
 <p><b>24.</b> Porque dominava sobre tudo quanto havia da banda de cá do rio de Tiphsah até Gaza, sobre todos os reis da banda de cá do rio: e tinha paz de todas a bandas em roda dele.</p>
 <p><b>25.</b> E Judá e Israel habitavam seguros, cada um debaixo da sua videira, e debaixo da sua figueira, desde Dan até Berseba, todos os dias de Salomão.</p>
 <p><b>26.</b> Tinha também Salomão quarenta mil estrebarias de cavalos para os seus carros, e doze mil cavaleiros.</p>
-<p><b>27.</b> Proviam pois estes provedores, cada um no seu mês, ao rei Salomão e a todos quantos se chegavam á mesa do rei Salomão: coisa nenhuma deixavam faltar.</p>
+<p><b>27.</b> Proviam pois estes provedores, cada um no seu mês, ao rei Salomão e a todos quantos se chegavam à mesa do rei Salomão: coisa nenhuma deixavam faltar.</p>
 <p><b>28.</b> E traziam a cevada e a palha para os cavalos e para os ginetes, para o lugar onde estava, cada um segundo o seu cargo.</p>
 <p><b>29.</b> E deu Deus a Salomão sabedoria, e muitíssimo entendimento, e largueza de coração, como a areia que está na praia do mar</p>
 <p><b>30.</b> E era a sabedoria de Salomão maior do que a sabedoria de todos os do oriente e do que toda a sabedoria dos egípcios.</p>
 <p><b>31.</b> E era ele ainda mais sábio do que todos os homens, e do que Ethan, ezrahita, e Heman, e Calcal, e Darda, filho de Mahol: e correu o seu nome por todas as nações em redor.</p>
-<p><b>32.</b> E disse três mil proverbios, e foram os seus canticos mil e cinco.</p>
-<p><b>33.</b> Também falou das arvores, desde o cedro que está no Libano até ao hissopo que nasce na parede: também falou dos animaes e das aves, e dos reptis e dos peixes.</p>
+<p><b>32.</b> E disse três mil provérbios, e foram os seus cânticos mil e cinco.</p>
+<p><b>33.</b> Também falou das árvores, desde o cedro que está no Libano até ao hissopo que nasce na parede: também falou dos animais e das aves, e dos répteis e dos peixes.</p>
 <p><b>34.</b> E vinham de todos os povos a ouvir a sabedoria de Salomão, e de todos os reis da terra que tinham ouvido da sua sabedoria.</p>
 <h3>1 Reis 5</h3>
 <p><b>1.</b> E enviou Hirão, rei de Tyro, os seus servos a Salomão (porque ouvira que ungiram a Salomão rei em lugar de seu pai), porquanto Hirão sempre tinha amado a Davi.</p>
 <p><b>2.</b> Então Salomão enviou a Hirão, dizendo:</p>
 <p><b>3.</b> Bem sabes tu que Davi, meu pai, não pôde edificar uma casa ao nome do Senhor seu Deus, por causa da guerra com que o cercaram, até que o Senhor os pôs debaixo das plantas dos pés.</p>
-<p><b>4.</b> Porém agora o Senhor meu Deus me tem dado descanso de todos os lados: adversário não ha, nem algum mau encontro.</p>
+<p><b>4.</b> Porém agora o Senhor meu Deus me tem dado descanso de todos os lados: adversário não há, nem algum mau encontro.</p>
 <p><b>5.</b> E eis que eu, meu Deus, intento edificar uma casa ao nome do Senhor, como falou o Senhor a Davi, meu pai, dizendo: Teu filho, que porei em teu lugar no teu trono, ele edificará uma casa ao meu nome.</p>
-<p><b>6.</b> Dá ordem pois agora que do Libano me cortem cedros, e os meus servos estarão com os teus servos, e eu te darei a soldada dos teus servos, conforme a tudo o que disseres; porque bem sabes tu que entre nós ninguém ha que saiba cortar a madeira como os sidonios.</p>
-<p><b>7.</b> E aconteceu que, ouvindo Hirão as palavras de Salomão, muito se alegrou, e disse: Bemdito seja hoje o Senhor, que deu a Davi um filho sábio sobre este tão grande povo.</p>
-<p><b>8.</b> E enviou Hirão a Salomão, dizendo: Ouvi o que me mandaste dizer. Eu farei toda a tua vontade ácerca dos cedros e ácerca das faias.</p>
-<p><b>9.</b> Os meus servos os levarão desde o Libano até ao mar, e eu os farei conduzir em jangadas pelo mar até ao lugar que me designares, e ali os desamarrarei; e tu os tomarás: tu também farás a minha vontade, dando sustento á minha casa.</p>
+<p><b>6.</b> Dá ordem pois agora que do Libano me cortem cedros, e os meus servos estarão com os teus servos, e eu te darei a soldada dos teus servos, conforme a tudo o que disseres; porque bem sabes tu que entre nós ninguém há que saiba cortar a madeira como os sidonios.</p>
+<p><b>7.</b> E aconteceu que, ouvindo Hirão as palavras de Salomão, muito se alegrou, e disse: Bendito seja hoje o Senhor, que deu a Davi um filho sábio sobre este tão grande povo.</p>
+<p><b>8.</b> E enviou Hirão a Salomão, dizendo: Ouvi o que me mandaste dizer. Eu farei toda a tua vontade acerca dos cedros e acerca das faias.</p>
+<p><b>9.</b> Os meus servos os levarão desde o Libano até ao mar, e eu os farei conduzir em jangadas pelo mar até ao lugar que me designares, e ali os desamarrarei; e tu os tomarás: tu também farás a minha vontade, dando sustento à minha casa.</p>
 <p><b>10.</b> Assim deu Hirão a Salomão madeira de cedros e madeira de faias, conforme a toda a sua vontade.</p>
 <p><b>11.</b> E Salomão deu a Hirão vinte mil coros de trigo, para sustento da sua casa, e vinte coros de azeite batido: isto dava Salomão a Hirão de ano em ano.</p>
 <p><b>12.</b> Deu pois o Senhor a Salomão sabedoria, como lhe tinha dito: e houve paz entre Hirão e Salomão, e ambos fizeram aliança.</p>
-<p><b>13.</b> E o rei Salomão fez subir leva de gente d'entre todo o Israel: e foi a leva de gente trinta mil homens.</p>
-<p><b>14.</b> E os enviou ao Libano, cada mês dez mil por suas vezes: um mês estavam no Libano, e dois mezes cada um em sua casa: e Adoniram estava sobre a leva de gente.</p>
+<p><b>13.</b> E o rei Salomão fez subir leva de gente dentre todo o Israel: e foi a leva de gente trinta mil homens.</p>
+<p><b>14.</b> E os enviou ao Libano, cada mês dez mil por suas vezes: um mês estavam no Libano, e dois meses cada um em sua casa: e Adoniram estava sobre a leva de gente.</p>
 <p><b>15.</b> Tinha também Salomão setenta mil que levavam as cargas, e oitenta mil que cortavam nas montanhas,</p>
-<p><b>16.</b> Afora os chefes dos officiaes de Salomão, os quaes estavam sobre aquela obra, três mil e trezentos que davam as ordens ao povo que fazia aquela obra.</p>
+<p><b>16.</b> Afora os chefes dos oficiais de Salomão, os quais estavam sobre aquela obra, três mil e trezentos que davam as ordens ao povo que fazia aquela obra.</p>
 <p><b>17.</b> E mandou o rei que trouxessem pedras grandes, e pedras preciosas, pedras lavradas, para fundarem a casa.</p>
 <p><b>18.</b> E as lavravam os edificadores de Hirão e os giblitas: e preparavam a madeira e as pedras para edificar a casa.</p>
 `,
