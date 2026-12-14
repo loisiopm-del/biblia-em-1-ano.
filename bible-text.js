@@ -5643,7 +5643,7 @@ window.BIBLE_READINGS = {
   `,
   54: `
 <h3>Deuteronômio 20</h3>
-<p><b>1.</b> Quando saíres à peleja contra teus inimigos, e vires cavalos, e carros, e povo maior em número do que tu, deles não teràs temor; pois o Senhor teu Deus, que te tirou da terra do Egito, está contigo.</p>
+<p><b>1.</b> Quando saíres à peleja contra teus inimigos, e vires cavalos, e carros, e povo maior em número do que tu, deles não terás temor; pois o Senhor teu Deus, que te tirou da terra do Egito, está contigo.</p>
 <p><b>2.</b> E será que, quando vos achegardes à peleja, o sacerdote se adiantará, e falará ao povo,</p>
 <p><b>3.</b> E dir-lhe-á: Ouve, ó Israel, hoje vos achegais à peleja contra os vossos inimigos: que se não amoleça o vosso coração; não temais nem tremais, nem vos aterrorizeis diante deles,</p>
 <p><b>4.</b> Pois o Senhor vosso Deus é o que vai convosco, a pelejar contra os vossos inimigos, para salvar-vos.</p>
@@ -5652,17 +5652,17 @@ window.BIBLE_READINGS = {
 <p><b>7.</b> E qual é o homem que está desposado com alguma mulher e ainda a não recebeu? vá, e torne-se à sua casa, para que porventura não morra na peleja e algum outro homem a receba.</p>
 <p><b>8.</b> E continuarão os oficiais a falar ao povo, dizendo: Qual é o homem medroso e de coração tímido? vá, e torne-se à sua casa, para que o coração de seus irmãos se não derreta como o seu coração.</p>
 <p><b>9.</b> E será que, quando os oficiais acabarem de falar ao povo, então ordenarão os maiorais dos exércitos na dianteira do povo.</p>
-<p><b>10.</b> Quando te achegares a alguma cidade a combatê-la, apregoar-lhe-às a paz.</p>
+<p><b>10.</b> Quando te achegares a alguma cidade a combatê-la, apregoar-lhe-ás a paz.</p>
 <p><b>11.</b> E será que, se te responder em paz, e te abrir, todo o povo que se achar nela te será tributário e te servirá.</p>
-<p><b>12.</b> Porém, se ela não fizer paz contigo, mas antes te fizer guerra, então a sitiaràs.</p>
-<p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver nela passaràs ao fio da espada,</p>
-<p><b>14.</b> Salvo somente as mulheres, e as crianças, e os animais; e tudo o que houver na cidade, todo o seu despojo, tomaràs para ti; e comeràs o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
+<p><b>12.</b> Porém, se ela não fizer paz contigo, mas antes te fizer guerra, então a sitiarás.</p>
+<p><b>13.</b> E o Senhor teu Deus a dará na tua mão; e todo o macho que houver nela passarás ao fio da espada,</p>
+<p><b>14.</b> Salvo somente as mulheres, e as crianças, e os animais; e tudo o que houver na cidade, todo o seu despojo, tomarás para ti; e comerás o despojo dos teus inimigos, que te deu o Senhor teu Deus.</p>
 <p><b>15.</b> Assim faràs a todas as cidades que estiverem mui longe de ti, que não forem das cidades destas nações.</p>
-<p><b>16.</b> Porém, das cidades destas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem fôlego deixaràs com vida;</p>
-<p><b>17.</b> Antes destruí-las-às totalmente: aos heteus, e aos amorreus, e aos cananeus, e aos ferezeus, e aos heveus, e aos jebuseus, como te ordenou o Senhor teu Deus.</p>
+<p><b>16.</b> Porém, das cidades destas nações, que o Senhor teu Deus te dá em herança, nenhuma coisa que tem fôlego deixarás com vida;</p>
+<p><b>17.</b> Antes destruí-las-ás totalmente: aos heteus, e aos amorreus, e aos cananeus, e aos ferezeus, e aos heveus, e aos jebuseus, como te ordenou o Senhor teu Deus.</p>
 <p><b>18.</b> Para que vos não ensinem a fazer conforme a todas as suas abominações, que fizeram a seus deuses, e pequeis contra o Senhor vosso Deus.</p>
-<p><b>19.</b> Quando sitiares uma cidade por muitos dias, pelejando contra ela para a tomar, não destruiràs o seu árvoredo, metendo nele o machado, porque d’ele comeràs: pelo que o não cortaràs (pois o árvoredo do campo é o mantimento do homem), para que sirva de tranqueira diante de ti.</p>
-<p><b>20.</b> Mas as árvores que souberes que não são árvores de comer, destruí-las-às e cortá-las-às: e contra a cidade que guerrear contra ti edificaràs tranqueiras, até que esta seja derribada.</p>
+<p><b>19.</b> Quando sitiares uma cidade por muitos dias, pelejando contra ela para a tomar, não destruirás o seu árvoredo, metendo nele o machado, porque d’ele comerás: pelo que o não cortarás (pois o árvoredo do campo é o mantimento do homem), para que sirva de tranqueira diante de ti.</p>
+<p><b>20.</b> Mas as árvores que souberes que não são árvores de comer, destruí-las-ás e cortá-las-ás: e contra a cidade que guerrear contra ti edificarás tranqueiras, até que esta seja derribada.</p>
 <h3>Deuteronômio 21</h3>
 <p><b>1.</b> Quando na terra que te der o Senhor teu Deus para possuil-a se achar algum morto, caído no campo, sem que se saiba quem o matou,</p>
 <p><b>2.</b> Então sairão os teus anciãos e os teus juízes, e medirão o espaço até às cidades que estiverem em redor do morto;</p>
@@ -5672,34 +5672,34 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E todos os anciãos da mesma cidade, mais chegados ao morto, lavarão as suas mãos sobre a bezerra degolada no vale;</p>
 <p><b>7.</b> E protestarão, e dirão: As nossas mãos não derramaram este sangue, e os nossos olhos o não viram.</p>
 <p><b>8.</b> Sê propício ao teu povo Israel, que tu, ó Senhor, resgataste, e não ponhas o sangue inocente no meio do teu povo Israel. E aquele sangue lhes será expiado.</p>
-<p><b>9.</b> Assim tiraràs o sangue inocente do meio de ti: pois faràs o que é reto aos olhos do Senhor.</p>
+<p><b>9.</b> Assim tirarás o sangue inocente do meio de ti: pois faràs o que é reto aos olhos do Senhor.</p>
 <p><b>10.</b> Quando saíres à peleja contra os teus inimigos, e o Senhor teu Deus os entregar nas tuas mãos, e tu deles levares prisioneiros,</p>
 <p><b>11.</b> E tu entre os presos vires uma mulher formosa à vista, e a cobiçares, e a tomares por mulher,</p>
 <p><b>12.</b> Então a traràs para a tua casa: e ela se rapará a cabeça e cortará as suas unhas,</p>
-<p><b>13.</b> E despirá o vestido do seu cativeiro, e se assentará na tua casa, e chorará a seu pai e a sua mãe um mês inteiro: e depois entraràs a ela, e tu seràs seu marido e ela tua mulher.</p>
-<p><b>14.</b> E será que, se te não contentares dela, a deixaràs ir à sua vontade; mas de sorte nenhuma a venderàs por dinheiro, nem com ela mercadejaràs, pois a tens humilhado.</p>
+<p><b>13.</b> E despirá o vestido do seu cativeiro, e se assentará na tua casa, e chorará a seu pai e a sua mãe um mês inteiro: e depois entrarás a ela, e tu serás seu marido e ela tua mulher.</p>
+<p><b>14.</b> E será que, se te não contentares dela, a deixarás ir à sua vontade; mas de sorte nenhuma a venderás por dinheiro, nem com ela mercadejarás, pois a tens humilhado.</p>
 <p><b>15.</b> Quando um homem tiver duas mulheres, uma a quem ama e outra a quem aborrece, e a amada e a aborrecida lhe parirem filhos, e o filho primogênito for da aborrecida,</p>
 <p><b>16.</b> Será que, no dia em que fizer herdar a seus filhos o que tiver, não poderá dar a primogenitura ao filho da amada, adiante do filho da aborrecida, que é o primogênito.</p>
 <p><b>17.</b> Mas o filho da aborrecida reconhecerá por primogênito, dando-lhe dobrada porção de tudo quanto tiver: porquanto aquele é o princípio da sua força, o direito da primogenitura seu é.</p>
 <p><b>18.</b> Quando alguém tiver um filho contumaz e rebelde, que não obedecer à voz de seu pai e à voz de sua mãe, e, castigando-o eles, lhes não der ouvidos,</p>
 <p><b>19.</b> Então seu pai e sua mãe pegarão nele, e o levarão aos anciãos da sua cidade, e à porta do seu lugar;</p>
 <p><b>20.</b> E dirão aos anciãos da cidade: Este nosso filho é rebelde e contumaz, não dá ouvidos á nossa voz: é um comilão e beberrão.</p>
-<p><b>21.</b> Então todos os homens da sua cidade o apedrejarão com pedras, até que morra; e tiraràs o mal do meio de ti, para que todo o Israel o ouça, e tema.</p>
+<p><b>21.</b> Então todos os homens da sua cidade o apedrejarão com pedras, até que morra; e tirarás o mal do meio de ti, para que todo o Israel o ouça, e tema.</p>
 <p><b>22.</b> Quando também em alguém houver pecado, digno do juízo de morte, e haja de morrer, e o pendurares num madeiro,</p>
-<p><b>23.</b> O seu cadáver não permanecerá no madeiro, mas certamente o enterraràs no mesmo dia: porquanto o pendurado é maldito de Deus: assim não contaminaràs a tua terra, que o Senhor teu Deus te dá em herança.</p>
+<p><b>23.</b> O seu cadáver não permanecerá no madeiro, mas certamente o enterrarás no mesmo dia: porquanto o pendurado é maldito de Deus: assim não contaminarás a tua terra, que o Senhor teu Deus te dá em herança.</p>
 <h3>Deuteronômio 22</h3>
-<p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderàs deles: restituí-los-ás sem falta a teu irmão.</p>
-<p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhê-los-ás na tua casa, para que fiquem contigo, até que teu irmão os busque, e tu lh’os tornaràs a dar.</p>
-<p><b>3.</b> Assim também faràs com o seu jumento, e assim faràs com os seus vestidos; assim faràs também com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderàs esconder.</p>
-<p><b>4.</b> O jumento de teu irmão, ou o seu boi, não veràs caídos no caminho, e deles te esconderàs: com ele os levantaràs sem falta.</p>
+<p><b>1.</b> Vendo extraviado o boi ou ovelha de teu irmão, não te esconderás deles: restituí-los-ás sem falta a teu irmão.</p>
+<p><b>2.</b> E se teu irmão não estiver perto de ti, ou tu o não conheceres, recolhê-los-ás na tua casa, para que fiquem contigo, até que teu irmão os busque, e tu lh’os tornarás a dar.</p>
+<p><b>3.</b> Assim também faràs com o seu jumento, e assim faràs com os seus vestidos; assim faràs também com toda a coisa perdida, que se perder de teu irmão, e tu a achares; não te poderás esconder.</p>
+<p><b>4.</b> O jumento de teu irmão, ou o seu boi, não verás caídos no caminho, e deles te esconderás: com ele os levantarás sem falta.</p>
 <p><b>5.</b> Não haverá trajo de homem na mulher, e não vestirá o homem vestido de mulher: porque, qualquer que faz isto, abominação é ao Senhor teu Deus.</p>
-<p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma árvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomaràs a mãe com os filhos;</p>
-<p><b>7.</b> Deixaràs ir livremente a mãe, e os filhos tomaràs para ti; para que bem te vá, e para que te prolongue os dias.</p>
+<p><b>6.</b> Quando encontrares algum ninho d’ave no caminho em alguma árvore, ou no chão, com passarinhos, ou ovos, e a mãe posta sobre os passarinhos, ou sobre os ovos, não tomarás a mãe com os filhos;</p>
+<p><b>7.</b> Deixaràs ir livremente a mãe, e os filhos tomarás para ti; para que bem te vá, e para que te prolongue os dias.</p>
 <p><b>8.</b> Quando edificares uma casa nova, faràs no teu telhado um parapeito, para que não ponhas culpa de sangue na tua casa, se alguém de alguma maneira cair dela.</p>
-<p><b>9.</b> Não semearàs a tua vinha de diferentes espécies de semente, para que se não profane o fruto da semente que semeares, e a novidade da vinha.</p>
-<p><b>10.</b> Com boi e com jumento juntamente não lavraràs.</p>
-<p><b>11.</b> Não te vestiràs de diversos estofos de lã e linho juntamente.</p>
-<p><b>12.</b> Franjas poràs nas quatro bordas da tua manta, com que te cobrires.</p>
+<p><b>9.</b> Não semearás a tua vinha de diferentes espécies de semente, para que se não profane o fruto da semente que semeares, e a novidade da vinha.</p>
+<p><b>10.</b> Com boi e com jumento juntamente não lavrarás.</p>
+<p><b>11.</b> Não te vestirás de diversos estofos de lã e linho juntamente.</p>
+<p><b>12.</b> Franjas porás nas quatro bordas da tua manta, com que te cobrires.</p>
 <p><b>13.</b> Quando um homem tomar mulher e, entrando a ela, a aborrecer,</p>
 <p><b>14.</b> E lhe imputar coisas escandalosas, e contra ela divulgar má fama, dizendo: Tomei esta mulher, e me cheguei a ela, porém não a achei virgem;</p>
 <p><b>15.</b> Então o pai da moça e sua mãe tomarão os sinais da virgindade da moça, e levá-los-ão para fora aos anciãos da cidade à porta;</p>
@@ -5708,10 +5708,10 @@ window.BIBLE_READINGS = {
 <p><b>18.</b> Então os anciãos da mesma cidade tomarão aquele homem, e o castigarão,</p>
 <p><b>19.</b> E o condenarão em cem siclos de prata, e os darão ao pai da moça; porquanto divulgou má fama sobre uma virgem de Israel. E lhe será por mulher, em todos os seus dias não a poderá despedir.</p>
 <p><b>20.</b> Porém se este negócio for verdade, que a virgindade se não achou na moça,</p>
-<p><b>21.</b> Então tirarão a moça à porta da casa de seu pai, e os homens da sua cidade a apedrejarão com pedras, até que morra; pois fez loucura em Israel, fornicando na casa de seu pai: assim tiraràs o mal do meio de ti.</p>
-<p><b>22.</b> Quando um homem for achado deitado com mulher casada com marido, então ambos morrerão, o homem que se deitou com a mulher, e a mulher: assim tiraràs o mal de Israel.</p>
+<p><b>21.</b> Então tirarão a moça à porta da casa de seu pai, e os homens da sua cidade a apedrejarão com pedras, até que morra; pois fez loucura em Israel, fornicando na casa de seu pai: assim tirarás o mal do meio de ti.</p>
+<p><b>22.</b> Quando um homem for achado deitado com mulher casada com marido, então ambos morrerão, o homem que se deitou com a mulher, e a mulher: assim tirarás o mal de Israel.</p>
 <p><b>23.</b> Quando houver moça virgem, desposada com algum homem, e um homem a achar na cidade, e se deitar com ela,</p>
-<p><b>24.</b> Então tirareis ambos à porta daquela cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu próximo: assim tiraràs o mal do meio de ti.</p>
+<p><b>24.</b> Então tirareis ambos à porta daquela cidade, e os apedrejareis com pedras, até que morram; a moça, porquanto não gritou na cidade, e o homem, porquanto humilhou a mulher do seu próximo: assim tirarás o mal do meio de ti.</p>
 <p><b>25.</b> E se algum homem no campo achar uma moça desposada, e o homem a forçar, e se deitar com ela, então morrerá só o homem que se deitou com ela;</p>
 <p><b>26.</b> Porém à moça não faràs nada: a moça não tem culpa de morte; porque, como o homem que se levanta contra o seu próximo, e lhe tira a vida, assim é este negócio.</p>
 <p><b>27.</b> Pois a achou no campo: a moça desposada gritou, e não houve quem a livrasse.</p>
