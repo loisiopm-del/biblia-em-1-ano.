@@ -9682,4 +9682,101 @@ window.BIBLE_READINGS = {
 <p><b>30.</b> E houve guerra entre Roboão e Jeroboão todos os seus dias.</p>
 <p><b>31.</b> E Roboão dormiu com seus paes, e foi sepultado com seus paes na cidade de David: e era o nome de sua mãe Naama, ammonita: e Abião, seu filho, reinou em seu logar.</p>
 `
+  95: `
+<h3>1 Reis 15</h3>
+<p><b>1.</b> E no decimo oitavo anno do rei Jeroboão, filho de Nebat, Abião começou a reinar sobre Judah.</p>
+<p><b>2.</b> E tres annos reinou em Jerusalem: e era o nome de sua mãe Maaca, filha de Abisalom.</p>
+<p><b>3.</b> E andou em todos os peccados de seu pae, que tinha feito antes d'elle: e seu coração não foi inteiro para com o Senhor seu Deus como o coração de David, seu pae.</p>
+<p><b>4.</b> Mas por amor de David o Senhor lhe deu uma lampada em Jerusalem, levantando a seu filho depois d'elle, e confirmando a Jerusalem.</p>
+<p><b>5.</b> Porquanto David tinha feito o que parecia recto aos olhos do Senhor, e não se tinha desviado de tudo o que lhe ordenara em todos os dias da sua vida, senão só no negocio de Urias, o hetheo.</p>
+<p><b>6.</b> E houve guerra entre Roboão e Jeroboão todos os dias da sua vida.</p>
+<p><b>7.</b> Quanto ao mais dos successos de Abião, e a tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Judah? Tambem houve guerra entre Abião e Jeroboão.</p>
+<p><b>8.</b> E Abião dormiu com seus paes, e o sepultaram na cidade de David: e Asa, seu filho, reinou em seu logar.</p>
+<p><b>9.</b> E no vigesimo anno de Jeroboão, rei d'Israel, começou Asa a reinar em Judah.</p>
+<p><b>10.</b> E quarenta e um annos reinou em Jerusalem: e era o nome de sua mãe Maaca, filha de Abisalom.</p>
+<p><b>11.</b> E Asa fez o que parecia recto aos olhos do Senhor, como David, seu pae.</p>
+<p><b>12.</b> Porque tirou da terra os rapazes escandalosos, e tirou todos os idolos que seus paes fizeram.</p>
+<p><b>13.</b> E até a Maaca, sua mãe, removeu para que não fosse rainha, porquanto tinha feito um horrivel idolo a Asera: tambem Asa desfez o seu idolo horrivel, e o queimou junto ao ribeiro de Cedron.</p>
+<p><b>14.</b> Os altos porém se não tiraram: todavia foi o coração de Asa recto para com o Senhor todos os seus dias.</p>
+<p><b>15.</b> E á casa do Senhor trouxe as coisas consagradas de seu pae, e as coisas que elle mesmo consagrara: prata e oiro, e vasos.</p>
+<p><b>16.</b> E houve guerra entre Asa e Baása, rei d'Israel, todos os seus dias.</p>
+<p><b>17.</b> Porque Baása, rei d'Israel, subiu contra Judah, e edificou a Rama, para que a ninguem deixasse sair nem entrar a Asa, rei de Judah.</p>
+<p><b>18.</b> Então Asa tomou toda a prata e oiro que ficara nos thesouros da casa do Senhor, e os thesouros da casa do rei, e os entregou nas mãos de seus servos: e o rei Asa os enviou a Benhadad, filho de Tabrimmon, filho de Hezion, rei da Syria, que habitava em Damasco, dizendo:</p>
+<p><b>19.</b> Alliança ha entre mim e ti, entre meu pae e teu pae: vês aqui que te mando um presente, prata e oiro; vae, e annulla a tua alliança com Baása, rei d'Israel, para que se retire de sobre mim</p>
+<p><b>20.</b> E Benhadad deu ouvidos ao rei Asa, e enviou aos capitães dos exercitos que tinha contra as cidades d'Israel; e feriu a Ijon, e a Dan, e a Abel, de Beth-maaca, e a toda a Chinneroth, com toda a terra de Naphtali.</p>
+<p><b>21.</b> E succedeu que, ouvindo-o Baása, deixou de edificar a Rama: e ficou-se em Tirza.</p>
+<p><b>22.</b> Então o rei Asa fez apregoar por toda a Judah que todos, sem excepção, trouxessem as pedras de Rama, e a sua madeira com que Baása edificara: e com ellas edificou o rei Asa a Geba de Benjamin e a Mispah.</p>
+<p><b>23.</b> Quanto ao mais de todos os successos de Asa, e a todo o seu poder, e a tudo quanto fez, e as cidades que edificou, porventura não está escripto no livro das chronicas dos reis de Judah? Porém, no tempo da sua velhice, padeceu dos pés.</p>
+<p><b>24.</b> E Asa dormiu com seus paes, e foi sepultado com seus paes na cidade de David, seu pae: e Josaphat, seu filho, reinou em seu logar.</p>
+<p><b>25.</b> E Nadab, filho de Jeroboão, começou a reinar sobre Israel no anno segundo d'Asa, rei de Judah: e reinou sobre Israel dois annos.</p>
+<p><b>26.</b> E fez o que parecia mal aos olhos do Senhor: e andou nos caminhos de seu pae, e no seu peccado com que tinha feito peccar a Israel.</p>
+<p><b>27.</b> E conspirou contra elle Baása, filho d'Ahias, da casa de Issacar, e feriu-o Baása em Gibbethon, que era dos philisteos, quando Nadab e todo o Israel cercavam a Gibbethon.</p>
+<p><b>28.</b> E matou-o Baása no anno terceiro d'Asa, rei de Judah, e reinou em seu logar.</p>
+<p><b>29.</b> Succedeu pois que, reinando elle, feriu a toda a casa de Jeroboão: nada de Jeroboão deixou que tivesse folego, até o destruir, conforme á palavra do Senhor que dissera pelo ministerio de seu servo Ahias, o silonita.</p>
+<p><b>30.</b> Por causa dos peccados de Jeroboão, o qual peccou, e fez peccar a Israel, e por causa da provocação com que provocara ao Senhor Deus d'Israel.</p>
+<p><b>31.</b> Quanto ao mais dos successos de Nadab, e a tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Israel?</p>
+<p><b>32.</b> E houve guerra entre Asa e Baása, rei d'Israel, todos os seus dias.</p>
+<p><b>33.</b> No anno terceiro d'Asa, rei de Judah, Baása, filho de Ahias, começou a reinar sobre todo o Israel em Tirza, e reinou vinte e quatro annos.</p>
+<p><b>34.</b> E fez o que parecia mal aos olhos do Senhor: e andou no caminho de Jeroboão, e no seu peccado com que tinha feito peccar a Israel. </p>
+<h3>1 Reis 16</h3>
+<p><b>1.</b> Então veiu a palavra do Senhor a Jehu, filho de Hanani, contra Baása, dizendo:</p>
+<p><b>2.</b> Porquanto te levantei do pó, e te puz por chefe sobre o meu povo Israel, e tu andaste no caminho de Jeroboão, e fizeste peccar a meu povo Israel, irritando-me com os seus peccados,</p>
+<p><b>3.</b> Eis que tirarei os descendentes de Baása, e os descendentes da sua casa, e farei a tua casa como a casa de Jeroboão, filho de Nebat.</p>
+<p><b>4.</b> Quem morrer a Baása na cidade os cães o comerão; e o que d'elle morrer no campo as aves do céu o comerão.</p>
+<p><b>5.</b> Quanto ao mais dos successos de Baása, e ao que fez, e a seu poder, porventura não está escripto no livro das chronicas dos reis d'Israel?</p>
+<p><b>6.</b> E Baása dormiu com seus paes, e foi sepultado em Tirza: e Ela, seu filho, reinou em seu logar.</p>
+<p><b>7.</b> Assim veiu tambem a palavra do Senhor, pelo ministerio do propheta Jehu, filho de Hanani, contra Baása e contra a sua casa; e isso por todo o mal que fizera aos olhos do Senhor, irritando-o com a obra de suas mãos, para ser como a casa de Jeroboão; e porquanto o ferira.</p>
+<p><b>8.</b> No anno vinte e seis d'Asa, rei de Judah, Ela, filho de Baása, começou a reinar em Tirza sobre Israel: e reinou dois annos.</p>
+<p><b>9.</b> E Zimri, seu servo, chefe de metade dos carros, conspirou contra elle, estando elle em Tirza bebendo e embriagando-se em casa d'Arsa, mordomo em Tirza.</p>
+<p><b>10.</b> Entrou pois Zimri, e o feriu, e o matou, no anno vigesimo setimo d'Asa, rei de Judah: e reinou em seu logar.</p>
+<p><b>11.</b> E succedeu que, reinando elle, e estando assentado no seu throno, feriu a toda a casa de Baása; não lhe deixou homem algum, nem a seus parentes, nem a seus amigos.</p>
+<p><b>12.</b> Assim destruiu Zimri toda a casa de Baása, conforme á palavra do Senhor que fallara pelo ministerio do propheta Jehu, sobre Baása,</p>
+<p><b>13.</b> Por todos os peccados de Baása, e os peccados de Ela, seu filho, com que peccaram, e com que fizeram peccar a Israel, irritando ao Senhor Deus d'Israel com as suas vaidades.</p>
+<p><b>14.</b> Quanto ao mais dos successos de Ela, e a tudo quanto fez, não está escripto no livro das chronicas dos reis d'Israel?</p>
+<p><b>15.</b> No anno vigesimo setimo d'Asa, rei de Judah, reinou Zimri sete dias em Tirza: e o povo estava acampado contra Gibbethon, que era dos philisteos.</p>
+<p><b>16.</b> E ouviu dizer o povo que estava acampado: Zimri tem conspirado, e até feriu o rei. Todo o Israel pois no mesmo dia fez rei sobre Israel a Omri, chefe do exercito no arraial.</p>
+<p><b>17.</b> E subiu Omri, e todo o Israel com elle, de Gibbethon, e cercaram a Tirza.</p>
+<p><b>18.</b> E succedeu que Zimri, vendo que a cidade era tomada, se foi ao paço da casa do rei: e queimou sobre si a casa do rei a fogo, e morreu,</p>
+<p><b>19.</b> Por causa dos seus peccados que commettera, fazendo o que parecia mal aos olhos do Senhor, andando no caminho de Jeroboão, e no seu peccado que fizera, fazendo peccar a Israel.</p>
+<p><b>20.</b> Quanto ao mais dos successos de Zimri, e á conspiração que fez porventura não está escripto no livro das chronicas dos reis d'Israel?</p>
+<p><b>21.</b> Então o povo d'Israel se dividiu em dois partidos: metade do povo seguia a Tibni, filho de Ginath, para o fazer rei, e a outra metade seguia a Omri.</p>
+<p><b>22.</b> Mas o povo que seguia a Omri foi mais forte do que o povo que seguia a Tibni, filho de Ginath: e Tibni morreu, e Omri reinou.</p>
+<p><b>23.</b> No anno trinta e um d'Asa, rei de Judah, Omri começou a reinar sobre Israel, e reinou doze annos: e em Tirza reinou seis annos.</p>
+<p><b>24.</b> E de Semer comprou o monte de Samaria por dois talentos de prata: e edificou em o monte, e chamou o nome da cidade que edificou do nome de Semer, senhor do monte de Samaria.</p>
+<p><b>25.</b> E fez Omri o que parecia mal aos olhos do Senhor; e fez peior do que todos quantos foram antes d'elle.</p>
+<p><b>26.</b> E andou em todos os caminhos de Jeroboão, filho de Nebat, como tambem nos seus peccados com que tinha feito peccar a Israel, irritando ao Senhor Deus d'Israel com as suas vaidades.</p>
+<p><b>27.</b> Quanto ao mais dos successos de Omri, ao que fez, e ao seu poder que manifestou, porventura não está escripto no livro das chronicas dos reis d'Israel?</p>
+<p><b>28.</b> E Omri dormiu com seus paes, e foi sepultado em Samaria: e Achab, seu filho, reinou em seu logar.</p>
+<p><b>29.</b> E Achab, filho de Omri, começou a reinar sobre Israel no anno trigesimo oitavo d'Asa, rei de Judah: e reinou Achab, filho de Omri, sobre Israel em Samaria vinte e dois annos.</p>
+<p><b>30.</b> E fez Achab, filho de Omri, o que parecia mal aos olhos do Senhor, mais do que todos os que foram antes d'elle.</p>
+<p><b>31.</b> E succedeu que (como se fôra coisa leve andar nos peccados de Jeroboão, filho de Nebat) ainda tomou por mulher a Jezabel, filha de Ethbaal, rei dos sidonios: e foi e serviu a Baal, e se encurvou diante d'elle.</p>
+<p><b>32.</b> E levantou um altar a Baal, na casa de Baal que edificara em Samaria.</p>
+<p><b>33.</b> Tambem Achab fez um bosque: de maneira que Achab fez muito mais para irritar ao Senhor Deus d'Israel, do que todos os reis de Israel que foram antes d'elle.</p>
+<p><b>34.</b> Em seus dias Hiel, o bethelita, edificou a Jericó: morrendo Abiram, seu primogenito a fundou, e morrendo Segub, seu ultimo, poz as suas portas: conforme á palavra do Senhor, que fallara pelo ministerio de Josué, filho de Nun. </p>
+<h3>1 Reis 17</h3>
+<p><b>1.</b> Então Elias, o tesbita, dos moradores de Gilead, disse a Achab: Vive o Senhor, Deus de Israel, perante cuja face estou, que n'estes annos nem orvalho nem chuva haverá, senão segundo a minha palavra.</p>
+<p><b>2.</b> Depois veiu a elle a palavra do Senhor, dizendo:</p>
+<p><b>3.</b> Vae-te d'aqui, e vira-te para o oriente, e esconde-te junto ao ribeiro de Carith, que está diante do Jordão.</p>
+<p><b>4.</b> E ha de ser que beberás do ribeiro: e eu tenho ordenado aos corvos que ali te sustentem.</p>
+<p><b>5.</b> Foi pois, e fez conforme á palavra do Senhor: porque foi, e habitou junto ao ribeiro de Carith, que está diante do Jordão.</p>
+<p><b>6.</b> E os corvos lhe traziam pão e carne pela manhã; como tambem pão e carne á noite: e bebia do ribeiro.</p>
+<p><b>7.</b> E succedeu que, passados dias, o ribeiro se seccou; porque não tinha havido chuva na terra.</p>
+<p><b>8.</b> Então veiu a elle a palavra do Senhor, dizendo:</p>
+<p><b>9.</b> Levanta-te, e vae-te a Sarepta, que é de Zidon, e habita ali: eis que eu ordenei ali a uma mulher viuva que te sustente.</p>
+<p><b>10.</b> Então elle se levantou, e se foi a Sarepta; e, chegando á porta da cidade, eis que estava ali uma mulher viuva apanhando lenha; e elle a chamou, e lhe disse: Traze-me, peço-te, n'um vaso um pouco d'agua que beba,</p>
+<p><b>11.</b> E, indo ella a trazel-a, elle a chamou e lhe disse: Traze-me agora tambem um bocado de pão na tua mão.</p>
+<p><b>12.</b> Porém ella disse: Vive o Senhor teu Deus, que nem um bolo tenho, senão sómente um punhado de farinha n'uma panella, e um pouco d'azeite n'uma botija: e vês aqui apanhei dois cavacos, e vou preparal-o para mim e para o meu filho, para que o comamos, e morramos.</p>
+<p><b>13.</b> E Elias lhe disse: Não temas; vae, faze conforme á tua palavra: porém faze d'elle primeiro para mim um bolo pequeno, e traze-m'o para fóra; depois farás para ti e para teu filho.</p>
+<p><b>14.</b> Porque assim diz o Senhor Deus de Israel: A farinha da panella não se acabará, e o azeite da botija não faltará, até ao dia em que o Senhor dê chuva sobre a terra</p>
+<p><b>15.</b> E foi ella, e fez conforme á palavra de Elias: e assim comeu ella, e elle, e a sua casa muitos dias.</p>
+<p><b>16.</b> Da panella a farinha se não acabou, e da botija o azeite não faltou: conforme á palavra do Senhor, que fallara pelo ministerio de Elias.</p>
+<p><b>17.</b> E depois d'estas coisas succedeu que adoeceu o filho d'esta mulher, da dona da casa: e a sua doença se aggravou muito, até que n'elle nenhum folego ficou.</p>
+<p><b>18.</b> Então ella disse a Elias: Que tenho eu comtigo, homem de Deus? vieste tu a mim cara trazeres á memoria a minha iniquidade, e matares a meu filho?</p>
+<p><b>19.</b> E elle lhe disse: Dá-me o teu filho. E elle o tomou do seu regaço, e o levou para cima, ao quarto, onde elle mesmo habitava, e o deitou em sua cama,</p>
+<p><b>20.</b> E clamou ao Senhor, e disse: Ó Senhor meu Deus, tambem até a esta viuva, com quem eu moro, affligiste, matando-lhe seu filho?</p>
+<p><b>21.</b> Então se mediu sobre o menino tres vezes, e clamou ao Senhor, e disse: Ó Senhor meu Deus, rogo-te que torne a alma d'este menino a entrar n'elle.</p>
+<p><b>22.</b> E o Senhor ouviu a voz de Elias; e a alma do menino tornou a entrar n'elle, e reviveu.</p>
+<p><b>23.</b> E Elias tomou o menino, e o trouxe do quarto á casa, e o deu a sua mãe; e disse Elias: Vês ahi teu filho vive.</p>
+<p><b>24.</b> Então a mulher disse a Elias: N'isto conheço agora que tu és homem de Deus, e que a palavra do Senhor na tua bocca é verdade. </p>
+  `
 };
