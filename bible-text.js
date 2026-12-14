@@ -4583,7 +4583,7 @@ window.BIBLE_READINGS = {
 <p><b>4.</b> E, encontrando-se Deus com Balaão, lhe disse este: Preparei sete altares, e ofereci um bezerro e um carneiro sobre cada altar.</p>
 <p><b>5.</b> Então o Senhor pôs a palavra na boca de Balaão, e disse: Torna-te para Balac, e fala assim.</p>
 <p><b>6.</b> E, tornando para ele, eis que estava ao pé do seu holocausto, ele e todos os príncipes dos moabitas.</p>
-<p><b>7.</b> Então alçou a sua parabola, e disse: Da Syria me mandou trazer Balac, rei dos moabitas, das montanhas do oriente, dizendo: Vem, amaldiçoa-me a Jacob; e vem, detesta a Israel.</p>
+<p><b>7.</b> Então alçou a sua parabola, e disse: Da Síria me mandou trazer Balac, rei dos moabitas, das montanhas do oriente, dizendo: Vem, amaldiçoa-me a Jacob; e vem, detesta a Israel.</p>
 <p><b>8.</b> Como amaldiçoarei o que Deus não amaldiçoa? e como detestarei, quando o Senhor não detesta?</p>
 <p><b>9.</b> Porque do cume das penhas o vejo, e dos outeiros o contemplo: eis que este povo habitará só, e entre as gentes não será contado.</p>
 <p><b>10.</b> Quem contará o pó de Jacob e o número da quarta parte de Israel? a minha alma morra da morte dos justos, e seja o meu fim como o seu.</p>
@@ -9532,7 +9532,7 @@ window.BIBLE_READINGS = {
 <p><b>26.</b> Também ajuntou Salomão carros e cavaleiros, de sorte que tinha mil e quatrocentos carros e doze mil cavaleiros: e os levou ás cidades dos carros, e junto ao rei em Jerusalém.</p>
 <p><b>27.</b> E fez o rei que em Jerusalém houvesse prata como pedras: e cedros em abundancia como figueiras bravas que estão nas planicies.</p>
 <p><b>28.</b> E tiravam cavalos do Egito para Salomão: e ás manadas as recebiam os mercadores do rei, cada manada por um certo preço.</p>
-<p><b>29.</b> E subia e sahia o carro do Egito por seiscentos siclos de prata, e o cavalo por cento e cincoenta: e assim, por meio d'eles, os tiravam para todos os reis dos heteus e para os reis da Syria.</p>
+<p><b>29.</b> E subia e sahia o carro do Egito por seiscentos siclos de prata, e o cavalo por cento e cincoenta: e assim, por meio d'eles, os tiravam para todos os reis dos heteus e para os reis da Síria.</p>
 <h3>1 Reis 11</h3>
 <p><b>1.</b> E o rei Salomão amou muitas mulheres estranhas, e isso além da filha de Faraó, moabitas, ammonitas, idumeas, zidonias e hetheas.</p>
 <p><b>2.</b> Das nações de que o Senhor tinha dito aos filhos de Israel: Não entrareis a elas, e elas não entrarão a vós; d'outra maneira perverterão o vosso coração para seguirdes os seus deuses. A estas se uniu Salomão com amor.</p>
@@ -9558,7 +9558,7 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> Porém Faraó lhe disse: Pois que te falta comigo, que eis que procuras partir para a tua terra? E disse ele: Nada, mas todavia despede-me.</p>
 <p><b>23.</b> Também Deus lhe levantou outro adversário, a Rezon, filho de Eliada, que tinha fugido de seu senhor Hadad-ezer, rei de Zoba,</p>
 <p><b>24.</b> Contra quem também ajuntou homens, e foi capitão d'um esquadrão, quando Davi os matou: e indo-se para Damasco, habitaram ali, e reinaram em Damasco.</p>
-<p><b>25.</b> E foi adversário de Israel por todos os dias de Salomão, e isto além do mal que Hadad fazia: porque detestava a Israel, e reinava sobre a Syria.</p>
+<p><b>25.</b> E foi adversário de Israel por todos os dias de Salomão, e isto além do mal que Hadad fazia: porque detestava a Israel, e reinava sobre a Síria.</p>
 <p><b>26.</b> Até Jeroboão, filho de Nebat, ephrateo, de Zereda, servo de Salomão (cuja mãe era mulher viuva, por nome Zerua), também levantou a mão contra o rei.</p>
 <p><b>27.</b> E esta foi a causa, por que levantou a mão contra o rei: Salomão tinha edificado a Millo, e cerrou as aberturas da cidade de Davi, seu pai.</p>
 <p><b>28.</b> E o homem Jeroboão era varão valente; e, vendo Salomão a este mancebo, que era laborioso, ele o pôs sobre todo o cargo da casa de José.</p>
@@ -9700,9 +9700,9 @@ window.BIBLE_READINGS = {
 <p><b>15.</b> E á casa do Senhor trouxe as coisas consagradas de seu pai, e as coisas que ele mesmo consagrara: prata e oiro, e vasos.</p>
 <p><b>16.</b> E houve guerra entre Asa e Baása, rei d'Israel, todos os seus dias.</p>
 <p><b>17.</b> Porque Baása, rei d'Israel, subiu contra Judá, e edificou a Rama, para que a ninguém deixasse sair nem entrar a Asa, rei de Judá.</p>
-<p><b>18.</b> Então Asa tomou toda a prata e oiro que ficara nos thesouros da casa do Senhor, e os thesouros da casa do rei, e os entregou nas mãos de seus servos: e o rei Asa os enviou a Benhadad, filho de Tabrimmon, filho de Hezion, rei da Syria, que habitava em Damasco, dizendo:</p>
+<p><b>18.</b> Então Asa tomou toda a prata e oiro que ficara nos thesouros da casa do Senhor, e os thesouros da casa do rei, e os entregou nas mãos de seus servos: e o rei Asa os enviou a Ben-Hadade, filho de Tabrimom, filho de Heziom, rei da Síria, que habitava em Damasco, dizendo:</p>
 <p><b>19.</b> Aliança ha entre mim e ti, entre meu pai e teu pai: vês aqui que te mando um presente, prata e oiro; vai, e anula a tua aliança com Baása, rei d'Israel, para que se retire de sobre mim</p>
-<p><b>20.</b> E Benhadad deu ouvidos ao rei Asa, e enviou aos capitães dos exércitos que tinha contra as cidades d'Israel; e feriu a Ijon, e a Dan, e a Abel, de Beth-maaca, e a toda a Chinneroth, com toda a terra de Naphtali.</p>
+<p><b>20.</b> E Ben-Hadade deu ouvidos ao rei Asa, e enviou aos capitães dos exércitos que tinha contra as cidades d'Israel; e feriu a Ijon, e a Dan, e a Abel, de Beth-maaca, e a toda a Chinneroth, com toda a terra de Naphtali.</p>
 <p><b>21.</b> E sucedeu que, ouvindo-o Baása, deixou de edificar a Rama: e ficou-se em Tirza.</p>
 <p><b>22.</b> Então o rei Asa fez apregoar por toda a Judá que todos, sem excepção, trouxessem as pedras de Rama, e a sua madeira com que Baása edificara: e com elas edificou o rei Asa a Geba de Benjamin e a Mispah.</p>
 <p><b>23.</b> Quanto ao mais de todos os successos de Asa, e a todo o seu poder, e a tudo quanto fez, e as cidades que edificou, porventura não está escrito no livro das chronicas dos reis de Judá? Porém, no tempo da sua velhice, padeceu dos pés.</p>
