@@ -11206,5 +11206,294 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Então todos os homens bellicosos se levantaram, e tomaram o corpo de Saul, e os corpos de seus filhos, e os trouxeram a Jabes; e sepultaram os seus ossos debaixo d’um carvalho em Jabes, e jejuaram sete dias.</p>
 <p><b>13.</b> Assim morreu Saul por causa da sua transgressão com que transgrediu contra  o Senhor, por causa da palavra do Senhor, a qual não havia guardado; e tambem porque buscou a adivinhadora para a consultar.</p>
 <p><b>14.</b> E não buscou ao Senhor, pelo que o matou, e transferiu  o reino a David, filho de Jessé.</p>
+  `,
+  108: `
+<h3>1 Crônicas 11</h3>
+<h4>David é ungido rei.</h4>
+<p><b>1.</b> Então  todo o Israel se ajuntou a David em Hebron, dizendo: Eis que somos teus ossos e tua carne.</p>
+<p><b>2.</b> E tambem já d’antes, sendo Saul ainda rei, eras tu o que fazias sair e entrar a Israel:  tambem o Senhor teu Deus te disse: Tu apascentarás o meu povo Israel, e tu serás chefe sobre o meu povo Israel.</p>
+<p><b>3.</b> Tambem vieram todos os anciãos d’Israel ao rei, a Hebron, e David fez com elles alliança em Hebron, perante o Senhor: e ungiram a David rei sobre Israel, conforme a palavra do Senhor pelo ministerio  de Samuel.</p>
+<p><b>4.</b> E partiu David  e todo o Israel para Jerusalem, que é Jebus: porque ali estavam os jebuseos, moradores da terra.</p>
+<p><b>5.</b> E disseram os moradores de Jebus a David: Tu não entrarás aqui. Porém David ganhou a fortaleza de Sião, que é a cidade de David.</p>
+<p><b>6.</b> Porque disse David: Qualquer que primeiro ferir os jebuseos será chefe e maioral. Então Joab, filho de Zeruia, subiu primeiro a ella; pelo que foi feito chefe.</p>
+<p><b>7.</b> E David habitou na fortaleza; pelo que se chamou a cidade de David.</p>
+<p><b>8.</b> E edificou a cidade ao redor, desde Millo até ao circuito: e Joab renovou o resto da cidade.</p>
+<p><b>9.</b> E ia-se David cada vez mais augmentando e crescendo; porque o Senhor dos Exercitos era com elle.</p>
+<h4>Os valentes que David teve.</h4>
+<p><b>10.</b> E estes  foram os chefes dos varões que David tinha, e que o apoiaram fortemente no seu reino, com todo o Israel, para o fazerem rei,  conforme a palavra do Senhor, tocante a Israel.</p>
+<p><b>11.</b> E estes foram do numero dos varões que David tinha: Jasobeam, hachmonita, o principal dos capitães, o qual, brandindo a sua lança contra trezentos, d’uma vez os matou.</p>
+<p><b>12.</b> E, depois d’elle, Eleazar, filho de Dodo, o ahohita: elle estava entre os tres varões.</p>
+<p><b>13.</b> Este esteve com David em Pasdammim, quando os philisteos ali se ajuntaram á peleja, e o pedaço de campo estava cheio de cevada: e o povo fugiu de diante dos philisteos.</p>
+<p><b>14.</b> E pozeram-se no meio d’aquelle pedaço, e o defenderam, e feriram os philisteos; e obrou o Senhor um grande livramento.</p>
+<p><b>15.</b> E tres dos trinta chefes desceram á penha,  a David, na caverna d’Adullam: e o arraial dos philisteos estava acampado no valle de Rephaim.</p>
+<p><b>16.</b> E David estava então no logar forte: e o alojamento dos philisteos estava então em Beth-lehem.</p>
+<p><b>17.</b> E desejou David, e disse: Quem me dará a beber da agua do poço de Beth-lehem, que está junto á porta?</p>
+<p><b>18.</b> Então aquelles tres romperam pelo arraial dos philisteos, e tiraram agua do poço de Beth-lehem, que estava á porta, e tomaram d’ella, e a trouxeram a David; porém David não a quiz beber, mas a derramou ao Senhor,</p>
+<p><b>19.</b> E disse: Nunca meu Deus permitta que faça tal! beberia eu o sangue d’estes varões com as suas vidas? Pois com perigo das suas vidas a trouxeram. E elle não a quiz beber: isto fizeram aquelles tres varões.</p>
+<p><b>20.</b> E tambem Abisai, irmão de Joab, foi chefe de tres, o qual, brandindo a sua lança contra trezentos, os feriu: e teve nome entre os tres.</p>
+<p><b>21.</b> Dos tres foi  mais illustre do que os outros dois, pelo que foi chefe d’elles; porém não chegou aos primeiros tres.</p>
+<p><b>22.</b> Tambem Benaias, filho de Joiada filho de um valente varão, grande em obras, de Kabseel: elle feriu a dois  fortes leões de Moab; e tambem desceu,  e feriu um leão dentro d’uma cova, no tempo da neve.</p>
+<p><b>23.</b> Tambem feriu elle a um homem egypcio, homem de grande altura, de cinco covados: e trazia o egypcio uma lança na mão, como o orgão do tecelão; mas desceu contra elle com uma vara, e arrancou a lança da mão do egypcio, e o matou com a sua propria lança.</p>
+<p><b>24.</b> Estas coisas fez Benaias, filho de Joiada; pelo que teve nome entre aquelles tres varões.</p>
+<p><b>25.</b> Eis que dos trinta foi elle o mais illustre; comtudo não chegou aos tres: e David o poz sobre os da sua guarda.</p>
+<p><b>26.</b> E foram os varões dos exercitos: Asael,  irmão de Joab, Elhanan, filho de Dodo, de Beth-lehem,</p>
+<p><b>27.</b> Sammoth, o harodita, Heles, o pelonita,</p>
+<p><b>28.</b> Ira, filho de Ikkes, o tekoita, Abiezer, o anathothita,</p>
+<p><b>29.</b> Sibbechai, o husathita, Ilai, o ahohita,</p>
+<p><b>30.</b> Maharai, o netophathita, Heled, filho de Baena, o netophathita,</p>
+<p><b>31.</b> Ithai, filho de Ribai, de Gibeah, dos filhos de Benjamin, Benaias, o pirathonita,</p>
+<p><b>32.</b> Hurai, do ribeiro de Gaas, Abiel, o arbathita,</p>
+<p><b>33.</b> Asmaveth, o baharumita, Eliahba, o saalbonita.</p>
+<p><b>34.</b> Dos filhos de Hasem, o gizonita: Jonathan, filho de Sage, o hararita,</p>
+<p><b>35.</b> Ahiam, filho de Sachar, o hararita, Eliphal, filho de Ur,</p>
+<p><b>36.</b> Hepher, o mecheratita, Ahias, o pelonita,</p>
+<p><b>37.</b> Hesro, o carmelita, Naari, filho d’Esbai,</p>
+<p><b>38.</b> Joel, irmão de Nathan, Mibhar, filho de Geri,</p>
+<p><b>39.</b> Zelek, o ammonita, Nahrai, o berothita, escudeiro de Joab, filho de Zeruia,</p>
+<p><b>40.</b> Ira, o ithrita, Gareb, o ithrita,</p>
+<p><b>41.</b> Urias, o hethita, Zabad, filho de Ahlai,</p>
+<p><b>42.</b> Adina, filho de Siza, o rubenita, chefe dos rubenitas; todavia sobre elle havia trinta;</p>
+<p><b>43.</b> Hanam, filho de Maacha, e Josaphat, o mithnita,</p>
+<p><b>44.</b> Uzias, o astharathita, Sama e Jeiel, filhos de Hotham, o aroerita,</p>
+<p><b>45.</b> Jediael, filho de Simri, e Joha, seu irmão, o tisita,</p>
+<p><b>46.</b> Eliel, o mahavita, e Jeribai, e Joshavias, filhos d’Elnaam, e Ithma, o moabita,</p>
+<p><b>47.</b> Eliel, e Obed, e Jaasiel, e Mesobaia.</p>
+<h3>1 Crônicas 12</h3>
+<h4>Os que vieram a David em Siclag.</h4>
+<p><b>1.</b> Estes  porém são os que vieram a David, a Siclag, estando elle ainda encerrado, por causa de Saul, filho de Kis: e eram dos valentes que ajudaram a esta guerra,</p>
+<p><b>2.</b> Armados de arco,  e usavam da mão direita e esquerda em atirar pedras e em despedir frechas com o arco: eram estes dos irmãos de Saul, benjamitas.</p>
+<p><b>3.</b> Ahiezer, o chefe, e Joás, filho de Semaa, o gibeathita, e Jeziel e Pelet, filhos de Azmaveth, e Beracha, e Jehu, o anathotita,</p>
+<p><b>4.</b> E Ismaias, o gibeonita, valente entre os trinta, e capitão dos trinta, e Jeremias, e Jahaziel, e Johanan, e Jozabad, o gederathita,</p>
+<p><b>5.</b> Eluzai, e Jerimoth, e Bealias, e Samarias, e Saphatias, o haruphita,</p>
+<p><b>6.</b> Elkana, e Issias, e Azareel, e Joezer, e Jasobeam, os korahitas,</p>
+<p><b>7.</b> E Joela, e Zabadias, filhos de Jeroham de Gedor.</p>
+<p><b>8.</b> E dos gaditas se retiraram a David, ao logar forte no deserto, varões valentes, homens de guerra para pelejar, armados com rodela e lança: e seus rostos eram como rostos de leões, e ligeiros  como corças sobre os montes:</p>
+<p><b>9.</b> Ezer, o cabeça, Obadias, o segundo, Eliab, o terceiro,</p>
+<p><b>10.</b> Mismanna, o quarto, Jeremias, o quinto,</p>
+<p><b>11.</b> Atthai, o sexto, Eliel, o setimo,</p>
+<p><b>12.</b> Johanan, o oitavo, Elzabad, o nono,</p>
+<p><b>13.</b> Jeremias, o decimo, Machbannai, o undecimo.</p>
+<p><b>14.</b> Estes, dos filhos de Gad, foram os capitães do exercito: um dos menores tinha o cargo de cem, e o maior de mil.</p>
+<p><b>15.</b> Estes são os que passaram o Jordão no mez primeiro,  quando elle trasbordava por todas as suas ribanceiras, e fizeram fugir a todos os dos valles para o oriente e para o occidente.</p>
+<p><b>16.</b> Tambem vieram alguns dos filhos de Benjamin e de Judah a David, ao logar forte.</p>
+<p><b>17.</b> E David lhes saiu ao encontro, e lhes fallou, dizendo: Se vós vindes a mim pacificamente e para me ajudar, o meu coração se unirá comvosco; porém se é para me entregar aos meus inimigos, sem que haja deslealdade nas minhas mãos, o Deus de nossos paes o veja e o reprehenda.</p>
+<p><b>18.</b> Então  entrou o espirito em Amasai, chefe de trinta, e disse: Nós somos teus, ó David! e comtigo estamos, ó filho de Jessé! paz, paz comtigo! e paz com quem te ajuda! pois que teu Deus te ajuda. E David os recebeu, e os fez capitães das tropas.</p>
+<p><b>19.</b> Tambem de Manassés alguns passaram a David,  quando veiu com os philisteos para a batalha contra Saul, ainda que não os ajudaram; porque os principes dos philisteos, com conselho, o despediram, dizendo:  Á custa de nossas cabeças passará a Saul, seu senhor.</p>
+<p><b>20.</b> Voltando elle pois a Siclag, passaram para elle, de Manassés, Adnah, e Jozabad, e Jediael, e Michael, e Jozabad, e Elihu, e Zillethai, chefes de milhares dos de Manassés.</p>
+<p><b>21.</b> E estes ajudaram  a David contra aquella tropa, porque todos elles eram heroes valentes, e foram capitães no exercito.</p>
+<p><b>22.</b> Porque n’aquelle tempo, de dia em dia, vinham a David para o ajudar, até que se fez um grande exercito, como exercito de Deus,</p>
+<h4>Os que vieram a David em Hebron.</h4>
+<p><b>23.</b> Ora este é o numero dos chefes armados para a peleja,  que vieram a David em Hebron, para transferir a elle o reino de Saul, conforme a palavra do Senhor.</p>
+<p><b>24.</b> Dos filhos de Judah, que traziam rodela e lança, seis mil e oitocentos, armados para a peleja.</p>
+<p><b>25.</b> Dos filhos de Simeão, varões valentes para pelejar, sete mil e cem.</p>
+<p><b>26.</b> Dos filhos de Levi, quatro mil e seiscentos.</p>
+<p><b>27.</b> Joiada porém era o chefe dos de Aarão, e com elle tres mil e setecentos.</p>
+<p><b>28.</b> E Zadok,  sendo ainda mancebo, varão valente; e da familia de seu pae, vinte e dois principes.</p>
+<p><b>29.</b> E dos filhos de Benjamin, irmãos de Saul, tres mil;  porque até então havia ainda muitos d’elles que eram pela casa de Saul.</p>
+<p><b>30.</b> E dos filhos de Ephraim vinte mil e oitocentos varões valentes, homens de nome em casa de seus paes.</p>
+<p><b>31.</b> E da meia tribu de Manassés dezoito mil, que foram apontados pelos seus nomes para vir a fazer rei a David.</p>
+<p><b>32.</b> E dos filhos d’Issacar,  destros na sciencia dos tempos, para saberem o que Israel devia fazer, duzentos de seus chefes, e todos os seus irmãos seguiam a sua palavra.</p>
+<p><b>33.</b> De Zebulon, dos que sahiam ao exercito, ordenados para a peleja com todas as armas de guerra, cincoenta mil; como tambem destros para ordenarem uma batalha com coração constante.</p>
+<p><b>34.</b> E de Naphtali, mil capitães, e com elles trinta e sete mil com rodela e lança.</p>
+<p><b>35.</b> E dos danitas, ordenados para a peleja, vinte e oito mil e seiscentos.</p>
+<p><b>36.</b> E de Aser, dos que sahiam para o exercito, para ordenarem a batalha, quarenta mil.</p>
+<p><b>37.</b> E da banda d’além do Jordão, dos rubenitas e gaditas, e da meia tribu de Manassés, com toda a sorte de instrumentos de guerra para pelejar, cento e vinte mil.</p>
+<p><b>38.</b> Todos estes homens de guerra, postos em ordem de batalha, com coração inteiro, vieram a Hebron para levantar a David rei sobre todo o Israel: e tambem todo o mais d’Israel tinha o mesmo coração para levantar a David rei.</p>
+<p><b>39.</b> E estiveram ali com David tres dias, comendo e bebendo; porque seus irmãos lhes tinham preparado as provisões.</p>
+<p><b>40.</b> E tambem seus visinhos de mais perto, até Issacar, e Zebulon, e Naphtali, trouxeram pão sobre jumentos, e sobre camelos, e sobre mulos, e sobre bois, provisões de farinha, pastas de figos e cachos de passas, e vinho, e azeite, e bois, e gado miudo em multidão; porque havia alegria em Israel.</p>
+<h3>1 Crônicas 13</h3>
+<h4>A arca é depositada em casa de Obed-edom.</h4>
+<p><b>1.</b> E teve David conselho com os capitães dos milhares, e dos centos, e com todos os principes.</p>
+<p><b>2.</b> E disse David a toda a congregação de Israel: Se bem vos parece, e que vem do Senhor nosso Deus, enviemos depressa mensageiros  a todos os nossos outros irmãos em todas as terras de Israel, e aos sacerdotes, e aos levitas com elles nas cidades e nos seus arrabaldes, para que se ajuntem comnosco.</p>
+<p><b>3.</b> E tornemos a trazer para nós a arca do nosso Deus;  porque não a buscámos nos dias de Saul.</p>
+<p><b>4.</b> Então disse toda a congregação que assim se fizesse; porque este negocio pareceu recto aos olhos de todo o povo.</p>
+<p><b>5.</b> Ajuntou pois David  a todo o Israel desde Sihor do Egypto até chegar a Hamath; para trazer a arca de Deus de Kiriath-jearim.</p>
+<p><b>6.</b> E então David com todo o Israel subiu a Baala e d’ali  a Kiriath-jearim, que está em Judah, para fazer subir d’ali a arca de Deus, o Senhor que habita entre os cherubins,  sobre a qual é invocado o seu nome.</p>
+<p><b>7.</b> E levaram a arca de Deus sobre um carro novo,  da casa de Abinadab: e Uza e Ahio guiavam o carro.</p>
+<p><b>8.</b> E David,  e todo o Israel, tocava perante Deus com toda a sua força; em canticos, e com harpas, e com alaudes, e com tamboris, e com cymbalos, e com trombetas.</p>
+<p><b>9.</b> E, chegando á eira de Chidon, estendeu Uza a sua mão, para ter mão na arca; porque os bois tropeçavam.</p>
+<p><b>10.</b> Então se accendeu a ira do Senhor contra Uza,  e o feriu, por ter estendido a sua mão á arca: e morreu ali perante Deus.</p>
+<p><b>11.</b> E David se encheu de tristeza de que o Senhor houvesse aberto brecha em Uza; pelo que chamou áquelle logar Perez-uza, até ao dia d’hoje.</p>
+<p><b>12.</b> E aquelle dia temeu David ao Senhor, dizendo: Como trarei a mim a arca de Deus?</p>
+<p><b>13.</b> Pelo que David não trouxe a arca a si, á cidade de David; porém a fez retirar á casa de Obed-edom, o getheo.</p>
+<p><b>14.</b> Assim ficou a arca  de Deus com a familia de Obed-edom, tres mezes em sua casa: e o Senhor abençoou a casa de Obed-edom, e tudo quanto tinha.</p>
+  `,
+  109: `
+<h3>1 Crônicas 14</h3>
+<h4>David faz alliança com Hirão.</h4>
+<p><b>1.</b> Então Hirão,  rei de Tyro, mandou mensageiros a David, e madeira de cedro, e pedreiros, e carpinteiros, para lhe edificar uma casa.</p>
+<p><b>2.</b> E entendeu David que o Senhor o tinha confirmado rei sobre Israel; porque o seu reino se tinha muito exaltado por amor do seu povo Israel.</p>
+<p><b>3.</b> E David tomou ainda mais mulheres em Jerusalem; e gerou David ainda mais filhos e filhas.</p>
+<p><b>4.</b> E estes são os nomes  dos filhos que tinha em Jerusalem: Sammua, e Shobab, Nathan, e Salomão,</p>
+<p><b>5.</b> E Jibhar, e Elisua, e Elpelet,</p>
+<p><b>6.</b> E Nogah, e Nepheg, e Japhia,</p>
+<p><b>7.</b> E Elisama, e Beeliada, e Eliphelet.</p>
+<p><b>8.</b> Ouvindo pois os philisteos que David  havia sido ungido rei sobre todo o Israel, todos os philisteos subiram em busca de David: o que David ouvindo, logo saiu contra elles.</p>
+<p><b>9.</b> E vindo os philisteos, se estenderam pelo valle  de Rephaim.</p>
+<p><b>10.</b> Então consultou David a Deus, dizendo: Subirei contra os philisteos, e nas minhas mãos os entregarás? E o Senhor lhe disse: Sobe, porque os entregarei nas tuas mãos.</p>
+<p><b>11.</b> E, subindo a Baal-perasim, David ali os feriu; e disse David: Por minha mão Deus derrotou a meus inimigos, como a rotura das aguas. Pelo que chamaram o nome d’aquelle logar, Baal-perasim.</p>
+<p><b>12.</b> E deixaram ali seus deuses; e ordenou David que se queimassem a fogo.</p>
+<p><b>13.</b> Porém os philisteos tornaram,  e se estenderam pelo valle.</p>
+<p><b>14.</b> E tornou David a consultar a Deus; e disse-lhe Deus: Não subirás atraz d’elles; mas anda em roda por detraz d’elles,  e vem a elles por defronte das amoreiras;</p>
+<p><b>15.</b> E ha de ser que, ouvindo tu um ruido de andadura pelas copas das amoreiras, então sae á peleja; porque Deus haverá saido diante de ti, a ferir o exercito dos philisteos.</p>
+<p><b>16.</b> E fez David como Deus lhe ordenara:  e feriram o exercito dos philisteos desde Gibeon até Gazor.</p>
+<p><b>17.</b> Assim se espalhou  o nome de David por todas aquellas terras: e o Senhor poz o seu temor sobre todas aquellas gentes.</p>
+<h3>1 Crônicas 15</h3>
+<h4>A arca é levada da casa de Obed-edom para Jerusalem.</h4>
+<p><b>1.</b> Fez tambem casa para si na cidade de David; e preparou um logar para a arca de Deus,  e armou-lhe uma tenda.</p>
+<p><b>2.</b> Então disse David:  Ninguem pode levar a arca de Deus, senão os levitas; porque o Senhor os elegeu, para levar a arca de Deus, e para o servirem eternamente.</p>
+<p><b>3.</b> E David ajuntou  a todo o Israel em Jerusalem, para fazerem subir a arca do Senhor ao seu logar, que lhe tinha preparado.</p>
+<p><b>4.</b> E David ajuntou os filhos de Aarão e os levitas.</p>
+<p><b>5.</b> Dos filhos de Kohath: Uriel, o principe, e de seus irmãos cento e vinte.</p>
+<p><b>6.</b> Dos filhos de Merari: Asaias, o principe, e de seus irmãos duzentos e vinte.</p>
+<p><b>7.</b> Dos filhos de Gersom: Joel, o principe, e de seus irmãos cento e trinta.</p>
+<p><b>8.</b> Dos filhos  de Elisaphan: Semaias o principe, e de seus irmãos duzentos.</p>
+<p><b>9.</b> Dos filhos  de Hebron: Eliel, o principe, e de seus irmãos oitenta.</p>
+<p><b>10.</b> Dos filhos de Uziel: Amminadab, o principe, e de seus irmãos cento e doze.</p>
+<p><b>11.</b> E chamou David os sacerdotes Zadok e Abiathar, e os levitas, Uriel, Asaias, Joel, Semaias, Eliel, e Amminadab;</p>
+<p><b>12.</b> E disse-lhes: Vós sois os chefes dos paes entre os levitas: sanctificae-vos, vós e vossos irmãos, para que façaes subir a arca do Senhor, Deus de Israel, ao logar que lhe tenho preparado.</p>
+<p><b>13.</b> Pois que, porquanto  primeiro vós assim o não fizestes, o Senhor fez rotura em nós, porque o não buscámos segundo a ordenança.</p>
+<p><b>14.</b> Sanctificaram-se pois os sacerdotes e levitas, para fazerem subir a arca do Senhor Deus de Israel.</p>
+<p><b>15.</b> E os filhos dos levitas trouxeram a arca de Deus aos hombros, como Moysés tinha ordenado,  conforme a palavra do Senhor, com as varas que tinham sobre si.</p>
+<p><b>16.</b> E disse David aos principes dos levitas que constituissem a seus irmãos, os cantores, com instrumentos musicos, com alaudes, harpas e cymbalos, para que se fizessem ouvir, levantando a voz com alegria.</p>
+<p><b>17.</b> Ordenaram pois os levitas a Heman,  filho de Joel; e dos seus irmãos, a Asaph, filho de Berechias, e dos filhos de Merari, seus irmãos, a Ethan, filho de Kusaias.</p>
+<p><b>18.</b> E com elles a seus irmãos da segunda ordem: a Zacharias, Ben, e Jaaziel, e Semiramoth, e Jehiel, e Uni, Eliab, e Benaias, e Maaseias, e Mattithias, e Eliphelehu, e Mikneias, e Obed-edom, e Jeiel, os porteiros.</p>
+<p><b>19.</b> E os cantores, Heman, Asaph e Ethan, se faziam ouvir com cymbalos de metal;</p>
+<p><b>20.</b> E Zacharias, e Aziel, e Semiramoth, e Jehiel, e Uni, e Eliab, e Maaseias, e Benaias, com alaudes, sobre Alamoth:</p>
+<p><b>21.</b> E Mattithias e Eliphelehu, e Mikneias, e Obed-edom, e Jeiel, e Azazias, com harpas, sobre Seminith, para esforçar o tom.</p>
+<p><b>22.</b> E Chenanias, principe dos levitas, tinha cargo de  entoar o canto; ensinava-os a entoal-o, porque era entendido.</p>
+<p><b>23.</b> E Berechias e Elkana eram porteiros da arca.</p>
+<p><b>24.</b> E Sebanias, e Josaphat, e Nethaneel, e Amasai, e Zacharias, e Benaias, e Eliezer, os sacerdotes,  tocavam as trombetas perante a arca de Deus: e Obed-edom e Jehias eram porteiros da arca.</p>
+<p><b>25.</b> Succedeu pois que David  e os anciãos d’Israel, e os capitães dos milhares, foram para fazer subir a arca do concerto do Senhor, da casa de Obed-edom, com alegria.</p>
+<p><b>26.</b> E succedeu que, ajudando Deus os levitas que levavam a arca do concerto do Senhor, sacrificaram sete novilhos e sete carneiros.</p>
+<p><b>27.</b> E David ia vestido de um roupão de linho fino, como tambem todos os levitas que levavam a arca, e os cantores, e Chenanias, chefe dos que levavam a arca e dos cantores; tambem David levava sobre si um ephod de linho.</p>
+<p><b>28.</b> E todo  o Israel fez subir a arca do concerto do Senhor, com jubilo, e com sonido de buzinas, e com trombetas, e com cymbalos, fazendo sonido com alaudes e com harpas.</p>
+<p><b>29.</b> E succedeu que,  chegando a arca do concerto do Senhor á cidade de David, Michal, a filha de Saul, olhou d’uma janella, e, vendo a David dançar e tocar, o desprezou no seu coração.</p>
+<h3>1 Crônicas 16</h3>
+<p><b>1.</b> Trazendo  pois a arca de Deus, a pozeram no meio da tenda que David lhe tinha armado; e offereceram holocaustos e sacrificios pacificos perante Deus.</p>
+<p><b>2.</b> E, acabando David de offerecer os holocaustos e sacrificios pacificos, abençoou o povo em nome do Senhor.</p>
+<p><b>3.</b> E repartiu a todos em Israel, tanto a homens como a mulheres, a cada um um pão, e um bom pedaço de carne, e um frasco de vinho.</p>
+<h4>Acção de graças e cantico de David.</h4>
+<p><b>4.</b> E poz perante a arca do Senhor alguns dos levitas por ministros; e isto para recordarem, e louvarem, e celebrarem ao Senhor Deus d’Israel.</p>
+<p><b>5.</b> Era Asaph o chefe, e Zacharias o segundo depois d’elle: Jeiel, e Semiramoth, e Jehiel, e Mattithias, e Eliab, e Benaias, e Obed-edom, e Jeiel, com alaudes e com harpas; e Asaph se fazia ouvir com cymbalos;</p>
+<p><b>6.</b> Tambem Benaias, e Jahaziel, os sacerdotes, continuamente com trombetas, perante a arca do concerto de Deus.</p>
+<p><b>7.</b> Então n’aquelle mesmo dia entregou David em primeiro  logar o Psalmo seguinte, para louvarem ao Senhor, pelo ministerio de Asaph e de seus irmãos:</p>
+<p><b>8.</b> Louvae ao Senhor, invocae o seu nome, fazei conhecidos entre os povos os seus feitos.</p>
+<p><b>9.</b> Cantae-lhe, psalmodiae-lhe, attentamente fallae de todas as suas maravilhas.</p>
+<p><b>10.</b> Gloriae-vos no seu sancto nome; alegre-se o coração dos que buscam ao Senhor.</p>
+<p><b>11.</b> Buscae ao Senhor, e a sua força; buscae a sua face continuamente.</p>
+<p><b>12.</b> Lembrae-vos das suas maravilhas que tem feito, de seus prodigios, e dos juizos da sua bocca.</p>
+<p><b>13.</b> Vós, semente d’Israel, seus servos, vós, filhos de Jacob, seus eleitos.</p>
+<p><b>14.</b> Elle é o Senhor nosso Deus; em toda a terra estão os seus juizos.</p>
+<p><b>15.</b> Lembrae-vos perpetuamente do seu concerto e da palavra que prescreveu para mil gerações;</p>
+<p><b>16.</b> Do concerto que contratou  com Abrahão, e do seu juramento a Isaac;</p>
+<p><b>17.</b> O qual tambem a Jacob ratificou por estatuto, e a Israel por concerto eterno,</p>
+<p><b>18.</b> Dizendo: A ti te darei a terra de Canaan, quinhão da vossa herança.</p>
+<p><b>19.</b> Sendo vós em  pequeno numero, poucos homens, e estrangeiros n’ella.</p>
+<p><b>20.</b> E andaram de nação em nação, e d’um reino para outro povo.</p>
+<p><b>21.</b> A ninguem permittiu que os opprimisse,  e por amor d’elles reprehendeu reis, dizendo:</p>
+<p><b>22.</b> Não toqueis os meus ungidos, e aos meus prophetas não façaes mal.</p>
+<p><b>23.</b> Cantae ao Senhor em toda a terra; annunciae de dia em dia a sua salvação.</p>
+<p><b>24.</b> Contae entre as nações a sua gloria, entre todos os povos as suas maravilhas.</p>
+<p><b>25.</b> Porque grande é o Senhor, e muito para louvar, e mais tremendo é do que todos os deuses.</p>
+<p><b>26.</b> Porque todos os deuses  das nações são vaidades; porém o Senhor fez os céus.</p>
+<p><b>27.</b> Magestade e esplendor ha diante d’elle, força e alegria no seu logar.</p>
+<p><b>28.</b> Dae ao Senhor, ó familias das nações, dae ao Senhor gloria e força.</p>
+<p><b>29.</b> Dae ao Senhor a gloria de seu nome; trazei presentes, e vinde perante Elle: adorae ao Senhor na belleza da sua sanctidade.</p>
+<p><b>30.</b> Trema perante Elle, trema toda a terra; pois o mundo se affirmará, para que se não abale.</p>
+<p><b>31.</b> Alegrem-se os céus, e regozije-se a terra; e diga-se entre as nações: O Senhor reina.</p>
+<p><b>32.</b> Brama o mar com a sua plenitude; exulte o campo com tudo o que ha n’elle.</p>
+<p><b>33.</b> Então jubilarão as arvores dos bosques perante o Senhor; porquanto vem a julgar a terra.</p>
+<p><b>34.</b> Louvae ao Senhor, porque é bom; pois a sua benignidade dura perpetuamente.</p>
+<p><b>35.</b> E dizei: Salva-nos, ó Deus da nossa salvação, e ajunta-nos, e livra-nos das nações; para que louvemos o teu sancto nome, e nos gloriemos do teu louvor.</p>
+<p><b>36.</b> Louvado  seja o Senhor Deus de Israel, de seculo em seculo. E todo o povo disse: Amen! e louvou ao Senhor.</p>
+<p><b>37.</b> Então deixou ali, diante da arca do concerto do Senhor, a Asaph e a seus irmãos, para ministrarem continuamente perante a arca, segundo se ordenara para cada dia.</p>
+<p><b>38.</b> E mais a Obed-edom, com seus irmãos, sessenta e oito; a este Obed-edom, filho de Jeduthun, e a Hosa, ordenou por porteiros.</p>
+<p><b>39.</b> E mais a Zadok, o sacerdote, e a seus irmãos, os sacerdotes,  diante do tabernaculo do Senhor, no alto que está em Gibeon,</p>
+<p><b>40.</b> Para offerecerem ao Senhor os holocaustos sobre o altar dos holocaustos continuamente,  pela manhã e á tarde: e isto segundo tudo o que está escripto na lei do Senhor que tinha prescripto a Israel.</p>
+<p><b>41.</b> E com elles a Heman, e a Jeduthun, e aos mais escolhidos, que foram apontados pelos seus nomes, para louvarem ao Senhor,  porque a sua benignidade dura perpetuamente.</p>
+<p><b>42.</b> Com elles pois estavam Heman e Jeduthun, com trombetas e cymbalos, para os que se faziam ouvir, e com instrumentos de musica de Deus: porém os filhos de Jeduthun estavam á porta.</p>
+<p><b>43.</b> Então se foi todo  o povo, cada um para a sua casa: e tornou David, para abençoar a sua casa.</p>
+  `,
+  110: `
+<h3>1 Crônicas 17</h3>
+<h4>David deseja edificar o templo, mas Deus não permitte.</h4>
+<p><b>1.</b> Succedeu pois que,  morando David já em sua casa, disse David ao propheta Nathan: Eis que moro em casa de cedros, mas a arca do concerto do Senhor está debaixo de cortinas.</p>
+<p><b>2.</b> Então Nathan disse a David: Tudo quanto tens no teu coração faze, porque Deus é comtigo.</p>
+<p><b>3.</b> Mas succedeu, na mesma noite, que a palavra do Senhor veiu a Nathan, dizendo:</p>
+<p><b>4.</b> Vae, e dize a David meu servo: Assim diz o Senhor: Tu me não edificarás uma casa para morar;</p>
+<p><b>5.</b> Porque em casa nenhuma morei, desde o dia em que fiz subir a Israel até ao dia de hoje; mas fui de tenda em tenda, e de tabernaculo em tabernaculo.</p>
+<p><b>6.</b> Por todas as partes por onde andei com todo o Israel, porventura fallei alguma palavra a algum dos juizes de Israel, a quem ordenei que apascentasse o meu povo, dizendo: Porque me não edificaes uma casa de cedros?</p>
+<p><b>7.</b> Agora pois assim dirás a meu servo, a David: Assim diz o Senhor dos Exercitos: Eu te tirei do curral, de detraz das ovelhas, para que fosses chefe do meu povo Israel.</p>
+<p><b>8.</b> E estive comtigo por toda a parte, por onde foste, e de diante de ti exterminei todos os teus inimigos, e te fiz um nome como o nome dos grandes que estão na terra.</p>
+<p><b>9.</b> E ordenei um logar para o meu povo Israel, e o plantei, para que habite no seu logar, e nunca mais seja removido d’uma para outra parte; e nunca mais os debilitarão os filhos da perversidade, como ao principio;</p>
+<p><b>10.</b> E desde os dias em que ordenei juizes sobre o meu povo Israel; porém abati a todos os teus inimigos: tambem te fiz saber que o Senhor te edificaria uma casa.</p>
+<p><b>11.</b> E ha de ser que, quando forem cumpridos os teus dias, para ires a teus paes, suscitarei a tua semente depois de ti, a qual será dos teus filhos, e confirmarei o seu reino.</p>
+<p><b>12.</b> Este me edificará casa; e eu confirmarei o seu throno para sempre.</p>
+<p><b>13.</b> Eu lhe  serei por pae, e elle me será por filho: e a minha benignidade não desviarei d’elle, como a tirei d’aquelle, que foi antes de ti.</p>
+<p><b>14.</b> Mas o confirmarei  na minha casa e no meu reino para sempre, e o seu throno será firme para sempre.</p>
+<p><b>15.</b> Conforme todas estas palavras, e conforme toda esta visão, assim fallou Nathan a David.</p>
+<h4>A oração de David.</h4>
+<p><b>16.</b> Então entrou o rei David,  e ficou perante o Senhor: e disse: Quem sou eu, Senhor Deus? e qual é a minha casa, que me trouxestes até aqui?</p>
+<p><b>17.</b> E ainda isto, ó Deus, foi pouco aos teus olhos; pelo que fallaste da casa de teu servo para tempos distantes: e proveste-me, segundo o costume dos homens, com esta exaltação, ó Senhor Deus.</p>
+<p><b>18.</b> Que mais te dirá David, ácerca da honra feita a teu servo? porém tu bem conheces a teu servo.</p>
+<p><b>19.</b> Ó Senhor, por amor de teu servo, e segundo o teu coração, fizeste todas estas grandezas, para fazer notorias todas estas grandes coisas.</p>
+<p><b>20.</b> Senhor, ninguem ha como tu, e não ha Deus fóra de ti, conforme tudo quanto ouvimos com os nossos ouvidos.</p>
+<p><b>21.</b> E quem ha como o teu povo Israel, unica gente na terra? a quem Deus foi remir para seu povo, fazendo-te nome com coisas grandes e temerosas, lançando as nações de diante do teu povo, que remiste do Egypto.</p>
+<p><b>22.</b> E tomaste o teu povo Israel para ser teu povo para sempre: e tu, Senhor, lhe foste por Deus.</p>
+<p><b>23.</b> Agora pois, Senhor, a palavra que fallaste de teu servo, e ácerca da sua casa, seja certa para sempre: e faze como fallaste.</p>
+<p><b>24.</b> Confirme-se com effeito, e que o teu nome se engrandeça para sempre, e diga-se: O Senhor dos Exercitos, o Deus de Israel, é Deus para Israel; e fique firme diante de ti a casa de David teu servo.</p>
+<p><b>25.</b> Porque tu, Deus meu, revelaste ao ouvido de teu servo que lhe edificarias casa; pelo que o teu servo achou confiança para orar em tua presença.</p>
+<p><b>26.</b> Agora pois, Senhor, tu és o mesmo Deus, e fallaste este bem ácerca de teu servo.</p>
+<p><b>27.</b> Agora pois foste servido abençoares a casa de teu servo, para que esteja perpetuamente diante de ti: porque tu, Senhor, a abençoaste, e ficará abençoada para sempre.</p>
+<h3>1 Crônicas 18</h3>
+<h4>Diversas victorias de David.</h4>
+<p><b>1.</b> E depois d’isto  aconteceu que David feriu os philisteos, e os abateu; e tomou a Gath, e os logares da sua jurisdicção, da mão dos philisteos.</p>
+<p><b>2.</b> Tambem feriu os moabitas; e os moabitas ficaram servos de David, trazendo presentes.</p>
+<p><b>3.</b> Tambem David feriu a Hadar-ezer, rei de Zoba, junto a Hamath, indo elle estabelecer os seus dominios pelo Euphrates.</p>
+<p><b>4.</b> E David lhe tomou mil cavallos de carros,  e sete mil cavalleiros, e vinte mil homens de pé: e David jarretou todos os cavallos dos carros; porém reservou d’elles cem cavallos.</p>
+<p><b>5.</b> E vieram os syros de Damasco a ajudar a Hadar-ezer, rei de Zoba: porém dos syros feriu David vinte e dois mil homens.</p>
+<p><b>6.</b> E David poz guarnições em Syria de Damasco, e os syros ficaram servos de David, trazendo presentes: e o Senhor guardava a David, por onde quer que ia.</p>
+<p><b>7.</b> E tomou David os escudos de oiro, que tinham os servos de Hadar-ezer, e os trouxe a Jerusalem.</p>
+<p><b>8.</b> Tambem de Tibhath, e de Chun, cidades de Hadar-ezer, tomou David muitissimo cobre, de que Salomão  fez o mar de cobre, e as columnas, e os vasos de cobre.</p>
+<p><b>9.</b> E ouvindo Tou, rei de Hamath, que David destruira todo o exercito de Hadar-ezer, rei de Zoba,</p>
+<p><b>10.</b> Mandou seu filho Hadoram a David, para lhe perguntar como estava, e para o abençoar, por haver pelejado com Hadar-ezer, e o destruir (porque Hadar-ezer fazia guerra a Tou), enviando-lhe juntamente toda a sorte de vasos de oiro, e de prata, e de cobre.</p>
+<p><b>11.</b> Os quaes David tambem consagrou ao Senhor, juntamente com a prata e oiro que trouxera de todas as mais nações: dos idumeos, e dos moabitas, e dos filhos de Ammon, e dos philisteos, e dos amalekitas.</p>
+<p><b>12.</b> Tambem Abisai, filho de Zeruia,  feriu a dezoito mil idumeos no Valle do Sal.</p>
+<p><b>13.</b> E poz  guarnição em Edom, e todos os idumeos ficaram servos de David: e o Senhor guardava a David, por onde quer que ia.</p>
+<p><b>14.</b> E David reinou sobre todo o Israel: e fazia juizo e justiça a todo o seu povo.</p>
+<p><b>15.</b> E Joab, filho de Zeruia, tinha cargo do exercito: e Josaphat, filho de Ahilud, era chanceller.</p>
+<p><b>16.</b> E Zadok, filho de Ahitub, e Abimelech, filho de Abiathar, eram sacerdotes: e Sausa escrivão.</p>
+<p><b>17.</b> E Benaias,  filho de Joiada, tinha cargo dos cheretheos e peletheos: porém os filhos de David, os primeiros, estavam á mão do rei.</p>
+<h3>1 Crônicas 19</h3>
+<h4>O rei dos ammonitas ultraja os mensageiros de David, e este castiga-o.</h4>
+<p><b>1.</b> E aconteceu,  depois d’isto, que Nahas, rei dos filhos d’Ammon, morreu; e seu filho reinou em seu logar.</p>
+<p><b>2.</b> Então disse David: Usarei de beneficencia com Hanun, filho de Nahas, porque seu pae usou de beneficencia comigo. Pelo que David enviou mensageiros para o consolarem ácerca de seu pae. E, vindo os servos de David á terra dos filhos de Ammon, a Hanun, para o consolarem,</p>
+<p><b>3.</b> Disseram os principes dos filhos de Ammon a Hanun: Porventura honra David a teu pae aos teus olhos, porque te mandou consoladores? não vieram seus servos a ti, a esquadrinhar, e a transtornar, e a espiar a terra?</p>
+<p><b>4.</b> Pelo que Hanun tomou os servos de David, e os rapou, e lhes cortou os vestidos no meio até á coxa da perna, e os despediu.</p>
+<p><b>5.</b> E foram-se, e avisaram a David ácerca d’estes homens, e mandou ao encontro d’elles; porque aquelles homens estavam sobremaneira envergonhados. Disse pois o rei: Deixae-vos ficar em Jericó, até que vos torne a crescer a barba, e então tornae.</p>
+<p><b>6.</b> Vendo pois os filhos de Ammon que se tinham feito odiosos para com David, então enviou Hanun, e os filhos de Ammon, mil talentos de prata, para alugarem para si carros e cavalleiros de Mesopotamia, e da Syria de Maaca,  e de Zoba.</p>
+<p><b>7.</b> E alugaram para si trinta e dois mil carros, e o rei de Maaca e a sua gente, e elles vieram, e se acamparam diante de Medeba; tambem os filhos de Ammon se ajuntaram das suas cidades, e vieram para a guerra.</p>
+<p><b>8.</b> O que ouvindo David, enviou Joab e todo o exercito dos homens valorosos.</p>
+<p><b>9.</b> E, saindo os filhos d’Ammon, ordenaram a batalha á porta da cidade: porém os reis que vieram se pozeram á parte no campo.</p>
+<p><b>10.</b> E, vendo Joab que a frente da batalha estava contra elle por diante e por detraz, fez escolha d’entre os mais escolhidos de Israel, e os ordenou contra os syros:</p>
+<p><b>11.</b> E o resto do povo entregou na mão de Abisai, seu irmão; e pozeram-se em ordem de batalha contra os filhos d’Ammon.</p>
+<p><b>12.</b> E disse: Se os syros forem mais fortes do que eu, tu virás soccorrer-me; e, se os filhos de Ammon forem mais fortes do que tu, então eu te soccorrerei a ti.</p>
+<p><b>13.</b> Esforça-te, e esforcemo-nos pelo nosso povo, e pelas cidades do nosso Deus, e faça o Senhor o que parecer bem aos seus olhos.</p>
+<p><b>14.</b> Então se chegou Joab, e o povo que tinha comsigo, diante dos syros, para a batalha; e fugiram de diante d’elle.</p>
+<p><b>15.</b> Vendo pois os filhos d’Ammon que os syros fugiram, tambem elles fugiram de diante de Abisai, seu irmão, e entraram na cidade; e veiu Joab para Jerusalem.</p>
+<p><b>16.</b> E, vendo os syros que foram derrotados diante d’Israel, enviaram mensageiros, e fizeram sair os syros que habitavam da banda d’além do rio: e Sophac, capitão do exercito de Hadar-ezer, marchava diante d’elles.</p>
+<p><b>17.</b> Do que avisado David, ajuntou a todo o Israel, e passou o Jordão, e veiu ter com elles, e ordenou contra elles a batalha: e, tendo David ordenado a batalha contra os syros, pelejaram contra elle.</p>
+<p><b>18.</b> Porém os syros fugiram de diante d’Israel, e feriu David, dos syros, sete mil cavallos de carros, e quarenta mil homens de pé: e a Sophac, capitão do exercito, matou.</p>
+<p><b>19.</b> Vendo pois os servos d’Hadar-ezer que tinham sido feridos diante d’Israel, fizeram paz com David, e o serviram: e os syros nunca mais quizeram soccorrer os filhos d’Ammon.</p>
+<h3>1 Crônicas 20</h3>
+<p><b>1.</b> Aconteceu  pois que, no decurso de um anno, no tempo em que os reis costumam sair para a guerra, Joab levou o exercito, e destruiu a terra dos filhos de Ammon, e veiu, e cercou a Rabba, porém David ficou em Jerusalem:  e Joab feriu a Rabba, e a destruiu.</p>
+<p><b>2.</b> E David tirou  da cabeça do rei a corôa d’este, e achou n’ella o peso d’um talento de oiro, e havia n’ella pedras preciosas; e foi posta sobre a cabeça de David: e levou da cidade mui grande despojo.</p>
+<p><b>3.</b> Tambem o povo que estava n’ella levou, e os fez serrar com a serra, e cortar com talhadeiras de ferro e com machados; e assim fez David com todas as cidades dos filhos de Ammon: então voltou David, com todo o povo, para Jerusalem.</p>
+<p><b>4.</b> E depois d’isto aconteceu que,  levantando-se guerra em Gazer, com os philisteos, então Sibbechai, o husathita, feriu a Sippai, dos filhos  de Rapha: e ficaram abatidos.</p>
+<p><b>5.</b> E tornou a haver guerra com os philisteos: e Elhanan, filho de Jair, feriu a Lahmi, irmão de Goliath, o getheo, cuja haste da lança era como orgão de tecelão.</p>
+<p><b>6.</b> E tornou a haver guerra  em Gath; e havia ali um homem de grande estatura, e tinha vinte e quatro dedos, seis em cada mão, e seis em cada pé, e tambem era da raça  de Rapha.</p>
+<p><b>7.</b> E injuriou a Israel: porém Jonathan, filho de Simea, irmão de David, o feriu.</p>
+<p><b>8.</b> Estes nasceram  a Rapha em Gath: e cairam pela mão de David e pela mão dos seus servos.</p>
   `
 };
