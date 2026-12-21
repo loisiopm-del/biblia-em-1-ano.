@@ -11495,5 +11495,292 @@ window.BIBLE_READINGS = {
 <p><b>6.</b> E tornou a haver guerra  em Gath; e havia ali um homem de grande estatura, e tinha vinte e quatro dedos, seis em cada mão, e seis em cada pé, e tambem era da raça  de Rapha.</p>
 <p><b>7.</b> E injuriou a Israel: porém Jonathan, filho de Simea, irmão de David, o feriu.</p>
 <p><b>8.</b> Estes nasceram  a Rapha em Gath: e cairam pela mão de David e pela mão dos seus servos.</p>
+  `,
+  111: `
+<h3>1 Crônicas 21</h3>
+<h4>David numera o povo, e Deus castiga-o.</h4>
+<p><b>1.</b> Então  Satanaz se levantou  contra Israel, e incitou David a numerar a Israel.</p>
+<p><b>2.</b> E disse David a Joab e aos maioraes do povo: Ide, numerae a Israel, desde Berseba até Dan;  e trazei-me a conta, para que saiba o numero d’elles.</p>
+<p><b>3.</b> Então disse Joab: O Senhor accrescente ao seu povo cem vezes tanto como é; porventura, ó rei meu senhor, não são todos servos de meu senhor? Porque procura isto o meu senhor? Porque seria causa de delicto para com Israel.</p>
+<p><b>4.</b> Porém a palavra do rei prevaleceu contra Joab; pelo que saiu Joab, e passou por todo o Israel; então voltou para Jerusalem.</p>
+<p><b>5.</b> E Joab deu a David a somma do numero do povo: e era todo o Israel um milhão e cem mil homens, dos que arrancavam espada; e de Judah quatrocentos e setenta mil homens, dos que arrancavam espada.</p>
+<p><b>6.</b> Porém os de Levi  e Benjamin não contou entre elles, porque a palavra do rei foi abominavel a Joab.</p>
+<p><b>7.</b> E este negocio tambem pareceu mal aos olhos de Deus: pelo que feriu a Israel.</p>
+<p><b>8.</b> Então disse David a Deus:  Gravemente pequei em fazer este negocio; porém agora sê servido tirar a iniquidade de teu servo, porque obrei mui loucamente.</p>
+<p><b>9.</b> Fallou pois o Senhor a Gad,  o vidente de David, dizendo:</p>
+<p><b>10.</b> Vae, e falla a David, dizendo: Assim diz o Senhor: Tres coisas te proponho: escolhe uma d’ellas, para que eu t’a faça.</p>
+<p><b>11.</b> E Gad veiu a David, e lhe disse: Assim diz o Senhor: Escolhe para ti,</p>
+<p><b>12.</b> Ou  tres annos de fome, ou que tres mezes te consumas diante de teus adversarios, e a espada de teus inimigos te alcance, ou que tres dias a espada do Senhor, isto é, a peste na terra, e o anjo do Senhor destruam todos os termos de Israel; vê pois agora que resposta hei de levar a quem me enviou.</p>
+<p><b>13.</b> Então disse David a Gad: Estou em grande angustia; caia eu pois nas mãos do Senhor, porque são muitissimas as suas misericordias; mas que eu não caia nas mãos dos homens.</p>
+<p><b>14.</b> Mandou pois o Senhor a peste a Israel; e cairam d’Israel setenta mil homens.</p>
+<p><b>15.</b> E o Senhor mandou  um anjo a Jerusalem para a destruir; e, destruindo-a elle, o Senhor o viu, e se arrependeu d’aquelle mal, e disse ao anjo destruidor: Basta, agora retira a tua mão. E o anjo do Senhor estava junto á eira de Ornan, jebuseo.</p>
+<p><b>16.</b> E, levantando David os seus olhos,  viu o anjo do Senhor, que estava entre a terra e o céu, com a sua espada desembainhada na sua mão estendida contra Jerusalem: então David e os anciãos, cobertos de saccos, se prostraram sobre os seus rostos.</p>
+<p><b>17.</b> E disse David a Deus: Não sou eu o que disse que se contasse o povo? E eu mesmo sou o que pequei, e fiz muito mal; mas estas ovelhas que fizeram? Ah! Senhor, meu Deus, seja a tua mão contra mim, e contra a casa de meu pae, e não para castigo de teu povo.</p>
+<p><b>18.</b> Então  o anjo do Senhor disse a Gad que dissesse a David que subisse David para levantar um altar ao Senhor na eira d’Ornan, jebuseo.</p>
+<p><b>19.</b> Subiu pois David, conforme a palavra de Gad, que fallara em nome do Senhor.</p>
+<p><b>20.</b> E, virando-se Ornan, viu o anjo, e se esconderam com elle seus quatro filhos: e Ornan estava trilhando o trigo.</p>
+<p><b>21.</b> E David veiu a Ornan: e olhou Ornan, e viu a David, e saiu da eira, e se prostrou perante David com o rosto em terra.</p>
+<p><b>22.</b> E disse David a Ornan: Dá-me este logar da eira, para edificar n’elle um altar ao Senhor; dá-m’o pelo seu valor, para que cesse este castigo sobre o povo.</p>
+<p><b>23.</b> Então disse Ornan a David: Toma-a para ti, e faça o rei meu Senhor d’ella o que parecer bem aos seus olhos: eis que dou os bois para holocaustos, e os trilhos para lenha, e o trigo para offerta de manjares; tudo dou.</p>
+<p><b>24.</b> E disse o rei David a Ornan: Não, antes pelo seu valor a quero comprar: porque não tomarei o que é teu, para o Senhor; para que não offereça holocausto sem custo.</p>
+<p><b>25.</b> E David  deu a Ornan por aquelle logar o peso de seiscentos siclos de oiro.</p>
+<p><b>26.</b> Então David edificou ali um altar ao Senhor, e offereceu n’elle holocaustos e sacrificios pacificos: e invocou o Senhor,  o qual lhe respondeu com fogo do céu sobre o altar do holocausto.</p>
+<p><b>27.</b> E o Senhor deu ordem ao anjo, e elle tornou a sua espada á bainha.</p>
+<p><b>28.</b> Vendo David, no mesmo tempo, que o Senhor lhe respondera na eira de Ornan, jebuseo, sacrificou ali.</p>
+<p><b>29.</b> Porque o tabernaculo  do Senhor, que Moysés fizera no deserto, e o altar do holocausto,  estavam n’aquelle tempo no alto de Gibeon.</p>
+<p><b>30.</b> E não podia David ir perante elle buscar ao Senhor; porque estava aterrorisado por causa da espada do anjo do Senhor.</p>
+<h3>1 Crônicas 22</h3>
+<h4>David faz preparativos para edificar o templo.</h4>
+<p><b>1.</b> E disse David:  Esta será a casa do Senhor Deus, e este será o altar do holocausto para Israel.</p>
+<p><b>2.</b> E deu ordem David que se ajuntassem os estranhos  que estavam na terra de Israel: e ordenou cortadores de pedras, para que lavrassem pedras de cantaria, para edificar a casa de Deus.</p>
+<p><b>3.</b> E apparelhou David ferro em abundancia, para os pregos das portas das entradas, e para as junturas: como tambem cobre em abundancia,  sem peso;</p>
+<p><b>4.</b> E madeira de cedro sem conta:  porque os sidonios e tyrios traziam a David madeira de cedro em abundancia.</p>
+<p><b>5.</b> Porque dizia David:  Salomão, meu filho, ainda é moço e tenro, e a casa que se ha de edificar para o Senhor se ha de fazer magnifica em excellencia, para nome e gloria em todas as terras; eu pois agora lhe prepararei materiaes. Assim preparou David materiaes em abundancia, antes da sua morte.</p>
+<p><b>6.</b> Então chamou a Salomão seu filho, e lhe ordenou que edificasse uma casa ao Senhor Deus de Israel.</p>
+<p><b>7.</b> E disse David a Salomão: Filho meu, quanto a mim,  tive em meu coração o edificar casa  ao nome do Senhor meu Deus.</p>
+<p><b>8.</b> Porém a mim a palavra do Senhor veiu, dizendo: Tu derramaste sangue em abundancia, e fizeste grandes guerras; não edificarás casa ao meu nome;  porquanto muito sangue tens derramado na terra, perante a minha face.</p>
+<p><b>9.</b> Eis que o filho  que te nascer será homem de repouso; porque repouso lhe hei de dar de todos os seus inimigos em redor; portanto  Salomão será o seu nome, e paz e descanço darei a Israel nos seus dias.</p>
+<p><b>10.</b> Este  edificará casa ao meu nome, e elle me será por filho, e eu a elle por pae; e confirmarei o throno de seu reino sobre Israel, para sempre.</p>
+<p><b>11.</b> Agora pois, meu filho,  o Senhor seja comtigo; e prospera, e edifica a casa do Senhor teu Deus, como elle disse de ti.</p>
+<p><b>12.</b> O Senhor te dê  tão sómente prudencia e entendimento, e te instrua ácerca de Israel; e isso para guardar a lei do Senhor teu Deus.</p>
+<p><b>13.</b> Então prosperarás,  se tiveres cuidado de fazer os estatutos e os juizos, que o Senhor mandou a Moysés ácerca de Israel: esforça-te, e tem bom animo; não temas, nem tenhas pavor.</p>
+<p><b>14.</b> Eis que na minha oppressão preparei para a casa do Senhor cem mil talentos de oiro, e um milhão de talentos de prata, e de cobre e de ferro sem peso,  porque em abundancia é: tambem madeira e pedras preparei, e tu suppre o que faltar.</p>
+<p><b>15.</b> Tambem tens comtigo officiaes mechanicos em multidão, cortadores e artifices em obra de pedra e madeira; e toda a sorte de sabios em toda a sorte de obra.</p>
+<p><b>16.</b> Do oiro, da prata, e do cobre, e do ferro não ha numero: levanta-te pois, e faze a obra,  e o Senhor seja comtigo.</p>
+<p><b>17.</b> E David deu ordem a todos os principes de Israel que ajudassem a Salomão, seu filho, dizendo:</p>
+<p><b>18.</b> Porventura não está comvosco o Senhor vosso Deus, e não vos deu  repouso em roda? porque tem entregado na minha mão os moradores da terra; e a terra foi sujeita perante o Senhor e perante o seu povo.</p>
+<p><b>19.</b> Disponde  pois agora o vosso coração e a vossa alma para buscardes ao Senhor vosso Deus; e levantae-vos,  e edificae o sanctuario do Senhor Deus, para que a arca do concerto do Senhor, e os vasos sagrados de Deus se tragam a esta casa, que se ha de edificar ao nome do Senhor.</p>
+<h3>1 Crônicas 23</h3>
+<h4>David faz Salomão rei e ordena os turnos e funcções dos levitas.</h4>
+<p><b>1.</b> Sendo pois David já velho, e cheio de dias, fez a Salomão seu  filho rei sobre Israel.</p>
+<p><b>2.</b> E ajuntou a todos os principes de Israel, como tambem aos sacerdotes e levitas.</p>
+<p><b>3.</b> E foram contados os levitas de trinta annos  e d’ahi para cima: e foi o numero d’elles, segundo as suas cabeças, trinta e oito mil homens.</p>
+<p><b>4.</b> D’estes havia vinte e quatro mil,  para promoverem a obra da casa do Senhor, e seis mil officiaes e juizes,</p>
+<p><b>5.</b> E quatro mil porteiros, e quatro mil para louvarem ao Senhor com os instrumentos,  que eu fiz para o louvar, disse David,</p>
+<p><b>6.</b> E David  os repartiu por turnos, segundo os filhos de Levi, Gerson, Kohath e Merari.</p>
+<p><b>7.</b> Dos gersonitas:  Ladan e Simei.</p>
+<p><b>8.</b> Os filhos de Ladan; Jehiel o chefe, e Zetham, e Joel, tres.</p>
+<p><b>9.</b> Os filhos de Simei: Selomith, e Haziel, e Haran, tres: estes foram os chefes dos paes de Ladan.</p>
+<p><b>10.</b> E os filhos de Simei: Jahath, Ziza, e Jeus, e Berias: estes foram os filhos de Simei, quatro.</p>
+<p><b>11.</b> E Jahath era o chefe, e Ziza o segundo, mas Jeus e Berias não tiveram muitos filhos; pelo que foram contados em casa de seus paes por uma só familia.</p>
+<p><b>12.</b> Os filhos  de Kohath: Amram, Ishar, Hebron, e Uziel, quatro.</p>
+<p><b>13.</b> Os filhos  de Amram: Aarão e Moysés; e Aarão foi separado para sanctificar a sanctidade das sanctidades, elle e seus filhos, eternamente; para incensar diante do Senhor, para o servirem, e para darem a benção em seu nome eternamente.</p>
+<p><b>14.</b> E quanto  a Moysés, homem de Deus, seus filhos foram contados entre a tribu de Levi.</p>
+<p><b>15.</b> Foram pois os filhos  de Moysés, Gersom e Eliezer.</p>
+<p><b>16.</b> Dos filhos de Gersom foi  Sebuel o chefe.</p>
+<p><b>17.</b> E quanto aos filhos de Eliezer, foi Rehabias  o chefe: e Eliezer não teve outros filhos; porém os filhos de Rehabias se multiplicaram grandemente.</p>
+<p><b>18.</b> Dos filhos de Ishar foi Selomith o chefe.</p>
+<p><b>19.</b> Quanto aos filhos  de Hebron, foi Jerias o chefe, Amarias o segundo, Jahaziel o terceiro, e Jekamam o quarto.</p>
+<p><b>20.</b> Quanto aos filhos de Uziel, Micha o chefe, e Issias o segundo.</p>
+<p><b>21.</b> Os filhos de  Merari: Maheli e Musi; os filhos de Maheli: Eleazar e Kis.</p>
+<p><b>22.</b> E morreu Eleazar, e não  teve filhos, porém filhas; e os filhos de Kis, seus irmãos, as tomaram por mulheres.</p>
+<p><b>23.</b> Os filhos de  Musi: Maheli, e Eder, e Jeremath, tres.</p>
+<p><b>24.</b> Estes são os filhos de Levi,  segundo a casa de seus paes, chefes dos paes, segundo foram contados pelo numero dos nomes, segundo os seus chefes, que faziam a obra do ministerio da casa o Senhor,  da edade de vinte annos e d’ahi para cima.</p>
+<p><b>25.</b> Porque disse David: O Senhor Deus de Israel deu repouso  ao seu povo, e habitará em Jerusalem para sempre.</p>
+<p><b>26.</b> E tambem, quanto aos levitas,  que nunca mais levassem o tabernaculo, nem algum de seus apparelhos pertencentes ao seu ministerio.</p>
+<p><b>27.</b> Porque, segundo as ultimas palavras de David, foram contados os filhos de Levi da edade de vinte annos e d’ahi para cima.</p>
+<p><b>28.</b> Porque o seu cargo era de estar ao mandado dos filhos de Aarão no ministerio da casa do Senhor, nos atrios, e nas camaras, e na purificação de todas as coisas sagradas, e na obra do ministerio da casa de Deus,</p>
+<p><b>29.</b> A saber:  para os pães da proposição, e para a flor de farinha, para a offerta de manjares, e para os coscorões asmos, e para as sartãs, e para o tostado, e para toda a medida e  mensura;</p>
+<p><b>30.</b> E para estarem cada manhã em pé para louvarem e celebrarem ao Senhor; e similhantemente á tarde;</p>
+<p><b>31.</b> E para cada offerecimento dos holocaustos do Senhor,  nos sabbados, nas luas novas, e nas solemnidades, por conta, segundo o seu costume, continuamente perante o Senhor:</p>
+<p><b>32.</b> E para que tivessem  cuidado da guarda da tenda da congregação, e da guarda do sanctuario, e da guarda dos filhos de Aarão, seus irmãos, no ministerio da casa do Senhor.</p>
+  `,
+  112: `
+<h3>1 Crônicas 24</h3>
+<h4>David divide os sacerdotes em vinte e quatro turnos.</h4>
+<p><b>1.</b> E quanto aos filhos de Aarão, estes foram as suas divisões:  os filhos de Aarão foram Nadab, e Abihu, e Eleazar e Ithamar.</p>
+<p><b>2.</b> E morreram Nadab  e Abihu antes de seu pae, e não tiveram filhos: e Eleazar e Ithamar administravam o sacerdocio.</p>
+<p><b>3.</b> E David os repartiu, como tambem a Zadok, dos filhos de Eleazar, e Abimelech, dos filhos de Ithamar, segundo o seu officio no seu ministerio.</p>
+<p><b>4.</b> E achou-se que eram muitos mais os filhos de Eleazar entre os chefes de familias do que os filhos de Ithamar, quando os repartiram: dos filhos de Eleazar dezeseis chefes das casas dos paes, mas dos filhos de Ithamar, segundo as casas de seus paes, oito.</p>
+<p><b>5.</b> E os repartiram por sortes, uns com os outros; porque houve maioraes do sanctuario e maioraes da casa de Deus, assim d’entre os filhos de Eleazar, como d’entre os filhos de Ithamar.</p>
+<p><b>6.</b> E os registou Semaias, filho de Nathanael, o escrivão d’entre os levitas, perante o rei, e os principes, e Zadok, o sacerdote, e Abimelech, filho de Abiathar, e os chefes dos paes entre os sacerdotes, e entre os levitas: uma d’entre as casas dos paes se tomou para Eleazar, e se tomou outra para Ithamar.</p>
+<p><b>7.</b> E saiu a primeira sorte a Jojarib, a segunda a Jedaias,</p>
+<p><b>8.</b> A terceira a Harim, a quarta a Seorim,</p>
+<p><b>9.</b> A quinta a Malchias, a sexta a Mihamin,</p>
+<p><b>10.</b> A setima a Hakkos, a oitava  a Abias,</p>
+<p><b>11.</b> A nona a Jesua, a decima a Sechanias,</p>
+<p><b>12.</b> A undecima a Eliasib, a duodecima a Jakim,</p>
+<p><b>13.</b> A decima terceira a Huppa, a decima quarta a Jesebeab,</p>
+<p><b>14.</b> A decima quinta a Bilga, a decima sexta a Immer,</p>
+<p><b>15.</b> A decima setima a Hezir, a decima oitava a Happises,</p>
+<p><b>16.</b> A decima nona a Petahias, a vigesima a Jehezkel,</p>
+<p><b>17.</b> A vigesima primeira a Jachin, a vigesima segunda a Gamul,</p>
+<p><b>18.</b> A vigesima terceira a Delaias, a vigesima quarta a Maazias.</p>
+<p><b>19.</b> O officio d’estes no seu ministerio  era entrar na casa do Senhor, segundo lhes fôra ordenado por Aarão seu pae, como o Senhor Deus de Israel lhe tinha ordenado.</p>
+<p><b>20.</b> E do resto dos filhos de Levi: dos filhos de Amram, Subael: dos filhos de Subael,  Jehdias.</p>
+<p><b>21.</b> Quanto a Rehabias:  dos filhos de Rehabias Issias era chefe;</p>
+<p><b>22.</b> Dos isharitas,  Selomoth; dos filhos de Selomoth, Jahoth;</p>
+<p><b>23.</b> E dos filhos de Hebron, Jerias o primeiro, Amarias o segundo, Jahaziel o terceiro, Jekamam o quarto;</p>
+<p><b>24.</b> Dos filhos de Uziel, Micha; dos filhos de Micha, Samir;</p>
+<p><b>25.</b> O irmão de Micha, Issias; dos filhos de Issias, Zacharias;</p>
+<p><b>26.</b> Os filhos de Merari, Maheli e Musi; dos filhos de Jaazias, Beno;</p>
+<p><b>27.</b> Os filhos de Merari de Jaazias, Beno, e Soham, e Zaccur, e Hibri;</p>
+<p><b>28.</b> De Maheli, Eleazar:  e este não teve filhos.</p>
+<p><b>29.</b> Quanto a Kis: dos filhos de Kis, Jerahmeel;</p>
+<p><b>30.</b> E os filhos,  de Musi, Maheli, e Eder, e Jerimoth; estes foram os filhos dos levitas, segundo as suas casas paternas.</p>
+<p><b>31.</b> E tambem elles lançaram sortes egualmente com seus irmãos, os filhos de Aarão, perante o rei David, e Zadok, e Abimelech, e os chefes dos paes entre os sacerdotes e entre os levitas: o chefe da casa dos paes e bem assim seu irmão menor.</p>
+<h3>1 Crônicas 25</h3>
+<h4>Funcções dos cantores em seus turnos.</h4>
+<p><b>1.</b> E David, juntamente com os capitães do exercito,  separou para o ministerio os filhos de Asaph, e de Heman, e de Jeduthun, para prophetizarem com harpas, com alaudes, e com psalterios: e este foi o numero dos homens aptos para a obra do seu ministerio.</p>
+<p><b>2.</b> Dos filhos de Asaph foram Zaccur, e José, e Nethanias, e Asarela, filhos de Asaph: a cargo de Asaph, que prophetizava debaixo da direcção do rei David.</p>
+<p><b>3.</b> Quanto a Jeduthun, foram os filhos de Jeduthun: Gedalias, e Zeri, e Jesaias, e Hasabias, e Mattithias, seis, a cargo de seu pae Jeduthun, para tanger harpas, o qual prophetizava, louvando e dando graças ao Senhor.</p>
+<p><b>4.</b> Quanto a Heman: os filhos de Heman: Bukkias, Matthanias, Uziel, Sebuel, e Jerimoth, Hananias, Hanani, Eliatha, Giddalti, e Romamthi-ezer, Josbekasa, Mallothi, Hothir, e Mahazioth.</p>
+<p><b>5.</b> Todos estes foram filhos de Heman, o vidente do rei nas palavras de Deus, para exaltar a corneta: porque Deus dera a Heman quatorze filhos e tres filhas.</p>
+<p><b>6.</b> Todos estes estavam ao lado de seu pae para o canto da casa do Senhor, com psalterios, alaudes e harpas, para o ministerio da casa de Deus;  e, ao lado do rei, Asaph, Jeduthun, e Heman.</p>
+<p><b>7.</b> E era o numero d’elles, juntamente com seus irmãos instruidos no canto do Senhor, todos os mestres, duzentos e oitenta e oito.</p>
+<p><b>8.</b> E deitaram as sortes ácerca da guarda egualmente, assim o pequeno como o grande,  o mestre juntamente com o discipulo.</p>
+<p><b>9.</b> Saiu pois a primeira sorte a Asaph, a saber: a José; a segunda a Gedalias; e eram elle, e seus irmãos, e seus filhos, ao todo, doze.</p>
+<p><b>10.</b> A terceira a Zaccur, seus filhos e seus irmãos; doze.</p>
+<p><b>11.</b> A quarta a Isri, seus filhos, e seus irmãos; doze.</p>
+<p><b>12.</b> A quinta a Nethanias, seus filhos, e seus irmãos; doze.</p>
+<p><b>13.</b> A sexta a Bukkias, seus filhos, e seus irmãos; doze.</p>
+<p><b>14.</b> A setima a Jesarela, seus filhos, e seus irmãos; doze.</p>
+<p><b>15.</b> A oitava a Jesaias, seus filhos, e seus irmãos; doze.</p>
+<p><b>16.</b> A nona a Matthanias, seus filhos, e seus irmãos; doze.</p>
+<p><b>17.</b> A decima a Simei, seus filhos, e seus irmãos; doze.</p>
+<p><b>18.</b> A undecima a Azareel, seus filhos, e seus irmãos; doze.</p>
+<p><b>19.</b> A duodecima a Hasabias, seus filhos e seus irmãos; doze.</p>
+<p><b>20.</b> A decima terceira a Subael, seus filhos, e seus irmãos; doze.</p>
+<p><b>21.</b> A decima quarta a Mattithias, seus filhos, e seus irmãos; doze.</p>
+<p><b>22.</b> A decima quinta a Jeremoth, seus filhos, e seus irmãos; doze.</p>
+<p><b>23.</b> A decima sexta a Hananias, seus filhos, e seus irmãos; doze.</p>
+<p><b>24.</b> A decima setima a Josbekasa, seus filhos, e seus irmãos; doze.</p>
+<p><b>25.</b> A decima oitava a Hanani, seus filhos, e seus irmãos; doze.</p>
+<p><b>26.</b> A decima nona a Mallothi, seus filhos, e seus irmãos; doze.</p>
+<p><b>27.</b> A vigesima a Eliatha, seus filhos, e seus irmãos; doze.</p>
+<p><b>28.</b> A vigesima primeira a Hothir, seus filhos, e seus irmãos; doze.</p>
+<p><b>29.</b> A vigesima segunda a Giddalthi, seus filhos, e seus irmãos; doze.</p>
+<p><b>30.</b> A vigesima terceira a Mahazioth, seus filhos, e seus irmãos; doze.</p>
+<p><b>31.</b> A vigesima quarta a Romamthi-ezer, seus filhos, e seus irmãos; doze.</p>
+<h3>1 Crônicas 26</h3>
+<h4>Funcções dos porteiros.</h4>
+<p><b>1.</b> Quanto aos repartimentos dos porteiros, dos korahitas foi Meselemias, filho de Kore, dos filhos de Asaph.</p>
+<p><b>2.</b> E foram os filhos de Meselemias: Zacharias o primogenito, Jediael o segundo, Zebadias o terceiro, Jathniel o quarto,</p>
+<p><b>3.</b> Elam o quinto, Johanan o sexto, Elioenai o setimo.</p>
+<p><b>4.</b> E os filhos d’Obed-edom foram: Semaias o primogenito, Jozabad o segundo, Joah o terceiro, e Sachar o quarto, e Nathanael o quinto,</p>
+<p><b>5.</b> Ammiel o sexto, Issacar o setimo, Peullethai o oitavo: porque Deus o tinha abençoado.</p>
+<p><b>6.</b> Tambem a seu filho Semaias nasceram filhos, que dominaram sobre a casa de seu pae; porque foram varões valentes.</p>
+<p><b>7.</b> Os filhos de Semaias: Othni, e Raphael, e Obed, e Elzabad, seus irmãos, homens valentes: Elihu e Semachias.</p>
+<p><b>8.</b> Todos estes foram dos filhos d’Obed-edom; elles e seus filhos, e seus irmãos, homens valentes de força para o ministerio: por todos sessenta e dois, de Obed-edom.</p>
+<p><b>9.</b> E os filhos e os irmãos de Mesalemias, homens valentes, foram dezoito.</p>
+<p><b>10.</b> E de  Hosa, d’entre os filhos de Merari, foram os filhos: Simri o chefe (ainda que não era o primogenito, comtudo seu pae o constituiu chefe),</p>
+<p><b>11.</b> Hilkias o segundo, Tabalias o terceiro, Zacharias o quarto: todos os filhos e irmãos de Hosa foram treze.</p>
+<p><b>12.</b> D’estes se fizeram as turmas dos porteiros, entre os chefes dos homens da guarda, egualmente com os seus irmãos, para ministrarem na casa do Senhor.</p>
+<p><b>13.</b> E lançaram sortes, assim os pequenos como os grandes, segundo as casas de seus paes, para cada porta.</p>
+<p><b>14.</b> E caiu a sorte do oriente a Selemias: e lançou-se a sorte por seu filho Zacharias, conselheiro entendido, e saiu-lhe a sorte do norte.</p>
+<p><b>15.</b> E por Obed-edom a do sul: e por seus filhos a casa das thesourarias.</p>
+<p><b>16.</b> Por Suppim e Hosa a do occidente, com a porta Sallecheth, junto ao caminho da subida: uma guarda defronte d’outra guarda.</p>
+<p><b>17.</b> Ao oriente seis levitas; ao norte quatro por dia, ao sul quatro por dia, porém ás thesourarias de dois em dois.</p>
+<p><b>18.</b> Em Parbar ao occidente: quatro junto ao caminho, dois junto a Parbar.</p>
+<p><b>19.</b> Estas são as turmas dos porteiros d’entre os filhos dos korahitas, e d’entre os filhos de Merari.</p>
+<h4>Os guardas dos thesouros.</h4>
+<p><b>20.</b> E quanto aos levitas:  Ahias tinha cargo dos thesouros da casa de Deus e dos thesouros das coisas sagradas.</p>
+<p><b>21.</b> Quanto aos filhos de Ladan, filhos de Ladan gersonita: de Ladan gersonita, foi chefe dos paes Jehieli.</p>
+<p><b>22.</b> Os filhos de Jehieli: Zetham e Joel, seu irmão; estes tinham cargo dos thesouros da casa do Senhor.</p>
+<p><b>23.</b> Para os amramitas, para os isharitas, para os hebronitas, para os ozielitas.</p>
+<p><b>24.</b> E  Sebuel, filho de Gersom, o filho de Moysés, era maioral dos thesouros.</p>
+<p><b>25.</b> E seus irmãos foram, da banda de Eliezer, Rehabias seu filho, e Isaias seu filho, e Jorão seu filho, e Zichri seu filho,  e Selomith, seu filho.</p>
+<p><b>26.</b> Este Selomith e seus irmãos tinham cargo de todos os thesouros das coisas sagradas que o rei David e os chefes dos paes, capitães de milhares, e de centenas, e capitães do exercito tinham consagrado.</p>
+<p><b>27.</b> Dos despojos das guerras as consagraram, para repararem a casa do Senhor.</p>
+<p><b>28.</b> Como tambem tudo quanto tinha consagrado Samuel  o vidente, e Saul filho de Kis, e Abner filho de Ner, e Joab filho de Zeruia: tudo quanto quem quer tinha consagrado estava debaixo da mão de Selomith e seus irmãos.</p>
+<h4>Os officiaes e os juizes.</h4>
+<p><b>29.</b> Dos isharitas, Chenanias, e seus filhos foram postos sobre Israel para a obra de fóra,  por officiaes e por juizes.</p>
+<p><b>30.</b> Dos hebronitas foram Hasabias e seus irmãos, homens valentes, mil e setecentos, que tinham cargo dos officios em Israel, de áquem do Jordão para o occidente, em toda a obra do Senhor, e para o serviço do rei.</p>
+<p><b>31.</b> Dos hebronitas era  Jerias o chefe dos hebronitas, de suas gerações entre os paes: no anno quarenta do reino de David se buscaram e acharam entre elles varões valentes em  Jaezer de Gilead.</p>
+<p><b>32.</b> E seus irmãos, homens valentes, dois mil e setecentos, chefes dos paes: e o rei David os constituiu sobre os rubenitas e os gaditas, e a meia tribu dos manassitas, para todos os negocios de Deus,  e para todos os negocios do rei.</p>
+  `,
+  113: `
+<h3>1 Crônicas 27</h3>
+<h4>O numero do povo, e as turmas de serviço para cada mez.</h4>
+<p><b>1.</b> Estes são os filhos de Israel segundo o seu numero, os chefes dos paes, e os capitães dos milhares e das centenas, com os seus officiaes, que serviam ao rei em todos os negocios das turmas entrando e saindo de mez em mez, em todos os mezes do anno: cada turma de vinte e quatro mil.</p>
+<p><b>2.</b> Sobre a primeira turma do mez primeiro estava  Jasobeam, filho de Zabdiel: e em sua turma havia vinte e quatro mil.</p>
+<p><b>3.</b> Era este dos filhos de Phares, chefe de todos os capitães dos exercitos, para o primeiro mez.</p>
+<p><b>4.</b> E sobre a turma do segundo mez era Dodai, o ahohita, com a sua turma, cujo chefe era Mikloth: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>5.</b> O terceiro capitão do exercito do terceiro mez era Benaias, filho de Joiada, official maior e chefe: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>6.</b> Era este Benaias um varão  entre os trinta, e sobre os trinta: e sobre a sua turma estava Ammizabad, seu filho.</p>
+<p><b>7.</b> O quarto do quarto mez  Asael, irmão de Joab, e depois d’elle Zebadias, seu filho: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>8.</b> O quinto do quinto mez o maioral Samhuth, o israhita: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>9.</b> O sexto do sexto mez  Ira, filho de Ikkes, o tekoita: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>10.</b> O setimo do setimo mez  Heles, o pelonita, dos filhos de Ephraim: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>11.</b> O oitavo do oitavo mez  Sibbechai, o husathita, dos zarithas: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>12.</b> O nono do nono mez  Abiezer, o anathotita, dos benjaminitas: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>13.</b> O decimo do decimo mez  Maharai, o netophatita, dos zarithas: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>14.</b> O undecimo do undecimo mez Benaia,  o pirathonita, dos filhos de Ephraim: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>15.</b> O duodecimo do duodecimo mez Heldia, o nethophatita, de Othniel: tambem em sua turma havia vinte e quatro mil.</p>
+<p><b>16.</b> Porém sobre as tribus de Israel eram estes: sobre os rubenitas era chefe Eliezer, filho de Zichri; sobre os simeonitas Sephatias, filho de Maaca;</p>
+<p><b>17.</b> Sobre os levitas  Hasabias, filho de Kemuel; sobre os aaronitas Zadok;</p>
+<p><b>18.</b> Sobre Judah,  Elihu, dos irmãos de David; sobre Issacar, Omri, filho de Michael;</p>
+<p><b>19.</b> Sobre Zebulon, Irmaias, filho de Obadias; sobre Naphtali, Jerimoth, filho de Azriel;</p>
+<p><b>20.</b> Sobre os filhos de Ephraim, Hoseas, filho de Azazias; sobre a meia tribu de Manasseh Joel, filho de Pedaias;</p>
+<p><b>21.</b> Sobre a outra meia tribu de Manasseh em Gilead, Iddo, filho de Zacharias; sobre Benjamin, Jaasiel, filho de Abner;</p>
+<p><b>22.</b> Sobre Dan, Azarel, filho de Jeroham: estes eram os capitães das tribus d’Israel.</p>
+<p><b>23.</b> Não tomou porém David o numero dos de vinte annos e d’ahi para baixo,  porquanto o Senhor tinha dito que havia de multiplicar a Israel como as estrellas do céu.</p>
+<p><b>24.</b> Joab, filho de Zeruia, tinha começado a numeral-os, porém não acabou;  porquanto viera por isso grande ira sobre Israel: pelo que o numero se não poz na conta das chronicas do rei David.</p>
+<p><b>25.</b> E sobre os thesouros do rei estava Azmaveth, filho de Adiel; e sobre os thesouros da terra, das cidades, e das aldeias, e das torres, Jonathan, filho de Uzias,</p>
+<p><b>26.</b> E sobre os que faziam a obra do campo, na lavoura da terra, Ezri, filho de Chelub.</p>
+<p><b>27.</b> E sobre as vinhas Simei, o ramathita: porém sobre o que das vides entrava nos thesouros do vinho Zabdi, o siphmita.</p>
+<p><b>28.</b> E sobre os olivaes e figueiras bravas que havia nas campinas, Baal Hanan, o gederita: porém Joás sobre os thesouros do azeite.</p>
+<p><b>29.</b> E sobre os gados que pasciam em Saron, Sitrai, o saronita: porém sobre os gados dos valles, Saphat, filho de Adlai.</p>
+<p><b>30.</b> E sobre os camelos, Obil, o ishmaelita: e sobre as jumentas, Jehdias, o meronothita.</p>
+<p><b>31.</b> E sobre o gado miudo, Jaziz, o hagarita; todos estes eram maioraes da fazenda que tinha o rei David.</p>
+<p><b>32.</b> E Jonathan, tio de David, era do conselho, homem entendido, e tambem escriba: e Jehiel, filho de Haemoni, estava com os filhos do rei.</p>
+<p><b>33.</b> E Achitophel  era do conselho do rei: e Husai, o archita, amigo do rei.</p>
+<p><b>34.</b> E depois de Achitophel, Joiada, filho de Benaias,  e Abiathar; porém Joab era chefe do exercito do rei.</p>
+<h3>1 Crônicas 28</h3>
+<h4>David exhorta os principes e seu filho Salomão.</h4>
+<p><b>1.</b> Então David convocou em Jerusalem todos os principes de Israel, os  principes das tribus, e os capitães das turmas, que serviam o rei, e os capitães dos milhares, e os capitães das centenas, e os maioraes de toda a fazenda e possessão do rei, e de seus filhos, como tambem os eunuchos e varões, e todo o varão valente.</p>
+<p><b>2.</b> E poz-se o rei David em pé, e disse: Ouvi-me, irmãos meus, e povo meu:  Em meu coração propuz eu edificar uma casa de repouso para a arca do concerto do Senhor e para o escabello dos pés do nosso Deus, e eu tinha feito o preparo para a edificar.</p>
+<p><b>3.</b> Porém Deus me disse:  Não edificarás casa ao meu nome, porque és homem de guerra, e derramaste muito sangue.</p>
+<p><b>4.</b> E o Senhor Deus de Israel escolheu-me  de toda a casa de meu pae, para que eternamente fosse rei sobre Israel; porque a Judah escolheu por principe,  e a casa de meu pae na casa de Judah: e entre os filhos de meu pae se agradou de mim para me fazer reinar sobre todo o Israel.</p>
+<p><b>5.</b> E,  de todos os meus filhos (porque muitos filhos me deu o Senhor), escolheu elle o meu filho Salomão para se assentar no throno do reino do Senhor sobre Israel.</p>
+<p><b>6.</b> E me disse:  Teu filho Salomão, elle edificará a minha casa e os meus atrios; porque o escolhi para filho, e eu lhe serei por pae.</p>
+<p><b>7.</b> E estabelecerei  o seu reino para sempre, se perseverar em cumprir os meus mandamentos e os meus juizos, como até ao dia de hoje.</p>
+<p><b>8.</b> Agora, pois, perante os olhos de todo o Israel, a congregação do Senhor, e perante os ouvidos do nosso Deus, guardae e buscae todos os mandamentos do Senhor vosso Deus, para que possuaes esta boa terra, e a façaes herdar a vossos filhos depois de vós, para sempre.</p>
+<p><b>9.</b> E tu, meu filho Salomão,  conhece o Deus de teu pae, e serve-o com um coração perfeito e com uma alma voluntaria; porque esquadrinha o Senhor todos os corações, e entende todas as imaginações dos pensamentos: se o buscares, será achado de ti; porém, se o deixares, rejeitar-te-ha para sempre.</p>
+<p><b>10.</b> Olha pois agora,  porque o Senhor te escolheu para edificares uma casa para o sanctuario; esforça-te, e faze a obra.</p>
+<h4>David dá a Salomão o desenho do templo.</h4>
+<p><b>11.</b> E deu David a Salomão, seu filho,  o risco do alpendre com as suas casarias, e as suas thesourarias, e os seus cenaculos, e as suas recamaras de dentro, como tambem da casa do propiciatorio.</p>
+<p><b>12.</b> E tambem o risco de tudo quanto tinha no seu animo, a saber; dos atrios da casa do Senhor, e de todas as camaras do redor,  para os thesouros da casa de Deus, e para os thesouros das coisas sagradas:</p>
+<p><b>13.</b> E das turmas dos sacerdotes, e dos levitas, e de toda a obra do ministerio da casa do Senhor, e de todos os vasos do ministerio da casa do Senhor.</p>
+<p><b>14.</b> O oiro deu, segundo o peso do oiro, para todos os vasos de cada ministerio: tambem a prata, por peso, para todos os vasos de prata, para todos os vasos de cada ministerio:</p>
+<p><b>15.</b> E o peso para os castiçaes de oiro, e suas candeias de oiro, segundo o peso de cada castiçal e as suas candeias: tambem para os castiçaes de prata, segundo o peso do castiçal e as suas candeias, segundo o ministerio de cada castiçal.</p>
+<p><b>16.</b> Tambem deu o oiro por peso para as mesas da proposição, para cada mesa: como tambem a prata para as mesas de prata.</p>
+<p><b>17.</b> E oiro puro para os garfos, e para as bacias, e para as escudelas, e para as taças de oiro, para cada taça seu peso; como tambem para as taças de prata, para cada taça seu peso.</p>
+<p><b>18.</b> E para o altar do incenso, oiro purificado, por seu peso: como tambem o oiro para o modelo do carro, a saber, dos cherubins,  que haviam de estender as azas, e cobrir a arca do concerto do Senhor.</p>
+<p><b>19.</b> Tudo isto, disse David, por escripto me deram a entender por mandado do Senhor, a saber,  todas as obras d’este risco.</p>
+<p><b>20.</b> E disse David a Salomão seu filho:  Esforça-te e tem bom animo, e obra; não temas, nem te espavoreças; porque o Senhor Deus, meu Deus, ha de ser comtigo; não te deixará, nem te desamparará, até que acabes toda a obra do serviço da casa do Senhor.</p>
+<p><b>21.</b> E eis que ahi tens as turmas  dos sacerdotes e dos levitas para todo o ministerio da casa de Deus: estão tambem comtigo,  para toda a obra, voluntarios com sabedoria de toda a especie para todo o ministerio; como tambem todos os principes, e todo o povo, para todos os teus mandados.</p>
+<h3>1 Crônicas 29</h3>
+<h4>As offertas de David, dos principes, e do povo para a construcção do templo.</h4>
+<p><b>1.</b> Disse mais o rei David a toda a congregação: Salomão meu filho, a quem só Deus escolheu,  é ainda moço e tenro, e esta obra é grande; porque não é o palacio para homem, senão para o Senhor Deus.</p>
+<p><b>2.</b> Eu pois com todas as minhas forças já tenho preparado para a casa de meu Deus oiro para as obras de oiro, e prata para as de prata, e cobre para as de cobre, ferro para as de ferro e madeira para as de madeira, pedras sardonicas,  e as de engaste, e pedras ornatorias, e obra de embutido, e toda a sorte de pedras preciosas, e pedras marmoreas em abundancia.</p>
+<p><b>3.</b> E ainda, na minha propria vontade para a casa de meu Deus, o oiro e prata particular que tenho de mais eu dou para a casa do meu Deus, afóra tudo quanto tenho preparado para a casa do sanctuario.</p>
+<p><b>4.</b> Tres mil talentos de oiro,  do oiro de Ophir: e sete mil talentos de prata purificada, para cobrir as paredes das casas:</p>
+<p><b>5.</b> Oiro para os vasos de oiro, e prata para os de prata; e para toda a obra da mão dos artifices. Quem pois está disposto a encher a sua mão, para offerecer hoje voluntariamente ao Senhor?</p>
+<p><b>6.</b> Então  os chefes dos paes, e os principes das tribus d’Israel, e os capitães dos milhares e das centenas, até os capitães da obra do rei, voluntariamente contribuiram;</p>
+<p><b>7.</b> E deram para o serviço da casa de Deus cinco mil talentos de oiro, e dez mil drachmas, e dez mil talentos de prata, e dezoito mil talentos de cobre, e cem mil talentos de ferro.</p>
+<p><b>8.</b> E os que se acharam com pedras preciosas, as deram para o thesouro da casa do Senhor,  na mão de Jehiel o gersonita.</p>
+<p><b>9.</b> E o povo se alegrou do que deram voluntariamente; porque com coração perfeito  voluntariamente deram ao Senhor: e tambem o rei David se alegrou com grande alegria.</p>
+<p><b>10.</b> Pelo que David louvou ao Senhor perante os olhos de toda a congregação; e disse David: Bemdito és tu, Senhor, Deus de nosso pae Israel, de eternidade em eternidade.</p>
+<p><b>11.</b> Tua  é, Senhor, a magnificencia, e o poder, e a honra, e a victoria, e a magestade; porque teu é tudo quanto ha nos céus e na terra; teu é, Senhor, o reino, e tu te exaltaste sobre todos por chefe.</p>
+<p><b>12.</b> E riquezas e gloria veem de diante de ti,  e tu dominas sobre tudo, e na tua mão ha força e poder: e na tua mão está o engrandecer e esforçar a tudo.</p>
+<p><b>13.</b> Agora pois, ó Deus nosso, graças te damos, e louvamos o nome da tua gloria.</p>
+<p><b>14.</b> Porque quem sou eu, e quem é o meu povo, que tivessemos poder para tão voluntariamente dar similhantes coisas? porque tudo vem de ti, e da tua mão t’o damos.</p>
+<p><b>15.</b> Porque  somos estranhos diante de ti, e peregrinos como todos os nossos paes: como a sombra são os nossos dias sobre a terra, e não ha outra esperança.</p>
+<p><b>16.</b> Senhor, Deus nosso, toda esta abundancia, que preparámos, para te edificar uma casa ao teu sancto nome, vem da tua mão, e toda é tua.</p>
+<p><b>17.</b> E bem sei eu, Deus meu,  que tu provas os corações, e que das sinceridades te agradas: eu tambem na sinceridade de meu coração voluntariamente dei todas estas coisas: e agora vi com alegria que o teu povo, que se acha aqui, voluntariamente te deu.</p>
+<p><b>18.</b> Senhor, Deus de nossos paes Abrahão, Isaac, e Israel, conserva isto para sempre no intento dos pensamentos do coração de teu povo; e encaminha o seu coração para ti.</p>
+<p><b>19.</b> E a Salomão, meu filho, dá um coração perfeito, para guardar os teus mandamentos, os teus testemunhos, e os teus estatutos; e para fazer tudo,  e para edificar este palacio que tenho preparado.</p>
+<p><b>20.</b> Então disse David a toda a congregação: Agora louvae ao Senhor vosso Deus. Então toda a congregação louvou ao Senhor Deus de seus paes, e inclinaram-se, e prostraram-se perante o Senhor, e perante o rei.</p>
+<p><b>21.</b> E ao outro dia sacrificaram ao Senhor sacrificios, e offereceram holocaustos ao Senhor, mil bezerros, mil carneiros, mil cordeiros, com as suas libações; e sacrificios em abundancia por todo o Israel.</p>
+<p><b>22.</b> E comeram e beberam n’aquelle dia perante o Senhor, com grande gozo: e a segunda vez fizeram rei a Salomão filho de David,  e o ungiram ao Senhor por  guia, e a Zadok por sacerdote.</p>
+<p><b>23.</b> Assim Salomão se assentou no throno do Senhor, rei, em logar de David seu pae, e prosperou: e todo o Israel lhe deu ouvidos.</p>
+<p><b>24.</b> E todos os principes, e os varões, e até todos os filhos do rei David,  deram a mão de que estariam debaixo do rei Salomão.</p>
+<p><b>25.</b> E o Senhor magnificou a Salomão grandissimamente, perante os olhos de todo o Israel:  e deu-lhe magestade real, qual antes d’elle não teve nenhum rei em Israel.</p>
+<p><b>26.</b> Assim David, filho de Jessé, reinou sobre todo o Israel.</p>
+<p><b>27.</b> E foram  os dias que reinou sobre Israel, quarenta annos: em Hebron reinou sete annos, e em Jerusalem reinou trinta e tres.</p>
+<p><b>28.</b> E morreu  n’uma boa velhice, cheio de dias, riquezas e gloria: e Salomão seu filho, reinou em seu logar.</p>
+<p><b>29.</b> Os successos pois do rei David, assim os primeiros como os ultimos, eis que estão escriptos nas chronicas de Samuel, o vidente, e nas chronicas do propheta Nathan, e nas chronicas de Gad, o vidente;</p>
+<p><b>30.</b> Juntamente com todo o seu reino e o seu poder;  e os tempos que passaram sobre elle, e sobre Israel, e sobre todos os reinos d’aquellas terras.</p>
   `
 };
