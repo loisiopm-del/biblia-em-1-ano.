@@ -13262,4 +13262,399 @@ window.BIBLE_READINGS = {
 <p><b>16.</b> Saiu pois o povo, e os trouxeram, e fizeram para si cabanas, cada um no seu terrado, e nos seus pateos, e nos atrios da casa de Deus, e na praça da porta das aguas, e na praça da porta d’Ephraim.</p>
 <p><b>17.</b> E toda a congregação dos que voltaram do captiveiro fizeram cabanas e habitaram nas cabanas, porque nunca fizeram assim os filhos d’Israel, desde os dias de Josué, filho de Nun, até áquelle dia: e houve mui grande alegria.</p>
 <p><b>18.</b> E de dia em dia se leu no livro da lei de Deus, desde o primeiro dia até ao derradeiro; e celebraram a solemnidade da festa sete dias, e no oitavo dia, o dia da prohibição, segundo o rito.</p>`,
+  131: `<h3>Neemias 9</h3>
+<h4>Arrependimento e confissão do peccado.</h4>
+<p><b>1.</b> E no dia vinte e quatro d’este mez se ajuntaram os filhos d’Israel com jejum e com saccos, e traziam terra sobre si.</p>
+<p><b>2.</b> E a geração d’Israel se apartou de todos os estranhos, e pozeram-se em pé, e fizeram confissão pelos seus peccados e pelas iniquidades de seus paes.</p>
+<p><b>3.</b> Porque, levantando-se no seu posto, leram no livro da lei do Senhor seu Deus uma quarta parte do dia; e na outra quarta parte fizeram confissão, e adoraram ao Senhor seu Deus.</p>
+<p><b>4.</b> E Jesué, Bani, Kadmiel, Sebanias, Bunni, Serebias, Bani e Chenani se pozeram em pé no logar alto dos levitas, e clamaram em alta voz ao Senhor seu Deus.</p>
+<p><b>5.</b> E os levitas, Jesué, e Kadmiel, Bani, Hasabneias, Serebias, Hodias, Sebanias, Pethachias, disseram: Levantae-vos, bemdizei ao Senhor vosso Deus d’eternidade em eternidade: ora bemdigam o nome da tua gloria, que está levantado sobre toda a benção e louvor.</p>
+<p><b>6.</b> Tu só és Senhor, tu fizeste o céu, o céu dos céus, e todo o seu exercito; a terra e tudo quanto n’ella ha; os mares e tudo quanto n’elles ha, e tu os guardas em vida a todos; e o exercito dos céus te adora.</p>
+<p><b>7.</b> Tu és Senhor, o Deus, que elegeste a Abrão, e o tiraste d’Ur dos chaldeos, e lhe pozeste por nome Abrahão.</p>
+<p><b>8.</b> E achaste o seu coração fiel perante ti, e fizeste com elle o concerto, que lhe darias a terra dos cananeos, dos hetheos, dos amorrheos, e dos pherezeos, e dos jebuseos, e dos girgaseos, para a dares á sua semente: e confirmaste as tuas palavras, porquanto és justo.</p>
+<p><b>9.</b> E viste a afflicção de nossos paes no Egypto: e ouviste o seu clamor junto ao Mar Vermelho.</p>
+<p><b>10.</b> E déste signaes e prodigios a Pharaó, e a todos os seus servos, e a todo o povo da sua terra; porque soubeste que soberbamente os trataram; e assim te adquiriste nome, como hoje se vê.</p>
+<p><b>11.</b> E o mar fendeste perante elles, e passaram pelo meio do mar, em secco: e lançaste os seus perseguidores nas profundezas, como uma pedra nas aguas violentas.</p>
+<p><b>12.</b> E os guiaste de dia por uma columna de nuvem, e de noite por uma columna de fogo, para os alumiares no caminho por onde haviam de ir.</p>
+<p><b>13.</b> E sobre o monte de Sinai desceste, e fallaste com elles desde os céus: e déste-lhes juizos rectos, e leis verdadeiras, estatutos e mandamentos bons.</p>
+<p><b>14.</b> E o teu sancto sabbado lhes fizeste saber: e preceitos, e estatutos, e lei lhes mandaste pelo ministerio de Moysés, teu servo.</p>
+<p><b>15.</b> E pão dos céus lhes déste na sua fome, e agua da penha lhes produziste na sua sêde: e lhes disseste que entrassem para possuirem a terra pela qual alçaste a tua mão, que lh’a havias de dar.</p>
+<p><b>16.</b> Porém elles e nossos paes se houveram soberbamente: e endureceram a sua cerviz, e não deram ouvidos aos teus mandamentos.</p>
+<p><b>17.</b> E recusaram ouvir-te, e não se lembraram das tuas maravilhas, que lhes fizeste, e endureceram a sua cerviz, e na sua rebellião levantaram um chefe, afim de voltarem para a sua servidão: porém tu, ó Deus perdoador, clemente e misericordioso, tardio em irar-te, e grande em beneficencia, comtudo os não desamparaste.</p>
+<p><b>18.</b> Ainda mesmo quando elles fizeram para si um bezerro de fundição, e disseram: Este é o teu Deus, que te tirou do Egypto; e commetteram grandes blasphemias:</p>
+<p><b>19.</b> Todavia tu, pela multidão das tuas misericordias, os não deixaste no deserto: a columna de nuvem nunca d’elles se apartou de dia, para os guiar pelo caminho, nem a columna de fogo de noite, para os alumiar: e isto pelo caminho por onde haviam de ir.</p>
+<p><b>20.</b> E déste o teu bom espirito, para os ensinar: e o teu manná não retiraste da sua bocca; e agua lhes déste na sua sêde.</p>
+<p><b>21.</b> De tal modo os sustentaste quarenta annos no deserto: falta nenhuma tiveram: os seus vestidos se não envelheceram, e os seus pés se não incharam.</p>
+<p><b>22.</b> Tambem lhes déste reinos e povos, e os repartiste em porções: e elles possuiram a terra de Sihon, a saber, a terra do rei d’Hesbon, e a terra d’Og, rei de Basan.</p>
+<p><b>23.</b> E multiplicaste os seus filhos como as estrellas do céu, e trouxeste-os á terra de que tinhas dito a seus paes que entrariam n’ella para a possuirem.</p>
+<p><b>24.</b> Assim entraram n’ella os filhos, e tomaram aquella terra: e abateste perante elles os moradores da terra, os cananeos, e lh’os entregaste na mão, como tambem os reis, e os povos da terra, para fazerem d’elles conforme á sua vontade.</p>
+<p><b>25.</b> E tomaram cidades fortes e terra grossa, e possuiram casas cheias de toda a fartura, cisternas cavadas, vinhas e olivaes, e arvores de mantimento, em abundancia: e comeram e se fartaram e engordaram, e viveram em delicias, pela tua grande bondade.</p>
+<p><b>26.</b> Porém se obstinaram, e se rebellaram contra ti, e lançaram a tua lei para traz das suas costas, e mataram os teus prophetas, que protestavam contra elles, para que voltassem para ti: assim fizeram grandes abominações.</p>
+<p><b>27.</b> Pelo que os entregaste na mão dos seus angustiadores, que os angustiaram: mas no tempo de sua angustia, clamando a ti, desde os céus tu ouviste; e segundo a tua grande misericordia lhes déste libertadores que os libertaram da mão de seus angustiadores.</p>
+<p><b>28.</b> Porém, em tendo repouso, tornavam a fazer o mal diante de ti: e tu os deixavas na mão dos seus inimigos, para que dominassem sobre elles; e convertendo-se elles, e clamando a ti, tu os ouviste desde os céus, e segundo a tua misericordia os livraste muitas vezes.</p>
+<p><b>29.</b> E protestaste contra elles, para que voltassem para a tua lei; porém elles se houveram soberbamente, e não deram ouvidos aos teus mandamentos, mas peccaram contra os teus juizos pelos quaes o homem que os fizer viverá; e te deram o hombro rebelde, e endureceram a sua cerviz, e não ouviram.</p>
+<p><b>30.</b> Porém estendeste a tua benignidade sobre elles por muitos annos, e protestaste contra elles pelo teu Espirito, pelo ministerio dos teus prophetas; porém elles não deram ouvidos: pelo que os entregaste na mão dos povos das terras.</p>
+<p><b>31.</b> Mas pela tua grande misericordia os não destruiste nem desamparaste: porque és um Deus clemente e misericordioso.</p>
+<p><b>32.</b> Agora pois, ó Deus nosso, ó Deus grande, poderoso e terrivel, que guardas o concerto e beneficencia, não tenhas em pouca conta todo o trabalho que nos alcançou a nós, aos nossos reis, aos nossos principes, e aos nossos sacerdotes, e aos nossos prophetas, e aos nossos paes, e a todo o teu povo, desde os dias dos reis da Assyria até ao dia de hoje.</p>
+<p><b>33.</b> Porém tu és justo em tudo quanto tem vindo sobre nós; porque tu tens obrado fielmente, e nós temos obrado impiamente.</p>
+<p><b>34.</b> E os nossos reis, os nossos principes, os nossos sacerdotes, e os nossos paes não guardaram a tua lei, e não deram ouvidos aos teus mandamentos e aos teus testemunhos, que protestaste contra elles.</p>
+<p><b>35.</b> Porque elles nem no seu reino, nem na muita abundancia de bens que lhes déste nem na terra espaçosa e gorda que déste diante d’elles, te serviram, nem se converteram de suas más obras.</p>
+<p><b>36.</b> Eis-que hoje somos servos: e até na terra que déste a nossos paes, para comerem o seu fructo e o seu bem, eis que somos servos n’ella.</p>
+<p><b>37.</b> E ella multiplica os seus productos para os reis, que pozeste sobre nós, por causa dos nossos peccados: e conforme a sua vontade dominam sobre os nossos corpos e sobre as nossas bestas; e estamos n’uma grande angustia.</p>
+<p><b>38.</b> E com tudo isto fizemos um firme concerto, e o escrevemos: e sellaram-n’o os nossos principes, os nossos levitas e os nossos sacerdotes.</p>
+<h3>Neemias 10</h3>
+<h4>Os nomes dos que sellaram o concerto.</h4>
+<p><b>1.</b> E os que sellaram foram Nehemias, o tirsatha, filho de Hacalias, e Zedekias,</p>
+<p><b>2.</b> Seraias, Azarias, Jeremias,</p>
+<p><b>3.</b> Pashur, Amarias, Malchias,</p>
+<p><b>4.</b> Hattus, Sebanias, Malluch,</p>
+<p><b>5.</b> Harim, Meremoth, Obadias,</p>
+<p><b>6.</b> Daniel, Ginnethon, Baruch,</p>
+<p><b>7.</b> Mesullum, Abias, Miamin,</p>
+<p><b>8.</b> Maasias, Bilgai, Semaias: estes foram os sacerdotes.</p>
+<p><b>9.</b> E os levitas: Jesué, filho de Azanias, Binnui, dos filhos de Henadad, Kadmiel,</p>
+<p><b>10.</b> E seus irmãos: Sebanias, Hodias, Kelita, Pelaias, Hanan,</p>
+<p><b>11.</b> Micha, Rehob, Hasabias,</p>
+<p><b>12.</b> Zacchur, Serebias, Sebanias,</p>
+<p><b>13.</b> Hodias, Bani, Beninu.</p>
+<p><b>14.</b> Os chefes do povo: Pareos, Pahat-moab, Elam, Zatthu, Bani,</p>
+<p><b>15.</b> Bunni, Asgad, Bebai,</p>
+<p><b>16.</b> Adonias, Bigvai, Adin,</p>
+<p><b>17.</b> Ater, Hiskias, Azur,</p>
+<p><b>18.</b> Hodias, Hasum, Besai,</p>
+<p><b>19.</b> Hariph, Anathoth, Nebai,</p>
+<p><b>20.</b> Magpias, Mesullum, Hezir,</p>
+<p><b>21.</b> Mezezabeel, Zadok, Jaddua,</p>
+<p><b>22.</b> Pelatias, Hanan, Anaias,</p>
+<p><b>23.</b> Hoseas, Hananias, Hassub,</p>
+<p><b>24.</b> Hollohes, Pilha, Sobek,</p>
+<p><b>25.</b> Rehum, Hasabna, Maaseias;</p>
+<p><b>26.</b> E Ahias, Hanan, Anan,</p>
+<p><b>27.</b> Malluch, Harim, Baana.</p>
+<p><b>28.</b> E o resto do povo, os sacerdotes, os levitas, os porteiros, os cantores, os nethineos, todos os que se tinham separado dos povos das terras para a lei de Deus, suas mulheres, seus filhos, e suas filhas; todos os sabios e entendidos;</p>
+<p><b>29.</b> Firmemente adheriam a seus irmãos os mais nobres de entre elles, e convieram n’um anathema e n’um juramento, de que andariam na lei de Deus, que foi dada pelo ministerio de Moysés, servo de Deus; e de que guardariam e fariam todos os mandamentos do Senhor, nosso Senhor, e os seus juizos e os seus estatutos;</p>
+<p><b>30.</b> E que não dariamos as nossas filhas aos povos da terra, nem tomariamos as filhas d’elles para os nossos filhos.</p>
+<p><b>31.</b> E que, trazendo os povos da terra no dia de sabbado algumas fazendas, e qualquer grão para venderem, não a tomariamos d’elles no sabbado, nem no dia sanctificado: e livre deixariamos o anno setimo, e toda e qualquer cobrança.</p>
+<p><b>32.</b> Tambem nos pozemos preceitos, impondo-nos cada anno a terça parte d’um siclo, para o ministerio da casa do nosso Deus;</p>
+<p><b>33.</b> Para os pães da proposição, e para a continua offerta de manjares, e para o continuo holocausto dos sabbados, das luas novas, para as festas solemnes, e para as coisas sagradas, e para os sacrificios pelo peccado, para reconciliar a Israel, e para toda a obra da casa do nosso Deus.</p>
+<p><b>34.</b> Tambem lançámos as sortes entre os sacerdotes, levitas, e o povo, ácerca da offerta da lenha que se havia de trazer á casa do nosso Deus, segundo as casas de nossos paes, a tempos determinados, de anno em anno, para se queimar sobre o altar do Senhor nosso Deus, como está escripto na lei.</p>
+<p><b>35.</b> Que tambem trariamos as primeiras novidades da nossa terra, e todos os primeiros fructos de todas as arvores, de anno em anno, á casa do Senhor.</p>
+<p><b>36.</b> E os primogenitos dos nossos filhos, e os das nossas bestas, como está escripto na lei: e que os primogenitos das nossas vaccas e das nossas ovelhas trariamos á casa do nosso Deus, aos sacerdotes, que ministram na casa do nosso Deus.</p>
+<p><b>37.</b> E que as primicias da nossa massa, e as nossas offertas alçadas, e o fructo de toda a arvore, o mosto e o azeite, trariamos aos sacerdotes, ás camaras da casa do nosso Deus; e os dizimos da nossa terra aos levitas: e que os levitas pagariam os dizimos em todas as cidades da nossa lavoura.</p>
+<p><b>38.</b> E que o sacerdote, filho de Aarão, estaria com os levitas quando os levitas recebessem os dizimos, e que os levitas trariam os dizimos dos dizimos á casa do nosso Deus, ás camaras da casa do thesouro.</p>
+<p><b>39.</b> Porque áquellas camaras os filhos de Israel e os filhos de Levi devem trazer offertas alçadas do grão, do mosto e do azeite: porquanto ali estão os vasos do sanctuario, como tambem os sacerdotes que ministram, e os porteiros, e os cantores: e que assim não desamparariamos a casa do nosso Deus.</p>
+<h3>Neemias 11</h3>
+<h4>Relação dos que habitaram em Jerusalem.</h4>
+<p><b>1.</b> E os principes do povo habitaram em Jerusalem, porém o resto do povo lançou sortes, para tirar um de dez, que habitasse na sancta cidade de Jerusalem, e as nove partes nas outras cidades.</p>
+<p><b>2.</b> E o povo bemdisse a todos os homens que voluntariamente se offereciam para habitarem em Jerusalem.</p>
+<p><b>3.</b> E estes são os chefes da provincia, que habitaram em Jerusalem (porém nas cidades de Judah habitou cada um na sua possessão, nas suas cidades, Israel, os sacerdotes, e os levitas, e os nethineos, e os filhos dos servos de Salomão):</p>
+<p><b>4.</b> Habitaram pois em Jerusalem alguns dos filhos de Judah e dos filhos de Benjamin: dos filhos de Judah, Athaias, filho d’Uzias, filho de Zacharias, filho de Amarias, filho de Sephatias, filho de Mahalaleel, dos filhos de Peres;</p>
+<p><b>5.</b> E Maaseias, filho de Baruch, filho de Col-hose, filho d’Hazaias, filho d’Adaias, filho de Joiarib, filho de Zacharias, filho de Siloni.</p>
+<p><b>6.</b> Todos os filhos de Peres, que habitaram em Jerusalem, foram quatrocentos e sessenta e oito homens valentes.</p>
+<p><b>7.</b> E estes são os filhos de Benjamin: Sallu, filho de Messullam, filho de Joed, filho de Pedaias, filho de Kolaias, filho de Maaseias, filho d’Ithiel, filho de Jesaias.</p>
+<p><b>8.</b> E depois d’elle Gabbai, Sallai: novecentos e vinte e oito.</p>
+<p><b>9.</b> E Joel, filho de Zichri, superintendente sobre elles: e Judah, filho de Senua, segundo sobre a cidade.</p>
+<p><b>10.</b> Dos sacerdotes: Jedaias, filho de Joiarib, Jachin,</p>
+<p><b>11.</b> Seraias, filho d’Hilkias, filho de Mesullam, filho de Zadok, filho de Meraioth, filho d’Ahitub, maioral da casa de Deus.</p>
+<p><b>12.</b> E seus irmãos, que faziam a obra na casa, oitocentos e vinte e dois: e Adaias, filho de Jeroham, filho de Pelalias, filho de Amsi, filho de Zacharias, filho de Pashur, filho de Malchias.</p>
+<p><b>13.</b> E seus irmãos, cabeças dos paes, duzentos e quarenta e dois; e Amasai, filho d’Azareel, filho d’Ahazai, filho de Mesillemoth, filho d’Immer.</p>
+<p><b>14.</b> E os irmãos d’elles, varões valentes, cento e vinte e oito, e superintendente sobre elles Zabdiel, filho de Gedolim.</p>
+<p><b>15.</b> E dos levitas: Semaias, filho d’Hassub, filho d’Azrikam, filho d’Hasabias, filho de Buni;</p>
+<p><b>16.</b> E Sabbethai, e Jozabad, dos cabeças dos levitas, presidiam sobre a obra de fóra da casa de Deus;</p>
+<p><b>17.</b> E Matthanias, filho de Micha, filho de Zabdi, filho d’Asaph, o cabeça, que começava a dar graças na oração, e Bakbukias, o segundo de seus irmãos: depois Abda, filho de Sammua, filho de Galal, filho de Jeduthun.</p>
+<p><b>18.</b> Todos os levitas na sancta cidade, foram duzentos e oitenta e quatro.</p>
+<p><b>19.</b> E os porteiros, Akkub, Talmon, com seus irmãos, os guardas das portas, cento e setenta e dois.</p>
+<h4>Dos que habitaram nas cidades de Judah.</h4>
+<p><b>20.</b> E o resto d’Israel, dos sacerdotes e levitas, esteve em todas as cidades de Judah, cada um na sua herdade.</p>
+<p><b>21.</b> E os nethineos habitaram em Ophel; e Ziha e Gispa presidiam sobre os nethineos.</p>
+<p><b>22.</b> E o superintendente dos levitas em Jerusalem foi Uzzi, filho de Bani, filho d’Hasabias, filho de Matthanias, filho de Micha: dos filhos d’Asaph os cantores, no serviço da casa de Deus.</p>
+<p><b>23.</b> Porque havia um mandado do rei ácerca d’elles: a saber, uma certa porção para os cantores, cada qual no seu dia.</p>
+<p><b>24.</b> E Petahias, filho de Mesezabeel, dos filhos de Zerah, filho de Judah, estava á mão do rei, em todos os negocios do povo.</p>
+<p><b>25.</b> E nas aldeias, nas suas terras, alguns dos filhos de Judah habitaram em Kiriath-arba, e nos logares da sua jurisdicção; e em Dibon, e nos logares da sua jurisdicção; e em Jekabseel, e nas suas aldeias,</p>
+<p><b>26.</b> E em Jesua, e em Molada, e em Beth-pelet,</p>
+<p><b>27.</b> E em Hasar-sual, e em Berseba, e nos logares da sua jurisdicção,</p>
+<p><b>28.</b> E em Siclag, e em Mechona, e nos logares da sua jurisdicção,</p>
+<p><b>29.</b> E em En-rimmon, e em Zora, e em Jarmuth;</p>
+<p><b>30.</b> Em Zanoah, Adullam, e nas suas aldeias; em Lachis, e nas suas terras; em Azaka, e nos logares da sua jurisdicção: acamparam-se desde Berseba até ao valle de Hinnom.</p>
+<p><b>31.</b> E os filhos de Benjamin, de Geba, habitaram em Michmas, e Aia, e Beth-el, e nos logares da sua jurisdicção,</p>
+<p><b>32.</b> E em Anathoth, em Nob, em Anania,</p>
+<p><b>33.</b> Em Hasor, em Rama, em Gitthaim,</p>
+<p><b>34.</b> Em Hadid, em Zeboim, em Neballat,</p>
+<p><b>35.</b> Em Lod, e em Ono, no valle dos artifices.</p>
+<p><b>36.</b> E alguns dos levitas nos repartimentos de Judah e de Benjamin.</p>`,
+  132: `<h3>Neemias 12</h3>
+<h4>Os sacerdotes que vieram para Jerusalem com Zorobabel.</h4>
+<p><b>1.</b> Estes são sacerdotes e levitas que subiram com Zorobabel, filho de Sealthiel, e com Jesué: Seraias, Jeremias, Esdras,</p>
+<p><b>2.</b> Amarias, Malluch, Hattus,</p>
+<p><b>3.</b> Sechanias, Rehun, Meremoth,</p>
+<p><b>4.</b> Iddo, Ginnethoi, Abias,</p>
+<p><b>5.</b> Miamin, Maadias, Bilga,</p>
+<p><b>6.</b> Semaias, e Joiarib, Jedaias,</p>
+<p><b>7.</b> Sallu, Amok, Hilkias, Jedaias: estes foram os chefes dos sacerdotes e de seus irmãos, nos dias de Jesué.</p>
+<p><b>8.</b> E foram os levitas: Jesué, Binnui, Kadmiel, Serebias, Judah, Matthanias: este e seus irmãos presidiam sobre os louvores.</p>
+<p><b>9.</b> E Bakbukias e Uni, seus irmãos, defronte d’elle, nas guardas.</p>
+<p><b>10.</b> E Jesué gerou a Joaquim, e Joaquim gerou a Eliasib, e Eliasib gerou a Joiada,</p>
+<p><b>11.</b> E Joiada gerou a Jonathan, e Jonathan gerou a Jaddua.</p>
+<p><b>12.</b> E nos dias de Joaquim foram sacerdotes, cabeças dos paes: de Seraias, Meraias; de Jeremias, Hananias;</p>
+<p><b>13.</b> D’Esdras, Messullam; de Amarias, Johanan;</p>
+<p><b>14.</b> De Melichu, Jonathan; de Sebanias, José;</p>
+<p><b>15.</b> D’Harim, Adna; de Meraioth, Helkai;</p>
+<p><b>16.</b> D’Iddo, Zacharias; de Ginnethon, Messullam;</p>
+<p><b>17.</b> D’Abias, Zichri; de Miamin e de Moadias, Piltai;</p>
+<p><b>18.</b> De Bilga, Sammua; de Semaias, Jonathan;</p>
+<p><b>19.</b> E de Joiarib, Matthenai; de Jedaias, Ezzi;</p>
+<p><b>20.</b> De Sallai, Kallai; de Amok, Eber;</p>
+<p><b>21.</b> D’Hilkias, Hasabias; de Jedaias, Nethanael.</p>
+<p><b>22.</b> Dos levitas foram nos dias d’Eliasib escriptos como cabeças de paes, Joiada, e Johnan, e Jaddua; como tambem os sacerdotes, até ao reinado de Dario o persa.</p>
+<p><b>23.</b> Os filhos de Levi escriptos como cabeças de paes no livro das chronicas, até aos dias de Johanan, filho d’Eliasib.</p>
+<p><b>24.</b> Foram pois os cabeças dos levitas: Hasabias, Serabias, e Jesué, filho de Kadmiel, e seus irmãos defronte d’elles, para louvarem e darem graças, segundo o mandado de David, homem de Deus: guarda contra guarda.</p>
+<p><b>25.</b> Matthanias, e Bakbukias, Obadias, Mesullam, Talmon, e Akkub, eram porteiros, que faziam a guarda ás thesourarias das portas.</p>
+<p><b>26.</b> Estes foram nos dias de Joaquim, filho de Jesué, o filho de Josadak; como tambem nos dias de Nehemias, o governador, e do sacerdote Esdras, o escriba.</p>
+<h4>A dedicação dos muros.</h4>
+<p><b>27.</b> E na dedicação dos muros de Jerusalem buscaram os levitas de todos os seus logares, para os trazerem, afim de fazerem a dedicação com alegrias, e com louvores, e com canto, psalterios, alaudes, e com harpas.</p>
+<p><b>28.</b> E assim ajuntaram os filhos dos cantores, tanto da campina dos arredores de Jerusalem, como das aldeias de Netophati;</p>
+<p><b>29.</b> Como tambem da casa de Gilgal, e dos campos de Gibeah, e Azmaveth: porque os cantores se edificaram aldeias nos arredores de Jerusalem.</p>
+<p><b>30.</b> E purificaram-se os sacerdotes e os levitas; e logo purificaram o povo, e as portas, e o muro.</p>
+<p><b>31.</b> Então fiz subir os principes de Judah sobre o muro, e ordenei dois grandes coros e procissões, um á mão direita sobre o muro da banda da porta do monturo.</p>
+<p><b>32.</b> E após elles ia Hosaias, e a metade dos principes de Judah,</p>
+<p><b>33.</b> E Azarias, Esdras, e Mesullam,</p>
+<p><b>34.</b> Judah, e Benjamin, e Semaias, e Jeremias.</p>
+<p><b>35.</b> E dos filhos dos sacerdotes, com trombetas: Zacharias, filho de Jonathan, o filho de Semaias, filho de Matthanias, filho de Michaias, filho de Zacchur, filho d’Asaph,</p>
+<p><b>36.</b> E seus irmãos, Semaias, e Azareel, Milalai, Gilalai, Maai, Nethanael, e Judah, e Hanani, com os instrumentos musicos de David, homem de Deus; e Esdras o escriba ia adiante d’elles.</p>
+<p><b>37.</b> Indo assim para a porta da fonte, e defronte d’elles, subiram as escadas da cidade de David pela subida do muro, desde cima da casa de David, até á porta das aguas, da banda do oriente.</p>
+<p><b>38.</b> E o coro segundo ia defronte, e eu após elle; e a metade do povo ia sobre o muro, desde a torre dos fornos, até á muralha larga;</p>
+<p><b>39.</b> E desde a porta d’Ephraim, e para a porta velha, e para a porta do peixe, e a torre d’Hananeel, e a torre de Mea, até á porta do gado; e pararam á porta da prisão.</p>
+<p><b>40.</b> Então ambos os coros pararam na casa de Deus; como tambem eu, e a metade dos magistrados comigo.</p>
+<p><b>41.</b> E os sacerdotes Eliakim, Maaseias, Miniamin, Michaias, Elioenai, Zacharias, e Hananias, com trombetas,</p>
+<p><b>42.</b> Como tambem, Maaseias, e Semaias, e Eleazar, e Uzzi, e Johanan, e Malchias, e Elam, e Ezer; e faziam-se ouvir os cantores, juntamente com Jezrahias, o superintendente.</p>
+<p><b>43.</b> E sacrificaram no mesmo dia grandes sacrificios, e se alegraram; porque Deus os alegrara com grande alegria; e até as mulheres e os meninos se alegraram, que a alegria de Jerusalem se ouviu até de longe.</p>
+<h4>O ministerio do templo.</h4>
+<p><b>44.</b> Tambem no mesmo dia se nomearam homens sobre as camaras, para os thesouros, para as offertas alçadas, para as primicias, e para os dizimos, para ajuntarem n’ellas, das terras das cidades, as partes da lei para os sacerdotes e para os levitas; porque Judah estava alegre por causa dos sacerdotes e dos levitas que assistiam ali.</p>
+<p><b>45.</b> E faziam a guarda do seu Deus, e a guarda da purificação; como tambem os cantores e porteiros, conforme ao mandado de David e de seu filho Salomão.</p>
+<p><b>46.</b> Porque já nos dias de David e Asaph, desde a antiguidade, havia cabeças dos cantores, e dos canticos de louvores, e d’acção de graças a Deus.</p>
+<p><b>47.</b> Pelo que todo o Israel, já nos dias de Zorobabel, nos dias de Nehemias, dava as partes dos cantores e dos porteiros a cada um no seu dia; e sanctificavam as porções aos levitas, e os levitas sanctificavam aos filhos d’Aarão.</p>
+<h3>Neemias 13</h3>
+<h4>Nehemias remove diversos abusos.</h4>
+<p><b>1.</b> N’aquelle dia leu-se no livro de Moysés, aos ouvidos do povo: e achou-se escripto n’elle que os ammonitas e os moabitas não entrassem jámais na congregação de Deus,</p>
+<p><b>2.</b> Porquanto não sairam ao encontro dos filhos d’Israel com pão e agua; antes alugaram contra elles a Balaão para os amaldiçoar; ainda que o nosso Deus converteu a maldição em benção.</p>
+<p><b>3.</b> Succedeu pois que, ouvindo elles esta lei, apartaram d’Israel toda a mistura.</p>
+<p><b>4.</b> E d’antes Eliasib, sacerdote, que presidia sobre a camara da casa do nosso Deus, se tinha aparentado com Tobias;</p>
+<p><b>5.</b> E fizera-lhe uma camara grande, onde d’antes se mettiam as offertas de manjares, o incenso, e os vasos, e os dizimos do grão, do mosto, e do azeite, que se ordenaram para os levitas, e cantores, e porteiros, como tambem a offerta alçada para os sacerdotes.</p>
+<p><b>6.</b> Porém em tudo isto não estava eu em Jerusalem; porque no anno trinta e dois de Artaxerxes, rei de Babylonia, vim eu ter com o rei; mas ao cabo de alguns dias tornei a alcançar licença do rei.</p>
+<p><b>7.</b> E vim a Jerusalem, e entendi o mal que Eliasib fizera para Tobias, fazendo-lhe uma camara nos pateos da casa de Deus.</p>
+<p><b>8.</b> O que muito me desagradou: de sorte que lancei todos os moveis da casa de Tobias fóra da camara.</p>
+<p><b>9.</b> E, ordenando-o eu, purificaram as camaras: e tornei a trazer ali os vasos da casa de Deus, com as offertas de manjares, e o incenso.</p>
+<p><b>10.</b> Tambem entendi que o quinhão dos levitas se lhes não dava: de maneira que os levitas e os cantores, que faziam a obra, tinham fugido cada um para a sua terra.</p>
+<p><b>11.</b> Então contendi com os magistrados, e disse: Porque se desamparou a casa de Deus? Porém eu os ajuntei, e os restaurei no seu posto.</p>
+<p><b>12.</b> Então todo o Judah trouxe os dizimos do grão, e do mosto, e do azeite aos celleiros.</p>
+<p><b>13.</b> E por thesoureiros puz sobre os celleiros a Selemias o sacerdote, e a Zadok o escrivão, e a Pedaias, d’entre os levitas; e á mão d’elles Hanan, filho de Zacchur, o filho de Matthanias: porque se tinham achado fieis: e se lhes encarregou a elles a distribuição para seus irmãos.</p>
+<p><b>14.</b> (Por isto, Deus meu, lembra-te de mim: e não risques as minhas beneficencias que eu fiz á casa de meu Deus e ás suas guardas.)</p>
+<p><b>15.</b> N’aquelles dias vi em Judah os que pisavam lagares ao sabbado e traziam feixes que carregavam sobre os jumentos; como tambem vinho, uvas e figos, e toda a casta de cargas, que traziam a Jerusalem no dia de sabbado; e protestei contra elles no dia em que vendiam mantimentos.</p>
+<p><b>16.</b> Tambem tyrios habitavam dentro, que traziam peixe, e toda a mercadoria, que no sabbado vendiam aos filhos de Judah, e em Jerusalem.</p>
+<p><b>17.</b> E contendi com os nobres de Judah, e lhes disse: Que mal é este que fazeis, e profanaes o dia de sabbado?</p>
+<p><b>18.</b> Porventura não fizeram vossos paes assim, e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? e vós ainda mais accrescentaes o ardor de sua ira sobre Israel, profanando o sabbado.</p>
+<p><b>19.</b> Succedeu pois que, dando as portas de Jerusalem já sombra antes do sabbado, ordenando-o eu, as portas se fecharam; e mandei que as não abrissem até passado o sabbado; e puz ás portas alguns de meus moços, para que carga nenhuma entrasse no dia de sabbado.</p>
+<p><b>20.</b> Então os negociantes e os vendedores de toda a mercadoria passaram a noite fóra de Jerusalem, uma ou duas vezes.</p>
+<p><b>21.</b> Protestei pois contra elles, e lhes disse: Porque passaes a noite defronte do muro? se outra vez o fizerdes, hei de lançar mão de vós: d’aquelle tempo em diante não vieram no sabbado.</p>
+<p><b>22.</b> Tambem disse aos levitas que se purificassem, e viessem guardar as portas, para sanctificar o sabbado. (N’isto tambem, Deus meu, lembra-te de mim; e perdoa-me segundo a abundancia da tua benignidade.)</p>
+<p><b>23.</b> Vi tambem n’aquelles dias judeos que tinham casado com mulheres asdoditas, ammonitas, e moabitas.</p>
+<p><b>24.</b> E seus filhos fallavam meio asdotita, e não podiam fallar judaico, senão segundo a lingua de cada povo.</p>
+<p><b>25.</b> E contendi com elles, e os amaldiçoei e espanquei alguns d’elles, e lhes arranquei os cabellos, e os fiz jurar por Deus, dizendo: Não dareis mais vossas filhas a seus filhos, e não tomareis mais suas filhas, nem para vossos filhos nem para vós mesmos.</p>
+<p><b>26.</b> Porventura não peccou n’isto Salomão, rei d’Israel, não havendo entre muitas gentes rei similhante a elle, e sendo amado de seu Deus, e pondo-o Deus rei sobre todo o Israel? e comtudo as mulheres estranhas o fizeram peccar.</p>
+<p><b>27.</b> E dar-vos-hiamos nós ouvidos, para fazermos todo este grande mal, prevaricando contra o nosso Deus, casando com mulheres estranhas?</p>
+<p><b>28.</b> Tambem um dos filhos de Joiada, filho d’Eliasib, o summo sacerdote, era genro de Sanballat, o horonita, pelo que o afugentei de mim.</p>
+<p><b>29.</b> Lembra-te d’elles, Deus meu, pois contaminaram o sacerdocio, como tambem o concerto do sacerdocio e dos levitas.</p>
+<p><b>30.</b> Assim os alimpei de todo o estranho, e ordenei as guardas dos sacerdotes e dos levitas, cada um na sua obra.</p>
+<p><b>31.</b> Como tambem para com as offertas da lenha em tempos determinados, e para com as primicias: lembra-te de mim, Deus meu, para bem.</p>
+<h3>Esther 1</h3>
+<h4>O banquete de Assuero.</h4>
+<p><b>1.</b> E succedeu nos dias de Assuero (este é aquelle Assuero que reinou desde a India até Ethiopia, sobre cento e vinte e sete provincias):</p>
+<p><b>2.</b> N’aquelles dias, assentando-se o rei Assuero sobre o throno do seu reino, que está na fortaleza de Susan,</p>
+<p><b>3.</b> No terceiro anno do seu reinado, fez um convite a todos os seus principes e seus servos (o poder da Persia e Media e os maiores senhores das provincias estavam perante elle),</p>
+<p><b>4.</b> Para mostrar as riquezas da gloria do seu reino, e o esplendor da sua excellente grandeza, por muitos dias, a saber: cento e oitenta dias.</p>
+<p><b>5.</b> E, acabados aquelles dias, fez o rei um convite a todo o povo que se achou na fortaleza de Susan, desde o maior até ao menor, por sete dias, no pateo do jardim do palacio real.</p>
+<p><b>6.</b> As tapeçarias eram de branco, verde, e azul celeste, pendentes de cordões de linho fino e purpura, e argolas de prata, e columnas de marmore: os leitos d’oiro e de prata, sobre um pavimento de porphyro, e de marmore, e d’alabastro, e de pedras preciosas.</p>
+<p><b>7.</b> E dava-se de beber em vasos d’oiro, e os vasos eram differentes uns dos outros; e havia muito vinho real, segundo o estado do rei.</p>
+<p><b>8.</b> E o beber era por lei, que ninguem forçasse a outro: porque assim o tinha ordenado o rei expressamente a todos os grandes da sua casa, que fizessem conforme á vontade de cada um.</p>
+<p><b>9.</b> Tambem a rainha Vasthi fez um convite ás mulheres, na casa real, que tinha o rei Assuero.</p>
+<h4>Vasthi, a rainha, recusa assistir ao banquete.</h4>
+<p><b>10.</b> E ao setimo dia, estando já o coração do rei alegre do vinho, mandou a Mehuman, Biztha, Harbona, Bigtha, e Abagtha, Zethar, e a Carchas, os sete eunuchos que serviam na presença do rei Assuero,</p>
+<p><b>11.</b> Que introduzissem na presença do rei a rainha Vasthi, com a corôa real, para mostrar aos povos e aos principes a sua formosura, porque era formosa á vista.</p>
+<p><b>12.</b> Porém a rainha Vasthi recusou vir conforme á palavra do rei, pela mão dos eunuchos; pelo que o rei muito se enfureceu, e ardeu n’elle a sua ira.</p>
+<p><b>13.</b> Então disse o rei aos sabios que entendiam dos tempos (porque assim se tratavam os negocios do rei na presença de todos os que sabiam a lei e o direito;</p>
+<p><b>14.</b> E os mais chegados a elle eram: Carsena, Sethar, Admatha, Tarsis, Meres, Marsena, Memuchan, os sete principes dos persas e dos medos, que viam a face do rei, e se assentavam os primeiros no reino).</p>
+<p><b>15.</b> Que, segundo a lei, se devia fazer da rainha Vasthi, por não haver feito o mandado do rei Assuero, pela mão dos eunuchos?</p>
+<p><b>16.</b> Então disse Memuchan na presença do rei e dos principes: Não sómente peccou contra o rei a rainha Vasthi, porém tambem contra todos os principes, e contra todos os povos que ha em todas as provincias do rei Assuero.</p>
+<p><b>17.</b> Porque a noticia d’este feito da rainha sairá a todas as mulheres, de modo que desprezarão a seus maridos aos seus olhos quando se disser: Mandou o rei Assuero que introduzissem á sua presença a rainha Vasthi, porém ella não veiu.</p>
+<p><b>18.</b> E n’este mesmo dia as princezas da Persia e da Media dirão o mesmo a todos os principes do rei, ouvindo o feito da rainha: e assim haverá assaz desprezo e indignação.</p>
+<p><b>19.</b> Se bem parecer ao rei, saia da sua parte um edicto real, e escreva-se nas leis dos persas e dos medos, e não se quebrante, a saber: que Vasthi não entre mais na presença do rei Assuero, e o rei dê o reino d’ella á sua companheira que seja melhor do que ella.</p>
+<p><b>20.</b> E, ouvindo-se o mandado, que o rei mandar em todo o seu reino (ainda que é grande), todas as mulheres darão honra a seus maridos, desde a maior até á menor.</p>
+<p><b>21.</b> E pareceram bem estas palavras aos olhos do rei e dos principes: e fez o rei conforme á palavra de Memuchan.</p>
+<p><b>22.</b> Então enviou cartas a todas as provincias do rei, a cada provincia segundo a sua escriptura, e a cada povo segundo a sua lingua: que cada homem fosse senhor em sua casa, e que se publicasse conforme á lingua do seu povo.</p>`,
+  133: `<h3>Esther 2</h3>
+<h4>Assuero casa com Esther.</h4>
+<p><b>1.</b> Passadas estas coisas, e apaziguado já o furor do rei Assuero, lembrou-se de Vasthi, e do que fizera, e do que se tinha decretado a seu respeito.</p>
+<p><b>2.</b> Então disseram os mancebos do rei, que lhe serviam: Busquem-se para o rei moças virgens, formosas á vista.</p>
+<p><b>3.</b> E ponha o rei commissarios em todas as provincias do seu reino, que ajuntem a todas as moças virgens, formosas á vista, na fortaleza de Susan, na casa das mulheres, debaixo da mão d’Hegai, eunucho do rei, guarda das mulheres, e dêem-se-lhes os seus enfeites.</p>
+<p><b>4.</b> E a moça que parecer bem aos olhos do rei, reine em logar de Vasthi. E isto pareceu bem aos olhos do rei, e assim fez.</p>
+<p><b>5.</b> Havia então um homem judeo na fortaleza de Susan, cujo nome era Mardoqueo, filho de Jair, filho de Simei, filho de Kis, homem benjamita,</p>
+<p><b>6.</b> Que fôra transportado de Jerusalem, com os transportados que foram transportados com Jechonias, rei de Judah, o qual transportara Nabucodonosor, rei de Babylonia.</p>
+<p><b>7.</b> Este criara a Hadassa (que é Esther, filha de seu tio), porque não tinha pae nem mãe: e era moça bella de parecer, e formosa á vista; e, morrendo seu pae e sua mãe, Mardoqueo a tomara por sua filha.</p>
+<p><b>8.</b> Succedeu pois que, divulgando-se o mandado do rei e a sua lei, e ajuntando-se muitas moças na fortaleza de Susan, debaixo da mão d’Hegai, tambem levaram Esther á casa do rei, debaixo da mão d’Hegai, guarda das mulheres.</p>
+<p><b>9.</b> E a moça pareceu formosa aos seus olhos, e alcançou graça perante elle; pelo que se apressurou com os seus enfeites, e em lhe dar os seus quinhões, como tambem em lhe dar sete moças de respeito da casa do rei; e a fez passar com as suas moças ao melhor logar da casa das mulheres.</p>
+<p><b>10.</b> Esther porém não declarou o seu povo e a sua parentela; porque Mardoqueo lhe tinha ordenado que o não declarasse.</p>
+<p><b>11.</b> E passeava Mardoqueo cada dia diante do pateo da casa das mulheres, para se informar de como Esther passava, e do que lhe succederia.</p>
+<p><b>12.</b> E, chegando já a vez de cada moça, para vir ao rei Assuero, depois que fôra feito a ella segundo a lei das mulheres, por doze mezes (porque assim se cumpriam os dias das suas purificações), seis mezes com oleo de myrrha, e seis mezes com especiarias, e com as coisas para a purificação das mulheres:</p>
+<p><b>13.</b> D’esta maneira pois entrava a moça ao rei: tudo quanto ella dizia se lhe dava, para se ir com aquillo da casa das mulheres á casa do rei:</p>
+<p><b>14.</b> Á tarde entrava, e pela manhã tornava á segunda casa das mulheres, debaixo da mão de Saasgaz, eunucho do rei, guarda das concubinas: não tornava mais ao rei, salvo se o rei a desejasse, e fosse chamada por nome.</p>
+<p><b>15.</b> Chegando pois a vez d’Esther, filha d’Abihail, tio de Mardoqueo (que a tomara por sua filha), para ir ao rei, coisa nenhuma pediu, senão o que disse Hegai, eunucho do rei, guarda das mulheres: e alcançava Esther graça aos olhos de todos quantos a viam.</p>
+<p><b>16.</b> Assim foi levada Esther ao rei Assuero, á sua casa real, no decimo mez, que é o mez de tebeth, no setimo anno do seu reinado.</p>
+<p><b>17.</b> E o rei amou a Esther mais do que a todas as mulheres, e alcançou perante elle graça e benevolencia mais do que todas as virgens: e poz a corôa real na sua cabeça, e a fez rainha em logar de Vasthi.</p>
+<p><b>18.</b> Então o rei fez um grande convite a todos os seus principes e aos seus servos, que era o convite d’Esther: e deu repouso ás provincias, e fez presentes segundo o estado do rei.</p>
+<p><b>19.</b> E ajuntando-se segunda vez as virgens, Mardoqueo estava assentado á porta do rei.</p>
+<p><b>20.</b> Esther porém não declarava a sua parentela e o seu povo, como Mardoqueo lhe ordenara; porque Esther fazia o mandado de Mardoqueo, como quando a criara.</p>
+<h4>Mardoqueo descobre uma conspiração.</h4>
+<p><b>21.</b> N’aquelles dias, assentando-se Mardoqueo á porta do rei, dois eunuchos do rei, dos guardas da porta, Bigthan e Theres, grandemente se indignaram, e procuraram pôr as mãos no rei Assuero.</p>
+<p><b>22.</b> E veiu isto ao conhecimento de Mardoqueo, e elle fez saber á rainha Esther, e Esther o disse ao rei, em nome de Mardoqueo.</p>
+<p><b>23.</b> E inquiriu-se o negocio, e se descobriu, e ambos foram enforcados n’uma forca: e foi escripto nas chronicas perante o rei.</p>
+<h3>Esther 3</h3>
+<h4>Haman é exaltado, e cria odio a Mardoqueo.</h4>
+<p><b>1.</b> Depois d’estas coisas o rei Assuero engrandeceu a Haman, filho d’Hammedatha, agagita, e o exaltou: e poz o seu assento acima de todos os principes que estavam com elle.</p>
+<p><b>2.</b> E todos os servos do rei, que estavam á porta do rei, se inclinavam e se prostravam perante Haman; porque assim tinha ordenado o rei ácerca d’elle: porém Mardoqueo não se inclinava nem se prostrava.</p>
+<p><b>3.</b> Então os servos do rei, que estavam á porta do rei, disseram a Mardoqueo: Porque traspassas o mandado do rei?</p>
+<p><b>4.</b> Succedeu pois que, dizendo-lhe elles isto de dia em dia, e não lhes dando elle ouvidos, o fizeram saber a Haman, para verem se as palavras de Mardoqueo se sustentariam, porque elle lhes tinha declarado que era judeo.</p>
+<p><b>5.</b> Vendo pois Haman que Mardoqueo se não inclinava nem se prostrava diante d’elle, Haman se encheu de furor.</p>
+<p><b>6.</b> Porém em seus olhos teve em pouco de pôr as mãos só em Mardoqueo (porque lhe haviam declarado o povo de Mardoqueo); Haman pois procurou destruir a todos os judeos que havia em todo o reino d’Assuero, ao povo de Mardoqueo.</p>
+<h4>Haman pretende matar todos os judeos.</h4>
+<p><b>7.</b> No primeiro mez (que é o mez de nisan), no anno duodecimo do rei Assuero, se lançou pur, isto é, sorte, perante Haman, de dia em dia, e de mez em mez, até ao duodecimo mez, que é o mez d’adar.</p>
+<p><b>8.</b> E Haman disse ao rei Assuero: Ha um povo espargido e dividido entre os povos em todas as provincias do teu reino, cujas leis são differentes das leis de todos os povos, e tão pouco fazem as leis do rei; pelo que não convém ao rei deixal-os ficar.</p>
+<p><b>9.</b> Se bem parecer ao rei, escreva-se que os matem: e eu porei nas mãos dos que fizerem a obra dez mil talentos de prata, para que se mettam nos thesouros do rei.</p>
+<p><b>10.</b> Então tirou o rei o seu annel da sua mão, e o deu a Haman, filho d’Hammedatha, agagita, adversario dos judeos.</p>
+<p><b>11.</b> E disse o rei a Haman: Essa prata te é dada, como tambem esse povo, para fazeres d’elle o que bem parecer aos teus olhos.</p>
+<p><b>12.</b> Então chamaram os escrivães do rei no primeiro mez, no dia treze do mesmo, e conforme a tudo quanto Haman mandou se escreveu aos principes do rei, e aos governadores que havia sobre cada provincia, e aos principaes de cada povo; a cada provincia segundo a sua escriptura, e a cada povo segundo a sua lingua; em nome do rei Assuero se escreveu, e com o annel do rei se sellou.</p>
+<p><b>13.</b> E as cartas se enviaram pela mão dos correios a todas as provincias do rei, que destruissem, matassem, e lançassem a perder a todos os judeos desde o moço até ao velho, creanças e mulheres, em um mesmo dia, a treze do duodecimo mez (que é o mez d’adar), e que saqueassem o seu despojo.</p>
+<p><b>14.</b> Uma copia do escripto que se proclamasse lei em cada provincia era publicada a todos os povos, para que estivessem preparados para aquelle dia.</p>
+<p><b>15.</b> Os correios, pois, impellidos pela palavra do rei, sairam, e a lei se proclamou na fortaleza de Susan; e o rei e Haman se assentaram a beber; porém a cidade de Susan estava confusa.</p>
+<h3>Esther 4</h3>
+<h4>A consternação e tristeza dos judeos.</h4>
+<p><b>1.</b> Quando Mardoqueo soube tudo quanto havia passado, rasgou Mardoqueo os seus vestidos, e vestiu-se de um sacco com cinza, e saiu pelo meio da cidade, e clamou com grande e amargo clamor;</p>
+<p><b>2.</b> E chegou até diante da porta do rei: porque ninguem vestido de sacco podia entrar pelas portas do rei.</p>
+<p><b>3.</b> E em todas as provincias aonde a palavra do rei e a sua lei chegava, havia entre os judeos grande luto, com jejum, e choro, e lamentação: e muitos estavam deitados em sacco e em cinza.</p>
+<p><b>4.</b> Então vieram as moças de Esther, e os seus eunuchos, e fizeram-lh’o saber, do que a rainha muito se doeu: e mandou vestidos para vestir a Mardoqueo, e tirar-lhe o seu sacco; porém elle os não acceitou.</p>
+<p><b>5.</b> Então Esther chamou a Hathach (um dos eunuchos do rei, que este tinha posto na presença d’ella), e deu-lhe mandado para Mardoqueo; para saber que era aquillo; e para quê.</p>
+<p><b>6.</b> E, saindo Hathach a Mardoqueo, á praça da cidade, que estava diante da porta do rei,</p>
+<p><b>7.</b> Mardoqueo lhe fez saber tudo quanto lhe tinha succedido; como tambem a offerta da prata, que Haman dissera que daria para os thesouros do rei, pelos judeos, para os lançar a perder.</p>
+<p><b>8.</b> Tambem lhe deu a copia da lei escripta, que se publicara em Susan, para os destruir, para a mostrar a Esther, e a fazer saber: e para lhe ordenar que, se fosse ter com o rei, e lhe pedisse e supplicasse na sua presença pelo seu povo.</p>
+<p><b>9.</b> Veiu pois Hathach, e fez saber a Esther as palavras de Mardoqueo.</p>
+<p><b>10.</b> Então disse Esther a Hathach, e mandou-lhe dizer a Mardoqueo:</p>
+<p><b>11.</b> Todos os servos do rei, e o povo das provincias do rei, bem sabem que todo o homem ou mulher que entrar no pateo interior ao rei sem ser chamado não ha senão uma sentença, que morra, salvo se o rei estender para elle o sceptro d’oiro, para que viva; e eu estes trinta dias não sou chamada para entrar ao rei.</p>
+<p><b>12.</b> E fizeram saber a Mardoqueo as palavras d’Esther.</p>
+<p><b>13.</b> Então disse Mardoqueo que tornassem a dizer a Esther: Não imagines em teu animo que escaparás na casa do rei, mais do que todos os outros judeos.</p>
+<p><b>14.</b> Porque, se de todo te calares n’este tempo, soccorro e livramento d’outra parte sairá para os judeos, mas tu e a casa de teu pae perecereis: e quem sabe se para tal tempo como este chegaste a este reino?</p>
+<p><b>15.</b> Então disse Esther que tornassem a dizer a Mardoqueo:</p>
+<p><b>16.</b> Vae, ajunta a todos os judeos que se acharem em Susan, e jejuae por mim, e não comaes nem bebaes por tres dias, nem de dia nem de noite, e eu e as minhas moças tambem assim jejuaremos: e assim entrarei a ter com o rei, ainda que não é segundo a lei; e, perecendo, pereça.</p>
+<p><b>17.</b> Então Mardoqueo foi, e fez conforme a tudo quanto Esther lhe ordenou.</p>`,
+  134: `<h3>Esther 5</h3>
+<h4>Esther entra á presença do rei, e convida-o, e a Haman, para dois banquetes.</h4>
+<p><b>1.</b> Succedeu pois que ao terceiro dia Esther se vestiu de seus vestidos reaes, e se poz no pateo interior da casa do rei, defronte do aposento do rei: e o rei estava assentado sobre o seu throno real, na casa real defronte da porta do aposento.</p>
+<p><b>2.</b> E succedeu que, vendo o rei a rainha Esther, que estava no pateo, alcançou graça aos seus olhos, que o rei apontou para Esther com o sceptro d’oiro, que tinha na sua mão, e Esther chegou, e tocou a ponta do sceptro.</p>
+<p><b>3.</b> Então o rei lhe disse: Que é o que tens, rainha Esther? ou qual é a tua petição? até metade do reino se te dará:</p>
+<p><b>4.</b> E disse Esther: Se bem parecer ao rei, venha o rei e Haman hoje ao convite que lhe tenho preparado.</p>
+<p><b>5.</b> Então disse o rei: Fazei apressar a Haman, que faça o mandado d’Esther. Vindo pois o rei e Haman ao banquete, que Esther tinha preparado,</p>
+<p><b>6.</b> Disse o rei a Esther, no banquete do vinho: Qual é a tua petição? e se te dará: e qual é o teu requerimento? e se fará ainda até metade do reino.</p>
+<p><b>7.</b> Então respondeu Esther, e disse: Minha petição e requerimento é:</p>
+<p><b>8.</b> Se achei graça aos olhos do rei, e se bem parecer ao rei conceder-me a minha petição, e outorgar-me o meu requerimento, venha o rei com Haman ao banquete que lhes hei de preparar, e ámanhã farei conforme ao mandado do rei.</p>
+<p><b>9.</b> Então saiu Haman n’aquelle dia alegre e de bom animo: porém, vendo Haman a Mardoqueo á porta do rei, e que não se levantara nem se movera por elle, então Haman se encheu de furor contra Mardoqueo.</p>
+<p><b>10.</b> Haman porém se refreou, e veiu á sua casa: e enviou, e mandou vir os seus amigos, e a Zeres sua mulher.</p>
+<p><b>11.</b> E contou-lhes Haman a gloria das suas riquezas e a multidão de seus filhos, e tudo em que o rei o tinha engrandecido, e o em que o tinha exaltado sobre os principes e servos do rei.</p>
+<p><b>12.</b> Disse mais Haman: Tão pouco a rainha Esther a ninguem fez vir com o rei ao banquete que tinha preparado, senão a mim: e tambem para ámanhã estou convidado por ella juntamente com o rei.</p>
+<p><b>13.</b> Porém tudo isto me não satisfaz, emquanto vir o judeo Mardoqueo assentado á porta do rei.</p>
+<p><b>14.</b> Então lhe disse Zeres, sua mulher, e todos os seus amigos: Faça-se uma forca de cincoenta covados d’altura, e ámanhã dize ao rei que enforquem n’ella Mardoqueo, e então entra com o rei alegre ao convite. E este conselho bem pareceu a Haman, e mandou fazer a forca.</p>
+<h3>Esther 6</h3>
+<h4>O rei lê as chronicas e determina honrar Mardoqueo.</h4>
+<p><b>1.</b> N’aquella mesma noite fugiu o somno do rei: então mandou trazer o livro das memorias das chronicas, e se leram diante do rei.</p>
+<p><b>2.</b> E achou-se escripto que Mardoqueo tinha dado noticia de Bigthan e de Teres, dois eunuchos do rei, dos da guarda da porta, que procuraram pôr as mãos no rei Assuero.</p>
+<p><b>3.</b> Então disse o rei: Que honra e magnificencia se fez por isto a Mardoqueo? E os mancebos do rei, seus servos, disseram: Coisa nenhuma se lhe fez.</p>
+<p><b>4.</b> Então disse o rei: Quem está no pateo? E Haman tinha entrado no pateo exterior do rei, para dizer ao rei que enforcassem a Mardoqueo na forca que lhe tinha preparado.</p>
+<p><b>5.</b> E os mancebos do rei lhe disseram: Eis que Haman está no pateo. E disse o rei que entrasse.</p>
+<p><b>6.</b> E, entrando Haman, o rei lhe disse: Que se fará ao homem de cuja honra o rei se agrada? Então Haman disse no seu coração: De quem se agradará o rei para lhe fazer honra mais do que a mim?</p>
+<p><b>7.</b> Pelo que disse Haman ao rei: O homem de cuja honra o rei se agrada,</p>
+<p><b>8.</b> Traga o vestido real de que o rei se costuma vestir, como tambem o cavallo em que o rei costuma andar montado, e ponha-se-lhe a corôa real na sua cabeça;</p>
+<p><b>9.</b> E entregue-se o vestido e o cavallo, á mão d’um dos principes do rei, dos maiores senhores, e vistam d’elle aquelle homem de cuja honra se agrada: e levem-n’o a cavallo pelas ruas da cidade, e apregôe-se diante d’elle: Assim se fará ao homem de cuja honra o rei se agrada!</p>
+<p><b>10.</b> Então disse o rei a Haman: Apressa-te, toma o vestido e o cavallo, como disseste, e faze assim para com o judeo Mardoqueo, que está assentado á porta do rei; e coisa nenhuma deixes cair de tudo quanto disseste.</p>
+<p><b>11.</b> E Haman tomou o vestido e o cavallo, e vestiu a Mardoqueo, e o levou a cavallo pelas ruas da cidade, e apregoou diante d’elle: Assim se fará ao homem de cuja honra o rei se agrada!</p>
+<p><b>12.</b> Depois d’isto Mardoqueo voltou para a porta do rei: porém Haman se retirou correndo a sua casa, anojado, e coberta a cabeça.</p>
+<p><b>13.</b> E contou Haman a Zeres, sua mulher, e a todos os seus amigos, tudo quanto lhe tinha succedido. Então os seus sabios, e Zeres, sua mulher, lhe disseram: Se Mardoqueo, diante de quem já começaste a cair, é da semente dos judeos, não prevalecerás contra elle, antes certamente cairás perante elle.</p>
+<p><b>14.</b> Estando elles ainda fallando com elle, chegaram os eunuchos do rei, e se apressaram a levar Haman ao banquete que Esther preparara.</p>
+<h3>Esther 7</h3>
+<h4>Esther denuncia Haman.</h4>
+<p><b>1.</b> Vindo pois o rei com Haman, para beber com a rainha Esther,</p>
+<p><b>2.</b> Disse tambem o rei a Esther no segundo dia, no banquete do vinho: Qual é a tua petição, rainha Esther? e se te dará: e qual é o teu requerimento? até metade do reino, se fará.</p>
+<p><b>3.</b> Então respondeu a rainha Esther, e disse: Se, ó rei, achei graça aos teus olhos, e se bem parecer ao rei, dê-se-me a minha vida como minha petição, e o meu povo como meu requerimento.</p>
+<p><b>4.</b> Porque estamos vendidos, eu e o meu povo, para nos destruirem, matarem, e lançarem a perder: se ainda por servos e por servas nos vendessem, calar-me-hia; ainda que o oppressor não recompensaria a perda do rei.</p>
+<p><b>5.</b> Então fallou o rei Assuero, e disse á rainha Esther: Quem é esse? e onde está esse, cujo coração o instigou a assim fazer?</p>
+<p><b>6.</b> E disse Esther: O homem, o oppressor, e o inimigo, é este mau Haman. Então Haman se perturbou perante o rei e a rainha.</p>
+<p><b>7.</b> E o rei no seu furor se levantou do banquete do vinho para o jardim do palacio; e Haman se poz em pé, para rogar á rainha Esther pela sua vida; porque viu que já o mal lhe era determinado pelo rei.</p>
+<p><b>8.</b> Tornando pois o rei do jardim do palacio á casa do banquete do vinho, Haman tinha caido prostrado sobre o leito em que estava Esther. Então disse o rei: Porventura quereria elle tambem forçar a rainha perante mim n’esta casa? Saindo esta palavra da bocca do rei, cobriram a Haman o rosto.</p>
+<p><b>9.</b> Então disse Harbona, um dos eunuchos que serviam diante do rei: Eis aqui tambem a forca de cincoenta covados de altura que Haman fizera para Mardoqueo, que fallara para bem do rei, está junto á casa de Haman. Então disse o rei: Enforcae-o n’ella.</p>
+<p><b>10.</b> Enforcaram pois a Haman na forca, que elle tinha preparado para Mardoqueo. Então o furor do rei se aplacou.</p>`,
+  135: `<h3>Esther 8</h3>
+<h4>O rei concede a Mardoqueo um edicto em favor dos judeos.</h4>
+<p><b>1.</b> N’aquelle mesmo dia deu o rei Assuero á rainha Esther a casa d’Haman, inimigo dos judeos: e Mardoqueo veiu perante o rei; porque Esther tinha declarado o que lhe era.</p>
+<p><b>2.</b> E tirou o rei o seu annel, que tinha tomado a Haman, e o deu a Mardoqueo. E Esther ordenou a Mardoqueo sobre a casa d’Haman.</p>
+<p><b>3.</b> Fallou mais Esther perante o rei, e se lhe lançou aos pés: e chorou, e lhe supplicou que revogasse a maldade d’Haman, o agagita, e o seu intento que tinha intentado contra os judeos.</p>
+<p><b>4.</b> E estendeu o rei para Esther o sceptro de oiro. Então Esther se levantou, e se poz em pé perante o rei,</p>
+<p><b>5.</b> E disse: Se bem parecer ao rei, e se eu achei graça perante elle, e se este negocio é recto diante do rei, e se eu lhe agrado aos seus olhos, escreva-se que se revoguem as cartas e o intento d’Haman filho d’Hammedatha, o agagita, as quaes elle escreveu para lançar a perder os judeos, que ha em todas as provincias do rei.</p>
+<p><b>6.</b> Porque como poderei ver o mal que sobrevirá ao meu povo? e como poderei ver a perdição da minha geração?</p>
+<p><b>7.</b> Então disse o rei Assuero á rainha Esther e ao judeo Mardoqueo: Eis-que dei a Esther a casa de Haman, e a elle enforcaram n’uma forca, porquanto quizera pôr as mãos nos judeos.</p>
+<p><b>8.</b> Escrevei pois aos judeos, como parecer bem aos vossos olhos, em nome do rei, e sellae-o com o annel do rei; porque a escriptura que se escreve em nome do rei, e se sella com o annel do rei, não é para revogar.</p>
+<p><b>9.</b> Então foram chamados os escrivães do rei, n’aquelle mesmo tempo, e no mez terceiro (que é o mez de sivan), aos vinte e tres do mesmo, e se escreveu conforme a tudo quanto ordenou Mardoqueo aos judeos, como tambem aos satrapas, e aos governadores, e aos maioraes das provincias, que se estendem da India até Ethiopia, cento e vinte e sete provincias, a cada provincia segundo a sua escriptura, e a cada povo conforme a sua lingua: como tambem aos judeos segundo a sua escriptura, e conforme a sua lingua.</p>
+<p><b>10.</b> E se escreveu em nome do rei Assuero, e se sellou com o annel do rei: e se enviaram as cartas pela mão de correios a cavallo, e que cavalgavam sobre ginetes, e sobre mulas e filhos de eguas.</p>
+<p><b>11.</b> Que o rei concedia aos judeos, que havia em cada cidade, que se ajuntassem, e se dispozessem para defenderem as suas vidas: para destruirem, matarem e assolarem a todas as forças do povo e provincia que com elles apertassem, creanças e mulheres, e que se saqueassem os seus despojos,</p>
+<p><b>12.</b> N’um mesmo dia, em todas as provincias do rei Assuero, no dia treze do duodecimo mez, que é o mez d’adar.</p>
+<p><b>13.</b> E a copia da carta foi que uma ordem se annunciaria em todas as provincias, publicamente a todos os povos, para que os judeos estivessem preparados para aquelle dia, para se vingarem dos seus inimigos.</p>
+<p><b>14.</b> Os correios sobre ginetes e mulas apressuradamente sairam, impellidos pela palavra do rei: e foi publicada esta ordem na fortaleza de Susan.</p>
+<p><b>15.</b> Então Mardoqueo saiu da presença do rei com um vestido real azul celeste e branco, como tambem com uma grande corôa d’oiro, e com uma capa de linho fino e purpura, e a cidade de Susan jubilou e se alegrou.</p>
+<p><b>16.</b> E para os judeos houve luz, e alegria, e gozo, e honra.</p>
+<p><b>17.</b> Tambem em toda a provincia, e em toda a cidade, aonde chegava a palavra do rei e a sua ordem, havia entre os judeos alegria, e gozo, convites e dias de folguedo: e muitos dos povos da terra se fizeram judeos; porque o temor dos judeos tinha caido sobre elles.</p>
+<h3>Esther 9</h3>
+<h4>Os judeos matam os seus inimigos.</h4>
+<p><b>1.</b> E no mez duodecimo, que é o mez d’adar, no dia treze do mesmo mez em que chegou a palavra do rei e a sua ordem para a executar, no dia em que os inimigos dos judeos esperavam assenhorear-se d’elles, succedeu o contrario, porque os judeos foram os que se assenhorearam dos seus aborrecedores.</p>
+<p><b>2.</b> Porque os judeos nas suas cidades, em todas as provincias do rei Assuero, se ajuntaram para pôr as mãos n’aquelles que procuravam o seu mal: e nenhum parou diante d’elles; porque o seu terror caiu sobre todos aquelles povos.</p>
+<p><b>3.</b> E todos os maioraes das provincias, e os satrapas, e os governadores, e os que faziam a obra do rei, exaltavam os judeos porque tinha caido sobre elles o temor de Mardoqueo.</p>
+<p><b>4.</b> Porque Mardoqueo era grande na casa do rei, e a sua fama sahia por todas as provincias; porque o homem Mardoqueo se ia engrandecendo.</p>
+<p><b>5.</b> Feriram pois os judeos a todos os seus inimigos, ás cutiladas da espada, e da matança e da destruição: e fizeram dos seus aborrecedores o que quizeram.</p>
+<p><b>6.</b> E na fortaleza de Susan mataram e destruiram os judeos quinhentos homens;</p>
+<p><b>7.</b> Como tambem a Parsandatha, e a Dalphon, e a Aspatha,</p>
+<p><b>8.</b> E a Poratha, e a Adalia, e a Aridatha,</p>
+<p><b>9.</b> E a Pharmasta, e a Arisai, e a Aridai, e a Vaizatha:</p>
+<p><b>10.</b> Os dez filhos d’Haman, filho d’Hammedatha, o inimigo dos judeos, mataram, porém ao despojo não estenderam a sua mão.</p>
+<p><b>11.</b> No mesmo dia veiu perante o rei o numero dos mortos na fortaleza de Susan.</p>
+<p><b>12.</b> E disse o rei á rainha Esther: Na fortaleza de Susan mataram e destruiram os judeos quinhentos homens, e os dez filhos d’Haman; nas mais provincias do rei que fariam? qual é pois a tua petição, e dar-se-te-ha; ou qual é ainda o teu requerimento? e far-se-ha.</p>
+<p><b>13.</b> Então disse Esther: Se bem parecer ao rei, conceda-se tambem ámanhã aos judeos que se acham em Susan que façam conforme ao mandado d’hoje: e enforquem os dez filhos d’Haman n’uma forca.</p>
+<p><b>14.</b> Então disse o rei que assim se fizesse; e deu-se um edicto em Susan, e enforcaram os dez filhos d’Haman.</p>
+<p><b>15.</b> E ajuntaram-se os judeos que se achavam em Susan tambem no dia quatorze do mez d’adar, e mataram em Susan a trezentos homens: porém ao despojo não estenderam a sua mão.</p>
+<p><b>16.</b> Tambem os demais judeos que se achavam nas provincias do rei se ajuntaram para se pôrem em defeza da sua vida, e tiveram repouso dos seus inimigos; e mataram dos seus aborrecedores setenta e cinco mil; porém ao despojo não estenderam a sua mão.</p>
+<p><b>17.</b> Succedeu isto no dia treze do mez d’adar: e repousaram no dia quatorze do mesmo, e fizeram d’aquelle dia dia de banquetes e d’alegria.</p>
+<p><b>18.</b> Tambem os judeos, que se achavam em Susan se ajuntaram nos dias treze e quatorze do mesmo: e repousaram no dia quinze do mesmo, e fizeram d’aquelle dia dia de banquetes e d’alegria.</p>
+<p><b>19.</b> Os judeos porém das aldeias, que habitavam nas villas, fizeram do dia quatorze do mez d’adar dia d’alegria e de banquetes, e dia de folguedo, e de mandarem presentes uns aos outros.</p>
+<h4>A festa de purim.</h4>
+<p><b>20.</b> E Mardoqueo escreveu estas coisas, e enviou cartas a todos os judeos que se achavam em todas as provincias do rei Assuero, aos de perto, e aos de longe,</p>
+<p><b>21.</b> Ordenando-lhes que guardassem o dia quatorze do mez d’adar, e o dia quinze do mesmo, todos os annos,</p>
+<p><b>22.</b> Conforme aos dias em que os judeos tiveram repouso dos seus inimigos; e ao mez que se lhes mudou de tristeza em alegria, e de luto em dia de folguedo; para que os fizessem dias de banquetes e d’alegria, e de mandarem presentes uns aos outros, e aos pobres dadivas.</p>
+<p><b>23.</b> E se encarregaram os judeos de fazerem o que já tinham começado, como tambem o que Mardoqueo lhes tinha escripto.</p>
+<p><b>24.</b> Porque Haman, filho d’Hammedatha, o agagita, inimigo de todos os judeos, tinha intentado destruir os judeos; e tinha lançado pur, isto é, a sorte, para os assolar e destruir.</p>
+<p><b>25.</b> Mas, vindo isto perante o rei, mandou elle por cartas que o seu mau intento, que intentara contra os judeos, se tornasse sobre a sua cabeça; pelo que o enforcaram a elle e a seus filhos n’uma forca.</p>
+<p><b>26.</b> Por isso áquelles dias chamam purim, do nome pur; pelo que tambem por causa de todas as palavras d’aquella carta, e do que viram sobre isso, e do que lhes tinha succedido,</p>
+<p><b>27.</b> Confirmaram os judeos, e tomaram sobre si, e sobre a sua semente, e sobre todos os que se achegassem a elles, que não se deixaria de guardar estes dois dias conforme ao que se escrevêra d’elles, e segundo o seu tempo determinado, todos os annos.</p>
+<p><b>28.</b> E que estes dias seriam lembrados e guardados por cada geração, familia, provincia, e cidade, e que estes dias de purim não traspassariam d’entre os judeos, e que a memoria d’elles nunca teria fim entre os de sua semente.</p>
+<p><b>29.</b> Depois d’isto escreveu a rainha Esther, filha d’Abigail, e Mardoqueo o judeo, com toda a força, para confirmarem segunda vez esta carta de purim.</p>
+<p><b>30.</b> E mandaram cartas a todos os judeos, ás cento e vinte e sete provincias do reino d’Assuero, com palavras de paz e fidelidade,</p>
+<p><b>31.</b> Para confirmarem estes dias de purim nos seus tempos determinados, como Mardoqueo, o judeo, e a rainha Esther lhes tinham estabelecido, e como elles mesmos já o tinham estabelecido sobre si e sobre a sua semente, ácerca do jejum e do seu clamor.</p>
+<p><b>32.</b> E o mandado d’Esther estabeleceu os successos d’aquelle purim: e escreveu-se n’um livro.</p>
+<h3>Esther 10</h3>
+<h4>Exaltação de Mardoqueo.</h4>
+<p><b>1.</b> Depois d’isto poz o rei Assuero tributo sobre a terra, e sobre as ilhas do mar,</p>
+<p><b>2.</b> E todas as obras do seu poder e do seu valor, e a declaração da grandeza de Mardoqueo, a quem o rei engrandeceu, porventura não estão escriptas no livro das chronicas dos reis da Media e da Persia?</p>
+<p><b>3.</b> Porque o judeo Mardoqueo foi o segundo depois do rei Assuero, e grande para com os judeos, e agradavel para com a multidão de seus irmãos, que procurava o bem do seu povo, e fallava pela prosperidade de toda a sua nação.</p>`,
 };
