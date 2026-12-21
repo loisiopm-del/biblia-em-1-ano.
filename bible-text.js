@@ -12829,4 +12829,437 @@ window.BIBLE_READINGS = {
 <p><b>12.</b> Porém muitos dos sacerdotes, e levitas e chefes dos paes, já velhos, que viram a primeira casa, sobre o seu fundamento, vendo perante os seus olhos esta casa, choraram em altas vozes; mas muitos levantaram as vozes com jubilo e com alegria.</p>
 <p><b>13.</b> De maneira que não discernia o povo as vozes do jubilo d’alegria, das vozes do choro do povo; porque o povo jubilava com tão grande jubilo, que as vozes se ouviam de mui longe.</p>
   `
+  126: `<h3>Esdras 4</h3>
+<h4>Os samaritanos accusam os judeos ao rei Artaxerxes, e a construcção do templo é prohibida.</h4>
+<p><b>1.</b> Ouvindo pois os adversarios de Judah e Benjamin que os que tornaram do captiveiro, edificavam o templo ao Senhor Deus d’Israel,</p>
+<p><b>2.</b> Chegaram-se a Zorobabel e aos chefes dos paes, e disseram-lhes: Deixae-nos edificar comvosco, porque, como vós, buscaremos a vosso Deus; como tambem já lhe sacrificamos desde os dias d’Asar-haddon, rei d’Assur, que nos fez subir aqui.</p>
+<p><b>3.</b> Porém Zorobabel, e Josué, e os outros chefes dos paes d’Israel lhes disseram: Não convem que vós e nós edifiquemos casa a nosso Deus; mas nós sós a edificaremos ao Senhor, Deus d’Israel, como nos ordenou o rei Cyro, rei da Persia.</p>
+<p><b>4.</b> Todavia o povo da terra debilitava as mãos do povo de Judah, e inquietava-os no edificar.</p>
+<p><b>5.</b> E alugaram contra elles conselheiros, para frustrarem o seu conselho, todos os dias de Cyro, rei da Persia, até ao reinado de Dario, rei da Persia.</p>
+<p><b>6.</b> E sob o reino d’Ahasuero, no principio do seu reinado, escreveram uma accusação contra os habitantes de Judah e de Jerusalem.</p>
+<p><b>7.</b> E nos dias d’Artaxerxes escreveu Bislam, Mithredath, Tabeel, e os outros da sua companhia, a Artaxerxes, rei da Persia: e a carta estava escripta em caracteres syriacos, e na lingua syriaca.</p>
+<p><b>8.</b> Escreveram pois Rhehum, o chanceller, e Simsai, o escrivão, uma carta contra Jerusalem, ao rei Artaxerxes, n’esta maneira:</p>
+<p><b>9.</b> Então escreveu Rhehum, o chanceller, e Simsai, o escrivão, e os outros da sua companhia: os dinaitas e apharsathehitas, tarpelitas, apharsitas, archevitas, babylonios, susanchitas, dehavitas, elamitas.</p>
+<p><b>10.</b> E os outros povos, que transportou o grande e afamado Asnappar, e que elle fez habitar na cidade de Samaria, e os outros d’áquem do rio, e em tal tempo.</p>
+<p><b>11.</b> Este pois é o teor da carta que ao rei Artaxerxes lhe mandaram: “Teus servos, os homens d’áquem do rio, e em tal tempo.</p>
+<p><b>12.</b> Saiba o rei que os judeos que subiram de ti vieram a nós a Jerusalem, e edificam aquella rebelde e malvada cidade, e vão restaurando os seus muros, e reparando os seus fundamentos.</p>
+<p><b>13.</b> Agora saiba o rei que, se aquella cidade se reedificar, e os muros se restaurarem, não pagarão os direitos, os tributos e as rendas; e assim se damnificará a fazenda dos reis.</p>
+<p><b>14.</b> Agora pois, porquanto assalariados somos do paço, e não nos convem ver a deshonra do rei, por isso mandamos dar aviso ao rei,</p>
+<p><b>15.</b> Para que se busque no livro das chronicas de teus paes, e acharás no livro das chronicas, e saberás que aquella foi uma cidade rebelde, e damnosa aos reis e provincias, e que n’ella fizeram rebellião de tempos antigos; pelo que foi aquella cidade destruida.</p>
+<p><b>16.</b> Nós pois fazemos notorio ao rei que, se aquella cidade se reedificar, e os seus muros se restaurarem, d’esta maneira não terás porção alguma d’esta banda do rio.”</p>
+<p><b>17.</b> E o rei enviou esta resposta a Rhehum, o chanceller, e a Simsai, o escrivão, e aos mais da sua companhia, que habitavam em Samaria; como tambem ao resto dos que estavam d’além do rio: Paz hajaes! e em tal tempo.</p>
+<p><b>18.</b> A carta que nos enviastes foi explicitamente lida diante de mim.</p>
+<p><b>19.</b> E, ordenando-o eu, buscaram e acharam, que de tempos antigos aquella cidade se levantou contra os reis, e n’ella se tem feito rebellião e sedição.</p>
+<p><b>20.</b> Tambem houve reis poderosos sobre Jerusalem que d’além do rio dominaram em todo o logar, e se lhes pagaram direitos, e tributos, e rendas.</p>
+<p><b>21.</b> Agora pois dae ordem para impedirdes aquelles homens, afim de que não se edifique aquella cidade, até que se dê uma ordem por mim.</p>
+<p><b>22.</b> E guardae-vos de commetterdes erro n’isto; porque cresceria o damno para prejuizo dos reis?</p>
+<p><b>23.</b> Então, depois que a copia da carta do rei Artaxerxes se leu perante Rhehum, e Simsai, o escrivão, e seus companheiros, apressadamente foram elles a Jerusalem, aos judeos, e os impediram á força de braço e com violencia.</p>
+<p><b>24.</b> Então cessou a obra da casa de Deus, que estava em Jerusalem: e cessou até ao anno segundo do reinado de Dario rei da Persia.</p>
+<h3>Esdras 5</h3>
+<h4>Aggeo e Zacharias exhortam os judeos a continuarem a construcção do templo.</h4>
+<p><b>1.</b> E Aggeo, propheta, e Zacharias, filho d’Iddo, prophetas, prophetizaram aos judeos que estavam em Judah, e em Jerusalem: em nome do Deus de Israel lhes prophetizaram.</p>
+<p><b>2.</b> Então se levantaram Zorobabel, filho de Sealtiel, e Josué, filho de Josadak, e começaram a edificar a casa de Deus, que está em Jerusalem; e com elles os prophetas de Deus, que os ajudavam.</p>
+<p><b>3.</b> N’aquelle tempo veiu a elles Tattenai, governador d’áquem do rio, e Sethar-boznai, e os seus companheiros, e disseram-lhes assim: Quem vos deu ordem para edificardes esta casa, e restaurardes este muro?</p>
+<p><b>4.</b> Então assim lhes dissemos: E quaes são os nomes dos homens que edificaram este edificio?</p>
+<p><b>5.</b> Porém os olhos de Deus estavam sobre os anciãos dos judeos, e não os impediram, até que o negocio viesse a Dario, e então respondessem por carta sobre isso.</p>
+<p><b>6.</b> Copia da carta que Tattenai, o governador d’áquem do rio, com Sethar-boznai e os seus companheiros, os apharsachitas, que estavam d’áquem do rio, enviaram ao rei Dario.</p>
+<p><b>7.</b> Enviaram-lhe uma relação; e assim estava escripto n’ella: “Toda a paz ao rei Dario.</p>
+<p><b>8.</b> Seja notorio ao rei, que nós fomos á provincia de Judah, á casa do grande Deus, que se edifica com grandes pedras, e já a madeira se está pondo sobre as paredes; e esta obra apressuradamente se faz, e se adianta em suas mãos.</p>
+<p><b>9.</b> Então perguntámos aos anciãos, e assim lhes dissemos: Quem vos deu ordem para edificardes esta casa, e restaurardes este muro?</p>
+<p><b>10.</b> De mais d’isto, lhes perguntámos tambem pelos seus nomes, para t’os declararmos: para que te podessemos escrever os nomes dos homens que são entre elles os chefes.</p>
+<p><b>11.</b> E esta resposta nos deram, dizendo: Nós somos servos de Deus dos céus e da terra, e reedificamos a casa que foi edificada muitos annos antes; porque um grande rei d’Israel a edificou e aperfeiçoou.</p>
+<p><b>12.</b> Mas depois que nossos paes provocaram á ira o Deus dos céus, elle os entregou na mão de Nabucodonosor, rei de Babylonia, o chaldeo, o qual destruiu esta casa, e transportou o seu povo para Babylonia.</p>
+<p><b>13.</b> Porém no primeiro anno de Cyro, rei de Babylonia, o rei Cyro deu ordem para que esta casa de Deus se edificasse.</p>
+<p><b>14.</b> E até os vasos de oiro e prata, da casa de Deus, que Nabucodonosor tomou do templo que estava em Jerusalem e os metteu no templo de Babylonia, o rei Cyro os tirou do templo de Babylonia, e foram dados a um homem cujo nome era Sesbazar, a quem nomeou governador.</p>
+<p><b>15.</b> E disse-lhe: Toma estes vasos, vae, e leva-os ao templo que está em Jerusalem, e faze edificar a casa de Deus, no seu logar.</p>
+<p><b>16.</b> Então veiu o dito Sesbazar, e poz os fundamentos da casa de Deus, que está em Jerusalem e desde então para cá se está edificando, e ainda não está acabada.</p>
+<p><b>17.</b> Agora, pois, se parece bem ao rei, busque-se lá na casa dos thesouros do rei, que está em Babylonia, se é verdade que se deu uma ordem pelo rei Cyro para edificar esta casa de Deus em Jerusalem; e sobre isto se nos manda saber a vontade do rei.”</p>
+<h3>Esdras 6</h3>
+<h4>O rei Dario confirma a ordem de edificar o templo.</h4>
+<p><b>1.</b> Então o rei Dario deu ordem, e buscaram na chancellaria, onde se mettiam os thesouros em Babylonia.</p>
+<p><b>2.</b> E em Achmetha, no paço, que está na provincia de Media, se achou um rôlo, e n’elle estava escripto um memorial que dizia assim:</p>
+<p><b>3.</b> No anno primeiro do rei Cyro, o rei Cyro deu esta ordem: A casa de Deus em Jerusalem, esta casa se edificará para logar em que se offereçam sacrificios, e seus fundamentos serão firmes: a sua altura de sessenta covados, e a sua largura de sessenta covados;</p>
+<p><b>4.</b> Com tres carreiras de grandes pedras, e uma carreira de madeira nova: e a despeza se fará da casa do rei.</p>
+<p><b>5.</b> De mais d’isto, os vasos de oiro e de prata da casa de Deus, que Nabucodonosor transportou do templo que estava em Jerusalem, e levou para Babylonia, se tornarão a dar, para que vão ao seu logar, ao templo que está em Jerusalem, e os levarão á casa de Deus.</p>
+<p><b>6.</b> Agora pois Tattenai, governador de além do rio, Sethar-boznai, e os seus companheiros, os apharsachitas, que estaes de além do rio, apartae-vos d’ali.</p>
+<p><b>7.</b> Deixa-os na obra d’esta casa de Deus; para que o governador dos judeos e os judeus edifiquem esta casa de Deus no seu logar.</p>
+<p><b>8.</b> Tambem por mim se decreta o que haveis de fazer com os anciãos dos judeos, para edificar esta casa de Deus, a saber: que da fazenda do rei dos tributos d’além do rio se dê promptamente a despeza a estes homens, para que não sejam impedidos.</p>
+<p><b>9.</b> E o que fôr necessario, como bezerros, e carneiros, e cordeiros, por holocausto ao Deus dos céus, trigo, sal, vinho e azeite, segundo o rito dos sacerdotes que estão em Jerusalem; e dê-se-lhes, de dia em dia, para que não haja falta.</p>
+<p><b>10.</b> Para que offereçam sacrificios de cheiro suave ao Deus dos céus, e orem pela vida do rei e de seus filhos.</p>
+<p><b>11.</b> Tambem por mim se decreta que todo o homem que mudar este decreto, um madeiro se arrancará da sua casa, e, levantado, o pendurarão n’elle, e da sua casa se fará por isso um monturo.</p>
+<p><b>12.</b> O Deus, pois, que fez habitar ali o seu nome derribe a todos os reis e povos que estenderem a sua mão para o mudarem e para destruirem esta casa de Deus, que está em Jerusalem. Eu, Dario, dei o decreto; apressuradamente se faça.</p>
+<h4>Acaba-se o templo e é consagrado.</h4>
+<p><b>13.</b> Então Tattenai, o governador de além do rio, Sethar-boznai e os seus companheiros, assim fizeram apressuradamente, conforme ao que decretara o rei Dario.</p>
+<p><b>14.</b> E os anciãos dos judeos iam edificando e prosperando pela prophecia do propheta Aggeo, e de Zacharias, filho d’Iddo: e a edificaram e aperfeiçoaram conforme ao mandado do Deus de Israel, e conforme ao mandado de Cyro e Dario, e d’Artaxerxes rei da Persia.</p>
+<p><b>15.</b> E acabou-se esta casa no dia terceiro do mez d’Adar que era o sexto anno do reinado do rei Dario.</p>
+<p><b>16.</b> E os filhos d’Israel, os sacerdotes, e os levitas, e o resto dos filhos do captiveiro, fizeram a consagração d’esta casa de Deus com alegria.</p>
+<p><b>17.</b> E offereceram para a consagração d’esta casa de Deus cem novilhos, duzentos carneiros, quatrocentos cordeiros, e doze cabritos por expiação do peccado de todo o Israel; segundo o numero das tribus d’Israel.</p>
+<p><b>18.</b> E pozeram os sacerdotes nas suas turmas e os levitas nas suas divisões, para o ministerio de Deus, que está em Jerusalem; conforme ao escripto do livro de Moysés.</p>
+<p><b>19.</b> E os que vieram do captiveiro celebraram a paschoa no dia quatorze do primeiro mez.</p>
+<p><b>20.</b> Porque os sacerdotes e levitas se purificaram como se fossem um só homem, todos estavam limpos: e mataram o cordeiro da paschoa para todos os filhos do captiveiro, e para seus irmãos, os sacerdotes, e para si mesmos.</p>
+<p><b>21.</b> Assim comeram os filhos d’Israel que tinham voltado do captiveiro, com todos os que a elles se apartaram da immundicia das gentes da terra, para buscarem o Senhor, Deus d’Israel:</p>
+<p><b>22.</b> E celebraram a festa dos pães asmos os sete dias com alegria, porque o Senhor os tinha alegrado, e tinha mudado o coração do rei de Assyria a favor d’elles; para lhes esforçar as mãos na obra da casa de Deus, o Deus d’Israel.</p>`,
+  127: `<h3>Esdras 7</h3>
+<h4>Artaxerxes envia Esdras a Jerusalem para proclamar o edicto em favor dos judeos.</h4>
+<p><b>1.</b> E passadas estas coisas do reinado d’Artaxerxes, rei da Persia, Esdras, filho de Seraias, filho d’Azarias, filho d’Hilkias,</p>
+<p><b>2.</b> filho de Sallum, filho de Zadok, filho d’Ahitub,</p>
+<p><b>3.</b> filho d’Amarias, filho d’Azarias, filho de Meraioth,</p>
+<p><b>4.</b> filho de Zerachias, filho de Uzi, filho de Bukki,</p>
+<p><b>5.</b> filho d’Abisua, filho de Phineas, filho d’Eleazar, filho d’Aarão, o summo sacerdote;</p>
+<p><b>6.</b> Este Esdras subiu de Babylonia; e era escriba habil na lei de Moysés, que deu o Senhor Deus d’Israel; e, segundo a mão do Senhor seu Deus, que estava sobre elle, o rei lhe deu tudo quanto lhe pedira.</p>
+<p><b>7.</b> Tambem subiram a Jerusalem alguns dos filhos d’Israel, e dos sacerdotes, e dos levitas, e dos cantores, e dos porteiros, e dos nethineos, no anno setimo do rei Artaxerxes.</p>
+<p><b>8.</b> E no mez quinto veiu a Jerusalem; que era o setimo anno d’este rei.</p>
+<p><b>9.</b> Porque no primeiro dia do primeiro mez foi o principio da subida de Babylonia: e no primeiro dia do quinto mez chegou a Jerusalem, segundo a boa mão do seu Deus sobre elle.</p>
+<p><b>10.</b> Porque Esdras tinha preparado o seu coração para buscar a lei do Senhor e para fazel-a e para ensinar em Israel os seus estatutos e os seus direitos.</p>
+<p><b>11.</b> Esta é pois a copia da carta que o rei Artaxerxes deu ao sacerdote Esdras, o escriba das palavras dos mandamentos do Senhor, e dos seus estatutos sobre Israel.</p>
+<p><b>12.</b> “Artaxerxes, rei dos reis, ao sacerdote Esdras, escriba da lei do Deus do céu, paz perfeita, e em tal tempo.</p>
+<p><b>13.</b> Por mim se decreta que no meu reino todo aquelle do povo d’Israel, e dos seus sacerdotes e levitas, que quizer ir comtigo a Jerusalem, vá.</p>
+<p><b>14.</b> Porquanto da parte do rei e dos seus sete conselheiros és mandado, para fazeres inquirição em Judah e em Jerusalem, conforme á lei do teu Deus, que está na tua mão;</p>
+<p><b>15.</b> E para levares a prata e o oiro que o rei e os seus conselheiros voluntariamente deram ao Deus d’Israel, cuja habitação está em Jerusalem;</p>
+<p><b>16.</b> E toda a prata e o oiro que achares em toda a provincia de Babylonia, com as offertas voluntarias do povo e dos sacerdotes, que voluntariamente offerecerem, para a casa de seu Deus, que está em Jerusalem.</p>
+<p><b>17.</b> Portanto, logo compra com este dinheiro novilhos, carneiros, cordeiros, com as suas offertas de manjares, e as suas libações, e offerece-as sobre o altar da casa de vosso Deus, que está em Jerusalem.</p>
+<p><b>18.</b> Tambem o que a ti e a teus irmãos bem te parecer fazerdes do resto da prata e do oiro, o fareis conforme á vontade do vosso Deus.</p>
+<p><b>19.</b> E os vasos que te foram dados para o serviço da casa de teu Deus, restitue-os perante o Deus de Jerusalem.</p>
+<p><b>20.</b> E o resto do que fôr necessario para a casa de teu Deus, que te convenha dar, o darás da casa dos thesouros do rei.</p>
+<p><b>21.</b> E por mim mesmo, o rei Artaxerxes, se decreta a todos os thesoureiros que estão d’além do rio que tudo quanto vos pedir o sacerdote Esdras, escriba da lei do Deus dos céus, apressuradamente se faça,</p>
+<p><b>22.</b> Até cem talentos de prata, e até cem coros de trigo, e até cem batos de vinho, e até cem batos d’azeite; e sal sem conta.</p>
+<p><b>23.</b> Tudo quanto se ordenar, segundo o mandado do Deus do céu, promptamente se faça para a casa do Deus do céu: porque para que haveria grande ira sobre o reino do rei e de seus filhos?</p>
+<p><b>24.</b> Tambem vos fazemos saber ácerca de todos os sacerdotes e levitas, cantores, porteiros, nethineos, e ministros da casa d’este Deus, que se lhes não possa impôr, nem direito, nem antigo tributo, nem renda.</p>
+<p><b>25.</b> E tu, Esdras, conforme á sabedoria do teu Deus, que está na tua mão, põe regedores e juizes, que julguem a todo o povo que está d’além do rio, a todos os que sabem as leis de teu Deus; e ao que as não sabe, as fareis saber.</p>
+<p><b>26.</b> E todo aquelle que não fizer a lei do teu Deus e a lei do rei, logo se faça justiça d’elle: quer seja morte, quer degredo, quer multa sobre os seus bens, quer prisão.</p>
+<p><b>27.</b> Bemdito seja o Senhor Deus de nossos paes, que tal inspirou ao coração do rei, para ornarmos a casa do Senhor, que está em Jerusalem;</p>
+<p><b>28.</b> E que estendeu para mim a sua beneficencia perante o rei e os seus conselheiros e todos os principes poderosos do rei: assim me esforcei, segundo a mão do Senhor sobre mim, e ajuntei d’entre Israel uns chefes para subirem comigo.”</p>
+<h3>Esdras 8</h3>
+<h4>A lista dos que voltaram de Babylonia com Esdras.</h4>
+<p><b>1.</b> Estes pois são os chefes de seus paes, com as suas genealogias, dos que subiram comigo de Babylonia no reinado do rei Artaxerxes:</p>
+<p><b>2.</b> Dos filhos de Phineas, Gersom; dos filhos d’Ithamar, Daniel; dos filhos de David, Hatus;</p>
+<p><b>3.</b> Dos filhos de Sechanias, e dos filhos de Pareos, Zacharias; e com elle por genealogias se contaram até cento e cincoenta homens.</p>
+<p><b>4.</b> Dos filhos de Pahath-moab, Elie-hoeni, filho de Zerachias; e com elle duzentos homens.</p>
+<p><b>5.</b> Dos filhos de Sechanias, o filho de Jehaziel; e com elle trezentos homens.</p>
+<p><b>6.</b> E dos filhos d’Adin, Ebed, filho de Jonathan; e com elle cincoenta homens.</p>
+<p><b>7.</b> E dos filhos d’Elam, Jesaias, filho d’Athalias; e com elle setenta homens.</p>
+<p><b>8.</b> E dos filhos de Sephatias, Zebadias, filho de Michael; e com elle oitenta homens.</p>
+<p><b>9.</b> Dos filhos de Joab, Obadias filho de Jehiel; e com elle duzentos e dezoito homens.</p>
+<p><b>10.</b> E dos filhos de Selomith, o filho de Josiphias; e com elle cento e sessenta homens.</p>
+<p><b>11.</b> E dos filhos de Bebai, Zacharias, o filho de Bebai; e com elle vinte e oito homens.</p>
+<p><b>12.</b> E dos filhos d’Azgad, Johanan, o filho de Katan; e com elle cento e dez homens.</p>
+<p><b>13.</b> E dos ultimos filhos d’Adonikam, cujos nomes eram estes: Eliphelet, Jeiel e Semais; e com elles sessenta homens.</p>
+<p><b>14.</b> E dos filhos de Bigvai, Uthai e Zabbud; e com elles setenta homens.</p>
+<p><b>15.</b> E ajuntei-os para o rio que vae a Ahava, e ficámos ali acampados tres dias: então attentei para o povo e para os sacerdotes, e não achei ali nenhum dos filhos de Levi.</p>
+<p><b>16.</b> Enviei pois Eliezer, Ariel, Semaias, e Elnathan, e Jarib, e Elnathan, e Nethan, e Zacharias, e Mesullam, os chefes: como tambem a Joiarib, e a Elnathan, que eram sabios.</p>
+<p><b>17.</b> E dei-lhes mandado para Iddo, chefe no logar de Casiphia: e lhes puz palavras na bocca para dizerem a Iddo, seu irmão, e aos nethineos, no logar de Casiphia, que nos trouxessem ministros para a casa do nosso Deus.</p>
+<p><b>18.</b> E trouxeram-nos segundo a boa mão de Deus sobre nós, um homem entendido, dos filhos de Machli, filho de Levi, filho de Israel: a saber: Serebias, com os seus filhos e irmãos, dezoito;</p>
+<p><b>19.</b> E a Hasabias, e com elle Jesaias, dos filhos de Merari; com seus irmãos e os filhos d’elles, vinte;</p>
+<p><b>20.</b> E dos nethineos que David e os principes deram para o ministerio dos levitas, duzentos e vinte nethineos: que todos foram expressos por seus nomes.</p>
+<p><b>21.</b> Então apregoei ali um jejum junto ao rio Ahava, para nos humilharmos diante da face de nosso Deus, para lhe pedirmos caminho direito para nós, e para nossos filhos, e para toda a nossa fazenda.</p>
+<p><b>22.</b> Porque me envergonhei de pedir ao rei exercito e cavalleiros para nos defenderem do inimigo no caminho: porquanto tinhamos fallado ao rei, dizendo: A mão do nosso Deus é sobre todos os que o buscam para o bem d’elles, mas a sua força e a sua ira sobre todos os que o deixam.</p>
+<p><b>23.</b> Nós pois jejuámos, e pedimos isto ao nosso Deus, e moveu-se pelas nossas orações.</p>
+<p><b>24.</b> Então separei doze dos maioraes dos sacerdotes: Serebias, Hasabias, e com elles dez dos seus irmãos.</p>
+<p><b>25.</b> E pesei-lhes a prata, e o oiro, e os vasos: que era a offerta para a casa de nosso Deus, que offereceram o rei e os seus conselheiros, e os seus principes, e todo o Israel que ali se achou.</p>
+<p><b>26.</b> E pesei em suas mãos seiscentos e cincoenta talentos de prata, e em vasos de prata cem talentos, e cem talentos de oiro.</p>
+<p><b>27.</b> E vinte taças d’oiro, de mil drachmas, e dois vasos de bom metal lustroso, tão desejavel como oiro.</p>
+<p><b>28.</b> E disse-lhes: Consagrados sois do Senhor, e sagrados são estes vasos, como tambem esta prata e este oiro, offerta voluntaria, offerecida ao Senhor Deus de vossos paes,</p>
+<p><b>29.</b> Vigiae pois, e guardae-os até que os peseis na presença dos maioraes dos sacerdotes e dos levitas, e dos principes dos paes de Israel, em Jerusalem, nas camaras da casa de Deus.</p>
+<p><b>30.</b> Então receberam os sacerdotes e os levitas o peso da prata, e do oiro, e dos vasos, para o trazerem a Jerusalem, á casa do nosso Deus.</p>
+<p><b>31.</b> E partimos do rio d’Ahava, no dia doze do primeiro mez, para irmos para Jerusalem: e a mão do nosso Deus estava sobre nós, e livrou-nos da mão dos inimigos, e dos que nos armavam ciladas no caminho.</p>
+<p><b>32.</b> E viemos a Jerusalem, e repousámos ali tres dias.</p>
+<p><b>33.</b> E no dia quatro se pesou a prata, e o oiro, e os vasos, na casa do nosso Deus, por mão de Meremoth, filho do sacerdote Urias, e com elle Eleazar, filho de Phineas: e com elles Jozabad, filho de Jesué, e Noadias, filho de Binui, levitas;</p>
+<p><b>34.</b> Conforme ao numero e conforme ao peso de tudo aquillo; e todo o peso se descreveu no mesmo tempo.</p>
+<p><b>35.</b> E os transportados, que vieram do captiveiro, offereceram holocaustos ao Deus de Israel: doze novilhos por todo o Israel, noventa e seis carneiros, setenta e sete cordeiros, e doze bodes em sacrificio pelo peccado: tudo em holocausto ao Senhor.</p>
+<p><b>36.</b> Então deram as ordens do rei aos satrapas do rei, e aos governadores de áquem do rio; e ajudaram o povo e a casa de Deus.</p>
+<h3>Esdras 9</h3>
+<h4>Esdras sabe que muitos israelitas casaram com mulheres hetheas, e faz oração e confissão a Deus.</h4>
+<p><b>1.</b> Acabadas pois estas coisas, chegaram-se a mim os principes, dizendo: O povo de Israel, e os sacerdotes, e os levitas, se não teem separado dos povos d’estas terras; segundo as suas abominações, a saber: dos cananeos, dos hetheos, dos pherezeos, dos jebuseos, dos amonitas, dos moabitas, dos egypcios, e dos amorrheos.</p>
+<p><b>2.</b> Porque tomaram das suas filhas para si e para seus filhos, e assim se misturou a semente sancta com os povos d’estas terras: e até a mão dos principes e magistrados foi a primeira n’esta transgressão.</p>
+<p><b>3.</b> E, ouvindo eu tal coisa, rasguei o meu vestido e o meu manto, e arranquei os cabellos da minha cabeça e da minha barba, e me assentei attonito.</p>
+<p><b>4.</b> Então se ajuntaram a mim todos os que tremiam das palavras do Deus d’Israel por causa da transgressão dos do captiveiro: porém eu me fiquei assentado attonito até ao sacrificio da tarde.</p>
+<p><b>5.</b> E perto do sacrificio da tarde me levantei da minha afflicção, havendo já rasgado o meu vestido e o meu manto, e me puz de joelhos, e estendi as minhas mãos para o Senhor meu Deus;</p>
+<p><b>6.</b> E disse: Meu Deus! Estou confuso e envergonhado, de levantar a ti a minha face, meu Deus: porque as nossas iniquidades se multiplicaram sobre a nossa cabeça, e a nossa culpa tem crescido até aos céus.</p>
+<p><b>7.</b> Desde os dias de nossos paes até ao dia de hoje estamos em grande culpa, e por causa das nossas iniquidades somos entregues, nós, os nossos reis, e os nossos sacerdotes, na mão dos reis das terras, á espada, ao captiveiro, e ao roubo, e á confusão do rosto, como hoje se vê.</p>
+<p><b>8.</b> E agora, como por um pequeno momento, se nos fez graça da parte do Senhor, nosso Deus, para nos deixar aquelles que escapem, e para dar-nos uma estaca no seu sancto logar: para nos alumiar os olhos, ó Deus nosso, e para nos dar uma pouca de vida na nossa servidão;</p>
+<p><b>9.</b> Porque servos somos; porém na nossa servidão não nos desamparou o nosso Deus; antes estendeu sobre nós beneficencia perante os reis da Persia, para que nos desse vida, para levantarmos a casa do nosso Deus, e para restaurarmos as suas assolações; e para que nos desse uma parede em Judah e em Jerusalem.</p>
+<p><b>10.</b> Agora pois, ó nosso Deus, que diremos depois d’isto? pois deixámos os teus mandamentos,</p>
+<p><b>11.</b> Os quaes mandaste pelo ministerio de teus servos, os prophetas, dizendo: A terra em que entraes para a possuir, terra immunda é pelas immundicias dos povos das terras, pelas suas abominações com que a encheram, d’uma extremidade á outra, com a sua immundicia.</p>
+<p><b>12.</b> Agora pois vossas filhas não dareis a seus filhos, e suas filhas não tomareis para vossos filhos, e nunca procurareis a sua paz e o seu bem; para que vos esforceis, e comaes o bem da terra, e a façaes possuir a vossos filhos para sempre.</p>
+<p><b>13.</b> E depois de tudo o que nos tem succedido por causa das nossas más obras, e da nossa grande culpa: porquanto tu, ó nosso Deus, estorvaste que fossemos destruidos, por causa da nossa iniquidade, e ainda nos deste livramento como este;</p>
+<p><b>14.</b> Tornaremos pois agora a violar os teus mandamentos, e a aparentar-nos com os povos d’estas abominações? não te indignarias tu assim contra nós até de todo nos consumir, até que não ficasse resto nem quem escapasse?</p>
+<p><b>15.</b> Ah! Senhor Deus d’Israel, justo és: pois ficamos escapos, como hoje se vê: eis que estamos diante de ti no nosso delicto; porque depois d’isto ninguem ha que possa estar na tua presença.</p>`,
+  128: `<h3>Esdras 10</h3>
+<h4>Os israelitas arrependem-se e despedem suas mulheres hetheas.</h4>
+<p><b>1.</b> E orando Esdras assim, e fazendo esta confissão, chorando, e prostrando-se diante da casa de Deus, ajuntou-se a elle d’Israel uma mui grande congregação, de homens e de mulheres, e de crianças; porque o povo chorava com grande choro.</p>
+<p><b>2.</b> Então respondeu Sechanias, filho de Jehiel, um dos filhos de Elam, e disse a Esdras: Nós temos transgredido contra o nosso Deus, e casámos com mulheres estranhas do povo da terra, mas, no tocante a isto, ainda ha esperança para Israel.</p>
+<p><b>3.</b> Agora pois façamos concerto com o nosso Deus de que despediremos todas as mulheres, e tudo o que é nascido d’ellas, conforme ao conselho do Senhor, e dos que tremem ao mandado do nosso Deus; e faça-se conforme a lei.</p>
+<p><b>4.</b> Levanta-te, pois, porque te pertence este negocio, e nós seremos comtigo; esforça-te, e obra.</p>
+<p><b>5.</b> Então Esdras se levantou, e ajuramentou os maioraes dos sacerdotes e dos levitas, e a todo o Israel, de que fariam conforme a esta palavra, e juraram.</p>
+<p><b>6.</b> E Esdras se levantou de diante da casa de Deus, e entrou na camara de Johanan, filho de Eliasib: e, vindo lá, pão não comeu, e agua não bebeu; porque estava annojado pela transgressão dos do captiveiro.</p>
+<p><b>7.</b> E fizeram passar pregão por Judah e Jerusalem, e todos os que vieram do captiveiro, para que se ajuntassem em Jerusalem.</p>
+<p><b>8.</b> E que todo aquelle que em tres dias não viesse, segundo o conselho dos principes e dos anciãos, toda a sua fazenda se poria em interdicto, e elle seria separado da congregação dos do captiveiro.</p>
+<p><b>9.</b> Então todos os homens de Judah e Benjamin em tres dias se ajuntaram em Jerusalem: era o nono mez, no dia vinte do mez: e todo o povo se assentou na praça da casa de Deus, tremendo por este negocio e por causa das grandes chuvas.</p>
+<p><b>10.</b> Então se levantou Esdras, o sacerdote, e disse-lhes: Vós tendes transgredido, e casastes com mulheres estranhas, multiplicando o delicto d’Israel.</p>
+<p><b>11.</b> Agora pois fazei confissão ao Senhor Deus de vossos paes; e fazei a sua vontade; e apartae-vos dos povos das terras, e das mulheres estranhas.</p>
+<p><b>12.</b> E respondeu toda a congregação, e disseram em altas vozes: Assim seja, conforme ás tuas palavras nos convem fazer.</p>
+<p><b>13.</b> Porém o povo é muito, e tambem é tempo de grandes chuvas, e não se pode estar aqui fóra: nem é obra d’um dia nem de dois, porque somos muitos os que transgredimos n’este negocio.</p>
+<p><b>14.</b> Ora ponham-se os nossos principes, por toda a congregação sobre este negocio; e todos os que em nossas cidades casaram com mulheres estranhas venham em tempos apontados, e com elles os anciãos de cada cidade, e os seus juizes, até que desviemos de nós o ardor da ira do nosso Deus, por esta causa.</p>
+<p><b>15.</b> Porém sómente Jonathan, filho d’Asael, e Jehazias, filho de Tikva, se pozeram sobre este negocio: e Mesullam, e Sabbethai, levita, os ajudaram.</p>
+<p><b>16.</b> E assim o fizeram os que tornaram do captiveiro: e apartaram-se o sacerdote Esdras e os homens, cabeças dos paes, segundo a casa de seus paes, e todos pelos seus nomes; e assentaram-se no primeiro dia do decimo mez, para inquirirem n’este negocio.</p>
+<p><b>17.</b> E acabaram-n’o com todos os homens que casaram com mulheres estranhas, até ao primeiro dia do primeiro mez.</p>
+<p><b>18.</b> E acharam-se dos filhos dos sacerdotes que casaram com mulheres estranhas: dos filhos de Josué, filho de Josadak, e seus irmãos, Maaseias, e Eliezer, e Jarib, e Gadalias.</p>
+<p><b>19.</b> E deram a sua mão de que despediriam suas mulheres: e, achando-se culpados, offereceram um carneiro do rebanho pelo seu delicto.</p>
+<p><b>20.</b> E dos filhos d’Immer: Hanani, e Zabadias.</p>
+<p><b>21.</b> E dos filhos d’Harim: Maaseias, e Elias, e Semaias, e Jehiel, e Uzias.</p>
+<p><b>22.</b> E dos filhos de Pashur: Elioenai, Maseias, Ishmael, Nathanel, Jozabad, e Elasa.</p>
+<p><b>23.</b> E dos levitas: Jozabad, e Simei, e Kelaias (este é Kelitas), Pethahias, Judah, e Eliezer.</p>
+<p><b>24.</b> E dos cantores: Eliasib: e dos porteiros: Sallum, e Telem, e Uri.</p>
+<p><b>25.</b> E d’Israel, dos filhos de Paros: Ramias, e Jezias, e Malchias, e Miamin, e Eleazer, e Malchias, e Benaias.</p>
+<p><b>26.</b> E dos filhos d’Elam: Matthanias, Zacharias, e Jehiel, e Abdi, e Jeremoth, e Elias.</p>
+<p><b>27.</b> E dos filhos de Zattu: Elioenai, Eliasib, Matthanias, e Jeremoth, e Zabad, e Aziza.</p>
+<p><b>28.</b> E dos filhos de Bebai: Johanan, Hananias, Zabbai, Athlai.</p>
+<p><b>29.</b> E dos filhos de Bani: Mesullam, Malluch, e Adaias, Jasub, e Seal, Jeremoth.</p>
+<p><b>30.</b> E dos filhos de Pahath-moab: Adna, e Chelal, Benaias, Maseias, Matthanias, Besaleel, e Binnui, e Manasseh.</p>
+<p><b>31.</b> E dos filhos d’Harim: Eliezer, Jesias, Malchias, Semaias, Simeão,</p>
+<p><b>32.</b> Benjamin, Malluch, Semarias.</p>
+<p><b>33.</b> Dos filhos d’Hasum: Mathnai, Matthattha, Zabad, Eliphelet, Jeremai, Manasseh, Simei.</p>
+<p><b>34.</b> Dos filhos de Bani: Maadai, Amram, e Uel,</p>
+<p><b>35.</b> Benaias, Bedias, Cheluhi,</p>
+<p><b>36.</b> Vanias, Meremoth, Eliasib,</p>
+<p><b>37.</b> Matthanias, Mathnai, e Jaasai,</p>
+<p><b>38.</b> E Bani, e Binnui, Simei,</p>
+<p><b>39.</b> E Selemias, e Nathan, e Adaias,</p>
+<p><b>40.</b> Machnadbai, Sasai, Sarai,</p>
+<p><b>41.</b> Azareel, e Selemias, Semarias,</p>
+<p><b>42.</b> Sallum, Amarias, José.</p>
+<p><b>43.</b> Dos filhos de Nebo: Jeiel, Mattithias, Zabad, Zebina, Jaddai, Joel, e Benaias.</p>
+<p><b>44.</b> Todos estes tomaram mulheres estranhas: e alguns d’elles tinham mulheres de quem alcançaram filhos.</p>
+<h3>Neemias 1</h3>
+<h4>Nehemias, sabendo o triste estado de Jerusalem, ora a Deus.</h4>
+<p><b>1.</b> As palavras de Nehemias, filho d’Hacalias. E succedeu no mez de chisleu, no anno vigesimo, estando eu em Susan, a fortaleza,</p>
+<p><b>2.</b> Que veiu Hanani, um de meus irmãos, elle e alguns de Judah; e perguntei-lhes pelos judeos que escaparam, e que restaram do captiveiro, e ácerca de Jerusalem.</p>
+<p><b>3.</b> E disseram-me: Os restantes, que restaram do captiveiro, lá na provincia estão em grande miseria e desprezo: e o muro de Jerusalem fendido, e as suas portas queimadas a fogo.</p>
+<p><b>4.</b> E succedeu que, ouvindo eu estas palavras, assentei-me e chorei, e lamentei por alguns dias: e estive jejuando e orando perante o Deus dos céus.</p>
+<p><b>5.</b> E disse: Ah Senhor, Deus dos céus, Deus grande e terrivel! que guarda o concerto e a benignidade para com aquelles que o amam e guardam os seus mandamentos;</p>
+<p><b>6.</b> Estejam pois attentos os teus ouvidos, e os teus olhos abertos, para ouvires a oração do teu servo, que eu hoje oro perante ti, de dia e de noite, pelos filhos d’Israel, teus servos: e faço confissão pelos peccados dos filhos d’Israel, que peccámos contra ti; tambem eu e a casa de meu pae peccámos.</p>
+<p><b>7.</b> De todo nos corrompemos contra ti, e não guardámos os mandamentos, nem os estatutos, nem os juizos, que ordenaste a Moysés teu servo.</p>
+<p><b>8.</b> Lembra-te pois da palavra que ordenaste a Moysés, teu servo, dizendo: Vós transgredireis, e eu vos espalharei entre os povos.</p>
+<p><b>9.</b> E vós vos convertereis a mim, e guardareis os meus mandamentos, e os fareis: então, ainda que os vossos rejeitados estiverem no cabo do céu, de lá os ajuntarei e os trarei ao logar que tenho escolhido para ali fazer habitar o meu nome.</p>
+<p><b>10.</b> Ainda são teus servos e o teu povo que resgataste com a tua grande força e com a tua forte mão.</p>
+<p><b>11.</b> Ah, Senhor, estejam pois attentos os teus ouvidos á oração do teu servo, e á oração dos teus servos que desejam temer o teu nome; e faze prosperar hoje o teu servo, e dá-lhe graça perante este homem. Então era eu copeiro do rei.</p>
+<h3>Neemias 2</h3>
+<h4>Artaxerxes permitte a Nehemias ir a Jerusalem e edificar os muros.</h4>
+<p><b>1.</b> Succedeu pois no mez de nisan, no anno vigesimo do rei Artaxerxes, que estava posto vinho diante d’elle, e eu tomei o vinho, e o dei ao rei; porém nunca estivera triste diante d’elle.</p>
+<p><b>2.</b> E o rei me disse: Porque está triste o teu rosto, pois não estás doente? Não é isto senão tristeza de coração: então temi muito em grande maneira.</p>
+<p><b>3.</b> E disse ao rei: Viva o rei para sempre! Como não estaria triste o meu rosto, estando a cidade, o logar dos sepulchros de meus paes, assolada, e tendo sido consumidas as suas portas a fogo?</p>
+<p><b>4.</b> E o rei me disse: Que me pedes agora? Então orei ao Deus dos céus,</p>
+<p><b>5.</b> E disse ao rei: Se é do agrado do rei, e se o teu servo é acceito em tua presença, peço-te que me envies a Judah, á cidade dos sepulchros de meus paes, para que eu a edifique.</p>
+<p><b>6.</b> Então o rei me disse, estando a rainha assentada junto a elle: Quanto durará a tua viagem, e quando voltarás? E aprouve ao rei enviar-me, apontando-lhe eu um certo tempo.</p>
+<p><b>7.</b> Disse mais ao rei: Se ao rei parece bem, dêem-se-me cartas para os governadores d’além do rio, para que me dêem passagem até que chegue a Judah.</p>
+<p><b>8.</b> Como tambem uma carta para Asaph, guarda do jardim do rei, que me dê madeira para cobrir as portas do paço da casa, e para o muro da cidade, e para a casa em que eu houver de entrar. E o rei m’as deu, segundo a boa mão de Deus sobre mim.</p>
+<p><b>9.</b> Então vim aos governadores d’além do rio, e dei-lhes as cartas do rei: e o rei tinha enviado comigo chefes do exercito e cavalleiros.</p>
+<p><b>10.</b> O que ouvindo Sanballat, o horonita, e Tobias, o servo ammonita, lhes desagradou com grande desagrado que alguem viesse a procurar o bem dos filhos d’Israel.</p>
+<p><b>11.</b> E cheguei a Jerusalem, e estive ali tres dias.</p>
+<p><b>12.</b> E de noite me levantei, eu e poucos homens comigo, e não declarei a ninguem o que o meu Deus me poz no coração para fazer em Jerusalem: e não havia comigo animal algum, senão aquelle em que estava montado.</p>
+<p><b>13.</b> E de noite sahi pela porta do valle, e para a banda da fonte do dragão, e para a porta do monturo, e contemplei os muros de Jerusalem, que estavam fendidos, e as suas portas, que tinham sido consumidas pelo fogo.</p>
+<p><b>14.</b> E passei á porta da fonte, e ao viveiro do rei; e não havia logar por onde podesse passar a cavalgadura debaixo de mim.</p>
+<p><b>15.</b> Então de noite subi pelo ribeiro, e contemplei o muro: e voltei, e entrei pela porta do valle, e assim voltei.</p>
+<p><b>16.</b> E não souberam os magistrados aonde eu fui nem o que eu fazia: porque ainda nem aos judeos, nem aos nobres, nem aos magistrados, nem aos mais que faziam a obra, até então tinha declarado coisa alguma.</p>
+<p><b>17.</b> Então lhes disse: Bem vêdes vós a miseria em que estamos, que Jerusalem está assolada, e que as suas portas teem sido queimadas a fogo: vinde pois e reedifiquemos o muro de Jerusalem, e não sejamos mais em opprobrio.</p>
+<p><b>18.</b> Então lhes declarei como a mão do meu Deus me fôra favoravel, como tambem as palavras do rei, que elle me tinha dito: então disseram: Levantemo-nos, e edifiquemos. E esforçaram as suas mãos para o bem.</p>
+<p><b>19.</b> O que ouvindo Sanballat, o horonita, e Tobias, o servo ammonita, e Gesem, o arabio, zombaram de nós, e desprezaram-n’os, e disseram: Que é isto que fazeis? quereis rebellar-vos contra o rei?</p>
+<p><b>20.</b> Então lhes respondi, e disse: O Deus dos céus é o que nos fará prosperar; e nós, seus servos, nos levantaremos e edificaremos: que vós não tendes parte, nem justiça, nem memoria em Jerusalem.</p>`,
+  129: `<h3>Neemias 3</h3>
+<h4>Dos que trabalharam na edificação dos muros.</h4>
+<p><b>1.</b> E levantou-se Eliasib, o summo sacerdote, com os seus irmãos, os sacerdotes, e edificaram a porta do gado, a qual consagraram; e levantaram as suas portas: e até a torre de Meah consagraram, e até a torre d’Hananel.</p>
+<p><b>2.</b> E junto a elle edificaram os homens de Jericó: tambem ao seu lado edificou Zaccur, filho d’Imri.</p>
+<p><b>3.</b> E a porta do peixe edificaram os filhos de Senaa; a qual emmadeiraram, e levantaram as suas portas com as suas fechaduras e os seus ferrolhos.</p>
+<p><b>4.</b> E ao seu lado reparou Meremoth, filho d’Urias, o filho de Kós; e ao seu lado reparou Mesullam, filho de Berechias, o filho de Mesezabel; e ao seu lado reparou Zadok, filho de Baana.</p>
+<p><b>5.</b> E ao seu lado repararam os tekoitas: porém os seus illustres não metteram o seu pescoço ao serviço de seu senhor.</p>
+<p><b>6.</b> E a porta velha repararam-n’a Joiada, filho de Paseah, e Mesullam, filho de Besodias: estes a emmadeiraram, e levantaram as suas portas com as suas fechaduras e os seus ferrolhos.</p>
+<p><b>7.</b> E ao seu lado repararam Melatias, o gibeonita, e Jadon, meronothita, homens de Gibeon e Mispah, até ao assento do governador d’áquem do rio.</p>
+<p><b>8.</b> Ao seu lado reparou Uziel, filho d’Harhaias, um dos ourives; e ao seu lado reparou Hananias, filho d’um dos boticarios; e deixaram a Jerusalem até ao muro largo.</p>
+<p><b>9.</b> E ao seu lado reparou Rephaias, filho d’Hur, maioral d’ametade de Jerusalem.</p>
+<p><b>10.</b> E ao seu lado reparou Jedaias, filho d’Harumaph, e defronte de sua casa; e ao seu lado reparou Hattus, filho d’Hasabneias.</p>
+<p><b>11.</b> A outra porção reparou Malchias, filho d’Harim, e Hasub, filho de Pahath-moab: como tambem a torre dos fornos.</p>
+<p><b>12.</b> E ao seu lado reparou Sallum, filho de Lohes, maioral da outra meia parte de Jerusalem, elle e suas filhas.</p>
+<p><b>13.</b> A porta do valle reparou-a Hanun e os moradores de Zanoah: estes a edificaram, e lhe levantaram as portas com as suas fechaduras e os seus ferrolhos, como tambem mil covados no muro, até á porta do monturo.</p>
+<p><b>14.</b> E a porta do monturo reparou-a Malchias, filho de Rechab, maioral do districto de Beth-cherem: este a edificou, e lhe levantou as portas com as suas fechaduras e os seus ferrolhos.</p>
+<p><b>15.</b> E a porta da fonte reparou-a Sallum, filho de Col-hose, maioral do districto de Mispah: este a edificou, e a cobriu, e lhe levantou as portas com as suas fechaduras e os seus ferrolhos, como tambem o muro do viveiro de Selah, ao pé do jardim do rei, e até aos degraus que descem da cidade de David.</p>
+<p><b>16.</b> Depois d’elle edificou Nehemias, filho d’Azbuk, maioral da metade de Beth-zur, até defronte dos sepulchros de David, e até ao viveiro artificial, e até á casa dos varões.</p>
+<p><b>17.</b> Depois d’elle repararam os levitas, Rehum, filho de Bani: ao seu lado reparou Hasabias, maioral da metade de Keila, no seu districto.</p>
+<p><b>18.</b> Depois d’elle repararam seus irmãos, Bavai, filho d’Henadad, maioral da outra meia parte de Keila.</p>
+<p><b>19.</b> Ao seu lado reparou Ezer, filho de Josué, maioral de Mispah, outra porção, defronte da subida á casa das armas, á esquina.</p>
+<p><b>20.</b> Depois d’elle reparou com grande ardor Baruch, filho de Zabbai, outra medida, desde a esquina até á porta da casa d’Eliasib, o summo sacerdote.</p>
+<p><b>21.</b> Depois d’elle reparou Meremoth, filho d’Urias, o filho de Kos, outra porção, desde a porta da casa d’Eliasib, até á extremidade da casa d’Eliasib.</p>
+<p><b>22.</b> E depois d’elle repararam os sacerdotes que habitavam na campina.</p>
+<p><b>23.</b> Depois reparou Benjamin e Hasub, defronte da sua casa: depois d’elle reparou Azarias, filho de Maaseias, o filho d’Ananias, junto á sua casa.</p>
+<p><b>24.</b> Depois d’elle reparou Binnui, filho d’Henadad, outra porção, desde a casa d’Azarias até á esquina, e até ao canto.</p>
+<p><b>25.</b> Palal, filho d’Uzai, defronte da esquina, e a torre que sae da casa real superior, que está junto ao pateo da prisão: depois d’elle Pedaias, filho de Parós.</p>
+<p><b>26.</b> E os nethineos que habitavam em Ophel, até defronte da porta das aguas, para o oriente, e até á torre alta.</p>
+<p><b>27.</b> Depois repararam os tekoitas outra porção, defronte da torre grande e alta, e até ao muro d’Ophel.</p>
+<p><b>28.</b> Desde acima da porta dos cavallos repararam os sacerdotes, cada um defronte da sua casa.</p>
+<p><b>29.</b> Depois d’elles reparou Zadok, filho d’Immer, defronte de sua casa: e depois d’elle reparou Semaias, filho de Sechanias, guarda da porta oriental.</p>
+<p><b>30.</b> Depois d’elle reparou Hananias, filho de Selemias, e Hanun, filho de Zalaph, o sexto, outra porção: depois d’elle reparou Mesullam, filho de Berechias, defronte da sua camara.</p>
+<p><b>31.</b> Depois d’elle reparou Malchias, filho d’um ourives, até á casa dos nethineos e mercadores, defronte da porta de Miphkad, e até á camara do canto.</p>
+<p><b>32.</b> E entre a camara do canto e a porta do gado, repararam os ourives e os mercadores.</p>
+<h3>Neemias 4</h3>
+<h4>Os inimigos pretendem retardar a edificação dos muros.</h4>
+<p><b>1.</b> E succedeu que, ouvindo Sanballat que edificavamos o muro, ardeu em ira, e se indignou muito; e escarneceu dos judeos.</p>
+<p><b>2.</b> E fallou na presença de seus irmãos, e do exercito de Samaria, e disse: Que fazem estes fracos judeos? permittir-se-lhes-ha isto? sacrificarão? acabal-o-hão n’um só dia? vivificarão dos montões do pó as pedras que foram queimadas?</p>
+<p><b>3.</b> E estava com elle Tobias, o ammonita, e disse: Ainda que edifiquem, comtudo, vindo uma raposa, derrubará facilmente o seu muro de pedra.</p>
+<p><b>4.</b> Ouve, ó nosso Deus, que somos tão desprezados, e torna o seu opprobrio sobre a sua cabeça, e faze com que sejam um despojo, na terra do captiveiro.</p>
+<p><b>5.</b> E não cubras a sua iniquidade, e não se risque diante de ti o seu peccado, pois que te irritaram defronte dos edificadores.</p>
+<p><b>6.</b> Porém edificámos o muro, e todo o muro se cerrou até sua metade: porque o coração do povo se inclinava a trabalhar.</p>
+<p><b>7.</b> E succedeu que, ouvindo Sanballat e Tobias, e os arabios, e os ammonitas, e os asdoditas, que tanto ia crescendo a reparação dos muros de Jerusalem, que já as roturas se começavam a tapar, iraram-se sobremodo,</p>
+<p><b>8.</b> E ligaram-se entre si todos, para virem guerrear a Jerusalem, e para os desviarem do seu intento.</p>
+<p><b>9.</b> Porém nós orámos ao nosso Deus, e pozemos uma guarda contra elles, de dia e de noite, por causa d’elles.</p>
+<p><b>10.</b> Então disse Judah: Já desfalleceram as forças dos acarretadores, e o pó é muito, e nós não poderemos edificar o muro.</p>
+<p><b>11.</b> Disseram porém os nossos inimigos: Nada saberão d’isto, nem verão, até que entremos no meio d’elles, e os matemos; assim faremos cessar a obra.</p>
+<p><b>12.</b> E succedeu que, vindo os judeos que habitavam entre elles, dez vezes nol-o disseram, de todos os logares, porque tornavam a nós.</p>
+<p><b>13.</b> Pelo que puz guardas nos logares baixos por detraz do muro e nos altos: e puz ao povo pelas suas familias com as suas espadas, com as suas lanças, e com os seus arcos.</p>
+<p><b>14.</b> E olhei, e levantei-me, e disse aos nobres, e aos magistrados, e ao resto do povo: Não os temaes: lembrae-vos do grande e terrivel Senhor, e pelejae pelos vossos irmãos, vossos filhos, vossas mulheres e vossas casas.</p>
+<p><b>15.</b> E succedeu que, ouvindo os nossos inimigos que nol-o fizeram saber, e que Deus tinha dissipado o conselho d’elles, todos voltámos ao muro, cada um á sua obra.</p>
+<p><b>16.</b> E succedeu que desde aquelle dia metade dos meus moços trabalhava na obra, e metade d’elles tinha as lanças, os escudos, os arcos, e as couraças; e os chefes estavam por detraz de toda a casa de Judah.</p>
+<p><b>17.</b> Os que edificavam o muro, e os que traziam as cargas, e os que carregavam, cada um com uma mão fazia a obra e na outra tinha as armas.</p>
+<p><b>18.</b> E os edificadores cada um trazia a sua espada cingida aos lombos, e edificavam: e o que tocava a trombeta estava junto comigo.</p>
+<p><b>19.</b> E disse eu aos nobres, e aos magistrados, e ao resto do povo: Grande e extensa é a obra, e nós estamos apartados do muro, longe uns dos outros.</p>
+<p><b>20.</b> No logar onde ouvirdes o som da buzina ali vos ajuntareis comnosco; o nosso Deus pelejará por nós.</p>
+<p><b>21.</b> Assim trabalhavamos na obra: e metade d’elles tinha as lanças desde a subida da alva até ao sair das estrellas.</p>
+<p><b>22.</b> Tambem n’aquelle tempo disse ao povo: Cada um com o seu moço passe a noite em Jerusalem, para que de noite nos sirvam de guarda, e de dia na obra.</p>
+<p><b>23.</b> E nem eu, nem meus irmãos, nem meus moços, nem os homens da guarda que me seguiam largavamos os nossos vestidos: cada um tinha suas armas e agua.</p>
+<h3>Neemias 5</h3>
+<h4>Os pobres murmuram contra os ricos, e Nehemias reprehende os ultimos.</h4>
+<p><b>1.</b> Foi porém grande o clamor do povo e de suas mulheres, contra os judeos, seus irmãos.</p>
+<p><b>2.</b> Porque havia quem dizia: Com nossos filhos, e nossas filhas, nós somos muitos; pelo que tomámos trigo, para que comamos e vivamos.</p>
+<p><b>3.</b> Tambem havia quem dizia: As nossas terras, as nossas vinhas, e as nossas casas empenhámos, para tomarmos trigo n’esta fome.</p>
+<p><b>4.</b> Tambem havia quem dizia: Tomámos emprestado dinheiro até para o tributo do rei, sobre as nossas terras e as nossas vinhas.</p>
+<p><b>5.</b> Agora pois a nossa carne é como a carne de nossos irmãos, e nossos filhos como seus filhos; e eis que sujeitámos nossos filhos e nossas filhas para serem servos: e até algumas de nossas filhas são tão sujeitas, que já não estão no poder de nossas mãos; e outros teem as nossas terras e as nossas vinhas.</p>
+<p><b>6.</b> Ouvindo eu pois o seu clamor, e estas palavras, muito me enfadei.</p>
+<p><b>7.</b> E considerei comigo mesmo no meu coração; depois pelejei com os nobres e com os magistrados, e disse-lhes: Usura tomaes cada um de seu irmão. E ajuntei contra elles um grande ajuntamento.</p>
+<p><b>8.</b> E disse-lhes: Nós resgatámos os judeos, nossos irmãos, que foram vendidos ás gentes segundo nossas posses; e vós outra vez venderieis a vossos irmãos, ou vender-se-hão a nós? Então se callaram, e não acharam que responder.</p>
+<p><b>9.</b> Disse mais: Não é bom o que fazeis: Porventura não andarieis no temor do nosso Deus, por causa do opprobrio dos gentios, os nossos inimigos?</p>
+<p><b>10.</b> Tambem eu, meus irmãos e meus moços, ao ganho lhes temos dado dinheiro e trigo. Deixemos este ganho.</p>
+<p><b>11.</b> Restitui-lhes hoje, vos peço, as suas terras, as suas vinhas, os seus olivaes, e as suas casas; como tambem a centena do dinheiro, do trigo, do mosto, e do azeite, que vós exigis d’elles.</p>
+<p><b>12.</b> Então disseram: Restituir-lh’o-hemos, e nada procuraremos d’elles; faremos assim como dizes. Então chamei os sacerdotes, e os fiz jurar que fariam conforme a esta palavra.</p>
+<p><b>13.</b> Tambem o meu regaço sacudi, e disse: Assim sacuda Deus todo o homem da sua casa e do seu trabalho que não confirmar esta palavra, e assim seja sacudido e vazio. E toda a congregação disse: Amen! E louvaram ao Senhor; e o povo fez conforme a esta palavra.</p>
+<p><b>14.</b> Tambem desde o dia em que me mandou que eu fosse seu governador na terra de Judah, desde o anno vinte, até ao anno trinta e dois do rei Artaxerxes, doze annos, nem eu nem meus irmãos comemos o pão do governador.</p>
+<p><b>15.</b> Mas os primeiros governadores, que foram antes de mim, opprimiram o povo, e tomaram-lhe pão e vinho, e além d’isso, quarenta siclos de prata, como tambem os seus moços dominavam sobre o povo: porém eu assim não fiz, por causa do temor de Deus.</p>
+<p><b>16.</b> Como tambem na obra d’este muro fiz reparação, e terra nenhuma comprámos: e todos os meus moços se ajuntaram ali á obra.</p>
+<p><b>17.</b> Tambem dos judeos e dos magistrados, cento e cincoenta homens, e os que vinham a nós, d’entre as gentes, que estão á roda de nós, se punham á minha mesa.</p>
+<p><b>18.</b> E o que se preparava para cada dia era um boi e seis ovelhas escolhidas; tambem aves se me preparavam, e de dez em dez dias de todo o vinho muitissimo: e nem por isso exigi o pão do governador, porquanto a servidão d’este povo era grande.</p>
+<p><b>19.</b> Lembra-te de mim para bem, ó meu Deus, e de tudo quanto fiz a este povo.</p>`,
+  130: `<h3>Neemias 6</h3>
+<h4>Os inimigos conspiram para surprehender e intimidar Nehemias.</h4>
+<p><b>1.</b> Succedeu mais que, ouvindo Sanballat, Tobias, Gesem, o arabio, e o resto dos nossos inimigos que eu tinha edificado o muro, e que n’elle já não havia brecha alguma; ainda que até este tempo não tinha posto as portas nos portaes;</p>
+<p><b>2.</b> Sanballat e Gesem enviaram a dizer: Vem, e congreguemo-nos juntamente nas aldeias, no valle d’Ono. Porém intentavam fazer-me mal.</p>
+<p><b>3.</b> E enviei-lhes mensageiros a dizer: Faço uma grande obra, de modo que não poderei descer: porque cessaria esta obra, emquanto eu a deixasse, e fosse ter comvosco?</p>
+<p><b>4.</b> E da mesma maneira enviaram a mim quatro vezes; e da mesma maneira lhes respondi.</p>
+<p><b>5.</b> Então Sanballat da mesma maneira a quinta vez me enviou seu moço com uma carta aberta na sua mão;</p>
+<p><b>6.</b> E na qual estava escripto: Entre as gentes se ouviu, e Gusmu diz: Tu e os judeos intentaes rebellar-vos, pelo que edificas o muro; e tu te farás rei d’elles segundo estas palavras;</p>
+<p><b>7.</b> E que pozeste prophetas, para prégarem de ti em Jerusalem, dizendo: Este é rei em Judah: de modo que o rei o ouvirá, segundo estas palavras: vem pois agora e consultemos juntamente.</p>
+<p><b>8.</b> Porém eu enviei a dizer-lhe: De tudo o que dizes coisa nenhuma succedeu; mas tu do teu coração o inventas.</p>
+<p><b>9.</b> Porque todos elles nos procuravam atemorizar, dizendo: As suas mãos largarão a obra, e não se effeituará. Agora pois, ó Deus, esforça as minhas mãos.</p>
+<p><b>10.</b> E, entrando eu em casa de Semaias, filho de Delaias, o filho de Mehetabel (que estava encerrado), disse elle: Vamos juntamente á casa de Deus, ao meio do templo, e fechemos as portas do templo; porque virão matar-te: sim, de noite virão matar-te.</p>
+<p><b>11.</b> Porém eu disse: Um homem como eu fugiria? e quem ha, como eu, que entre no templo e viva? de maneira nenhuma entrarei.</p>
+<p><b>12.</b> E conheci que eis-que não era Deus quem o enviara; mas esta prophecia fallou contra mim, porquanto Tobias e Sanballat o alugaram.</p>
+<p><b>13.</b> Para isto o alugaram, para me atemorisar, e para que assim fizesse, e peccasse, para que tivessem alguma causa para me infamarem, e assim me vituperarem.</p>
+<p><b>14.</b> Lembra-te, meu Deus, de Tobias e de Sanballat, conforme a estas suas obras: e tambem da prophetiza Noadia, e dos mais prophetas que procuraram atemorisar-me.</p>
+<p><b>15.</b> Acabou-se pois o muro aos vinte e cinco d’elul: em cincoenta e dois dias.</p>
+<p><b>16.</b> E succedeu que, ouvindo-o todos os nossos inimigos, temeram, todos os gentios que havia em roda de nós, e abateram-se muito em seus proprios olhos; porque reconheceram que o nosso Deus fizera esta obra.</p>
+<p><b>17.</b> Tambem n’aquelles dias alguns nobres de Judah escreveram muitas cartas, que iam para Tobias: e as cartas de Tobias vinham para elles.</p>
+<p><b>18.</b> Porque muitos em Judah se lhe ajuramentaram, porque era genro de Sechanias, filho d’Arah; e seu filho Johanan tomara a filha de Mesullam, filho de Berechias.</p>
+<p><b>19.</b> Tambem as suas bondades contavam perante mim, e as minhas palavras lhe levavam a elle: portanto Tobias escrevia cartas para me atemorizar.</p>
+<h3>Neemias 7</h3>
+<h4>Nehemias estabelece guardas e faz uma relação dos que primeiro vieram a Jerusalem.</h4>
+<p><b>1.</b> Succedeu mais que, depois que o muro fôra edificado, eu levantei as portas; e foram estabelecidos os porteiros, e os cantores, e os levitas.</p>
+<p><b>2.</b> Eu nomeei a Hanani, meu irmão, e a Hananias, maioral da fortaleza em Jerusalem: porque era como homem fiel e temente a Deus, mais do que muitos.</p>
+<p><b>3.</b> E disse-lhes: Não se abram as portas de Jerusalem até que o sol aqueça, e emquanto os que assistirem ali fechem as portas, e vós trancae-as: e ponham-se guardas dos moradores de Jerusalem, cada um na sua guarda, e cada um diante da sua casa.</p>
+<p><b>4.</b> E era a cidade larga d’espaço, e grande, porém pouco povo havia dentro d’ella: e ainda as casas não estavam edificadas.</p>
+<p><b>5.</b> Então o meu Deus me poz no coração que ajuntasse os nobres, e os magistrados, e o povo, para registrar as genealogias: e achei o livro da genealogia dos que subiram primeiro e assim achei escripto n’elle:</p>
+<p><b>6.</b> Estes são os filhos da provincia, que subiram do captiveiro dos transportados, que transportara Nabucodonosor, rei de Babylonia; e voltaram para Jerusalem e para Judah, cada um para a sua cidade.</p>
+<p><b>7.</b> Os quaes vieram com Zorobabel, Jesué, Nehemias, Azarias, Raamias, Nahamani, Mardiques, Bilsan, Mispereth, Bigvai, Nehum, e Baana: este é o numero dos homens do povo d’Israel.</p>
+<p><b>8.</b> Foram os filhos de Paros, dois mil, cento e setenta e dois.</p>
+<p><b>9.</b> Os filhos de Sephatias, trezentos e setenta e dois.</p>
+<p><b>10.</b> Os filhos d’Arah, seiscentos e cincoenta e dois.</p>
+<p><b>11.</b> Os filhos de Pahath-moab, dos filhos de Jesué e de Joab, dois mil, oitocentos e dezoito.</p>
+<p><b>12.</b> Os filhos d’Elam, mil, duzentos e cincoenta e quatro.</p>
+<p><b>13.</b> Os filhos de Zatthu, oitocentos e quarenta e cinco.</p>
+<p><b>14.</b> Os filhos de Zaccai, setecentos e sessenta.</p>
+<p><b>15.</b> Os filhos de Binnui, seiscentos e quarenta e oito.</p>
+<p><b>16.</b> Os filhos de Babai, seiscentos e vinte e oito.</p>
+<p><b>17.</b> Os filhos d’Azgad, dois mil, trezentos e vinte e dois.</p>
+<p><b>18.</b> Os filhos d’Adonikam, seiscentos e sessenta e sete.</p>
+<p><b>19.</b> Os filhos de Bigvai, dois mil e sessenta e sete.</p>
+<p><b>20.</b> Os filhos d’Adin, seiscentos e cincoenta e cinco.</p>
+<p><b>21.</b> Os filhos d’Ater, d’Hizkia, noventa e oito.</p>
+<p><b>22.</b> Os filhos d’Hassum, trezentos e vinte e oito.</p>
+<p><b>23.</b> Os filhos de Besai, trezentos e vinte e quatro.</p>
+<p><b>24.</b> Os filhos d’Hariph, cento e doze.</p>
+<p><b>25.</b> Os filhos de Gibeon, noventa e cinco.</p>
+<p><b>26.</b> Os homens de Bethlehem e de Netopha, cento e oitenta e oito.</p>
+<p><b>27.</b> Os homens d’Anathoth, cento e vinte e oito.</p>
+<p><b>28.</b> Os homens de Beth-azmaveth, quarenta e dois.</p>
+<p><b>29.</b> Os homens de Kiriath-jearim, Cephira, e Beeroth, setecentos e quarenta e tres.</p>
+<p><b>30.</b> Os homens de Rama e Gaba, seiscentos e vinte e um.</p>
+<p><b>31.</b> Os homens de Michmas, cento e vinte e dois.</p>
+<p><b>32.</b> Os homens de Beth-el e Ai, cento e vinte e tres.</p>
+<p><b>33.</b> Os homens d’outra Nebo, cincoenta e dois.</p>
+<p><b>34.</b> Os filhos d’outro Elam, mil, duzentos e cincoenta e quatro.</p>
+<p><b>35.</b> Os filhos d’Harim, trezentos e vinte.</p>
+<p><b>36.</b> Os filhos de Jericó, trezentos e quarenta e cinco.</p>
+<p><b>37.</b> Os filhos de Lod, Hadid e Ono, setecentos e vinte e um.</p>
+<p><b>38.</b> Os filhos de Senaa, tres mil, novecentos e trinta.</p>
+<p><b>39.</b> Os sacerdotes: Os filhos de Jedaias, da casa de Jesué, novecentos e setenta e tres.</p>
+<p><b>40.</b> Os filhos d’Immer, mil e cincoenta e dois.</p>
+<p><b>41.</b> Os filhos de Pashur, mil, duzentos e quarenta e sete.</p>
+<p><b>42.</b> Os filhos d’Harim, mil e dezesete.</p>
+<p><b>43.</b> Os levitas: Os filhos de Jesué, de Kadmiel, dos filhos d’Hodeva, setenta e quatro.</p>
+<p><b>44.</b> Os cantores: os filhos d’Asaph, cento e quarenta e oito.</p>
+<p><b>45.</b> Os porteiros: os filhos de Sallum, os filhos d’Ater, os filhos de Talmon, os filhos d’Hacub, os filhos d’Hattita, os filhos de Sobai, cento e trinta e oito.</p>
+<p><b>46.</b> Os nethineos: os filhos de Ziha, os filhos d’Hasupha, os filhos de Tabbaoth,</p>
+<p><b>47.</b> Os filhos de Keros, os filhos de Sia, os filhos de Padon,</p>
+<p><b>48.</b> Os filhos de Lebana, os filhos d’Hagaba, os filhos de Salmai,</p>
+<p><b>49.</b> Os filhos d’Hanan, os filhos de Giddel, os filhos de Gahar,</p>
+<p><b>50.</b> Os filhos de Reaias, os filhos de Resin, os filhos de Nekoda,</p>
+<p><b>51.</b> Os filhos de Gazam, os filhos d’Uza, os filhos de Paseah,</p>
+<p><b>52.</b> Os filhos de Besai, os filhos de Meunim, os filhos de Nephussim,</p>
+<p><b>53.</b> Os filhos de Bakbuk, os filhos d’Hakupha, os filhos d’Harhur,</p>
+<p><b>54.</b> Os filhos de Baslith, os filhos de Mehida, os filhos d’Harsa,</p>
+<p><b>55.</b> Os filhos de Barkos, os filhos de Sisera, os filhos de Tamah,</p>
+<p><b>56.</b> Os filhos de Nesiag, os filhos d’Hatipha.</p>
+<p><b>57.</b> Os filhos dos servos de Salomão: os filhos de Sotai, os filhos de Sophereth, os filhos de Perida,</p>
+<p><b>58.</b> Os filhos de Jaela, os filhos de Darkon, os filhos de Giddel,</p>
+<p><b>59.</b> Os filhos de Sephatias, os filhos d’Hattil, os filhos de Pochereth-zebaim, os filhos de Amon.</p>
+<p><b>60.</b> Todos os nethineos e os filhos dos servos de Salomão, trezentos e noventa e dois.</p>
+<p><b>61.</b> Tambem estes subiram de Thel-melah, e Thel-harsa, Cherub, Addon, Immer: porém não poderam mostrar a casa de seus paes e a sua linhagem, se eram d’Israel.</p>
+<p><b>62.</b> Os filhos de Dalaias, os filhos de Tobias, os filhos de Nekoda, seiscentos e quarenta e dois.</p>
+<p><b>63.</b> E dos sacerdotes: os filhos d’Habaias, os filhos de Kos, os filhos de Barzillai, que tomara uma mulher das filhas de Barzillai, o gileadita, e se chamou do nome d’ellas.</p>
+<p><b>64.</b> Estes buscaram o seu registro, querendo contar a sua geração, porém não se achou: pelo que, como immundos, foram excluidos do sacerdocio.</p>
+<p><b>65.</b> E o tirsatha lhes disse, que não comessem das coisas sagradas, até que se apresentasse o sacerdote com Urim e Thummim.</p>
+<p><b>66.</b> Toda esta congregação junta foi de quarenta e dois mil, trezentos e sessenta,</p>
+<p><b>67.</b> Afóra os seus servos e as suas servas, que foram sete mil, trezentos e trinta e sete: e tinham duzentos e quarenta e cinco cantores e cantoras.</p>
+<p><b>68.</b> Os seus cavallos, setecentos e trinta e seis; os seus mulos, duzentos e quarenta e cinco.</p>
+<p><b>69.</b> Camelos, quatrocentos e trinta e cinco; jumentos, seis mil, setecentos e vinte.</p>
+<p><b>70.</b> E uma parte dos cabeças dos paes deram para a obra: o tirsatha deu para o thesouro, em oiro, mil drachmas, cincoenta bacias, e quinhentas e trinta vestes sacerdotaes.</p>
+<p><b>71.</b> E alguns mais dos cabeças dos paes deram para o thesouro da obra, em oiro, vinte mil drachmas: e em prata, duas mil e duzentas libras.</p>
+<p><b>72.</b> E o que deu o resto do povo, foi, em oiro, vinte mil drachmas: e em prata duas mil libras: e sessenta e sete vestes sacerdotaes.</p>
+<p><b>73.</b> E habitaram os sacerdotes, e os levitas, e os porteiros, e os cantores, e alguns do povo, e os nethineos, e todo o Israel nas suas cidades.</p>
+<h3>Neemias 8</h3>
+<h4>Esdras lê a lei diante do povo.</h4>
+<p><b>1.</b> E chegado o setimo mez, e estando os filhos d’Israel nas suas cidades, todo o povo se ajuntou como um só homem, na praça, diante da porta das aguas: e disseram a Esdras, o escriba, que trouxesse o livro da lei de Moysés, que o Senhor tinha ordenado a Israel.</p>
+<p><b>2.</b> E Esdras, o sacerdote, trouxe a lei perante a congregação, assim d’homens como de mulheres, e de todos os entendidos para ouvirem, no primeiro dia do setimo mez.</p>
+<p><b>3.</b> E leu n’elle diante da praça, que está diante da porta das aguas, desde a alva até ao meio dia, perante homens e mulheres, e entendidos: e os ouvidos de todo o povo estavam attentos ao livro da lei.</p>
+<p><b>4.</b> E Esdras, o escriba, estava sobre um pulpito de madeira, que fizeram para aquillo: e estava em pé junto a elle, á sua mão direita, Mattithias, e Sema, e Anaias, e Urias, e Hilkias, e Maaseias; e á sua mão esquerda, Pedaias, e Misael, e Melchias, e Hasum, e Hasbaddana, Zacharias, e Mesullam.</p>
+<p><b>5.</b> E Esdras abriu o livro perante os olhos de todo o povo; porque estava acima de todo o povo; e, abrindo-o elle, todo o povo se poz em pé.</p>
+<p><b>6.</b> E Esdras louvou ao Senhor, o grande Deus: e todo o povo respondeu, Amen, Amen! levantando as suas mãos; e inclinaram-se, e adoraram ao Senhor, com os rostos em terra.</p>
+<p><b>7.</b> E Jesua, e Bani, e Serebias, Jamin, Akkub, Sabbethai, Hodias, Maaseias, Kelita, Azarias, Jozabad, Hanan, Pelaias, e os levitas ensinavam o povo na lei: e o povo estava no seu posto.</p>
+<p><b>8.</b> E leram no livro, na lei de Deus; e declarando, e explicando o sentido, faziam que, lendo, se entendesse.</p>
+<p><b>9.</b> E Nehemias (que era o tirsatha), e o sacerdote Esdras, o escriba, e os levitas que ensinavam ao povo, disseram a todo o povo: Este dia é consagrado ao Senhor vosso Deus, pelo que não vos lamenteis, nem choreis. Porque todo o povo chorava, ouvindo as palavras da lei.</p>
+<p><b>10.</b> Disse-lhes mais: Ide, comei as gorduras, e bebei as doçuras, e enviae porções aos que não teem nada preparado para si; porque este dia é consagrado ao nosso Senhor: portanto não vos entristeçaes: porque a alegria do Senhor é a vossa força.</p>
+<p><b>11.</b> E os levitas fizeram calar a todo o povo, dizendo: Calae-vos; porque este dia é santo: por isso não vos entristeçaes.</p>
+<p><b>12.</b> Então todo o povo se foi a comer, e a beber, e a enviar porções, e a fazer grandes alegrias: porque entenderam as palavras que lhes fizeram saber.</p>
+<h4>A festa dos tabernaculos.</h4>
+<p><b>13.</b> E no dia seguinte ajuntaram-se os cabeças dos paes de todo o povo, os sacerdotes, e os levitas, a Esdras, o escriba: e isto para attentarem nas palavras da lei.</p>
+<p><b>14.</b> E acharam escripto na lei que o Senhor ordenara, pelo ministerio de Moysés, que os filhos d’Israel habitassem em cabanas, na solemnidade da festa, no setimo mez.</p>
+<p><b>15.</b> Assim o publicaram, e fizeram passar pregão por todas as suas cidades, e em Jerusalem, dizendo: Sahi ao monte, e trazei ramos d’oliveiras, e ramos d’arvores olearias, e ramos de murtas, e ramos de palmeiras, e ramos d’arvores espessas, para fazer cabanas, como está escripto.</p>
+<p><b>16.</b> Saiu pois o povo, e os trouxeram, e fizeram para si cabanas, cada um no seu terrado, e nos seus pateos, e nos atrios da casa de Deus, e na praça da porta das aguas, e na praça da porta d’Ephraim.</p>
+<p><b>17.</b> E toda a congregação dos que voltaram do captiveiro fizeram cabanas e habitaram nas cabanas, porque nunca fizeram assim os filhos d’Israel, desde os dias de Josué, filho de Nun, até áquelle dia: e houve mui grande alegria.</p>
+<p><b>18.</b> E de dia em dia se leu no livro da lei de Deus, desde o primeiro dia até ao derradeiro; e celebraram a solemnidade da festa sete dias, e no oitavo dia, o dia da prohibição, segundo o rito.</p>`,
 };
