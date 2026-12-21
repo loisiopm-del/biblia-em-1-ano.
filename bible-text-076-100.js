@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  76: `
+76: `
 <h3>I Samuel 9</h3>
 <p><b>1.</b> E havia um homem de Benjamin, cujo nome era Kis, filho de Abiel, filho de Zeror, filho de Bechorath, filho de Aphia, filho de um homem de Benjamin: varão alentado em força.</p>
 <p><b>2.</b> Este tinha um filho, cujo nome era Saul, rapaz, e tão bello que entre os filhos de Israel não havia outro homem mais bello do que ele; desde os hombros para cima sobressaía a todo o povo.</p>
@@ -74,7 +74,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> E disse Samuel ao povo: Vinde, vamos nós a Gilgal, e renovemos ali o reino.</p>
 <p><b>15.</b> E todo o povo partiu para Gilgal, e levantaram ali a Saul por rei perante o Senhor em Gilgal, e ofereceram ali ofertas pacificas perante o Senhor: e Saul se alegrou muito ali com todos os homens de Israel.</p>
   `,
-  77: `
+77: `
 <h3>I Samuel 12</h3>
 <p><b>1.</b> Então disse Samuel a todo o Israel: Eis que ouvi a vossa voz em tudo quanto me dissestes, e puz sobre vós um rei.</p>
 <p><b>2.</b> Agora, pois, eis que o rei vai diante de vós, e já envelheci e encaneci, e eis que meus filhos estão convosco, e eu tenho andado diante de vós desde a minha mocidade até ao dia de hoje.</p>
@@ -179,7 +179,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>51.</b> E Kis, pai de Saul, e Ner, pai de Abner, eram filhos de Abiel.</p>
 <p><b>52.</b> E houve uma forte guerra contra os filisteus, todos os dias de Saul: pelo que Saul a todos os homens valentes e valorosos que via os aggregava a si.</p>
   `,
-  78: `
+78: `
 <h3>I Samuel 15</h3>
 <p><b>1.</b> Então disse Samuel a Saul: Enviou-me o Senhor a ungir-te rei sobre o seu povo, sobre Israel: ouve pois agora a voz das palavras do Senhor.</p>
 <p><b>2.</b> Assim diz o Senhor dos exércitos: Eu me recordei do que fez Amalek a Israel; como se lhe opôs no caminho, quando subia do Egito.</p>
@@ -331,7 +331,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Então Saul temeu muito mais a Davi: e Saul foi todos os seus dias inimigo de Davi.</p>
 <p><b>30.</b> E, saindo os príncipes dos filisteus, sucedeu que, saindo eles, Davi se conduziu mais prudentemente do que todos os servos de Saul: portanto o seu nome era mui estimado.</p>
   `,
-  79: `
+79: `
 <h3>I Samuel 19</h3>
 <p><b>1.</b> E falou Saul a Jonathan, seu filho, e a todos os seus servos, para que matassem a Davi. Porém Jonathan, filho de Saul, estava mui affeiçoado a Davi.</p>
 <p><b>2.</b> E Jonathan o anunciou a Davi, dizendo: Meu pai, Saul, procura matar-te, pelo que agora guarda-te pela manhã, e fica-te em oculto, e esconde-te.</p>
@@ -417,7 +417,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Então disse Achis aos seus creados: Eis que bem vêdes que este homem está louco; porque mo trouxestes a mim?</p>
 <p><b>15.</b> Faltam-me a mim doidos, para que trouxesseis a este que fizesse doidices diante de mim? ha de este entrar na minha casa?</p>
   `,
-  80: `
+80: `
 <h3>I Samuel 22</h3>
 <p><b>1.</b> Então Davi se retirou de ali, e escapou para a caverna de Adullam: e ouviram-no seus irmãos e toda a casa de seu pai, e desceram ali para ele.</p>
 <p><b>2.</b> E ajuntou-se a ele todo o homem que se achava em aperto, e todo o homem endividado, e todo o homem de espírito desgostoso, e ele se fez chefe deles: e eram com ele uns quatrocentos homens.</p>
@@ -496,7 +496,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Portanto agora jura-me pelo Senhor que não desarreigarás a minha semente depois de mim, nem desfarás o meu nome da casa de meu pai.</p>
 <p><b>22.</b> Então jurou Davi a Saul. E foi Saul para a sua casa; porém Davi e os seus homens subiram ao lugar forte.</p>
   `,
-  81: `
+81: `
 <h3>I Samuel 25</h3>
 <p><b>1.</b> E faleceu Samuel, e todo o Israel se ajuntou, e o prantearam, e o sepultaram na sua casa, em Rama. E Davi, se levantou e desceu ao deserto de Paran.</p>
 <p><b>2.</b> E havia um homem em Maon, que tinha as suas possessões no Carmelo: e era este homem mui poderoso, e tinha três mil ovelhas e mil cabras: e estava tosquiando as suas ovelhas no Carmelo.</p>
@@ -582,7 +582,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> E Davi não dava vida nem a homem nem a mulher, para trazel-os a Gath, dizendo: Para que porventura não nos denunciem, dizendo: Assim Davi o fazia. E este era o seu costume por todos os dias que habitou na terra dos filisteus.</p>
 <p><b>12.</b> E Achis se confiava de Davi, dizendo: Fez-se ele por certo aborrecivel para com o seu povo em Israel; pelo que me será por servo para sempre.</p>
   `,
-  82: `
+82: `
 <h3>I Samuel 28</h3>
 <p><b>1.</b> E sucedeu naqueles dias que, juntando os filisteus os seus exércitos à peleja, para fazer guerra contra Israel, disse Achis a Davi: Sabe de certo que comigo sairás ao arraial, tu e os teus homens.</p>
 <p><b>2.</b> Então disse Davi a Achis: Assim saberás tu o que fará o teu servo. E disse Achis a Davi: Por isso te terei por guarda da minha cabeça para sempre.</p>
@@ -668,7 +668,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Todo o homem valoroso se levantou, e caminharam toda a noite, e tiraram o corpo de Saul e os corpos de seus filhos do muro de Beth-san, e, vindo a Jabez, os queimaram.</p>
 <p><b>13.</b> E tomaram os seus ossos, e os sepultaram debaixo de um arvoredo, em Jabez, e jejuaram sete dias.</p>
   `,
-  83: `
+83: `
 <h3>II Samuel 1</h3>
 <p><b>1.</b> E sucedeu, depois da morte de Saul, voltando Davi da derrota dos amalekitas, e ficando Davi dois dias em Siclag,</p>
 <p><b>2.</b> sucedeu ao terceiro dia que eis que um homem veio do arraial de Saul com os vestidos rotos e com terra sobre a cabeça; e, sucedeu que chegando ele a Davi, se lançou no chão, e se inclinou.</p>
@@ -771,7 +771,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>38.</b> Então disse o rei aos seus servos: Não sabeis que hoje caiu em Israel um principe e um grande?</p>
 <p><b>39.</b> Que eu ainda sou tenro, ainda que ungido rei; estes homens, filhos de Zeruia, são mais duros do que eu: o Senhor pagará ao malfeitor, conforme a sua maldade.</p>
   `,
-  84: `
+84: `
 <h3>II Samuel 4</h3>
 <p><b>1.</b> Ouvindo pois o filho de Saul que Abner morrera em Hebron, as mãos se lhe afrouxaram: e todo o Israel pasmou.</p>
 <p><b>2.</b> E tinha o filho de Saul dois homens capitães de tropas: e era o nome de um Baena, e o nome do outro Rekab, filhos de Rimmon, o beerothita, dos filhos de Benjamin, porque também Beeroth se reputava de Benjamin.</p>
@@ -836,7 +836,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> E ainda mais do que isto me envilecerei, e me humilharei aos meus olhos: e das servas, de quem falaste, delas serei honrado.</p>
 <p><b>23.</b> E Michal, a filha de Saul, não teve filhos, até ao dia da sua morte.</p>
   `,
-  85: `
+85: `
 <h3>II Samuel 7</h3>
 <p><b>1.</b> E sucedeu que, estando o rei Davi em sua casa, e que o Senhor lhe tinha dado descanso de todos os seus inimigos em redor:</p>
 <p><b>2.</b> Disse o rei ao profeta Nathan: Ora olha, eu moro em casa de cedros, e a arca de Deus mora dentro de cortinas.</p>
@@ -901,7 +901,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> E tinha Mephiboseth um filho pequeno, cujo nome era Mica: e todos quantos moravam em casa de Ziba eram servos de Mephiboseth.</p>
 <p><b>13.</b> Morava pois Mephiboseth em Jerusalém, porquanto de continuo comia à mesa do rei, e era côxo de ambos os pés.</p>
   `,
-  86: `
+86: `
 <h3>II Samuel 10</h3>
 <p><b>1.</b> E aconteceu depois disto que morreu o rei dos filhos de Ammon, e seu filho Hanun reinou em seu lugar.</p>
 <p><b>2.</b> Então disse Davi: Usarei de beneficência com Hanun, filho de Nahas, como seu pai usou de beneficência comigo. E enviou Davi a consolal-o, pelo ministerio de seus servos, àcerca de seu pai: e vieram os servos de Davi à terra dos filhos de Ammon.</p>
@@ -1023,7 +1023,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>38.</b> Assim Absalão fugiu, e foi para Gesur: esteve ali três anos.</p>
 <p><b>39.</b> Então tinha o rei Davi saudades de Absalão: porque já se tinha consolado àcerca de Amnon, que era morto.</p>
   `,
-  87: `
+87: `
 <h3>II Samuel 14</h3>
 <p><b>1.</b> Conhecendo pois Joab, filho de Zeruia, que o coração do rei era inclinado para Absalão, [Antes de Cristo 1030]</p>
 <p><b>2.</b> Enviou Joab a Tecoa, e tomou de lá uma mulher sabia, e disse-lhe: Ora finge que estás de nojo; veste vestidos de nojo, e não te unjas com oleo, e sejas como uma mulher que ha já muitos dias está de nojo por algum morto.</p>
@@ -1121,7 +1121,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Estenderam pois para Absalão uma tenda no terrado: e entrou Absalão às concubinas de seu pai, perante os olhos de todo o Israel.</p>
 <p><b>23.</b> E era o conselho de Achitophel, que aconselhava naqueles dias, como se a palavra de Deus se consultara: tal era todo o conselho de Achitophel, assim para com Davi como para com Absalão.</p>
   `,
-  88: `
+88: `
 <h3>II Samuel 17</h3>
 <p><b>1.</b> Disse mais Achitophel a Absalão: Deixa-me escolher doze mil homens, e me levantarei, e seguirei após Davi esta noite.</p>
 <p><b>2.</b> E virei sobre ele, pois está cançado e frouxo das mãos: e o espantarei, e fugirá todo o povo que está com ele; e então ferirei o rei só.</p>
@@ -1231,7 +1231,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>42.</b> Então responderam todos os homens de Judá aos homens de Israel: Porquanto o rei é nosso parente; e porque vos iraes por isso? Porventura comemos às costas do rei, ou nos apresentou algum presente?</p>
 <p><b>43.</b> E responderam os homens de Israel aos homens de Judá, e disseram: Dez partes temos no rei, e até em Davi mais temos nós do que vós; porque pois não fizestes conta de nós, para que a nossa palavra não fosse a primeira, para tornar a trazer o nosso rei? Porém a palavra dos homens de Judá foi mais forte do que a palavra dos homens de Israel.</p>
   `,
-  89: `
+89: `
 <h3>II Samuel 20</h3>
 <p><b>1.</b> Então se achou ali por acaso um homem de Belial, cujo nome era Seba, filho de Bichri, homem de Benjamin, o qual tocou a buzina, e disse: Não temos parte em Davi, nem herança no filho de Jessé; cada um às suas tendas, ó Israel.</p>
 <p><b>2.</b> Então todos os homens de Israel subiram de detraz de Davi, e seguiram Seba, filho de Bichri; porém os homens de Judá se uniram ao seu rei desde o Jordão até Jerusalém.</p>
@@ -1335,7 +1335,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>50.</b> Por isso, ó Senhor, te louvarei entre as gentes, e entoarei louvores ao teu nome.</p>
 <p><b>51.</b> ele é a torre das salvações do seu rei, e usa de benignidade com o seu ungido, com Davi, e com a sua semente para sempre.</p>
   `,
-  90: `
+90: `
 <h3>II Samuel 23</h3>
 <p><b>1.</b> E estas são as últimas palavras de Davi: Diz Davi, filho de Jessé, e diz o homem que foi levantado em altura, o ungido do Deus de Jacob, e o suave em psalmos de Israel:</p>
 <p><b>2.</b> O espírito do Senhor falou por mim, e a sua palavra esteve em minha boca.</p>
@@ -1504,7 +1504,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>45.</b> Mas o rei Salomão será abençoado, e o trono de Davi será confirmado perante o Senhor para sempre.</p>
 <p><b>46.</b> E o rei mandou a Benaia, filho de Joiada, o qual saiu, e deu sobre ele, e morreu: assim foi confirmado o reino na mão de Salomão.</p>
   `,
-  91: `
+91: `
 <h3>1 Reis 3</h3>
 <p><b>1.</b> E Salomão se aparentou com Faraó, rei do Egito: e tomou a filha de Faraó, e a trouxe à cidade de Davi, até que acabasse de edificar a sua casa, e a casa do Senhor, e a muralha de Jerusalém em roda</p>
 <p><b>2.</b> Somente que o povo sacrificava sobre os altos: porque até àqueles dias ainda se não tinha edificado casa ao nome do Senhor.</p>
@@ -1589,7 +1589,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> E mandou o rei que trouxessem pedras grandes, e pedras preciosas, pedras lavradas, para fundarem a casa.</p>
 <p><b>18.</b> E as lavravam os edificadores de Hirão e os giblitas: e preparavam a madeira e as pedras para edificar a casa.</p>
 `,
-  92: `
+92: `
 <h3>1 Reis 6 — Salomão edifica o templo.</h3>
 <p><b>1.</b> E sucedeu que no ano de quatrocentos e oitenta, depois de saírem os filhos de Israel do Egito, no ano quarto do reinado de Salomão sobre Israel, no mês de Ziv (este é o mês segundo), começou a edificar a casa do Senhor.</p>
 <p><b>2.</b> E a casa que o rei Salomão edificou ao Senhor era de sessenta côvados de comprimento, e de vinte côvados de largura, e de trinta côvados de altura.</p>
@@ -1751,7 +1751,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>65.</b> No mesmo tempo celebrou Salomão a festa, e todo o Israel com ele, uma grande congregação, desde a entrada de Hamate até ao rio do Egito, perante a face do Senhor nosso Deus; por sete dias, e mais sete dias: quatorze dias.</p>
 <p><b>66.</b> E no oitavo dia despediu o povo, e eles abençoaram o rei: então se foram às suas tendas, alegres e gozosos de coração, por causa de todo o bem que o Senhor fizera a Davi seu servo, e a Israel seu povo.</p>
   `,
-  93: `
+93: `
 <h3>1 Reis 9</h3>
 <p><b>1.</b> Sucedeu pois que, acabando Salomão de edificar a casa do Senhor, e a casa do rei, e todo o desejo de Salomão, que lhe veio á vontade fazer,</p>
 <p><b>2.</b> O Senhor tornou a aparecer a Salomão; como lhe tinha aparecido em Gibeon.</p>
@@ -1856,7 +1856,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>42.</b> E o tempo que reinou Salomão em Jerusalém sobre todo o Israel foram quarenta anos.</p>
 <p><b>43.</b> E adormeceu Salomão com seus pais, e foi sepultado na cidade de Davi, seu pai: e Roboão, seu filho, reinou em seu lugar.</p>
 `,
-  94: `
+94: `
 <h3>1 Reis 12</h3>
 <p><b>1.</b> E foi Roboão para Sichem; porque todo o Israel veio a Sichem, para o fazerem rei.</p>
 <p><b>2.</b> Sucedeu pois que, ouvindo-o Jeroboão, filho de Nebat, estando ainda no Egito (porque fugira de diante do rei Salomão, e habitava Jeroboão no Egito),</p>
@@ -1959,7 +1959,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>30.</b> E houve guerra entre Roboão e Jeroboão todos os seus dias.</p>
 <p><b>31.</b> E Roboão dormiu com seus pais, e foi sepultado com seus pais na cidade de Davi: e era o nome de sua mãe Naama, ammonita: e Abião, seu filho, reinou em seu lugar.</p>
 `,
-  95: `
+95: `
 <h3>1 Reis 15</h3>
 <p><b>1.</b> E no decimo oitavo ano do rei Jeroboão, filho de Nebat, Abião começou a reinar sobre Judá.</p>
 <p><b>2.</b> E três anos reinou em Jerusalém: e era o nome de sua mãe Maaca, filha de Abisalom.</p>
@@ -2056,7 +2056,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> E Elias tomou o menino, e o trouxe do quarto á casa, e o deu a sua mãe; e disse Elias: Vês aí teu filho vive.</p>
 <p><b>24.</b> Então a mulher disse a Elias: N'isto conheço agora que tu és homem de Deus, e que a palavra do Senhor na tua boca é verdade. </p>
   `,
-  96: `
+96: `
 <h3>1 Reis 19</h3>
 <h4>Jezabel ameaça Elias.</h4>
 <p><b>1.</b> E Achab fez saber a Jezabel tudo quanto Elias havia feito, e como totalmente matara todos os prophetas á espada.</p>
@@ -2161,7 +2161,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> Então veiu a palavra do Senhor a Elias tesbita, dizendo:</p>
 <p><b>29.</b> Não viste que Achab se humilha perante mim? porquanto pois se humilha perante mim, não trarei este mal nos seus dias, mas nos dias de seu filho trarei este mal sobre a sua casa.</p>
   `,
-  97: `
+97: `
 <h3>1 Reis 22</h3>
 <h4>Achab faz alliança com Josaphat.</h4>
 <p><b>1.</b> E estiveram quietos tres annos, não havendo guerra entre Syria e Israel.</p>
@@ -2269,7 +2269,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E, virando-se elle para traz, os viu, e os amaldiçoou no nome do Senhor: então duas ursas sairam do bosque, e despedaçaram d’elles quarenta e dois meninos.</p>
 <p><b>25.</b> E foi-se d’ali para o monte Carmelo: e d’ali voltou para Samaria.</p>
   `,
-  98: `
+98: `
 <h3>2 Reis 3</h3>
 <h4>Eliseo salva tres reis com os seus exercitos.</h4>
 <p><b>1.</b> E Jorão,  filho de Achab, começou a reinar sobre Israel em Samaria no decimo oitavo anno de Josaphat, rei de Judah: e reinou doze annos.</p>
@@ -2379,7 +2379,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> Porém elle lhe disse: Porventura não foi comtigo o meu coração, quando aquelle homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
 <p><b>27.</b> Portanto a lepra de Naaman se pegará a  ti e á tua semente para sempre. Então saiu de diante d’elle leproso, branco como a neve.</p>
   `,
-  99: `
+99: `
 <h3>2 Reis 6</h3>
 <h4>O ferro d’um machado é feito fluctuar.</h4>
 <p><b>1.</b> E disseram os filhos  dos prophetas a Eliseo: Eis que o logar em que habitamos diante da tua face, nos é estreito.</p>
@@ -2513,7 +2513,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>36.</b> Então voltaram, e lh’o fizeram saber; e elle disse: Esta é a palavra do Senhor, a qual fallou pelo ministerio de Elias, o tesbita, seu servo, dizendo: No pedaço do  campo de Jizreel os cães comerão a carne de Jezabel.</p>
 <p><b>37.</b> E o cadaver de Jezabel será como esterco sobre o campo, no pedaço de Jizreel: que se não possa dizer: Esta é Jezabel.</p>
   `,
-  100: `
+100: `
 <h3>2 Reis 10</h3>
 <h4>Jehu extermina a casa de Achab.</h4>
 <p><b>1.</b> E Achab tinha setenta filhos em Samaria: e Jehu escreveu cartas, e as enviou a Samaria, aos chefes de Jizreel, aos anciãos, e aos aios de Achab, dizendo:</p>
