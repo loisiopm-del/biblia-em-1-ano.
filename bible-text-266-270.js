@@ -1,6 +1,28 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  266: `<h3>Ezequiel 26</h3>
+  266: `<h3>Ezequiel 25</h3>
+<h4>Prophecia contra Ammon.</h4>
+<p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
+<p><b>2.</b> Filho do homem, dirige o teu rosto contra os filhos de Ammon, e prophetiza contra elles.</p>
+<p><b>3.</b> E dize aos filhos de Ammon: Ouvi a palavra do Senhor JEHOVAH: Assim diz o Senhor JEHOVAH: Porquanto tu disseste: Ha! ha! ácerca do meu sanctuario, quando foi profanado; e ácerca da terra de Israel, quando foi assolada; e ácerca da casa de Judah, quando foram no captiveiro;</p>
+<p><b>4.</b> Portanto, eis que te entregarei em possessão aos do oriente, e estabelecerão os seus paços em ti, e porão em ti as suas moradas; elles comerão os teus fructos, e elles beberão o teu leite.</p>
+<p><b>5.</b> E farei de Rabba uma estrebaria de camelos, e dos filhos de Ammon um curral de ovelhas: e sabereis que eu sou o Senhor.</p>
+<p><b>6.</b> Porque assim diz o Senhor JEHOVAH: Porquanto bateste com as mãos, e pateaste com os pés, e te alegraste de coração em todo o teu despojo sobre a terra d’Israel,</p>
+<p><b>7.</b> Portanto, eis que eu estenderei a minha mão contra ti, e te darei por despojo ás nações, e te arrancarei d’entre os povos, e te destruirei d’entre as terras, e te acabarei de todo; e saberás que eu sou o Senhor.</p>
+<h4>Prophecia contra Moab.</h4>
+<p><b>8.</b> Assim diz o Senhor JEHOVAH: Porquanto dizem Moab e Seir: Eis que a casa de Judah é como todas as nações;</p>
+<p><b>9.</b> Portanto, eis que eu abrirei o lado de Moab desde as cidades, desde as suas cidades fóra das fronteiras, a gloria da terra, Beth-jesimoth, Baal-meon, e até Kiriathaim,</p>
+<p><b>10.</b> Para os do oriente, com a terra dos filhos de Ammon, a qual entregarei em possessão, para que não haja memoria dos filhos de Ammon entre as nações.</p>
+<p><b>11.</b> Tambem executarei juizos em Moab, e saberão que eu sou o Senhor.</p>
+<h4>Prophecia contra Edom.</h4>
+<p><b>12.</b> Assim diz o Senhor JEHOVAH: Porquanto Edom se houve vingativamente para com a casa de Judah, e se fizeram culpadissimos, quando se vingaram d’elles;</p>
+<p><b>13.</b> Portanto assim diz o Senhor JEHOVAH: Tambem estenderei a minha mão contra Edom, e arrancarei d’ella homens e animaes; e a tornarei em deserto desde Teman, e até Dedan cairão á espada.</p>
+<p><b>14.</b> E exercitarei a minha vingança sobre Edom, pela mão do meu povo de Israel; e farão em Edom segundo a minha ira e segundo o meu furor; e conhecerão a minha vingança, diz o Senhor JEHOVAH.</p>
+<h4>Prophecia contra os philisteos.</h4>
+<p><b>15.</b> Assim diz o Senhor JEHOVAH: Porquanto os philisteos usaram de vingança, e executaram vingança de coração com despojo, para destruirem com perpetua inimizade,</p>
+<p><b>16.</b> Portanto assim diz o Senhor JEHOVAH: Eis que eu estendo a minha mão contra os philisteos, e arrancarei os cheretheos, e destruirei o resto do porto do mar.</p>
+<p><b>17.</b> E executarei n’elles grandes vinganças, com castigos de furor, e saberão que eu sou o Senhor, quando eu tiver exercido a minha vingança sobre elles.</p>
+<h3>Ezequiel 26</h3>
 <h4>Prophecia contra Tyro.</h4>
 <p><b>1.</b> E succedeu no undecimo anno, ao primeiro do mez, que veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, porquanto Tyro disse no tocante a Jerusalem: Ha! ha! já está quebrada a porta dos povos; já se virou para mim; eu me encherei, agora que ella está assolada:</p>
@@ -60,8 +82,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>33.</b> Quando as tuas mercadorias procediam dos mares, fartaste a muitos povos; com a multidão da tua fazenda e do teu negocio, enriqueceste os reis da terra.</p>
 <p><b>34.</b> No tempo em que foste quebrantada dos mares, nas profundezas das aguas, cairam os teus negocios e toda a tua congregação no meio de ti.</p>
 <p><b>35.</b> Todos os moradores das ilhas foram a teu respeito cheios de espanto; e os seus reis tremeram em grande maneira, e foram perturbados nos seus rostos.</p>
-<p><b>36.</b> Os mercadores d’entre os povos assobiaram sobre ti: tu te tornaste em grande espanto, e nunca jámais serás para sempre.</p>
-<h3>Ezequiel 28</h3>
+<p><b>36.</b> Os mercadores d’entre os povos assobiaram sobre ti: tu te tornaste em grande espanto, e nunca jámais serás para sempre.</p>`,
+  267: `<h3>Ezequiel 28</h3>
 <h4>Prophecia contra o rei de Tyro.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, dize ao principe de Tyro: Assim diz o Senhor JEHOVAH: Porquanto se eleva o teu coração, e dizes: Eu sou Deus, na cadeira de Deus me assento no meio dos mares (sendo tu homem, e não Deus), e estimas o teu coração como se fôra o coração de Deus;</p>
@@ -90,8 +112,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> Porque enviarei contra ella a peste, e o sangue nas suas ruas, e os traspassados cairão no meio d’ella, á espada, estando em roda contra ella; e saberão que eu sou o Senhor.</p>
 <p><b>24.</b> E a casa de Israel nunca mais terá espinho que a roce, nem espinho que cause dôr, de todos os que de ao redor d’elles os roubam; e saberão que eu sou o Senhor JEHOVAH.</p>
 <p><b>25.</b> Assim diz o Senhor JEHOVAH: Quando eu congregar a casa d’Israel d’entre os povos entre os quaes estão espalhados, e eu me sanctificar entre elles, perante os olhos das nações, então habitarão na sua terra que dei a meu servo, a Jacob.</p>
-<p><b>26.</b> E habitarão n’ella seguros, e edificarão casas, e plantarão vinhas, e habitarão seguros, quando eu executar juizos contra todos os que roubam nos seus contornos; e saberão que eu sou o Senhor seu Deus.</p>`,
-  267: `<h3>Ezequiel 29</h3>
+<p><b>26.</b> E habitarão n’ella seguros, e edificarão casas, e plantarão vinhas, e habitarão seguros, quando eu executar juizos contra todos os que roubam nos seus contornos; e saberão que eu sou o Senhor seu Deus.</p>
+<h3>Ezequiel 29</h3>
 <h4>Prophecia contra o Egypto.</h4>
 <p><b>1.</b> No decimo anno, no decimo mez, no dia doze do mez, veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, dirige o teu rosto contra Pharaó, rei do Egypto, e prophetiza contra elle e contra todo o Egypto.</p>
@@ -141,8 +163,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> E espalharei os egypcios entre as nações, e os espalharei pelas terras.</p>
 <p><b>24.</b> E esforçarei os braços do rei de Babylonia, e darei a minha espada na sua mão; porém quebrarei os braços de Pharaó, e diante d’elle gemerá como geme o traspassado.</p>
 <p><b>25.</b> Esforçarei, digo, os braços do rei de Babylonia, mas os braços de Pharaó cairão; e saberão que eu sou o Senhor, quando eu metter a minha espada na mão do rei de Babylonia, e elle a estender sobre a terra do Egypto.</p>
-<p><b>26.</b> E espalharei os egypcios entre as nações, e os espalharei pelas terras: assim saberão que eu sou o Senhor.</p>
-<h3>Ezequiel 31</h3>
+<p><b>26.</b> E espalharei os egypcios entre as nações, e os espalharei pelas terras: assim saberão que eu sou o Senhor.</p>`,
+  268: `<h3>Ezequiel 31</h3>
 <h4>Outra prophecia contra Pharaó, rei do Egypto.</h4>
 <p><b>1.</b> E succedeu, no anno undecimo, no terceiro mez, ao primeiro do mez, que veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, dize a Pharaó, rei do Egypto, e á sua multidão: A quem és similhante na tua grandeza?</p>
@@ -161,8 +183,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> Assim diz o Senhor JEHOVAH: No dia em que elle desceu ao inferno, fiz eu que houvesse luto; fiz cobrir o abysmo, por sua causa, e retive as suas correntes, e se cohibiram; e cobri o Libano de preto por causa d’elle, e todas as arvores do campo por causa d’elle desfalleceram.</p>
 <p><b>16.</b> Ao som da sua queda fiz tremer as nações, quando o fiz descer ao inferno com os que descem á cova; e todas as arvores do Eden, a flor e o melhor do Libano, todas as arvores que bebem aguas, se consolavam na terra mais baixa.</p>
 <p><b>17.</b> Tambem estes com elles descerão ao inferno, aos que foram traspassados á espada, e os que foram seu braço, e que estavam assentados á sombra no meio das nações.</p>
-<p><b>18.</b> A quem pois és assim similhante em gloria e em grandeza entre as arvores do Eden? antes serás derribado com as arvores do Eden á terra mais baixa; no meio dos incircumcisos jazerás com os que foram traspassados á espada: este é Pharaó e toda a sua multidão, diz o Senhor JEHOVAH.</p>`,
-  268: `<h3>Ezequiel 32</h3>
+<p><b>18.</b> A quem pois és assim similhante em gloria e em grandeza entre as arvores do Eden? antes serás derribado com as arvores do Eden á terra mais baixa; no meio dos incircumcisos jazerás com os que foram traspassados á espada: este é Pharaó e toda a sua multidão, diz o Senhor JEHOVAH.</p>
+<h3>Ezequiel 32</h3>
 <h4>Lamentação sobre Pharaó, rei do Egypto.</h4>
 <p><b>1.</b> E succedeu que, no anno duodecimo, no mez duodecimo, ao primeiro do mez, veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, levanta uma lamentação sobre Pharaó, rei do Egypto, e dize-lhe: Similhante eras a um filho de leão entre as nações, e tu foste como um dragão nos mares, e trasbordavas os teus rios, e turbavas as aguas com os teus pés, e enlameavas os seus rios.</p>
@@ -232,8 +254,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>30.</b> Quanto a ti, ó filho do homem, os filhos do teu povo fallam de ti junto ás paredes e nas portas das casas; e falla um com o outro, cada um a seu irmão, dizendo: Vinde, peço-vos, e ouvi qual seja a palavra que procede do Senhor.</p>
 <p><b>31.</b> E elles veem a ti, como o povo costumava vir, e se assentam diante de ti, como o meu povo, e ouvem as tuas palavras, mas não as põem por obra: antes elles lisongeiam com a sua bocca, porém o seu coração segue a sua avareza.</p>
 <p><b>32.</b> E eis que tu lhe és como uma canção de amores, de quem tem voz suave, e que bem tange; porque ouvem as tuas palavras, mas não as põem por obra.</p>
-<p><b>33.</b> Porém, quando vier isto (eis que está para vir), então saberão que houve no meio d’elles um propheta.</p>
-<h3>Ezequiel 34</h3>
+<p><b>33.</b> Porém, quando vier isto (eis que está para vir), então saberão que houve no meio d’elles um propheta.</p>`,
+  269: `<h3>Ezequiel 34</h3>
 <h4>Prophecia contra os pastores infieis de Israel.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, prophetiza contra os pastores de Israel; prophetiza, e dize aos pastores: Assim diz o Senhor JEHOVAH: Ai dos pastores de Israel que se apascentam a si mesmos! porventura os pastores não apascentarão as ovelhas?</p>
@@ -265,8 +287,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> E não servirão mais de rapina aos gentios, e a besta fera da terra nunca mais os comerá: e habitarão seguramente, e ninguem haverá que os espante.</p>
 <p><b>29.</b> E lhes levantarei uma planta de nome, e nunca mais serão arrebatados da fome na terra, nem mais levarão sobre si o opprobrio dos gentios.</p>
 <p><b>30.</b> Saberão, porém, que eu, o Senhor seu Deus, estou com elles, e que elles são o meu povo, a casa d’Israel, diz o Senhor JEHOVAH.</p>
-<p><b>31.</b> Vós pois, ó ovelhas minhas, ovelhas do meu pasto; homens sois; porém eu sou o vosso Deus, diz o Senhor JEHOVAH.</p>`,
-  269: `<h3>Ezequiel 35</h3>
+<p><b>31.</b> Vós pois, ó ovelhas minhas, ovelhas do meu pasto; homens sois; porém eu sou o vosso Deus, diz o Senhor JEHOVAH.</p>
+<h3>Ezequiel 35</h3>
 <h4>Prophecia contra o monte de Seir.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, dirige o teu rosto contra o monte de Seir, e prophetiza contra elle.</p>
@@ -323,8 +345,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>35.</b> E dirão: Esta terra assolada ficou como jardim do Eden; e as cidades solitarias, e assoladas, e destruidas, estão fortalecidas e habitadas.</p>
 <p><b>36.</b> Então saberão as nações, que ficarem de resto em redor de vós, que eu, o Senhor, reedifico as cidades destruidas, e planto o assolado: eu, o Senhor, o fallei, e farei.</p>
 <p><b>37.</b> Assim diz o Senhor JEHOVAH: Ainda por isso serei requerido da casa de Israel, que lh’o faça: multiplical-os-hei de homens, como a um rebanho.</p>
-<p><b>38.</b> Como o rebanho sanctificado, como o rebanho de Jerusalem nas suas solemnidades, assim as cidades desertas serão cheias de rebanhos de homens; e saberão que eu sou o Senhor.</p>
-<h3>Ezequiel 37</h3>
+<p><b>38.</b> Como o rebanho sanctificado, como o rebanho de Jerusalem nas suas solemnidades, assim as cidades desertas serão cheias de rebanhos de homens; e saberão que eu sou o Senhor.</p>`,
+  270: `<h3>Ezequiel 37</h3>
 <h4>A visão d’um valle de ossos seccos.</h4>
 <p><b>1.</b> Veiu sobre mim a mão do Senhor, e o Senhor, pelo espirito, me levou e me poz no meio de um valle que estava cheio de ossos.</p>
 <p><b>2.</b> E me fez passar por toda a roda d’elles; e eis que eram mui numerosos sobre a face do valle, e eis que estavam sequissimos.</p>
@@ -353,8 +375,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>25.</b> E habitarão na terra que dei a meu servo Jacob, em que habitaram vossos paes; e habitarão n’ella, elles e seus filhos, e os filhos de seus filhos, para sempre, e David, meu servo, será seu principe eternamente.</p>
 <p><b>26.</b> E farei com elles um concerto de paz; será com elles um concerto perpetuo; e os porei, e os multiplicarei, e porei o meu sanctuario no meio d’elles para sempre.</p>
 <p><b>27.</b> E o meu tabernaculo estará com elles, e lhes serei por Deus e elles me serão por povo.</p>
-<p><b>28.</b> E as nações saberão que eu sou o Senhor que sanctifico a Israel, quando estiver o meu sanctuario no meio d’elles para sempre.</p>`,
-  270: `<h3>Ezequiel 38</h3>
+<p><b>28.</b> E as nações saberão que eu sou o Senhor que sanctifico a Israel, quando estiver o meu sanctuario no meio d’elles para sempre.</p>
+<h3>Ezequiel 38</h3>
 <h4>Prophecia contra Gog.</h4>
 <p><b>1.</b> Veiu mais a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, dirige o teu rosto contra Gog, terra de Magog, principe e chefe de Mesech e Tubal, e prophetiza contra elle,</p>
@@ -408,56 +430,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> Quando houverem levado sobre si a sua vergonha, e toda a sua rebeldia, com que se rebellaram contra mim, habitando elles seguros na sua terra, sem haver quem os espantasse.</p>
 <p><b>27.</b> Quando eu os tornar a trazer de entre os povos, e os houver ajuntado das terras de seus inimigos, e eu fôr sanctificado n’elles aos olhos de muitas nações,</p>
 <p><b>28.</b> Então saberão que eu sou o Senhor seu Deus, vendo que eu os fiz levar em captiveiro entre as nações, e os tornei a ajuntar para a sua terra, e nenhum d’elles deixei lá mais.</p>
-<p><b>29.</b> Nem esconderei mais a minha face d’elles, quando eu houver derramado o meu espirito sobre a casa de Israel, diz o Senhor JEHOVAH.</p>
-<h3>Ezequiel 40</h3>
-<h4>A restauração do templo: os atrios e os vestibulos.</h4>
-<p><b>1.</b> No anno vinte e cinco do nosso captiveiro, no principio do anno, no decimo dia do mez, quatorze annos depois que a cidade foi ferida, n’aquelle mesmo dia veiu sobre mim a mão do Senhor, e me levou para lá.</p>
-<p><b>2.</b> Em visões de Deus me levou á terra d’Israel, e me poz sobre um monte mui alto, e havia sobre elle como edificio de cidade para a banda do sul.</p>
-<p><b>3.</b> E, havendo-me levado ali, eis que um homem cujo parecer era como o parecer de cobre tinha um cordel de linho na sua mão e uma canna de medir; e elle estava em pé na porta.</p>
-<p><b>4.</b> E disse-me o homem: Filho do homem, vê com os teus olhos, e ouve com os teus ouvidos, e põe no teu coração tudo quanto eu te fizer vêr; porque afim de t’o mostrar foste tu aqui trazido: annuncia pois á casa de Israel tudo quanto tu vires.</p>
-<p><b>5.</b> E eis um muro fóra da casa em redor, e na mão do homem uma canna de medir, de seis covados, cada covado d’um covado e um palmo, e mediu a largura do edificio, d’uma canna, e a altura, d’uma canna.</p>
-<p><b>6.</b> Então veiu á porta que olhava para o caminho do oriente, e subiu pelos seus degraus; mediu o umbral da porta, uma canna de largo, e o outro umbral, d’uma canna de largo.</p>
-<p><b>7.</b> E cada camarinha era uma canna de comprido, e outra canna de largo, e entre as camarinhas havia cinco covados; e o umbral da porta, ao pé do vestibulo da porta, era d’uma canna, por dentro.</p>
-<p><b>8.</b> Tambem mediu o vestibulo da porta por dentro, d’uma canna.</p>
-<p><b>9.</b> Então mediu o outro alpendre da porta, de oito covados, e os seus pilares, de dois covados, e o vestibulo da porta, por dentro.</p>
-<p><b>10.</b> E as camarinhas da porta do caminho para o oriente eram tres d’esta e tres da outra banda, uma mesma medida era a das tres: tambem os pilares d’esta e da outra banda tinham a mesma medida.</p>
-<p><b>11.</b> Mediu mais a largura da entrada da porta, de dez covados; e o comprimento da porta, treze covados.</p>
-<p><b>12.</b> E o espaço de diante das camarinhas era de um covado, e de um covado o espaço da outra banda: e cada camarinha tinha seis covados d’uma e seis covados da outra banda.</p>
-<p><b>13.</b> Então mediu a porta desde o telhado d’uma camarinha até ao telhado da outra, vinte e cinco covados de largo, porta contra porta.</p>
-<p><b>14.</b> Tambem fez pilares de sessenta covados, a saber, para o pilar do atrio, em roda da porta.</p>
-<p><b>15.</b> E, desde a dianteira da porta da entrada até á dianteira do vestibulo da porta interior, havia cincoenta covados.</p>
-<p><b>16.</b> Fez tambem janellas de fechar nas camarinhas, e nos seus pilares, dentro da porta ao redor, e da mesma sorte nos vestibulos: e as janellas estavam á roda pela parte de dentro, e nos pilares havia palmas.</p>
-<p><b>17.</b> E elle me levou ao atrio exterior; e eis que havia n’elle camaras, e um solhado que estava feito no atrio em redor: trinta camaras havia n’aquelle solhado.</p>
-<p><b>18.</b> E o solhado da banda das portas era a par do comprimento das portas: o solhado estava debaixo.</p>
-<p><b>19.</b> E mediu a largura da dianteira do atrio interior, por fóra, cem covados, da banda do oriente e do norte.</p>
-<p><b>20.</b> E, quanto á porta que olhava para o caminho do norte, no atrio exterior, elle mediu o seu comprimento e a sua largura.</p>
-<p><b>21.</b> E as suas camarinhas, tres d’uma banda, e tres da outra, e os seus pilares e os seus vestibulos eram da medida da primeira porta: cincoenta covados era o seu comprimento, e a largura vinte e cinco covados.</p>
-<p><b>22.</b> E as suas janellas, e os seus vestibulos, e as suas palmas, eram da medida da porta que olhava para o caminho do oriente; e subiam a ella por sete degraus, e os seus vestibulos estavam diante d’ellas.</p>
-<p><b>23.</b> E estava a porta do atrio interior defronte da porta do norte e do oriente; e mediu de porta a porta cem covados.</p>
-<p><b>24.</b> Então elle me levou ao caminho do sul, e eis uma porta que olhava para o caminho do sul, e mediu os seus pilares e os seus vestibulos conforme estas medidas.</p>
-<p><b>25.</b> E tinha tambem janellas em redor dos seus vestibulos, como estas janellas: cincoenta covados o comprimento, e a largura vinte e cinco covados.</p>
-<p><b>26.</b> E de sete degraus eram as suas subidas, e os seus vestibulos diante d’ellas; e tinha umas palmas, uma d’uma banda e outra da outra banda, nos seus pilares.</p>
-<p><b>27.</b> Tambem havia uma porta no atrio interior para o caminho do sul; e mediu de porta a porta, para o caminho do sul, cem covados.</p>
-<p><b>28.</b> Então me levou ao atrio interior pela porta do sul; e mediu a porta do sul, conforme estas medidas.</p>
-<p><b>29.</b> E as suas camarinhas, e os seus pilares, e os seus vestibulos eram conforme estas medidas; e tinham tambem janellas ao redor dos seus vestibulos: o comprimento era de cincoenta covados, e a largura de vinte e cinco covados.</p>
-<p><b>30.</b> E havia vestibulos em redor: o comprimento era de vinte e cinco covados, e a largura de cinco covados.</p>
-<p><b>31.</b> E os seus vestibulos estavam no atrio exterior, e tinham palmas nos seus pilares; e de oito degraus eram as suas subidas.</p>
-<p><b>32.</b> Depois me levou ao atrio interior, para o caminho do oriente, e mediu a porta conforme estas medidas;</p>
-<p><b>33.</b> Como tambem as suas camarinhas, e os seus pilares, e os seus vestibulos, conforme estas medidas; e tinha tambem janellas em redor dos seus vestibulos: o comprimento de cincoenta covados, e a largura de vinte e cinco covados.</p>
-<p><b>34.</b> E os seus vestibulos estavam no atrio de fóra: tambem havia palmas nos seus pilares de uma e de outra banda; e eram as suas subidas de oito degraus.</p>
-<p><b>35.</b> Então me levou á porta do norte, e mediu conforme estas medidas;</p>
-<p><b>36.</b> As suas camarinhas, os seus pilares, e os seus vestibulos; tambem tinha janellas em redor: o comprimento era de cincoenta covados, e a largura de vinte e cinco covados.</p>
-<p><b>37.</b> E os seus pilares estavam no atrio exterior: tambem havia palmas nos seus pilares de uma e de outra banda; e eram as suas subidas de oito degraus.</p>
-<p><b>38.</b> E a sua camara e a sua porta estavam junto aos pilares das portas onde levavam o holocausto.</p>
-<p><b>39.</b> E no vestibulo da porta havia duas mesas de uma banda, e duas mesas da outra, para n’ellas se degolar o holocausto e o sacrificio pelo peccado e pela culpa.</p>
-<p><b>40.</b> Tambem da banda de fóra da subida para a entrada da porta do norte havia duas mesas; e da outra banda, que estava no vestibulo da porta, havia duas mesas.</p>
-<p><b>41.</b> Quatro mesas de uma, e quatro mesas da outra banda; aos lados da porta oito mesas, sobre as quaes immolavam.</p>
-<p><b>42.</b> E as quatro mesas para o holocausto eram de pedras lavradas: o comprimento era de um covado e meio, e a largura de um covado e meio, e a altura de um covado: e sobre ellas se punham os instrumentos com que immolavam o holocausto e o sacrificio.</p>
-<p><b>43.</b> E as pedras do lar eram de um palmo de grossura, postas na casa em redor, e sobre as mesas a carne da offerta.</p>
-<p><b>44.</b> E fóra da porta interior estavam as camaras dos cantores, no atrio de dentro, que estava da banda da porta do norte e olhava para o caminho do sul: uma estava á banda da porta do oriente, a qual olhava para o caminho do norte.</p>
-<p><b>45.</b> E elle me disse: Esta camara que olha para o caminho do sul é para os sacerdotes que teem a guarda do templo.</p>
-<p><b>46.</b> Mas a camara que olha para o caminho do norte é para os sacerdotes que teem a guarda do altar: estes são os filhos de Zadoc, que se chegam ao Senhor, d’entre os filhos de Levi, para o servir.</p>
-<p><b>47.</b> E mediu o atrio: o comprimento de cem covados e a largura de cem covados, quadrado; e o altar estava diante do templo.</p>
-<p><b>48.</b> Então me levou ao vestibulo do templo, e mediu a cada pilar do vestibulo, cinco covados de uma banda, e cinco covados da outra; e a largura da porta, tres covados de uma banda, e tres covados da outra.</p>
-<p><b>49.</b> O comprimento do vestibulo era de vinte covados, e a largura de onze covados, e com degraus, pelos quaes se subia; e havia columnas junto aos pilares, uma de uma banda e outra da outra.</p>`
+<p><b>29.</b> Nem esconderei mais a minha face d’elles, quando eu houver derramado o meu espirito sobre a casa de Israel, diz o Senhor JEHOVAH.</p>`
 });
