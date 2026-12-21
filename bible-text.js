@@ -13657,4 +13657,402 @@ window.BIBLE_READINGS = {
 <p><b>1.</b> Depois d’isto poz o rei Assuero tributo sobre a terra, e sobre as ilhas do mar,</p>
 <p><b>2.</b> E todas as obras do seu poder e do seu valor, e a declaração da grandeza de Mardoqueo, a quem o rei engrandeceu, porventura não estão escriptas no livro das chronicas dos reis da Media e da Persia?</p>
 <p><b>3.</b> Porque o judeo Mardoqueo foi o segundo depois do rei Assuero, e grande para com os judeos, e agradavel para com a multidão de seus irmãos, que procurava o bem do seu povo, e fallava pela prosperidade de toda a sua nação.</p>`,
+  136: `<h3>Jó 1</h3>
+<h4>A virtude, tentação e perdas de Job.</h4>
+<p><b>1.</b> Havia um homem na terra d’Uz, cujo nome era Job: e era este homem sincero, recto e temente a Deus e desviando-se do mal.</p>
+<p><b>2.</b> E nasceram-lhe sete filhos e tres filhas.</p>
+<p><b>3.</b> E era o seu gado sete mil ovelhas, e tres mil camelos, e quinhentas juntas de bois, e quinhentas jumentas; era tambem muitissima a gente ao seu serviço, de maneira que era este homem maior do que todos os do oriente.</p>
+<p><b>4.</b> E iam seus filhos, e faziam banquetes em casa de cada um no seu dia; e enviavam, e convidavam as suas tres irmãs a comerem e beberem com elles.</p>
+<p><b>5.</b> Succedeu pois que, tendo decorrido o turno de dias de seus banquetes, enviava Job, e os sanctificava, e se levantava de madrugada, e offerecia holocaustos segundo o numero de todos elles; porque dizia Job: Porventura peccaram meus filhos, e amaldiçoaram a Deus no seu coração. Assim o fazia Job continuamente.</p>
+<p><b>6.</b> E vindo um dia em que os filhos de Deus vieram apresentar-se perante o Senhor, veiu tambem Satanaz entre elles.</p>
+<p><b>7.</b> Então o Senhor disse a Satanaz: D’onde vens? E Satanaz respondeu ao Senhor, e disse: De rodeiar a terra, e passeiar por ella.</p>
+<p><b>8.</b> E disse o Senhor a Satanaz: Consideraste tu a meu servo Job? porque ninguem ha na terra similhante a elle, homem sincero e recto, temente a Deus, e desviando-se do mal.</p>
+<p><b>9.</b> Então respondeu Satanaz ao Senhor, e disse: Porventura teme Job a Deus debalde?</p>
+<p><b>10.</b> Porventura não o circumvallaste tu a elle, e a sua casa, e a tudo quanto tem? A obra de suas mãos abençoaste e o seu gado está augmentado na terra.</p>
+<p><b>11.</b> Mas estende a tua mão, e toca-lhe em tudo quanto tem, e verás se te não amaldiçoa na tua face!</p>
+<p><b>12.</b> E disse o Senhor a Satanaz: Eis-que tudo quanto tem está na tua mão; sómente contra elle não estendas a tua mão. E Satanaz saiu da presença do Senhor.</p>
+<p><b>13.</b> E succedeu um dia, em que seus filhos e suas filhas comiam, e bebiam vinho, na casa de seu irmão primogenito,</p>
+<p><b>14.</b> Que veiu um mensageiro a Job, e lhe disse: Os bois lavravam, e as jumentas pasciam junto a elles;</p>
+<p><b>15.</b> E deram sobre elles os sabeos, e os tomaram, e aos moços feriram ao fio da espada: e só eu escapei tão sómente, para te trazer a nova.</p>
+<p><b>16.</b> Estando este ainda fallando, veiu outro e disse: Fogo de Deus caiu do céu, e queimou as ovelhas e os moços, e os consumiu, e só eu escapei tão sómente para te trazer a nova.</p>
+<p><b>17.</b> Estando ainda este fallando, veiu outro, e disse: Ordenando os chaldeos tres tropas, deram sobre os camelos, e os tomaram, e aos moços feriram ao fio da espada: e só eu escapei tão sómente para te trazer a nova.</p>
+<p><b>18.</b> Estando ainda este fallando, veiu outro, e disse: Estando teus filhos, tuas filhas comendo e bebendo vinho, em casa de seu irmão primogenito,</p>
+<p><b>19.</b> Eis que um grande vento sobreveiu d’além do deserto, e deu nos quatro cantos da casa, e caiu sobre os mancebos, e morreram: e só eu escapei tão sómente, para te trazer a nova.</p>
+<p><b>20.</b> Então Job se levantou, e rasgou o seu manto, e tosquiou a sua cabeça, e se lançou em terra, e adorou,</p>
+<p><b>21.</b> E disse: Nu sahi do ventre de minha mãe, e nu tornarei para lá; o Senhor o deu, e o Senhor o tomou: bemdito seja o nome do Senhor.</p>
+<p><b>22.</b> Em tudo isto Job não peccou, nem attribuiu a Deus falta alguma.</p>
+<h3>Jó 2</h3>
+<h4>A adversidade e cruel afflicção de Job.</h4>
+<p><b>1.</b> E, vindo outro dia, em que os filhos de Deus vieram apresentar-se perante o Senhor, veiu tambem Satanaz entre elles, apresentar-se perante o Senhor.</p>
+<p><b>2.</b> Então o Senhor disse a Satanaz: D’onde vens? E respondeu Satanaz ao Senhor, e disse: De rodeiar a terra, e passeiar por ella.</p>
+<p><b>3.</b> E disse o Senhor a Satanaz: Consideraste ao meu servo Job? porque ninguem ha na terra similhante a elle, homem sincero e recto, temente a Deus, e desviando-se do mal, e que ainda retem a sua sinceridade; havendo-me tu incitado contra elle, para o consumir sem causa.</p>
+<p><b>4.</b> Então Satanaz respondeu ao Senhor, e disse: Pelle por pelle, e tudo quanto o homem tem dará pela sua vida.</p>
+<p><b>5.</b> Porém estende a tua mão, e toca-lhe nos ossos, e na carne, e verás se te não amaldiçoa na tua face!</p>
+<p><b>6.</b> E disse o Senhor a Satanaz: Eis-que elle está na tua mão; porém guarda a sua vida.</p>
+<p><b>7.</b> Então saiu Satanaz da presença do Senhor, e feriu a Job d’uma chaga maligna, desde a planta do pé até ao alto da cabeça.</p>
+<p><b>8.</b> E tomou um caco para se raspar com elle: e estava assentado no meio da cinza.</p>
+<p><b>9.</b> Então sua mulher lhe disse: Ainda retens a tua sinceridade? amaldiçoa a Deus, e morre.</p>
+<p><b>10.</b> Porém elle lhe disse: Como falla qualquer das doidas, fallas tu; receberemos o bem de Deus, e não receberiamos o mal? Em tudo isto não peccou Job com os seus labios.</p>
+<p><b>11.</b> Ouvindo pois tres amigos de Job todo este mal que tinha vindo sobre elle, vieram cada um do seu logar; Eliphaz o temanita, e Bildad o suhita, e Sofar o naamathita; e concertaram juntamente de virem condoer-se d’elle, e para o consolarem.</p>
+<p><b>12.</b> E, levantando de longe os seus olhos, não o conheceram: e levantaram a sua voz e choraram; e rasgaram cada um o seu manto, e sobre as suas cabeças lançaram pó ao ar.</p>
+<p><b>13.</b> E se assentaram juntamente com elle na terra, sete dias e sete noites: e nenhum lhe dizia palavra alguma, porque viam que a dôr era mui grande.</p>
+<h3>Jó 3</h3>
+<h4>Job amaldiçoa o seu nascimento e lamenta a sua miseria.</h4>
+<p><b>1.</b> Depois d’isto abriu Job a sua bocca, e amaldiçoou o seu dia.</p>
+<p><b>2.</b> E Job respondeu, e disse:</p>
+<p><b>3.</b> Pereça o dia em que nasci, e a noite em que se disse: Foi concebido um homem!</p>
+<p><b>4.</b> Converta-se aquelle dia em trevas; e Deus de cima não tenha cuidado d’elle, nem resplandeça sobre elle a luz.</p>
+<p><b>5.</b> Contaminem-n’o as trevas e a sombra de morte; habitem sobre elle nuvens: a escuridão do dia o espante!</p>
+<p><b>6.</b> A escuridão tome aquella noite, e não se goze entre os dias do anno, e não entre no numero dos mezes!</p>
+<p><b>7.</b> Ah que solitaria seja aquella noite, e suave musica não entre n’ella!</p>
+<p><b>8.</b> Amaldiçoem-n’a aquelles que amaldiçoam o dia, que estão promptos para levantar o seu pranto.</p>
+<p><b>9.</b> Escureçam-se as estrellas do seu crepusculo; que espere a luz, e não venha: e não veja as pestanas dos olhos da alva!</p>
+<p><b>10.</b> Porque não fechou as portas do ventre; nem escondeu dos meus olhos a canceira?</p>
+<p><b>11.</b> Porque não morri eu desde a madre? e em saindo do ventre, não expirei?</p>
+<p><b>12.</b> Porque me receberam os joelhos? e porque os peitos, para que mamasse?</p>
+<p><b>13.</b> Porque já agora jazera e repousara; dormiria, e então haveria repouso para mim.</p>
+<p><b>14.</b> Com os reis e conselheiros da terra, que se edificavam casas nos logares assolados,</p>
+<p><b>15.</b> Ou com os principes que tinham oiro, que enchiam as suas casas de prata,</p>
+<p><b>16.</b> Ou como aborto occulto, não existiria: como as creanças que não viram a luz.</p>
+<p><b>17.</b> Ali os maus cessam de perturbar: e ali repousam os cançados.</p>
+<p><b>18.</b> Ali os presos juntamente repousam, e não ouvem a voz do exactor:</p>
+<p><b>19.</b> Ali está o pequeno e o grande, e o servo fica livre de seu senhor.</p>
+<p><b>20.</b> Porque se dá luz ao miseravel, e vida aos amargosos d’animo?</p>
+<p><b>21.</b> Que esperam a morte, e não se acha: e cavam em busca d’ella mais do que de thesouros occultos:</p>
+<p><b>22.</b> Que d’alegria saltam, e exultam, achando a sepultura:</p>
+<p><b>23.</b> Ao homem, cujo caminho é occulto, e a quem Deus o encobriu?</p>
+<p><b>24.</b> Porque antes do meu pão vem o meu suspiro: e os meus gemidos se derramam como agua.</p>
+<p><b>25.</b> Porque o temor que temo me veiu: e o que receiava me aconteceu.</p>
+<p><b>26.</b> Nunca estive descançado, nem soceguei, nem repousei, mas veiu sobre mim a perturbação.</p>`,
+  137: `<h3>Jó 4</h3>
+<h4>Eliphaz reprehende Job.</h4>
+<p><b>1.</b> Então respondeu Eliphaz o temanita, e disse:</p>
+<p><b>2.</b> Se intentarmos fallar-te, enfadar-te-has? mas quem poderia conter as palavras?</p>
+<p><b>3.</b> Eis que ensinaste a muitos, e esforçaste as mãos fracas.</p>
+<p><b>4.</b> As tuas palavras levantaram os que tropeçavam e os joelhos desfallecentes fortificaste.</p>
+<p><b>5.</b> Mas agora a ti te vem, e te enfadas: e, tocando-te a ti, te perturbas.</p>
+<p><b>6.</b> Porventura não era o teu temor de Deus a tua confiança, e a tua esperança a sinceridade dos teus caminhos?</p>
+<p><b>7.</b> Lembra-te agora qual é o innocente que jamais perecesse? e onde foram os sinceros destruidos?</p>
+<p><b>8.</b> Como eu tenho visto, os que lavram iniquidade, e semeam trabalho segam o mesmo.</p>
+<p><b>9.</b> Com o bafo de Deus perecem; e com o assopro da sua ira se consomem.</p>
+<p><b>10.</b> O bramido do leão, e a voz do leão feroz, e os dentes dos leõezinhos se quebrantam.</p>
+<p><b>11.</b> Perece o leão velho, porque não ha preza; e os filhos da leoa andam esparzidos.</p>
+<p><b>12.</b> Uma palavra se me disse em segredo; e os meus ouvidos perceberam um sussurro d’ella.</p>
+<p><b>13.</b> Entre imaginações de visões da noite, quando cae sobre os homens o somno profundo;</p>
+<p><b>14.</b> Sobreveiu-me o espanto e o tremor, e todos os meus ossos estremeceram.</p>
+<p><b>15.</b> Então um espirito passou por diante de mim; fez-me arrepiar os cabellos da minha carne;</p>
+<p><b>16.</b> Parou elle, porém não conheci a sua feição; um vulto estava diante dos meus olhos: e, calando-me, ouvi uma voz que dizia:</p>
+<p><b>17.</b> Seria porventura o homem mais justo do que Deus? seria porventura o varão mais puro do que o seu Creador?</p>
+<p><b>18.</b> Eis-que nos seus servos não confiaria, e aos seus anjos imputaria loucura:</p>
+<p><b>19.</b> Quanto menos n’aquelles que habitam em casas de lodo, cujo fundamento está no pó, e são machucados como a traça!</p>
+<p><b>20.</b> Desde a manhã até á tarde são despedaçados: e eternamente perecem sem que d’isso se faça caso.</p>
+<p><b>21.</b> Porventura se não passa com elles a sua excellencia? morrem, porém sem sabedoria.</p>
+<h3>Jó 5</h3>
+<h4>Eliphaz exhorta a Job a que busque a Deus.</h4>
+<p><b>1.</b> Chama agora; ha alguem que te responda? e para qual dos sanctos te virarás?</p>
+<p><b>2.</b> Porque a ira destroe o louco; e o zelo mata o tolo.</p>
+<p><b>3.</b> Bem vi eu o louco lançar raizes; porém logo amaldiçoei a sua habitação.</p>
+<p><b>4.</b> Seus filhos estão longe da salvação; e são despedaçados ás portas, e não ha quem os livre.</p>
+<p><b>5.</b> A sua sega a devora o faminto, e até d’entre os espinhos a tira; e o salteador traga a sua fazenda.</p>
+<p><b>6.</b> Porque do pó não procede a afflicção, nem da terra brota o trabalho.</p>
+<p><b>7.</b> Mas o homem nasce para o trabalho, como as faiscas das brazas se levantam para voarem.</p>
+<p><b>8.</b> Porém eu buscaria a Deus; e a Elle dirigiria a minha falla.</p>
+<p><b>9.</b> Elle faz coisas tão grandiosas, que se não podem esquadrinhar; e tantas maravilhas, que se não podem contar.</p>
+<p><b>10.</b> Que dá a chuva sobre a terra, e envia aguas sobre os campos,</p>
+<p><b>11.</b> Para pôr aos abatidos n’um logar alto: e para que os enlutados se exaltem na salvação.</p>
+<p><b>12.</b> Elle aniquila as imaginações dos astutos, para que as suas mãos não possam levar coisa alguma a effeito.</p>
+<p><b>13.</b> Elle apanha os sabios na sua propria astucia; e o conselho dos perversos se precipita.</p>
+<p><b>14.</b> Elles de dia encontrem as trevas; e ao meio dia andem como de noite, ás apalpadelas.</p>
+<p><b>15.</b> Porém ao necessitado livra da espada, e da bocca d’elles, e da mão do forte.</p>
+<p><b>16.</b> Assim ha esperança para o pobre; e a iniquidade tapa a sua bocca.</p>
+<p><b>17.</b> Eis que bemaventurado é o homem a quem Deus castiga; pois não desprezes o castigo do Todo-poderoso.</p>
+<p><b>18.</b> Porque elle faz a chaga, e elle mesmo a liga: elle fere, e as suas mãos curam.</p>
+<p><b>19.</b> Em seis angustias te livrará; e na setima o mal te não tocará.</p>
+<p><b>20.</b> Na fome te livrará da morte; e na guerra da violencia da espada.</p>
+<p><b>21.</b> Do açoite da lingua estarás encoberto; e não temerás a assolação, quando vier.</p>
+<p><b>22.</b> Da assolação e da fome te rirás, e os animaes da terra não temerás.</p>
+<p><b>23.</b> Porque até com as pedras do campo terás a tua alliança; e os animaes do campo serão pacificos comtigo.</p>
+<p><b>24.</b> E saberás que a tua tenda está em paz; e visitarás a tua habitação, e não falharás.</p>
+<p><b>25.</b> Tambem saberás que se multiplicará a tua semente e a tua posteridade como a herva da terra.</p>
+<p><b>26.</b> Na velhice virás á sepultura, como se recolhe o feixe de trigo a seu tempo.</p>
+<p><b>27.</b> Eis que isto já o havemos inquirido, e assim é; ouve-o, e medita n’isso para teu bem.</p>
+<h3>Jó 6</h3>
+<h4>Job justifica as suas queixas.</h4>
+<p><b>1.</b> Então Job respondeu, e disse:</p>
+<p><b>2.</b> Oh se a minha magoa rectamente se pezasse, e a minha miseria juntamente se alçasse n’uma balança!</p>
+<p><b>3.</b> Porque na verdade mais pesada seria, do que a areia dos mares: por isso é que as minhas palavras se me afogam.</p>
+<p><b>4.</b> Porque as frechas do Todo-poderoso estão em mim, cujo ardente veneno me chupa o espirito: os terrores de Deus se armam contra mim.</p>
+<p><b>5.</b> Porventura zurrará o jumento montez junto á relva? ou berrará o boi junto ao seu pasto?</p>
+<p><b>6.</b> Ou comer-se-ha sem sal o que é insipido? ou haverá gosto na clara do ovo?</p>
+<p><b>7.</b> A minha alma recusa tocal-o, pois é como a minha comida fastienta.</p>
+<p><b>8.</b> Quem dera que se cumprisse o meu desejo, e que Deus me désse o que espero!</p>
+<p><b>9.</b> E que Deus quizesse quebrantar-me, e soltasse a sua mão, e me acabasse!</p>
+<p><b>10.</b> Isto ainda seria a minha consolação, e me refrigeraria no meu tormento, não me perdoando elle; porque não occultei as palavras do Sancto.</p>
+<p><b>11.</b> Qual é a minha força, para que eu espere? ou qual é o meu fim, para que prolongue a minha vida?</p>
+<p><b>12.</b> É porventura a minha força a força de pedra? Ou é de cobre a minha carne?</p>
+<p><b>13.</b> Ou não está em mim a minha ajuda? ou desamparou-me a verdadeira sabedoria?</p>
+<p><b>14.</b> Ao que está afflicto devia o amigo mostrar compaixão, ainda ao que deixasse o temor do Todo-poderoso.</p>
+<p><b>15.</b> Meus irmãos aleivosamente me fallaram, como um ribeiro, como a torrente dos ribeiros que passam.</p>
+<p><b>16.</b> Que estão encobertos com a geada, e n’elles se esconde a neve.</p>
+<p><b>17.</b> No tempo em que se derretem com o calor se desfazem, e em se aquentando, desapparecem do seu logar.</p>
+<p><b>18.</b> Desviam-se as veredas dos seus caminhos: sobem ao vacuo, e perecem.</p>
+<p><b>19.</b> Os caminhantes de Tema os vêem; os passageiros de Sheba olham para elles.</p>
+<p><b>20.</b> Foram envergonhados, por terem confiado e, chegando ali, se confundem.</p>
+<p><b>21.</b> Agora sois similhantes a elles: vistes o terror, e temestes.</p>
+<p><b>22.</b> Disse-vos eu: Dae-me ou offerecei-me da vossa fazenda presentes?</p>
+<p><b>23.</b> Ou livrae-me das mãos do oppressor? ou redemi-me das mãos dos tyrannos?</p>
+<p><b>24.</b> Ensinae-me, e eu me calarei: e dae-me a entender em que errei.</p>
+<p><b>25.</b> Oh! quão fortes são as palavras da boa razão! mas que é o que argue a vossa arguição?</p>
+<p><b>26.</b> Porventura buscareis palavras para me reprehenderdes, visto que as razões do desesperado estão como vento?</p>
+<p><b>27.</b> Mas antes lançaes sortes sobre o orphão; e cavaes uma cova para o vosso amigo.</p>
+<p><b>28.</b> Agora pois, se sois servidos, virae-vos para mim; e vede se minto em vossa presença.</p>
+<p><b>29.</b> Voltae pois, não haja iniquidade: tornae-vos, digo, que ainda a minha justiça apparecerá n’isso.</p>
+<p><b>30.</b> Ha porventura iniquidade na minha lingua? Ou não poderia o meu paladar dar a entender as minhas miserias?</p>`,
+  138: `<h3>Jó 7</h3>
+<p><b>1.</b> Porventura não tem o homem guerra sobre a terra? e não são os seus dias como os dias do jornaleiro?</p>
+<p><b>2.</b> Como o cervo que suspira pela sombra, e como o jornaleiro que espera pela sua paga,</p>
+<p><b>3.</b> Assim me deram por herança mezes de vaidade: e noites de trabalho me prepararam.</p>
+<p><b>4.</b> Deitando-me a dormir, então digo, Quando me levantarei? mas comprida é a noite, e farto-me de me voltar na cama até á alva.</p>
+<p><b>5.</b> A minha carne se tem vestido de bichos e de torrões de pó: a minha pelle está gretada, e se fez abominavel.</p>
+<p><b>6.</b> Os meus dias são mais velozes do que a lançadeira do tecelão, e pereceram sem esperança.</p>
+<p><b>7.</b> Lembra-te de que a minha vida é como o vento; os meus olhos não tornarão a ver o bem.</p>
+<p><b>8.</b> Os olhos dos que agora me vêem não me verão mais: os teus olhos estarão sobre mim, porém não serei mais.</p>
+<p><b>9.</b> Assim como a nuvem se desfaz e passa, assim aquelle que desce á sepultura nunca tornará a subir.</p>
+<p><b>10.</b> Nunca mais tornará á sua casa, nem o seu logar jámais o conhecerá.</p>
+<p><b>11.</b> Por isso não reprimirei a minha bocca: fallarei na angustia do meu espirito; queixar-me-hei na amargura da minha alma.</p>
+<p><b>12.</b> Sou eu porventura o mar, ou a baleia, para que me ponhas uma guarda?</p>
+<p><b>13.</b> Dizendo eu: Consolar-me-ha a minha cama: meu leito alliviará a minha ancia;</p>
+<p><b>14.</b> Então me espantas com sonhos, e com visões me assombras:</p>
+<p><b>15.</b> Pelo que a minha alma escolheria antes a estrangulação: e antes a morte do que a vida.</p>
+<p><b>16.</b> A minha vida abomino, pois não viveria para sempre: retira-te de mim; pois vaidade são os meus dias.</p>
+<p><b>17.</b> Que é o homem, para que tanto o estimes, e ponhas sobre elle o teu coração,</p>
+<p><b>18.</b> E cada manhã o visites, e cada momento o proves?</p>
+<p><b>19.</b> Até quando me não deixarás, nem me largarás, até que engula o meu cuspo?</p>
+<p><b>20.</b> Se pequei, que te farei, ó Guarda dos homens? porque fizeste de mim um alvo para ti por tropeço, para que a mim mesmo me seja pesado?</p>
+<p><b>21.</b> E porque me não perdoas a minha transgressão, e não tiras a minha iniquidade? porque agora me deitarei no pó, e de madrugada me buscarás, e não estarei lá.</p>
+<h3>Jó 8</h3>
+<h4>Bildad combate as palavras de Job e justifica a Deus.</h4>
+<p><b>1.</b> Então respondeu Bildad o suhita, e disse:</p>
+<p><b>2.</b> Até quando fallarás taes coisas, e as razões da tua bocca serão como um vento impetuoso?</p>
+<p><b>3.</b> Porventura perverteria Deus o direito? e perverteria o Todo-poderoso a justiça?</p>
+<p><b>4.</b> Se teus filhos peccaram contra elle, tambem elle os lançou na mão da sua transgressão.</p>
+<p><b>5.</b> Mas, se tu de madrugada buscares a Deus, e ao Todo-poderoso pedires misericordia,</p>
+<p><b>6.</b> Se fôres puro e recto, certamente logo despertará por ti, e restaurará a morada da tua justiça.</p>
+<p><b>7.</b> O teu principio, na verdade, terá sido pequeno, porém o teu ultimo estado crescerá em extremo.</p>
+<p><b>8.</b> Porque, pergunta agora ás gerações passadas: e prepara-te para a inquirição de seus paes.</p>
+<p><b>9.</b> Porque nós somos de hontem, e nada sabemos; porquanto nossos dias sobre a terra são como a sombra.</p>
+<p><b>10.</b> Porventura não te ensinarão elles, e não te fallarão, e do seu coração não tirarão razões?</p>
+<p><b>11.</b> Porventura sobe o junco sem lodo? ou cresce a espadana sem agua?</p>
+<p><b>12.</b> Estando ainda na sua verdura, ainda que a não cortem, todavia antes de qualquer outra herva se secca.</p>
+<p><b>13.</b> Assim são as veredas de todos quantos se esquecem de Deus: e a esperança do hypocrita perecerá.</p>
+<p><b>14.</b> Cuja esperança fica frustrada: e a sua confiança será como a teia d’aranha.</p>
+<p><b>15.</b> Encostar-se-ha á sua casa, mas não se terá firme: apegar-se-ha a ella, mas não ficará em pé.</p>
+<p><b>16.</b> Está sumarento antes que venha o sol, e os seus renovos saem sobre o seu jardim;</p>
+<p><b>17.</b> As suas raizes se entrelaçam junto á fonte, para o pedregal attenta.</p>
+<p><b>18.</b> Absorvendo-o elle do seu logar, negal-o-ha este, dizendo: Nunca te vi?</p>
+<p><b>19.</b> Eis que este é alegria do seu caminho, e outros brotarão do pó.</p>
+<p><b>20.</b> Eis que Deus não rejeitará ao recto; nem toma pela mão aos malfeitores:</p>
+<p><b>21.</b> Até que de riso te encha a bocca, e os teus labios de jubilação.</p>
+<p><b>22.</b> Teus aborrecedores se vestirão de confusão, e a tenda dos impios não existirá mais.</p>
+<h3>Jó 9</h3>
+<h4>Job confessa a justiça de Deus e pede allivio á sua miseria.</h4>
+<p><b>1.</b> Então Job respondeu, e disse:</p>
+<p><b>2.</b> Na verdade sei que assim é; porque como se justificaria o homem para com Deus?</p>
+<p><b>3.</b> Se quizer contender com elle, nem a uma de mil coisas lhe poderá responder.</p>
+<p><b>4.</b> Elle é sábio de coração, e forte de forças: quem se endureceu contra elle, e teve paz?</p>
+<p><b>5.</b> Elle é o que transporta as montanhas, sem que o sintam, e o que as transtorna no seu furor.</p>
+<p><b>6.</b> O que remove a terra do seu logar, e as suas columnas estremecem.</p>
+<p><b>7.</b> O que falla ao sol, e não sae, e sella as estrellas.</p>
+<p><b>8.</b> O que só estende os céus, e anda sobre os altos do mar.</p>
+<p><b>9.</b> O que faz a Ursa, o Orion, e o Setestrello, e as recamaras do sul.</p>
+<p><b>10.</b> O que faz coisas grandes, que se não podem esquadrinhar: e maravilhas taes que se não podem contar.</p>
+<p><b>11.</b> Eis que passa por diante de mim, e não o vejo: e torna a passar perante mim, e não o sinto.</p>
+<p><b>12.</b> Eis que arrebata; quem lh’o fará restituir? quem lhe dirá: Que é o que fazes?</p>
+<p><b>13.</b> Deus não revogará a sua ira: debaixo d’elle se encurvam os auxiliadores soberbos.</p>
+<p><b>14.</b> Quanto menos lhe responderia eu! ou escolheria diante d’elle as minhas palavras!</p>
+<p><b>15.</b> A quem, ainda que eu fosse justo, lhe não responderia: antes ao meu Juiz pediria misericordia.</p>
+<p><b>16.</b> Ainda que chamasse, e elle me respondesse, nem por isso creria que désse ouvidos á minha voz.</p>
+<p><b>17.</b> Porque me quebranta com uma tempestade, e multiplica as minhas chagas sem causa.</p>
+<p><b>18.</b> Nem me concede o respirar, antes me farta d’amarguras.</p>
+<p><b>19.</b> Quanto ás forças, eis que elle é o forte: e, quanto ao juizo, quem me citará com elle?</p>
+<p><b>20.</b> Se eu me justificar, a minha bocca me condemnará: se fôr recto, então me declarará por perverso.</p>
+<p><b>21.</b> Se fôr recto, não estimo a minha alma: deprezo a minha vida.</p>
+<p><b>22.</b> A coisa é esta; por isso eu digo que elle consome ao recto e ao impio.</p>
+<p><b>23.</b> Matando o açoite de repente, então se ri da prova dos innocentes.</p>
+<p><b>24.</b> A terra se entrega na mão do impio; elle cobre o rosto dos juizes: se não é elle, quem é logo?</p>
+<p><b>25.</b> E os meus dias são mais velozes do que um correio: fugiram, e nunca viram o bem.</p>
+<p><b>26.</b> Passam como navios veleiros: como aguia que se lança á comida.</p>
+<p><b>27.</b> Se eu disser: Me esquecerei da minha queixa, e mudarei o meu rosto, e tomarei alento;</p>
+<p><b>28.</b> Receio todas as minhas dôres, porque bem sei que me não terás por innocente.</p>
+<p><b>29.</b> E, sendo eu impio, por que trabalharei em vão?</p>
+<p><b>30.</b> Ainda que me lave com agua de neve, e purifique as minhas mãos com sabão,</p>
+<p><b>31.</b> Ainda me submergirás no fosso, e os meus proprios vestidos me abominarão.</p>
+<p><b>32.</b> Porque elle não é homem, como eu, a quem eu responda, vindo juntamente a juizo.</p>
+<p><b>33.</b> Não ha entre nós arbitro que ponha a mão sobre nós ambos.</p>
+<p><b>34.</b> Tire elle a sua vara de cima de mim, e não me amedronte o seu terror.</p>
+<p><b>35.</b> Então fallarei, e não o temerei; porque assim não estou comigo.</p>`,
+  139: `<h3>Jó 10</h3>
+<p><b>1.</b> A minha alma tem tedio á minha vida: darei livre curso á minha queixa, fallarei na amargura da minha alma.</p>
+<p><b>2.</b> Direi a Deus: Não me condemnes: faze-me saber porque contendes comigo.</p>
+<p><b>3.</b> Parece-te bem que me opprimas? que rejeites o trabalho das tuas mãos? e resplandeças sobre o conselho dos impios?</p>
+<p><b>4.</b> Tens tu porventura olhos de carne? vês tu como vê o homem?</p>
+<p><b>5.</b> São os teus dias como os dias do homem? Ou são os teus annos como os annos de um homem,</p>
+<p><b>6.</b> Para te informares da minha iniquidade, e averiguares o meu peccado?</p>
+<p><b>7.</b> Bem sabes tu que eu não sou impio: todavia ninguem ha que me livre da tua mão.</p>
+<p><b>8.</b> As tuas mãos me fizeram e me formaram todo em roda; comtudo me consomes.</p>
+<p><b>9.</b> Peço-te que te lembres de que como barro me formaste e me farás tornar em pó.</p>
+<p><b>10.</b> Porventura não me vasaste como leite, e como queijo me não coalhaste?</p>
+<p><b>11.</b> De pelle e carne me vestiste, e com ossos e nervos me ligaste.</p>
+<p><b>12.</b> Vida e beneficencia me fizeste: e o teu cuidado guardou o meu espirito.</p>
+<p><b>13.</b> Porém estas coisas as occultaste no teu coração: bem sei eu que isto esteve comtigo.</p>
+<p><b>14.</b> Se eu peccar, tu me observas; e da minha iniquidade não me escusarás.</p>
+<p><b>15.</b> Se fôr impio, ai de mim! e se fôr justo, não levantarei a minha cabeça: farto estou de affronta; e olho para a minha miseria.</p>
+<p><b>16.</b> Porque se vae crescendo; tu me caças como a um leão feroz: tornaste, e fazes maravilhas contra mim.</p>
+<p><b>17.</b> Tu renovas contra mim as tuas testemunhas, e multiplicas contra mim a tua ira; revezes e combate estão comigo.</p>
+<p><b>18.</b> Por que pois me tiraste da madre? Ah se então dera o espirito, e olhos nenhuns me vissem!</p>
+<p><b>19.</b> Que tivera sido como se nunca fôra: e desde o ventre fôra levado á sepultura!</p>
+<p><b>20.</b> Porventura não são poucos os meus dias? cessa pois, e deixa-me, para que por um pouco eu tome alento;</p>
+<p><b>21.</b> Antes que vá e d’onde nunca torne, á terra da escuridão e da sombra da morte;</p>
+<p><b>22.</b> Terra escurissima, como a mesma escuridão, terra da sombra, da morte e sem ordem alguma e onde a luz é como a escuridão.</p>
+<h3>Jó 11</h3>
+<h4>Sofar reprehende Job, mostra a sabedoria de Deus e exhorta ao arrependimento.</h4>
+<p><b>1.</b> Então respondeu Sofar, o naamathita, e disse:</p>
+<p><b>2.</b> Porventura não se dará resposta á multidão de palavras? E o homen fallador será justificado?</p>
+<p><b>3.</b> Ás tuas mentiras se hão de calar os homens? E zombarás tu sem que ninguem te envergonhe?</p>
+<p><b>4.</b> Pois tu disseste: A minha doutrina é pura, e limpo sou aos teus olhos.</p>
+<p><b>5.</b> Mas, na verdade, oxalá que Deus fallasse e abrisse os seus labios contra ti!</p>
+<p><b>6.</b> E te fizesse saber os segredos da sabedoria, que ella é multiplice em efficacia; pelo que sabe que Deus exige de ti menos do que merece a tua iniquidade.</p>
+<p><b>7.</b> Porventura alcançarás os caminhos de Deus? ou chegarás á perfeição do Todo-poderoso?</p>
+<p><b>8.</b> Como as alturas dos céus é a sua sabedoria; que poderás tu fazer? mais profunda do que o inferno, que poderás tu saber?</p>
+<p><b>9.</b> Mais comprida é a sua medida do que a terra: e mais larga do que o mar.</p>
+<p><b>10.</b> Se elle destruir, e encerrar, ou se recolher, quem o fará tornar para traz?</p>
+<p><b>11.</b> Porque elle conhece aos homens vãos, e vê o vicio; e não o terá em consideração?</p>
+<p><b>12.</b> Mas o homem vão é falto de entendimento; sim, o homem nasce como a cria do jumento montez.</p>
+<p><b>13.</b> Se tu preparaste o teu coração, e estendeste as tuas mãos para elle!</p>
+<p><b>14.</b> Se ha iniquidade na tua mão, lança-a para longe de ti e não deixes habitar a injustiça nas tuas tendas.</p>
+<p><b>15.</b> Porque então o teu rosto levantarás sem macula: e estarás firme, e não temerás.</p>
+<p><b>16.</b> Porque te esquecerás dos trabalhos, e te lembrarás d’elles como das aguas que já passaram.</p>
+<p><b>17.</b> E a tua vida mais clara se levantará do que o meio dia; ainda que seja trevas, será como a manhã.</p>
+<p><b>18.</b> E terás confiança; porque haverá esperança; e buscarás e repousarás seguro.</p>
+<p><b>19.</b> E deitar-te-has, e ninguem te espantará; muitos supplicarão o teu rosto.</p>
+<p><b>20.</b> Porém os olhos dos impios desfallecerão, e perecerá o seu refugio: e a sua esperança será o expirar da alma.</p>
+<h3>Jó 12</h3>
+<h4>Job defende-se contra as accusaçoes de seus amigos.</h4>
+<p><b>1.</b> Então Job respondeu, e disse:</p>
+<p><b>2.</b> Na verdade, que só vós sois o povo, e comvosco morrerá a sabedoria.</p>
+<p><b>3.</b> Tambem eu tenho um coração como vós, e não vos sou inferior: e quem não sabe taes coisas como estas?</p>
+<p><b>4.</b> Eu sou irrisão aos meus amigos; eu, que invoco a Deus, e elle me responde; o justo e o recto servem de irrisão.</p>
+<p><b>5.</b> Tocha desprezivel é na opinião do que está descançado, aquelle que está prompto a tropeçar com os pés.</p>
+<p><b>6.</b> As tendas dos assoladores teem descanço, e os que provocam a Deus estão seguros; nas suas mãos Deus lhes põe tudo.</p>
+<p><b>7.</b> Mas, pergunta agora ás bestas, e cada uma d’ellas t’o ensinará: e ás aves dos céus, e ellas t’o farão saber;</p>
+<p><b>8.</b> Ou falla com a terra, e ella t’o ensinará: até os peixes do mar t’o contarão.</p>
+<p><b>9.</b> Quem não entende por todas estas coisas que a mão do Senhor faz isto?</p>
+<p><b>10.</b> Em cuja mão está a alma de tudo quanto vive, e o espirito de toda a carne humana.</p>
+<p><b>11.</b> Porventura o ouvido não provará as palavras, como o paladar gosta as comidas?</p>
+<p><b>12.</b> Com os edosos está a sabedoria, e na longura de dias o entendimento.</p>
+<p><b>13.</b> Com elle está a sabedoria e a força: conselho e entendimento tem.</p>
+<p><b>14.</b> Eis que elle derriba, e não se reedificará: encerra o homem, e não se lhe abrirá.</p>
+<p><b>15.</b> Eis que elle retem as aguas, e se seccam; e as larga, e transtornam a terra.</p>
+<p><b>16.</b> Com elle está a força e a sabedoria: seu é o errante e o que o faz errar.</p>
+<p><b>17.</b> Aos conselheiros leva despojados, e aos juizes faz desvairar.</p>
+<p><b>18.</b> Solta a atadura dos reis, e ata o cinto aos seus lombos.</p>
+<p><b>19.</b> Aos principes leva despojados, aos poderosos transtorna.</p>
+<p><b>20.</b> Aos acreditados tira a falla, e toma o entendimento aos velhos.</p>
+<p><b>21.</b> Derrama desprezo sobre os principes, e affrouxa o cinto dos violentos.</p>
+<p><b>22.</b> As profundezas das trevas manifesta, e a sombra da morte traz á luz.</p>
+<p><b>23.</b> Multiplica as gentes e as faz perecer; espalha as gentes, e as guia.</p>
+<p><b>24.</b> Tira o coração aos chefes das gentes da terra, e os faz vaguear pelos desertos, sem caminho.</p>
+<p><b>25.</b> Nas trevas andam ás apalpadelas, sem terem luz, e os faz desatinar como ebrios.</p>`,
+  140: `<h3>Jó 13</h3>
+<p><b>1.</b> Eis que tudo isto viram os meus olhos, e os meus ouvidos o ouviram e entenderam.</p>
+<p><b>2.</b> Como vós o sabeis, o sei eu tambem; não vos sou inferior.</p>
+<p><b>3.</b> Mas eu fallarei ao Todo-poderoso, e quero defender-me para com Deus.</p>
+<p><b>4.</b> Vós porém sois inventores de mentiras, e vós todos medicos que não valem nada.</p>
+<p><b>5.</b> Oxalá vos calasseis de todo! que isso seria a vossa sabedoria.</p>
+<p><b>6.</b> Ouvi agora a minha defeza, e escutae os argumentos dos meus labios.</p>
+<p><b>7.</b> Porventura por Deus fallareis perversidade? e por elle fallareis engano?</p>
+<p><b>8.</b> Ou fareis acceitação da sua pessoa? ou contendereis por Deus?</p>
+<p><b>9.</b> Ser-vos-hia bom, se elle vos esquadrinhasse? ou zombareis d’elle, como se zomba d’algum homem?</p>
+<p><b>10.</b> Certamente vos reprehenderá, se em occulto fizerdes acceitação de pessoas.</p>
+<p><b>11.</b> Porventura não vos espantará a sua alteza? e não cairá sobre vós o seu temor?</p>
+<p><b>12.</b> As vossas memorias são como a cinza: as vossas alturas como alturas de lodo.</p>
+<p><b>13.</b> Calae-vos perante mim, e fallarei eu, e que fique alliviado algum tanto.</p>
+<h4>Job confia em Deus e deseja conhecei os seus peccados.</h4>
+<p><b>14.</b> Por que razão tomo eu a minha carne com os meus dentes, e ponho a minha vida na minha mão?</p>
+<p><b>15.</b> Ainda que me matasse, n’elle esperarei; comtudo os meus caminhos defenderei diante d’elle.</p>
+<p><b>16.</b> Tambem elle será a salvação minha: porém o hypocrita não virá perante o seu rosto.</p>
+<p><b>17.</b> Ouvi com attenção as minhas razões, e com os vossos ouvidos a minha declaração.</p>
+<p><b>18.</b> Eis que já tenho ordenado a minha causa, e sei que serei achado justo.</p>
+<p><b>19.</b> Quem é o que contenderá comigo? se eu agora me calasse, daria o espirito.</p>
+<p><b>20.</b> Duas coisas sómente não faças para comigo; então me não esconderei do teu rosto:</p>
+<p><b>21.</b> Desvia a tua mão para longe, de sobre mim, e não me espante o teu terror.</p>
+<p><b>22.</b> Chama, pois, e eu responderei; ou eu fallarei, e tu responde-me.</p>
+<p><b>23.</b> Quantas culpas e peccados tenho eu? notifica-me a minha transgressão e o meu peccado.</p>
+<p><b>24.</b> Porque escondes o teu rosto, e me tens por teu inimigo?</p>
+<p><b>25.</b> Porventura quebrantarás a folha arrebatada do vento? e perseguirás o restolho secco?</p>
+<p><b>26.</b> Porque escreves contra mim amarguras e me fazes herdar as culpas da minha mocidade?</p>
+<p><b>27.</b> Tambem pões no tronco os meus pés, e observas todos os meus caminhos, e marcas as solas dos meus pés.</p>
+<p><b>28.</b> Envelhecendo-se entretanto elle com a podridão, e como o vestido, ao qual roe a traça.</p>
+<h3>Jó 14</h3>
+<h4>Job roga o favor de Deus por causa da brevidade e miseria da vida humana.</h4>
+<p><b>1.</b> O homem nascido da mulher é curto de dias e farto de inquietação.</p>
+<p><b>2.</b> Sae como a flôr, e se corta; foge tambem como a sombra, e não permanece.</p>
+<p><b>3.</b> E sobre este tal abres os teus olhos, e a mim me fazes entrar no juizo comtigo.</p>
+<p><b>4.</b> Quem do immundo tirará o puro? Ninguem.</p>
+<p><b>5.</b> Visto que os seus dias estão determinados, comtigo está o numero dos seus dias; e tu lhe pozeste limites, e não passará além d’elles.</p>
+<p><b>6.</b> Desvia-te d’elle, para que tenha repouso, até que, como o jornaleiro, tenha contentamento no seu dia.</p>
+<p><b>7.</b> Porque ha esperança para a arvore que, se fôr cortada, ainda se renovará, e não cessarão os seus renovos</p>
+<p><b>8.</b> Se se envelhecer na terra a sua raiz, e morrer o seu tronco no pó,</p>
+<p><b>9.</b> Ao cheiro das aguas brotará, e dará ramos para a planta.</p>
+<p><b>10.</b> Porém, morrendo o homem, está abatido: e dando o homem o espirito, então onde está?</p>
+<p><b>11.</b> Como as aguas se retiram do mar, e o rio se esgota, e fica secco,</p>
+<p><b>12.</b> Assim o homem se deita, e não se levanta: até que não haja mais céus não acordarão nem se erguerão de seu somno.</p>
+<p><b>13.</b> Oxalá me escondesses na sepultura, e me occultasses até que a tua ira se desviasse: e me pozesses um limite, e te lembrasses de mim!</p>
+<p><b>14.</b> Morrendo o homem, porventura tornará a viver? todos os dias de meu combate esperaria, até que viesse a minha mudança?</p>
+<p><b>15.</b> Chama-me, e eu te responderei, e affeiçoa-te á obra de tuas mãos.</p>
+<p><b>16.</b> Pois agora contas os meus passos: porventura não vigias sobre o meu peccado?</p>
+<p><b>17.</b> A minha transgressão está sellada n’um sacco, e amontoas as minhas iniquidades.</p>
+<p><b>18.</b> E, na verdade, caindo a montanha, desfaz-se: e a rocha se remove do seu logar.</p>
+<p><b>19.</b> As aguas gastam as pedras, as cheias afogam o pó da terra: e tu fazes perecer a esperança do homem.</p>
+<p><b>20.</b> Tu para sempre prevaleces contra elle, e elle passa; tu, mudando o seu rosto, o despedes.</p>
+<p><b>21.</b> Os seus filhos estão em honra, sem que elle o saiba: ou ficam minguados sem que elle o perceba:</p>
+<p><b>22.</b> Mas a sua carne n’elle tem dôres: e a sua alma n’elle lamenta.</p>
+<h3>Jó 15</h3>
+<h4>Eliphaz accusa Job de impiedade.</h4>
+<p><b>1.</b> Então respondeu Eliphaz o themanita, e disse:</p>
+<p><b>2.</b> Porventura dará o sabio por resposta sciencia de vento? e encherá o seu ventre de vento oriental?</p>
+<p><b>3.</b> Arguindo com palavras que de nada servem e com razões, com que nada aproveita?</p>
+<p><b>4.</b> E tu tens feito vão o temor, e diminues os rogos diante de Deus.</p>
+<p><b>5.</b> Porque a tua bocca declara a tua iniquidade; e tu escolheste a lingua dos astutos.</p>
+<p><b>6.</b> A tua bocca te condemna, e não eu, e os teus labios testificam contra ti.</p>
+<p><b>7.</b> És tu porventura o primeiro homem que foi nascido? ou foste gerado antes dos outeiros?</p>
+<p><b>8.</b> Ou ouviste o secreto conselho de Deus? e a ti só limitaste a sabedoria?</p>
+<p><b>9.</b> Que sabes tu, que nós não sabemos? e que entendes, que não haja em nós?</p>
+<p><b>10.</b> Tambem ha entre nós encanecidos e edosos, muito mais edosos do que teu pae.</p>
+<p><b>11.</b> Porventura as consolações de Deus te são pequenas? ou alguma coisa se occulta em ti?</p>
+<p><b>12.</b> Porque te arrebata o teu coração? e porque acenam os teus olhos?</p>
+<p><b>13.</b> Para virares contra Deus o teu espirito, e deixares sair taes palavras da tua bocca?</p>
+<p><b>14.</b> Que é o homem, para que seja puro? e o que nasce da mulher, para que fique justo?</p>
+<p><b>15.</b> Eis que nos seus sanctos não confiaria, e nem os céus são puros aos seus olhos.</p>
+<p><b>16.</b> Quanto mais abominavel e fedorento é o homem que bebe a iniquidade como a agua?</p>
+<h4>Eliphaz mostra que o impio é atormentado n’esta vida.</h4>
+<p><b>17.</b> Escuta-me, mostrar-t’o-hei: e o que vi te contarei</p>
+<p><b>18.</b> (O que os sabios annunciaram, ouvindo-o de seus paes, e o não occultaram.</p>
+<p><b>19.</b> Aos quaes sómente se déra a terra, e nenhum estranho passou por meis d’elles):</p>
+<p><b>20.</b> Todos os dias o impio se dá pena a si mesmo, e se reservam para o tyranno um certo numero d’annos.</p>
+<p><b>21.</b> O sonido dos horrores está nos seus ouvidos: até na paz lhe sobrevem o assolador.</p>
+<p><b>22.</b> Não crê que tornará das trevas, e que está esperado da espada.</p>
+<p><b>23.</b> Anda vagueando por pão, dizendo: Onde está? Bem sabe que já o dia das trevas lhe está preparado á mão.</p>
+<p><b>24.</b> Assombram-n’o a angustia e a tribulação; prevalecem contra elle, como o rei preparado para a peleja.</p>
+<p><b>25.</b> Porque estende a sua mão contra Deus, e contra o Todo-poderoso se embravece.</p>
+<p><b>26.</b> Arremette contra elle com a dura cerviz, e contra os pontos grossos dos seus escudos.</p>
+<p><b>27.</b> Porquanto cobriu o seu rosto com a sua gordura, e criou enxundia nas ilhargas.</p>
+<p><b>28.</b> E habitou em cidades assoladas, em casas em que ninguem morava, que estavam a ponto de fazer-se montões de ruinas.</p>
+<p><b>29.</b> Não se enriquecerá, nem subsistirá a sua fazenda, nem se estenderão pela terra as suas possessões.</p>
+<p><b>30.</b> Não escapará das trevas; a chamma do fogo seccará os seus renovos, e ao assopro da sua bocca desapparecerá.</p>
+<p><b>31.</b> Não confie pois na vaidade enganando-se a si mesmo, porque a vaidade será a sua recompensa.</p>
+<p><b>32.</b> Antes do seu dia ella se lhe cumprirá; e o seu ramo não reverdecerá.</p>
+<p><b>33.</b> Sacudirá as suas uvas verdes, como as da vide, e deixará cair a sua flor como a da oliveira.</p>
+<p><b>34.</b> Porque o ajuntamento dos hypocritas se fará esteril, e o fogo consumirá as tendas do soborno.</p>
+<p><b>35.</b> Concebem o trabalho, e parem a iniquidade, e o seu ventre prepara enganos.</p>`,
 };
