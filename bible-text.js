@@ -12274,5 +12274,270 @@ window.BIBLE_READINGS = {
 <p><b>35.</b> Porém depois d’isto  Josaphat, rei de Judah, se alliou com Achazias, rei de Israel, que obrou com toda a impiedade.</p>
 <p><b>36.</b> E alliou-se com elle, para fazerem navios que fossem a Tharsis: e fizeram os navios em Esion-geber.</p>
 <p><b>37.</b> Porém Eliezer, filho de Dodava, de Maresa, prophetizou contra Josaphat, dizendo: Porquanto te alliaste com Achazias, o Senhor despedaçou as tuas obras. E os navios  se quebraram, e não poderam ir a Tharsis.</p>
+  `,
+  120: `
+<h3>2 Crônicas 21</h3>
+<h4>A morte de Josaphat e a impiedade de Jorão.</h4>
+<p><b>1.</b> Depois Josaphat dormiu  com seus paes, e o sepultaram com seus paes na cidade de David: e Jorão, seu filho, reinou em seu logar.</p>
+<p><b>2.</b> E teve irmãos, filhos de Josaphat: Azarias, e Jehiel, e Zacharias, e Asarias, e Michael, e Sephatias: todos estes foram filhos de Josaphat, rei d’Israel.</p>
+<p><b>3.</b> E seu pae lhes deu muitos dons de prata, e d’oiro, e de coisas preciosissimas, com cidades fortes em Judah: porém o reino deu a Jorão, porquanto era o primogenito.</p>
+<p><b>4.</b> E, subindo Jorão ao reino de seu pae, e havendo-se fortificado, matou a todos os seus irmãos á espada, como tambem a alguns dos principes d’Israel.</p>
+<p><b>5.</b> Da edade de trinta  e dois annos era Jorão quando começou a reinar; e reinou oito annos em Jerusalem.</p>
+<p><b>6.</b> E andou no caminho dos reis d’Israel, como fazia a casa de Achab; porque tinha a filha  de Achab por mulher: e fazia o que parecia mal aos olhos do Senhor.</p>
+<p><b>7.</b> Porém o Senhor não quiz destruir a casa de David, em attenção ao concerto que tinha feito com David: e porque tambem tinha dito que lhe daria por todos os dias uma lampada,  a elle e a seus filhos.</p>
+<p><b>8.</b> Nos seus dias  se revoltaram os idumeos de debaixo do mando de Judah, e constituiram para si um rei.</p>
+<p><b>9.</b> Pelo que Jorão passou adiante com os seus chefes, e todos os carros com elle: e levantou-se de noite, e feriu aos idumeos, que o tinham cercado, como tambem aos capitães dos carros.</p>
+<p><b>10.</b> Todavia os idumeos se revoltaram de debaixo do mando de Judah até ao dia d’hoje; então no mesmo tempo Libna se revoltou de debaixo de seu mando; porque deixara ao Senhor, Deus de seus paes.</p>
+<p><b>11.</b> Elle tambem fez altos nos montes de Judah: e fez com que fornicassem  os moradores de Jerusalem, e até a Judah impelliu a isso.</p>
+<p><b>12.</b> Então lhe veiu um escripto da parte d’Elias o propheta, que dizia: Assim diz o Senhor, Deus de David teu pae: Porquanto não andaste nos caminhos de Josaphat, teu pae, e nos caminhos d’Asa, rei de Judah,</p>
+<p><b>13.</b> Mas andaste no caminho dos reis d’Israel, e fizeste fornicar a  Judah e aos moradores de Jerusalem, segundo a fornicação da casa d’Achab, e tambem mataste a teus irmãos, da casa de teu pae, melhores do que tu,</p>
+<p><b>14.</b> Eis-que o Senhor ferirá com um grande  flagello ao teu povo, e aos teus filhos, e ás tuas mulheres e a todas as tuas fazendas.</p>
+<p><b>15.</b> Tu tambem terás uma grande enfermidade por causa d’uma doença de tuas entranhas,  até que te saiam as tuas entranhas, por causa da enfermidade, de dia em dia.</p>
+<p><b>16.</b> Despertou  pois o Senhor, contra Jorão o espirito dos philisteos e dos arabios, que estão da banda dos ethiopes.</p>
+<p><b>17.</b> Estes subiram a Judah, e deram sobre ella, e levaram toda a fazenda, que se achou na casa do rei, como tambem a seus filhos  e a suas mulheres; de modo que lhe não deixaram filho, senão a Joachaz, o mais moço de seus filhos.</p>
+<p><b>18.</b> E depois de tudo isto o Senhor  o feriu nas suas entranhas com uma enfermidade incuravel.</p>
+<p><b>19.</b> E succedeu que, depois de muitos dias, e chegado que foi o fim de dois annos, sairam-lhe as entranhas com a doença; e morreu de más enfermidades: e o seu povo lhe não fez uma queimada como a queimada  de seus paes.</p>
+<p><b>20.</b> Era da edade de trinta e dois annos quando começou a reinar, e reinou em Jerusalem oito annos: e foi-se sem deixar de si saudades algumas; e o sepultaram na cidade de David, porém não nos sepulchros dos reis.</p>
+<h3>2 Crônicas 22</h3>
+<h4>Achazias reina e é morto por Jehu.</h4>
+<p><b>1.</b> E os moradores de Jerusalem fizeram rei a Achazias,  seu filho mais moço, em seu logar: porque a tropa, que viera com os arabios ao arraial, tinha morto a todos os mais velhos: e assim reinou Achazias, filho de Jorão, rei de Judah.</p>
+<p><b>2.</b> Era da edade  de quarenta e dois annos, quando começou a reinar, e reinou um anno em Jerusalem: e era o nome de sua mãe Athalia, filha d’Omri.</p>
+<p><b>3.</b> Tambem este andou nos caminhos da casa d’Achab; porque sua mãe era sua conselheira, para obrar impiamente.</p>
+<p><b>4.</b> E fez o que era mal aos olhos do Senhor, como a casa d’Achab, porque elles eram seus conselheiros depois da morte de seu pae, para a sua perdição.</p>
+<p><b>5.</b> Tambem andou no seu conselho, e foi-se  com Jorão, filho d’Achab, rei d’Israel, á peleja contra Hazael, rei da Syria, junto a Ramoth-gilead: e os syros feriram a Jorão.</p>
+<p><b>6.</b> E tornou  a curar-se em Jezreel, das feridas que se lhe deram junto a Rama, pelejando contra Hazael, rei da Syria: e Azarias, filho de Jorão, rei de Judah, desceu para ver a Jorão, filho d’Achab, em Jezreel; porque estava doente.</p>
+<p><b>7.</b> Veiu pois  de Deus o abatimento d’Achazias, para que viesse a Jorão; porque vindo elle, saiu com Jorão contra Jehu, filho de Nimsi, a quem o Senhor tinha ungido para desarreigar a casa d’Achab.</p>
+<p><b>8.</b> E succedeu que, executando Jehu juizo  contra a casa d’Achab, achou os principes de Judah e os filhos dos irmãos d’Achazias, que serviam a Achazias, e os matou.</p>
+<p><b>9.</b> Depois buscou  a Achazias (porque se tinha escondido em Samaria), e o alcançaram, e o trouxeram a Jehu, e o mataram, e o sepultaram; porque disseram: Filho é de Josaphat, que buscou ao Senhor com todo o seu coração. E não tinha já a casa d’Achazias ninguem que tivesse força para o reino.</p>
+<h4>Athalia manda matar a familia real, mas Joás escapa.</h4>
+<p><b>10.</b> Vendo pois  Athalia, mãe d’Achazias, que seu filho era morto, levantou-se, e destruiu, toda a semente real da casa de Judah.</p>
+<p><b>11.</b> Porém Josebath,  filha do rei, tomou a Joás, filho d’Achazias, e furtou-o d’entre os filhos do rei, a quem matavam, e o poz com a sua ama na camara dos leitos: assim Josebath, filha do rei Jorão, mulher do sacerdote Joiada (porque era irmã d’Achazias), o escondeu de diante d’Athalia, de modo que o não matou.</p>
+<p><b>12.</b> E esteve com elles escondido na casa de Deus seis annos: e Athalia reinou sobre a terra.</p>
+<h3>2 Crônicas 23</h3>
+<h4>Joiada, o sacerdote, unge a Joás, como rei de Judah.</h4>
+<p><b>1.</b> Porém no setimo  anno Joiada se esforçou, e tomou comsigo em alliança os chefes das centenas, a Azarias, filho de Joroão, e a Ishmael, filho de Jahanan, e a Azarias, filho d’Obed, e a Maaseias, filho d’Adaias, e a Elisaphat, filho de Sicri.</p>
+<p><b>2.</b> Estes rodeiaram a Judah e ajuntaram os levitas de todas as cidades de Judah e os cabeças dos paes d’Israel, e vieram para Jerusalem.</p>
+<p><b>3.</b> E toda aquella congregação fez alliança com o rei na casa de Deus: e Joiada lhes disse: Eis que o filho do rei reinará, como o Senhor fallou a respeito  dos filhos de David.</p>
+<p><b>4.</b> Esta é a coisa que haveis de fazer: uma terça parte de vós, os sacerdotes e os levitas que entram de sabbado, serão porteiros das portas;</p>
+<p><b>5.</b> E uma terça parte estará  na casa do rei; e a outra terça parte á porta do fundamento: e todo o povo estará nos pateos da casa do Senhor.</p>
+<p><b>6.</b> Porém ninguem entre na casa do Senhor, senão os sacerdotes e os levitas que  ministram; estes entrarão, porque sanctos são; mas todo o povo vigiará a guarda do Senhor,</p>
+<p><b>7.</b> E os levitas rodeiarão ao rei em volta, cada um com as suas armas na mão; e qualquer que entrar na casa morrerá; porém vós estareis com o rei, quando entrar e quando sair.</p>
+<p><b>8.</b> E fizeram os levitas e todo o Judah conforme a tudo o que ordenara o sacerdote Joiada; e tomou cada um os seus homens, os que entravam no sabbado com os que sahiam do sabbado; porque o sacerdote Joiada não tinha despedido as turmas.</p>
+<p><b>9.</b> Tambem o sacerdote Joiada deu aos chefes das centenas as lanças, e os escudos, e as rodelas que foram do rei  David os quaes estavam na casa de Deus.</p>
+<p><b>10.</b> E dispoz todo o povo, e a cada um com as suas armas na sua mão, desde a banda direita da casa até á banda esquerda da casa, da banda do altar e da casa, á roda do rei.</p>
+<p><b>11.</b> Então tiraram para fóra ao filho do rei, e lhe pozeram a corôa; deram-lhe o testemunho,  e o fizeram rei: e Joiada e seus filhos o ungiram, e disseram: Viva o rei!</p>
+<p><b>12.</b> Ouvindo pois Athalia a voz do povo que concorria e louvava o rei, veiu ao povo, á casa do Senhor.</p>
+<p><b>13.</b> E olhou: e eis-que o rei estava perto da sua columna, á entrada, e os chefes, e as trombetas junto ao rei; e todo o povo da terra estava alegre, e tocava as trombetas; e tambem os cantores tocavam instrumentos musicos, e davam a entender que se deviam cantar louvores: então Athalia rasgou  os seus vestidos, e clamou: Traição, traição!</p>
+<p><b>14.</b> Porém o sacerdote Joiada tirou para fóra os centuriões que estavam postos sobre o exercito e disse-lhes: Tirae-a para fóra das fileiras, e o que a seguir, morrerá á espada: porque dissera o sacerdote: Não a matareis na casa do Senhor.</p>
+<p><b>15.</b> E elles lhe lançaram as mãos, e ella foi á entrada da porta dos cavallos, da  casa do rei: e ali a mataram.</p>
+<h4>O pacto que Joiada fez.</h4>
+<p><b>16.</b> E Joiada fez alliança entre si, e o povo, e o rei, que seriam o povo do Senhor.</p>
+<p><b>17.</b> Depois todo o povo entrou na casa de Baal, e a derribaram, e quebraram os seus altares, e as suas imagens,  e a Mathan, sacerdote de Baal, mataram diante dos altares.</p>
+<p><b>18.</b> E Joiada ordenou os officios na casa do Senhor, debaixo da mão dos sacerdotes, os levitas a quem David  repartira na casa do Senhor, para offerecerem os holocaustos do Senhor, como está escripto na lei de Moysés, com alegria e com canto, conforme a instituição de David.</p>
+<p><b>19.</b> E poz porteiros  ás portas da casa do Senhor, para que não entrasse n’ella ninguem immundo em coisa alguma.</p>
+<p><b>20.</b> E tomou  os centuriões, e os poderosos, e os que tinham dominio entre o povo e todo o povo da terra, e conduziu o rei da casa do Senhor, e entraram na casa do rei pelo meio da porta maior, e assentaram o rei no throno do reino.</p>
+<p><b>21.</b> E todo o povo da terra se alegrou, e a cidade ficou em paz, depois que mataram a Athalia á espada.</p>
+  `,
+  121: `
+<h3>2 Crônicas 24</h3>
+<h4>Joás dá ordens para concertar o templo.</h4>
+<p><b>1.</b> Tinha Joás  sete annos d’edade quando começou a reinar, e quarenta annos reinou em Jerusalem: e era o nome de sua mãe Zibia, de Berseba.</p>
+<p><b>2.</b> E fez  Joás o que era recto aos olhos do Senhor, todos os dias do sacerdote Joiada.</p>
+<p><b>3.</b> E tomou-lhe Joiada duas mulheres, e gerou filhos e filhas.</p>
+<p><b>4.</b> E succedeu depois d’isto que veiu ao coração de Joás de renovar a casa do Senhor.</p>
+<p><b>5.</b> Ajuntou pois os sacerdotes e os levitas, e disse-lhes: Sahi pelas cidades de Judah, e ajuntae o dinheiro de todo o Israel  para reparar a casa do vosso Deus de anno em anno; e vós apressae este negocio. Porém os levitas não se apressaram.</p>
+<p><b>6.</b> E o  rei chamou a Joiada, o chefe, e disse-lhe: Porque não fizeste inquirição entre os levitas: para que trouxessem de Judah e de Jerusalem a offerta de  Moysés, servo do Senhor, e da congregação d’Israel, á tenda do testemunho?</p>
+<p><b>7.</b> Porque, sendo Athalia impia, seus filhos  arruinaram a casa de Deus, e até todas as coisas sagradas da casa do Senhor empregaram em Baalin.</p>
+<p><b>8.</b> E deu o rei ordem e  fizeram uma arca, e a pozeram fóra, á porta da casa do Senhor.</p>
+<p><b>9.</b> E publicou-se em Judah e em Jerusalem que trouxessem ao Senhor a offerta  de Moysés, o servo do Senhor, imposta a Israel no deserto.</p>
+<p><b>10.</b> Então todos os principes, e todo o povo se alegraram, e a trouxeram e a lançaram na arca, até que a acabaram de lançar.</p>
+<p><b>11.</b> E succedeu que, ao tempo que traziam a arca pelas mãos dos levitas, segundo o mandado do rei, e vendo que  já havia muito dinheiro, vinha o escrivão do rei, e o deputado do summo sacerdote, e esvaziavam a arca, e a tomavam, e a tornavam ao seu logar: assim faziam de dia em dia, e ajuntaram dinheiro em abundancia,</p>
+<p><b>12.</b> O qual o rei e Joiada davam aos que tinham cargo da obra do serviço da casa do Senhor; e alugaram pedreiros e carpinteiros, para renovarem a casa do Senhor; como tambem ferreiros e serralheiros, para repararem a casa do Senhor.</p>
+<p><b>13.</b> E os que tinham cargo da obra faziam que a reparação da obra fosse crescendo pela sua mão: e restauraram a casa de Deus no seu estado, e a fortaleceram.</p>
+<p><b>14.</b> E, depois de acabarem, trouxeram o resto do dinheiro para diante do rei e de Joiada, e d’elle  fez vasos para a casa do Senhor, vasos para ministrar, e offerecer, e  perfumadores e vasos d’oiro e de prata. E continuamente sacrificaram holocaustos na casa do Senhor, todos os dias de Joiada.</p>
+<p><b>15.</b> E envelheceu Joiada, e morreu farto de dias: era da edade de cento e trinta annos quando morreu.</p>
+<p><b>16.</b> E o sepultaram na cidade de David com os reis; porque tinha feito bem em Israel, e para com Deus e a sua casa.</p>
+<h4>A idolatria de Joás.</h4>
+<p><b>17.</b> Porém depois da morte de Joiada vieram os principes de Judah e prostraram-se perante o rei: e o rei os ouviu.</p>
+<p><b>18.</b> E deixaram a casa do Senhor, Deus de seus paes, e serviram as imagens do bosque  e os idolos: então veiu grande ira sobre Judah e Jerusalem por causa d’esta sua culpa.</p>
+<p><b>19.</b> Porém enviou  prophetas entre elles, para os fazer tornar ao Senhor, os quaes protestaram contra elles; mas elles não deram ouvidos.</p>
+<p><b>20.</b> E o Espirito  de Deus revestiu a Zacharias, filho do sacerdote Joiada, o qual se poz em pé acima do povo, e lhes disse: Assim diz Deus: Porque transgredis os mandamentos do Senhor? portanto não prosperareis; porque  deixastes ao Senhor, tambem elle vos deixará.</p>
+<p><b>21.</b> E elles conspiraram contra elle, e o apedrejaram  com pedras, pelo mandado do rei, no pateo da casa do Senhor.</p>
+<p><b>22.</b> Assim o rei Joás não se lembrou da beneficencia que seu pae Joiada lhe fizera, porém matou-lhe o filho, o qual, morrendo, disse: O Senhor o verá, e o requererá.</p>
+<h4>O juizo de Deus sobre Joás.</h4>
+<p><b>23.</b> E succedeu, no decurso de um anno, que o exercito  da Syria subiu contra elle, e vieram a Judah e a Jerusalem, e destruiram d’entre o povo a todos os principes do povo; e todo o seu despojo enviaram ao rei de Damasco.</p>
+<p><b>24.</b> Porque, ainda que o exercito dos syros viera com poucos  homens, comtudo o Senhor deu na sua mão um exercito de grande multidão, porquanto deixaram ao Senhor, Deus de seus paes. Assim executaram os juizos  contra Joás.</p>
+<p><b>25.</b> E, retirando-se d’elle (porque em grandes enfermidades o deixaram) seus servos conspiraram contra elle por causa do sangue do filho do sacerdote Joiada, e o mataram na sua cama,  e morreu: e o sepultaram na cidade de David, porém não o sepultaram nos sepulchros dos reis.</p>
+<p><b>26.</b> Estes pois foram os que conspiraram contra elle: Zabad, filho de Simeath, a ammonita, e Jozabat, filho de Simreth, a moabita.</p>
+<p><b>27.</b> E, quanto a seus filhos, e á grandeza do cargo que  se lhe impôz, e ao estabelecimento da casa de Deus, eis que está escripto na historia do livro dos reis: e Amasias, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 25</h3>
+<h4>Amasias vence os edomitas.</h4>
+<p><b>1.</b> Era Amasias  da edade de vinte e cinco annos, quando começou a reinar, e reinou vinte e nove annos em Jerusalem: e era o nome de sua mãe Joadan, de Jerusalem.</p>
+<p><b>2.</b> E fez o que era recto aos olhos do Senhor,  porém não com coração inteiro.</p>
+<p><b>3.</b> Succedeu pois  que, sendo-lhe o reino já confirmado, matou a seus servos que feriram o rei seu pae;</p>
+<p><b>4.</b> Porém não matou a seus filhos: mas fez como na lei está escripto, no livro de Moysés, como o Senhor ordenou, dizendo: Não morrerão os paes  pelos filhos, nem os filhos morrerão pelos paes; mas cada um morrerá pelo seu peccado.</p>
+<p><b>5.</b> E Amasias ajuntou a Judah e os poz segundo as casas dos paes, por chefes de milhares, e por chefes de centenas, por todo o Judah e Benjamin; e os numerou, de vinte annos e  d’ahi para cima, e achou d’elles trezentos mil escolhidos que sahiam ao exercito, e levavam lança e escudo.</p>
+<p><b>6.</b> Tambem d’Israel tomou a soldo cem mil varões valentes, por cem talentos de prata.</p>
+<p><b>7.</b> Porém um homem de Deus veiu a elle, dizendo: Oh rei, não deixes ir comtigo o exercito de Israel: porque o Senhor não é com Israel, a saber, com os filhos d’Ephraim.</p>
+<p><b>8.</b> Se porém fôres, faze-o, esforça-te para a peleja; Deus te fará cair diante do inimigo; porque força ha em Deus  para ajudar e para fazer cair.</p>
+<p><b>9.</b> E disse Amasias ao homem de Deus: Que se fará pois dos cem talentos de prata que dei ás tropas d’Israel? E disse o homem de Deus: Mais tem o Senhor que te  dar do que isso.</p>
+<p><b>10.</b> Então separou Amasias as tropas que lhe tinham vindo de Ephraim, para que se fossem ao seu logar; pelo que se accendeu a sua ira contra Judah, e voltaram para o seu logar em ardor d’ira.</p>
+<p><b>11.</b> Esforçou-se pois Amasias, e conduziu o seu povo,  e foi-se ao valle do sal; e feriu dos filhos de Seir dez mil.</p>
+<p><b>12.</b> Tambem os filhos de Judah prenderam vivos dez mil, e os trouxeram ao cume da rocha; e do mais alto da rocha os lançaram d’alto abaixo, e todos arrebentaram.</p>
+<p><b>13.</b> Porém os homens das tropas que Amasias despedira, para que não fossem com elle á peleja, deram sobre as cidades de Judah desde Samaria, até Beth-horon; e feriram d’elles tres mil, e saquearam grande despojo.</p>
+<h4>Deus castiga Amasias por causa da idolatria.</h4>
+<p><b>14.</b> E succedeu que, depois que Amasias veiu da matança dos idumeos, e trouxe comsigo os deuses dos filhos de Seir, tomou-os por seus deuses,  e prostrou-se diante d’elles, e queimou-lhes incenso.</p>
+<p><b>15.</b> Então a ira do Senhor se accendeu contra Amasias; e mandou-lhe um propheta que lhe disse: Porque buscaste deuses do povo, que a seu  povo não livraram da tua mão?</p>
+<p><b>16.</b> E succedeu que, fallando-lhe elle, lhe respondeu: Pozeram-te por conselheiro do rei? cala-te, porque te feririam? então o propheta parou, e disse: Bem vejo eu que já o Senhor deliberou  destruir-te; porquanto fizeste isto, e não déste ouvidos a meu conselho.</p>
+<p><b>17.</b> E, tendo tomado conselho, Amasias,  rei de Judah, enviou a Joás, filho de Joachaz, filho de Jehu, rei d’Israel, a dizer: Vem, vejamo-nos cara a cara.</p>
+<p><b>18.</b> Porém Joás, rei d’Israel, mandou dizer a Amasias, rei de Judah: O cardo que estava no Libano mandou dizer ao cedro que estava no Libano: Dá tua filha a meu filho por mulher; porém os animaes do campo que estão no Libano passaram e pizaram o cardo.</p>
+<p><b>19.</b> Tu dizes: Eis que tenho ferido os idumeos; e elevou-se o teu coração, para te gloriares: agora pois fica em tua casa; porque te entremetterias no mal, para caires tu e Judah comtigo?</p>
+<p><b>20.</b> Porém Amasias não lhe deu ouvidos, porque isto vinha  de Deus, para entregal-os na mão dos seus inimigos; porquanto buscaram os deuses dos idumeos.</p>
+<p><b>21.</b> E Joás, rei d’Israel, subiu; e elle e Amasias, rei de Judah, se viram cara a cara em Beth-semes, que está em Judah.</p>
+<p><b>22.</b> E Judah foi ferido diante d’Israel: e foram-se cada um para as suas tendas.</p>
+<p><b>23.</b> E Joás, rei d’Israel, prendeu a Amasias, rei de Judah, filho de Joás, o filho de  Joachaz em Beth-semes, e o trouxe a Jerusalem; e derribou o muro de Jerusalem, desde a porta d’Ephraim até á porta da esquina, quatrocentos covados.</p>
+<p><b>24.</b> Tambem tomou todo o oiro, e a prata, e todos os vasos que se acharam na casa de Deus com Obed-edom, e os thesouros da casa do rei, e os refens; e voltou para Samaria.</p>
+<p><b>25.</b> E viveu Amasias,  filho de Joás, rei de Judah, depois da morte de Joás, filho de Joachaz, rei d’Israel, quinze annos.</p>
+<p><b>26.</b> Quanto ao mais dos successos d’Amasias, tanto os primeiros como os ultimos, eis-que porventura não estão escriptos no livro dos reis de Judah e d’Israel?</p>
+<p><b>27.</b> E desde o tempo que Amasias se desviou d’após o Senhor, conspiraram contra elle em Jerusalem, porém elle fugiu para Lachis, mas enviaram após elle a Lachis, e o mataram ali.</p>
+<p><b>28.</b> E o trouxeram sobre cavallos e o sepultaram com seus paes na cidade de Judah.</p>
+<h3>2 Crônicas 26</h3>
+<h4>Uzias reina e prospera.</h4>
+<p><b>1.</b> Então todo o povo  tomou a Uzias, que era da edade de dezeseis annos, e o fizeram rei em logar de seu pae Amasias.</p>
+<p><b>2.</b> Este edificou a Elod, e a restituiu a Judah, depois que o rei adormeceu com seus paes.</p>
+<p><b>3.</b> Era Uzias da edade de dezeseis annos quando começou a reinar, e cincoenta e cinco annos reinou em Jerusalem; e era o nome de sua mãe Jecholia, de Jerusalem.</p>
+<p><b>4.</b> E fez o que era recto aos olhos do Senhor; conforme a tudo o que fizera Amasias seu pae.</p>
+<p><b>5.</b> Porque deu-se a  buscar a Deus nos dias de Zacharias, entendido nas visões de Deus; e nos dias em que buscou ao Senhor Deus o fez prosperar.</p>
+<p><b>6.</b> Porque saiu, e guerreou  contra os philisteos, e quebrou o muro de Gath, e o muro de Jabne, e o muro d’Asdod: e edificou cidades em Asdod, e entre os philisteos.</p>
+<p><b>7.</b> E Deus o ajudou contra  os philisteos e contra os arabios que habitavam em Gur-baal, e contra os meunitas.</p>
+<p><b>8.</b> E os ammonitas  deram presentes a Uzias: e o seu renome foi espalhado até á entrada do Egypto, porque se fortificou altamente.</p>
+<p><b>9.</b> Tambem Uzias edificou torres em Jerusalem,  á porta da esquina, e á porta do valle, e aos angulos, e as fortificou.</p>
+<p><b>10.</b> Tambem edificou torres no deserto, e cavou muitos poços; porque tinha muito gado, tanto nos valles como nas campinas; lavradores e vinhateiros, nos montes e nos campos ferteis; porque era amigo da agricultura.</p>
+<p><b>11.</b> Tinha tambem Uzias um exercito d’homens destros na guerra, que sahiam ao exercito em tropas, segundo o numero da sua mostra, por mão de Jeiel, chanceler, e Maaseias, official, debaixo da mão d’Hananias, um dos principes do rei.</p>
+<p><b>12.</b> Todo o numero dos chefes dos paes, varões valentes, era de dois mil e seiscentos.</p>
+<p><b>13.</b> E debaixo das suas ordens havia um exercito guerreiro de trezentos e sete mil e quinhentos homens, que faziam a guerra com força bellicosa, para ajudar o rei contra os inimigos.</p>
+<p><b>14.</b> E preparou-lhes Uzias, para todo o exercito, escudos, e lanças, e capacetes, e couraças e arcos; e até fundas para atirar pedras.</p>
+<p><b>15.</b> Tambem fez em Jerusalem machinas da invenção d’engenheiros, que estivessem nas torres e nos cantos, para atirarem frechas e grandes pedras: e voou a sua fama até muito longe; porque foi maravilhosamente ajudado, até que se fortificou.</p>
+<h4>Uzias é atacado de lepra.</h4>
+<p><b>16.</b> Mas, havendo-se já  fortificado, exaltou-se o seu coração até se corromper: e transgrediu contra o Senhor, seu Deus, porque entrou  no templo do Senhor para queimar incenso no altar do incenso.</p>
+<p><b>17.</b> Porém o sacerdote Azarias entrou após elle,  e com elle oitenta sacerdotes do Senhor, varões valentes.</p>
+<p><b>18.</b> E resistiram ao rei Uzias, e lhe disseram: A ti, Uzias, não compete queimar incenso perante o Senhor, mas aos sacerdotes,  filhos d’Aarão, que são consagrados para queimar incenso; sae do sanctuario, porque transgrediste; e não será isto para honra tua da parte do Senhor Deus.</p>
+<p><b>19.</b> Então Uzias se indignou: e tinha o incensario na sua mão para queimar incenso: indignando-se elle pois contra os sacerdotes, a lepra lhe saiu á  testa perante os sacerdotes, na casa do Senhor, junto ao altar do incenso;</p>
+<p><b>20.</b> Então o summo sacerdote Azarias olhou para elle, como tambem todos os sacerdotes, e eis que já estava leproso na sua testa, e apressuradamente o lançaram fóra: e até elle mesmo se deu pressa a sair, visto que o Senhor o ferira.</p>
+<p><b>21.</b> Assim ficou leproso  o rei Uzias até ao dia da sua morte: e morou, por ser leproso, n’uma casa separada, porque foi excluido da casa do Senhor: e Jothão, seu filho, tinha o cargo da casa do rei, julgando o povo da terra.</p>
+<p><b>22.</b> Quanto ao mais dos successos d’Uzias,  tanto os primeiros como os derradeiros, o propheta Isaias, filho d’Amós, o escreveu.</p>
+<p><b>23.</b> E dormiu  Uzias com seus paes, e o sepultaram com seus paes no campo do sepulchro que era dos reis; porque disseram: Leproso é. E Jothão, seu filho, reinou em seu logar.</p>
+  `,
+  122: `
+<h3>2 Crônicas 27</h3>
+<h4>Jothão reina bem e vence os ammonitas.</h4>
+<p><b>1.</b> Tinha Jothão  vinte e cinco annos d’edade, quando começou a reinar, e dezeseis annos reinou em Jerusalem: e era o nome de sua mãe Jerusa, filha de Zadok.</p>
+<p><b>2.</b> E fez o que era recto aos olhos do Senhor, conforme a tudo o que fizera Uzias, seu pae, excepto que não entrou no templo do Senhor.  E ainda o povo se corrompia.</p>
+<p><b>3.</b> Este edificou a porta alta da casa do Senhor, e tambem edificou muito sobre o muro d’Ophel.</p>
+<p><b>4.</b> Tambem edificou cidades nas montanhas de Judah, e edificou nos bosques castellos e torres.</p>
+<p><b>5.</b> Elle tambem guerreou contra o rei dos filhos d’Ammon, e prevaleceu sobre elles, de modo que os filhos d’Ammon n’aquelle anno lhe deram cem talentos de prata, e dez mil coros de trigo, e dez mil de cevada: isto lhe trouxeram os filhos d’Ammon tambem o segundo e o terceiro anno.</p>
+<p><b>6.</b> Assim se fortificou Jothão, porque dirigiu os seus caminhos na presença do Senhor seu Deus.</p>
+<p><b>7.</b> O resto pois dos successos de Jothão, e todas as suas guerras e os seus caminhos eis que está escripto no livro dos reis d’Israel e de Judah.</p>
+<p><b>8.</b> Tinha vinte e cinco annos d’edade, quando começou a reinar, e dezeseis annos reinou em Jerusalem.</p>
+<p><b>9.</b> E dormiu Jothão  com seus paes, e o sepultaram na cidade de David: e Achaz, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 28</h3>
+<h4>Achaz é impio e os syros affligem-n’o.</h4>
+<p><b>1.</b> Tinha Achaz  vinte annos d’edade, quando começou a reinar, e dezeseis annos reinou em Jerusalem: e não fez o que era recto aos olhos do Senhor, como David seu pae.</p>
+<p><b>2.</b> Antes andou nos caminhos dos reis d’Israel, e, de mais d’isto, fez imagens  fundidas a Baalim.</p>
+<p><b>3.</b> Tambem queimou incenso no valle do filho d’Hinnom,  e queimou a seus filhos no fogo, conforme ás abominações dos gentios que o Senhor tinha desterrado de diante dos filhos d’Israel.</p>
+<p><b>4.</b> Tambem sacrificou, e queimou incenso nos altos e nos outeiros, como tambem debaixo de toda a arvore verde.</p>
+<p><b>5.</b> Pelo que o Senhor seu Deus  o entregou na mão do rei dos syros, os quaes o feriram, e levaram d’elle em captiveiro uma grande multidão de presos, que trouxeram a Damasco: tambem foi entregue na mão do rei d’Israel, o qual o feriu de grande ferida.</p>
+<p><b>6.</b> Porque  Peka, filho de Remalias, matou n’um dia em Judah cento e vinte mil, todos homens bellicosos; porquanto deixaram ao Senhor, Deus de seus paes.</p>
+<p><b>7.</b> E Zichri, varão potente de Ephraim, matou a Maasias, filho do rei, e a Azrikam, o mordomo, e a Elkana, o segundo depois do rei.</p>
+<p><b>8.</b> E os filhos  d’Israel levaram presos de seus irmãos duzentos mil, mulheres, filhos e filhas: e saquearam tambem d’elles grande despojo, e trouxeram o despojo para Samaria.</p>
+<p><b>9.</b> E estava ali um propheta do Senhor, cujo nome era Oded, o qual saiu ao encontro do exercito que vinha para Samaria, e lhe disse:  Eis que, irando-se o Senhor Deus de vossos paes contra Judah, os entregou na vossa mão, e vós os matastes com uma raiva tal,  que chegou até aos céus.</p>
+<p><b>10.</b> E agora vós cuidaes em sujeitar a vós os filhos de Judah e Jerusalem, como  captivos e captivas: porventura não sois vós mesmos aquelles entre os quaes ha culpas contra o Senhor vosso Deus?</p>
+<p><b>11.</b> Agora pois ouvi-me, e tornae a enviar os prisioneiros que trouxestes presos de vossos irmãos; porque o ardor da ira  do Senhor está sobre vós.</p>
+<p><b>12.</b> Então se levantaram alguns homens d’entre os chefes dos filhos d’Ephraim; Azarias, filho de Johanan, Berechias, filho de Mesillemoth, e Jehizkias filho de Sallum, e Amasa, filho de Hadlai, contra os que voltavam da batalha.</p>
+<p><b>13.</b> E lhes disseram: Não fareis entrar aqui estes presos, porque, em relação á nossa culpa contra o Senhor, vós intentaes accrescentar mais a nossos peccados e a nossas culpas, sendo que já temos tanta culpa, e já o ardor da ira está sobre Israel.</p>
+<p><b>14.</b> Então os homens armados deixaram os presos e o despojo diante dos maioraes e de toda a congregação.</p>
+<p><b>15.</b> E os homens  que foram apontados por seus nomes se levantaram, e tomaram os presos, e vestiram do despojo a todos os que d’entre elles estavam nús; e os vestiram, e os calçaram, e lhes deram  de comer e de beber, e os ungiram, e a todos os que estavam fracos levaram sobre jumentos, e os trouxeram a Jericó, á cidade das palmeiras, a seus irmãos: depois voltaram para Samaria.</p>
+<h4>Achaz busca o soccorro dos reis d’Assyria e não o acha.</h4>
+<p><b>16.</b> N’aquelle tempo  o rei Achaz enviou aos reis d’Assyria, a pedir que o ajudassem.</p>
+<p><b>17.</b> De mais d’isto tambem os idumeos vieram, e feriram a Judah, e levaram presos em captiveiro.</p>
+<p><b>18.</b> Tambem os philisteos  deram sobre as cidades da campina e do sul de Judah, e tomaram a Beth-semes, e Aijalon, e a Gederot e a Socoh, e os logares da sua jurisdicção, e a Thimna, e os logares da sua jurisdicção, e a Gimzo, e os logares da sua jurisdicção: e habitaram ali.</p>
+<p><b>19.</b> Porque o Senhor humilhou a Judah por causa  d’Achaz, rei d’Israel; porque abandonou a Judah, que de todo se dera a prevaricar contra o Senhor.</p>
+<p><b>20.</b> E veiu a elle  Tilgath-pilneser, rei d’Assyria; porém o poz em aberto, e não o corroborou.</p>
+<p><b>21.</b> Porque Achaz tomou uma porção da casa do Senhor, e da casa do rei, e dos principes, e a deu ao rei d’Assyria; porém não o ajudou.</p>
+<p><b>22.</b> E ao tempo em que este o apertou, então ainda mais transgrediu contra o Senhor, tal era o rei Achaz.</p>
+<p><b>23.</b> Porque sacrificou  aos deuses de Damasco, que o feriram, e disse: Visto que os deuses dos reis da Syria os ajudam, eu lhes sacrificarei, para que me ajudem a  mim. Porém elles foram a sua ruina, e de todo o Israel.</p>
+<p><b>24.</b> E ajuntou Achaz os vasos da casa do Senhor, e fez em pedaços os vasos da casa de Deus, e fechou  as portas da casa do Senhor, e fez para si altares em todos os cantos de Jerusalem.</p>
+<p><b>25.</b> Tambem em cada cidade de Judah fez altos para queimar incenso a outros deuses: assim provocou á ira o Senhor, Deus de seus paes.</p>
+<p><b>26.</b> O resto  pois de seus successos e de todos os seus caminhos, tanto os primeiros como os derradeiros, eis que está escripto no livro dos reis de Judah e de Israel.</p>
+<p><b>27.</b> E dormiu Achaz com seus paes, e o sepultaram na cidade, em Jerusalem, porém não o pozeram nos sepulchros dos reis de Israel: e Ezequias, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 29</h3>
+<h4>Ezequias manda purificar o templo.</h4>
+<p><b>1.</b> Tinha Ezequias  vinte e cinco annos de edade, quando começou a reinar e reinou vinte e nove annos em Jerusalem: e era o nome de sua mãe Abia,  filha de Zacharias.</p>
+<p><b>2.</b> E fez o que era recto aos olhos do Senhor, conforme a tudo quanto fizera David seu pae.</p>
+<p><b>3.</b> Este, no anno primeiro do seu reinado, no mez  primeiro, abriu as portas da casa do Senhor, e as reparou.</p>
+<p><b>4.</b> E trouxe os sacerdotes, e os levitas, e os ajuntou na praça oriental,</p>
+<p><b>5.</b> E lhes disse: Ouvi-me, ó levitas, sanctificae-vos agora,  e sanctificae a casa do Senhor, Deus de vossos paes, e tirae do sanctuario a immundicia.</p>
+<p><b>6.</b> Porque nossos paes transgrediram, e fizeram o que era mal aos olhos do Senhor nosso Deus, e o deixaram; e desviaram  os seus rostos do tabernaculo do Senhor, e lhe deram as costas.</p>
+<p><b>7.</b> Tambem fecharam  as portas do alpendre, e apagaram as lampadas, e não queimaram incenso nem offereceram holocaustos no sanctuario, ao Deus de Israel.</p>
+<p><b>8.</b> Pelo que veiu  grande ira do Senhor sobre Judah e Jerusalem, e os entregou á perturbação, á  assolação, e ao assobio, como vós o estaes vendo com os vossos olhos.</p>
+<p><b>9.</b> Porque eis que  nossos paes cairam á espada, e nossos filhos, e nossas filhas, e nossas mulheres por isso estiveram em captiveiro.</p>
+<p><b>10.</b> Agora me tem vindo ao coração, que façamos um concerto  com o Senhor, Deus de Israel; para que se desvie de nós o ardor da sua ira.</p>
+<p><b>11.</b> Agora, filhos meus, não sejaes negligentes; pois o  Senhor vos tem escolhido para estardes diante d’elle para o servirdes, e para serdes seus ministros e queimadores de incenso.</p>
+<h4>Os levitas purificam o templo.</h4>
+<p><b>12.</b> Então se levantaram os levitas, Mahath, filho d’Amasai, e Joel filho de Azarias, dos filhos dos kohathitas: e dos filhos de Merari, Kis, filho d’Abdi, e Azarias, filho de Jehalelel: e dos gersonitas, Joah, filho de Zimma, e Eden filho de Joah;</p>
+<p><b>13.</b> E d’entre os filhos de Elisaphan, Simri e Jeiel: d’entre os filhos d’Asaph, Zacharias e Matthanias:</p>
+<p><b>14.</b> E d’entre os filhos d’Heman, Jehiel e Simei: e d’entre os filhos de Jeduthun, Semaias e Uziel.</p>
+<p><b>15.</b> E ajuntaram a seus irmãos, e sanctificaram-se  e vieram conforme ao mandado do rei, pelas palavras do Senhor, para purificarem a casa do Senhor.</p>
+<p><b>16.</b> E os sacerdotes entraram dentro da casa do Senhor, para a purificar, e tiraram para fóra, ao pateo da casa do Senhor, toda a immundicia que acharam no templo do Senhor: e os levitas a tomaram, para a levarem para fóra, ao ribeiro de Cedron.</p>
+<p><b>17.</b> Começaram pois a sanctificar ao primeiro do mez primeiro: e ao oitavo dia do mez vieram ao alpendre do Senhor, e sanctificaram a casa do Senhor em oito dias: e no dia decimo sexto do primeiro mez acabaram.</p>
+<p><b>18.</b> Então entraram para dentro, ao rei Ezequias, e disseram: Já purificámos toda a casa do Senhor, como tambem o altar do holocausto com todos os seus vasos e a mesa da proposição com todos os seus vasos.</p>
+<p><b>19.</b> Tambem todos os vasos que o rei Achaz  no seu reinado lançou fóra, na sua transgressão, já preparámos e sanctificámos: e eis que estão diante do altar do Senhor.</p>
+<h4>Ezequias restabelece o culto de Deus.</h4>
+<p><b>20.</b> Então o rei Ezequias se levantou de madrugada, e ajuntou os maioraes da cidade, e subiu á casa do Senhor.</p>
+<p><b>21.</b> E trouxeram sete novilhos e sete carneiros, e sete cordeiros, e sete bodes, para sacrificio pelo peccado,  pelo reino, e pelo sanctuario, e por Judah, e disse aos filhos de Aarão, os sacerdotes, que os offerecessem sobre o altar do Senhor.</p>
+<p><b>22.</b> E elles mataram os bois, e os sacerdotes tomaram o sangue  e o espargiram sobre o altar: tambem mataram os carneiros, e espargiram o sangue sobre o altar: similhantemente mataram os cordeiros, e espargiram o sangue sobre o altar.</p>
+<p><b>23.</b> Então trouxeram os bodes para sacrificio pelo peccado, perante o rei e a congregação, e lhes impozeram  as suas mãos.</p>
+<p><b>24.</b> E os sacerdotes os mataram, e com o seu sangue fizeram expiação  do peccado sobre o altar, para reconciliar a todo o Israel: porque o rei tinha ordenado que se fizesse aquelle holocausto e sacrificio pelo peccado, por todo o Israel.</p>
+<p><b>25.</b> E poz  os levitas na casa do Senhor com cymbalos, com alaudes, e com harpas, conforme ao mandado de David e de Gad, o vidente do rei, e do propheta Nathan: porque este mandado veiu do Senhor, por mão de seus prophetas.</p>
+<p><b>26.</b> Estavam pois os levitas em pé com os instrumentos  de David, e os sacerdotes com as trombetas.</p>
+<p><b>27.</b> E deu ordem Ezequias que offerecessem o holocausto sobre o altar, e ao tempo em que começou o holocausto,  começou tambem o canto do Senhor, com as trombetas e com os instrumentos de David, rei de Israel.</p>
+<p><b>28.</b> E toda a congregação se prostrou, quando cantavam o canto, e as trombetas se tocavam: tudo isto até o holocausto se acabar.</p>
+<p><b>29.</b> E acabando de o offerecer, o rei  e todos quantos com elle se acharam se prostraram e adoraram.</p>
+<p><b>30.</b> Então disse o rei Ezequias, e os maioraes, aos levitas que louvassem ao Senhor com as palavras de David, e d’Asaph, o vidente. E o louvaram com alegria e se inclinaram e adoraram.</p>
+<p><b>31.</b> E respondeu Ezequias, e disse: Agora vos consagrastes a vós mesmos ao Senhor; chegae-vos e trazei sacrificios e offertas de louvor á casa do Senhor. E a congregação trouxe sacrificios e offertas  de louvor, e todo o voluntario de coração, holocaustos.</p>
+<p><b>32.</b> E o numero dos holocaustos, que a congregação trouxe, foi de setenta bois, cem carneiros, duzentos cordeiros: tudo isto em holocausto para o Senhor.</p>
+<p><b>33.</b> Houve, tambem de coisas consagradas, seiscentos bois e tres mil ovelhas.</p>
+<p><b>34.</b> Eram porém os sacerdotes mui poucos, e não podiam esfolar a todos os holocaustos; pelo que seus irmãos os levitas  os ajudaram, até a obra se acabar, e até que os outros sacerdotes se sanctificaram; porque os levitas foram mais rectos de coração, para se sanctificarem, do que os sacerdotes.</p>
+<p><b>35.</b> E houve tambem holocaustos em abundancia, com a gordura das offertas pacificas, e com as offertas de licor  para os holocaustos. Assim se estabeleceu o ministerio da casa do Senhor.</p>
+<p><b>36.</b> E Ezequias, e todo o povo se alegraram, de que Deus tinha preparado o povo; porque apressuradamente se fez esta obra.</p>
+<h3>2 Crônicas 30</h3>
+<h4>Ezequias convida todo o povo a vir a Jerusalem para celebrar a paschoa.</h4>
+<p><b>1.</b> Depois d’isto Ezequias enviou por todo o Israel e Judah, e escreveu tambem cartas a Ephraim e a Manasseh que viessem á casa do Senhor a Jerusalem, para celebrarem a paschoa ao Senhor Deus de Israel.</p>
+<p><b>2.</b> Porque o rei tivera conselho com os seus maioraes, e com toda a congregação em Jerusalem, para celebrarem  a paschoa no segundo mez.</p>
+<p><b>3.</b> Porquanto no mesmo tempo não a poderam celebrar,  porque se não tinham sanctificado bastantes sacerdotes, e o povo se não tinha ajuntado em Jerusalem.</p>
+<p><b>4.</b> E foi isto recto aos olhos do rei, e aos olhos de toda a congregação.</p>
+<p><b>5.</b> E ordenaram que se fizesse passar pregão por todo o Israel, desde Berseba até Dan, para que viessem a celebrar a paschoa ao Senhor, Deus de Israel, a Jerusalem; porque muitos a não tinham celebrado como estava escripto.</p>
+<p><b>6.</b> Foram pois os correios com as cartas, da mão do rei e dos seus principes, por todo o Israel e Judah, e segundo o mandado do rei, dizendo: Filhos d’Israel,  convertei-vos ao Senhor, Deus d’Abrahão, d’Isaac e de Israel; para que elle se torne para aquelles de vós que escaparam, e ficaram da mão  dos reis d’Assyria.</p>
+<p><b>7.</b> E não sejaes como vossos paes  e como vossos irmãos, que transgrediram contra o Senhor, Deus de seus paes,  pelo que os deu em assolação como o vêdes.</p>
+<p><b>8.</b> Não endureçaes  agora a vossa cerviz, como vossos paes; dae a mão ao Senhor, e vinde ao seu sanctuario que elle sanctificou para sempre, e servi ao Senhor vosso Deus, para que o ardor da sua ira se desvie de vós.</p>
+<p><b>9.</b> Porque, em vos convertendo ao Senhor, vossos irmãos e vossos filhos acharão misericordia perante os que os levaram captivos, e tornarão a esta terra; porque o Senhor vosso Deus é piedoso  e misericordioso, e não desviará de vós o seu rosto, se vos converterdes a elle.</p>
+<p><b>10.</b> E os correios foram passando de cidade em cidade, pela terra d’Ephraim e Manasseh até Zebulon; porém riram-se e zombaram  d’elles.</p>
+<p><b>11.</b> Todavia  alguns d’Aser, e de Manasseh, e de Zebulon, se humilharam, e vieram a Jerusalem.</p>
+<p><b>12.</b> E em Judah esteve a mão de  Deus, dando-lhes um só coração, para fazerem o mandado do rei e dos principes, conforme á palavra do Senhor.</p>
+<p><b>13.</b> E ajuntou-se em Jerusalem muito povo, para celebrar a festa dos pães asmos, no segundo mez; uma mui grande congregação.</p>
+<p><b>14.</b> E levantaram-se, e tiraram os altares  que havia em Jerusalem: tambem tiraram todos os vasos de incenso, e os lançaram no ribeiro de Cedron.</p>
+<p><b>15.</b> Então sacrificaram a paschoa no dia decimo quarto do segundo mez; e os sacerdotes e levitas  se envergonharam e se sanctificaram e trouxeram holocaustos á casa do Senhor.</p>
+<p><b>16.</b> E pozeram-se no seu posto, segundo o seu costume, conforme a lei de Moysés o homem de Deus: e os sacerdotes espargiam o sangue, tomando-o da mão dos levitas.</p>
+<p><b>17.</b> Porque havia muitos na congregação que se não tinham sanctificado; pelo que  os levitas tinham cargo de matarem os cordeiros da paschoa por todo aquelle que não estava limpo, para o sanctificarem ao Senhor.</p>
+<p><b>18.</b> Porque uma multidão  do povo, muitos d’Ephraim e Manasseh, Issacar e Zebulon, se não tinham purificado, e comtudo comeram a paschoa, não como está escripto; porém Ezequias orou por elles, dizendo: O Senhor, que é bom, faça reconciliação com aquelle</p>
+<p><b>19.</b> Que tem preparado o seu coração para buscar  ao Senhor, Deus, o Deus de seus paes, ainda que não esteja purificado segundo a purificação do sanctuario.</p>
+<p><b>20.</b> E ouviu o Senhor a Ezequias, e sarou o povo.</p>
+<p><b>21.</b> E os filhos de Israel, que se acharam em Jerusalem, celebraram a festa dos pães asmos  sete dias com grande alegria: e os levitas e os sacerdotes louvaram ao Senhor de dia em dia com instrumentos fortemente retinintes ao Senhor.</p>
+<p><b>22.</b> E Ezequias fallou benignamente a todos os levitas, que tinham entendimento no bom  conhecimento do Senhor: e comeram as offertas da solemnidade por sete dias, offerecendo offertas pacificas, e louvando ao Senhor, Deus de seus paes.</p>
+<p><b>23.</b> E, tendo toda a congregação conselho para celebrarem outros sete dias,  celebraram ainda sete dias com alegria.</p>
+<p><b>24.</b> Porque Ezequias,  rei de Judah, apresentou á congregação mil novilhos e sete mil ovelhas; e os principes apresentaram á congregação mil novilhos e dez mil ovelhas: e os sacerdotes  se sanctificaram em grande numero.</p>
+<p><b>25.</b> E alegraram-se, toda a congregação de Judah, e os sacerdotes, e os levitas,  toda a congregação de todos os que vieram de Israel; como tambem os estrangeiros que vieram da terra de Israel e os que habitavam em Judah.</p>
+<p><b>26.</b> E houve grande alegria em Jerusalem; porque desde os dias de Salomão, filho de David, rei de Israel, tal não houve em Jerusalem.</p>
+<p><b>27.</b> Então os sacerdotes, os levitas, se levantaram  e abençoaram o povo; e a sua voz foi ouvida: porque a sua oração chegou até á sua sancta habitação, aos céus.</p>
   `
 };
