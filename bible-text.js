@@ -9777,5 +9777,110 @@ window.BIBLE_READINGS = {
 <p><b>22.</b> E o Senhor ouviu a voz de Elias; e a alma do menino tornou a entrar nele, e reviveu.</p>
 <p><b>23.</b> E Elias tomou o menino, e o trouxe do quarto á casa, e o deu a sua mãe; e disse Elias: Vês aí teu filho vive.</p>
 <p><b>24.</b> Então a mulher disse a Elias: N'isto conheço agora que tu és homem de Deus, e que a palavra do Senhor na tua boca é verdade. </p>
+  `,
+  96: `
+<h3>1 Reis 19</h3>
+<h4>Jezabel ameaça Elias.</h4>
+<p><b>1.</b> E Achab fez saber a Jezabel tudo quanto Elias havia feito, e como totalmente matara todos os prophetas á espada.</p>
+<p><b>2.</b> Então Jezabel mandou um mensageiro a Elias, a dizer-lhe: Assim me façam os deuses, e outro tanto, se de certo ámanhã a estas horas não pozer a tua vida como a d’um d’elles.</p>
+<p><b>3.</b> O que vendo elle, se levantou, e, para escapar com vida, se foi, e veiu a Berseba, que é de Judah, e deixou ali o seu moço.</p>
+<p><b>4.</b> E elle se foi ao deserto, caminho de um dia, e veiu, e se assentou debaixo de um zimbro; e pediu em seu animo a morte, e disse: Já basta, ó Senhor; toma agora a minha vida, pois não sou melhor do que meus paes.</p>
+<p><b>5.</b> E deitou-se, e dormiu debaixo d’um zimbro: e eis que então um anjo o tocou, e lhe disse: Levanta-te, come.</p>
+<p><b>6.</b> E olhou, e eis que á sua cabeceira estava um pão cozido sobre as brazas, e uma botija de agua: e comeu, e bebeu, e tornou a deitar-se.</p>
+<p><b>7.</b> E o anjo do Senhor tornou segunda vez, e o tocou, e disse: Levanta-te e come, porque mui comprido te será o caminho.</p>
+<h4>Elias no monte de Horeb.</h4>
+<p><b>8.</b> Levantou-se pois, e comeu e bebeu: e com a força d’aquella comida caminhou quarenta dias e quarenta noites até Horeb, o monte de Deus.</p>
+<p><b>9.</b> E ali entrou n’uma caverna e passou ali a noite: e eis que a palavra do Senhor veiu a elle, e lhe disse: Que fazes aqui, Elias?</p>
+<p><b>10.</b> E elle disse: Tenho sido muito zeloso pelo Senhor Deus dos Exercitos, porque os filhos d’Israel deixaram o teu concerto, derribaram os teus altares, e mataram os teus prophetas á espada, e eu só fiquei, e buscam a minha vida para m’a tirarem.</p>
+<p><b>11.</b> E elle lhe disse: Sae para fóra, e põe-te n’este monte perante a face do Senhor. E eis que passava o Senhor, como tambem um grande e forte vento que fendia os montes e quebrava as penhas diante da face do Senhor; porém o Senhor não estava no vento: e depois do vento um terremoto: tambem o Senhor não estava no terremoto:</p>
+<p><b>12.</b> E depois do terremoto um fogo; porém tambem o Senhor não estava no fogo: e depois do fogo uma voz mansa e delicada.</p>
+<p><b>13.</b> E succedeu que, ouvindo-a Elias, envolveu o seu rosto na sua capa, e saiu para fóra, e poz-se á entrada da caverna: e eis que veiu a elle uma voz, que dizia: Que fazes aqui, Elias?</p>
+<p><b>14.</b> E elle disse: Eu tenho sido em extremo zeloso pelo Senhor Deus dos exercitos, porque os filhos d’Israel deixaram o teu concerto, derribaram os teus altares, e mataram os teus prophetas á espada, e só eu fiquei; e buscam a minha vida para m’a tirarem.</p>
+<p><b>15.</b> E o Senhor lhe disse: Vae, torna-te pelo teu caminho para o deserto de Damasco; e vem, e unge a Hazael rei sobre a Syria.</p>
+<p><b>16.</b> Tambem a Jehu, filho de Nimsi, ungirás rei d’Israel: e tambem a Eliseo, filho de Saphat de Abel-mehola, ungirás propheta em teu logar.</p>
+<p><b>17.</b> E ha de ser que o que escapar da espada de Hazael matal-o-ha Jehu: e o que escapar da espada de Jehu matal-o-ha Eliseo.</p>
+<p><b>18.</b> Tambem eu fiz ficar em Israel sete mil: todos os joelhos que se não dobraram a Baal, e toda a bocca que o não beijou.</p>
+<p><b>19.</b> Partiu pois Elias d’ali, e achou a Eliseo, filho de Saphat, que andava lavrando com doze juntas de bois adiante d’elle, e elle estava com a duodecima: e Elias passou por elle, e lançou a sua capa sobre elle.</p>
+<p><b>20.</b> Então deixou elle os bois, e correu apoz Elias: e disse: Deixa-me beijar a meu pae e a minha mãe, e então te seguirei. E elle lhe disse: Vae, e volta; porque que te tenho eu feito?</p>
+<p><b>21.</b> Voltou pois de atraz d’elle, e tomou uma junta de bois, e os matou, e com os apparelhos dos bois cozeu as carnes, e as deu ao povo, e comeram: então se levantou e seguiu a Elias, e o servia.</p>
+<h3>1 Reis 20</h3>
+<h4>Guerra entre Achab e o rei da Syria.</h4>
+<p><b>1.</b> E Ben-hadad, rei da Syria, ajuntou todas as suas forças: e trinta e dois reis, e cavallos e carros havia com elle: e subiu, e cercou a Samaria, e pelejou contra ella.</p>
+<p><b>2.</b> E enviou á cidade mensageiros, a Achab, rei de Israel.</p>
+<p><b>3.</b> E disse-lhe: Assim diz Ben-hadad: A tua prata e o teu oiro são meus; e tuas mulheres e os melhores de teus filhos são meus.</p>
+<p><b>4.</b> E respondeu o rei de Israel, e disse: Conforme a tua palavra, ó rei meu senhor, teu sou eu, e tudo quanto tenho.</p>
+<p><b>5.</b> E tornaram a vir os mensageiros, e disseram: Assim falla Ben-hadad, dizendo: Ainda que eu te mandei dizer: Tu me has de dar a tua prata, e o teu oiro, e as tuas mulheres e os teus filhos;</p>
+<p><b>6.</b> Todavia ámanhã a estas horas enviarei os meus servos a ti, e esquadrinharão a tua casa, e as casas dos teus servos: e ha de ser que tudo o que fôr aprazivel aos teus olhos o metterão nas suas mãos, e o levarão.</p>
+<p><b>7.</b> Então o rei de Israel chamou a todos os anciãos da terra, e disse: Notae agora, e vêde como este busca mal; pois enviara a mim por minhas mulheres, e por meus filhos, e pela minha prata, e pelo meu oiro, e não lh’o neguei.</p>
+<p><b>8.</b> E todos os anciãos e todo o povo lhe disseram: Não lhe dês ouvidos, nem consintas.</p>
+<p><b>9.</b> Pelo que disse aos mensageiros de Ben-hadad: Dizei ao rei, meu senhor: Tudo o que primeiro mandaste pedir a teu servo, farei, porém isto não posso fazer. E foram os mensageiros, e lhe tornaram a dar esta resposta.</p>
+<p><b>10.</b> E Ben-hadad enviou a elle, e disse: Assim me façam os deuses, e outro tanto, que o pó de Samaria não bastará para encher as mãos de todo o povo que me segue.</p>
+<p><b>11.</b> Porém o rei de Israel respondeu, e disse: Dizei-lhe: Não se gabe quem se cinge, como aquelle que se descinge.</p>
+<p><b>12.</b> E succedeu que, ouvindo elle esta palavra, estando bebendo elle e os reis nas tendas, disse aos seus servos: Ponde-vos em ordem contra a cidade.</p>
+<p><b>13.</b> E eis que um propheta se chegou a Achab rei de Israel, e lhe disse: Assim diz o Senhor: Viste toda esta grande multidão? eis que hoje t’a entregarei nas tuas mãos, para que saibas que eu sou o Senhor.</p>
+<p><b>14.</b> E disse Achab: Por quem? E elle disse: Assim diz o Senhor: Pelos moços dos principes das provincias. E disse: Quem começará a peleja? E disse: Tu.</p>
+<p><b>15.</b> Então contou os moços dos principes das provincias, e foram duzentos e trinta e dois: e depois d’elles contou a todo o povo, todos os filhos de Israel, sete mil.</p>
+<p><b>16.</b> E sairam ao meio dia: e Ben-hadad estava bebendo e embriagando-se nas tendas, elle e os reis, os trinta e dois reis, que o ajudavam.</p>
+<p><b>17.</b> E os moços dos principes das provincias sairam primeiro: e Ben-hadad enviou a alguns, que lhe deram avisos, dizendo: Sairam de Samaria uns homens.</p>
+<p><b>18.</b> E elle disse: Ainda que para paz saissem, tomae-os vivos: e ainda que á peleja saissem, vivos os tomae.</p>
+<p><b>19.</b> Sairam pois da cidade os moços dos principes das provincias, e o exercito que os seguia.</p>
+<p><b>20.</b> E elles feriram cada um o seu homem, e os syros fugiram, e Israel os perseguiu: porém Ben-hadad, rei da Syria, escapou a cavallo, com alguns cavalleiros.</p>
+<p><b>21.</b> E saiu o rei de Israel, e feriu os cavallos e os carros: e feriu os syros com grande estrago.</p>
+<p><b>22.</b> Então o propheta chegou-se ao rei de Israel e lhe disse: Vae, esforça-te, e attenta, e olha o que has de fazer; porque no decurso d’um anno o rei da Syria subirá contra ti.</p>
+<p><b>23.</b> Porque os servos do rei da Syria lhe disseram: Seus deuses são deuses dos montes, por isso foram mais fortes do que nós: mas pelejemos com elles em campo raso, e por certo, veremos, se não somos mais fortes do que elles!</p>
+<p><b>24.</b> Faze pois isto: tira os reis, cada um do seu logar, e põe capitães em seu logar.</p>
+<p><b>25.</b> E numera outro exercito, como o exercito que caiu de ti, e cavallos como aquelles cavallos, e carros como aquelles carros, e pelejemos com elles em campo raso, e veremos se não somos mais fortes do que elles! E deu ouvidos á sua voz, e assim fez.</p>
+<p><b>26.</b> E succedeu que, passado um anno, Ben-hadad fez revista dos syros, e subiu a Afek, para pelejar contra Israel.</p>
+<p><b>27.</b> Tambem dos filhos d’Israel se fez revista, e providos de viveres marcharam contra elles; e os filhos de Israel acamparam-se defronte d’elles, como dois pequenos rebanhos de cabras; mas os syros enchiam a terra.</p>
+<p><b>28.</b> E chegou o homem de Deus, e fallou ao rei de Israel, e disse: Assim diz o Senhor: Porquanto os syros disseram: O Senhor é Deus dos montes, e não Deus dos valles: toda esta grande multidão entregarei nas tuas mãos: para que saibas que eu sou o Senhor.</p>
+<p><b>29.</b> E sete dias estiveram estes acampados defronte dos outros: e succedeu ao setimo dia que a peleja começou, e os filhos de Israel feriram dos syros cem mil homens de pé, n’um dia.</p>
+<p><b>30.</b> E os restantes fugiram a Afek, á cidade; e caiu o muro sobre vinte e sete mil homens, que restaram: Ben-hadad porém fugiu, e veiu á cidade, andando de camara em camara.</p>
+<h4>Achab vence os syros e faz alliança com o seu rei.</h4>
+<p><b>31.</b> Então lhe disseram os seus servos: Eis que já temos ouvido que os reis da casa de Israel são reis clementes: ponhamos pois saccos aos lombos, e cordas ás cabeças, e saiamos ao rei de Israel; pode ser que guarde em vida a tua alma.</p>
+<p><b>32.</b> Então cingiram saccos aos lombos e cordas ás cabeças, e vieram ao rei de Israel, e disseram: Diz o teu servo Ben-hadad: Deixa-me viver. E disse elle: Pois ainda vive? é meu irmão.</p>
+<p><b>33.</b> E aquelles homens tomaram isto por bom presagio, e apressaram-se em apanhar a sua palavra, e disseram: Teu irmão Ben-hadad vive. E elle disse: Vinde, trazei-m’o. Então Ben-hadad saiu a elle, e elle o fez subir ao carro.</p>
+<p><b>34.</b> E disse elle: As cidades que meu pae tomou de teu pae t’as restituirei, e faze para ti ruas em Damasco, como meu pae as fez em Samaria. E eu, respondeu Achab, te deixarei ir com esta alliança. E fez com elle alliança e o deixou ir.</p>
+<p><b>35.</b> Então um dos homens dos filhos dos prophetas disse ao seu companheiro, pela palavra do Senhor: Ora fere-me. E o homem recusou feril-o.</p>
+<p><b>36.</b> E elle lhe disse: Porque não obedeceste á voz do Senhor, eis que, em te apartando de mim, um leão te ferirá. E, como d’elle se apartou, um leão o encontrou e o feriu.</p>
+<p><b>37.</b> Depois encontrou outro homem, e disse-lhe: Ora fere-me. E feriu-o aquelle homem, ferindo-o e vulnerando-o.</p>
+<p><b>38.</b> Então foi o propheta, e poz-se perante o rei no caminho: e disfarçou-se com cinza sobre os seus olhos.</p>
+<p><b>39.</b> E succedeu que, passando o rei, clamou elle ao rei, e disse: Teu servo saiu ao meio da peleja, e eis que, desviando-se um homem, me trouxe outro homem, e disse: Guarda-me este homem; se vier a faltar, será a tua vida em logar da vida d’elle, ou pagarás um talento de prata.</p>
+<p><b>40.</b> Succedeu pois que, estando o teu servo occupado d’uma e d’outra parte, entretanto desappareceu. Então o rei de Israel lhe disse: Esta é a tua sentença; tu mesmo a pronunciaste.</p>
+<p><b>41.</b> Então elle se apressou, e tirou a cinza de sobre os seus olhos; e o rei de Israel o reconheceu, que era um dos prophetas.</p>
+<p><b>42.</b> E disse-lhe: Assim diz o Senhor: Porquanto soltaste da mão o homem que eu havia posto para destruição, a tua vida será em logar da sua vida, e o teu povo em logar do seu povo.</p>
+<p><b>43.</b> E foi-se o rei de Israel a sua casa, desgostoso e indignado: e veiu a Samaria.</p>
+<h3>1 Reis 21</h3>
+<h4>Naboth recusa vender a sua vinha a Achab.</h4>
+<p><b>1.</b> E succedeu depois d’estas coisas, tendo Naboth, o jezreelita uma vinha, que em Jezreel estava junto ao palacio de Achab, rei de Samaria,</p>
+<p><b>2.</b> Que Achab fallou a Naboth, dizendo: Dá-me a tua vinha, para que me sirva de horta pois está visinha ao pé da minha casa; e te darei por ella outra vinha melhor do que ella: ou, se parece bem aos teus olhos, dar-te-hei a sua valia em dinheiro.</p>
+<p><b>3.</b> Porém Naboth disse a Achab: Guarde-me o Senhor de que eu te dê a herança de meus paes.</p>
+<p><b>4.</b> Então Achab veiu desgostoso e indignado á sua casa, por causa da palavra que Naboth, o jezreelita, lhe fallara, dizendo: Não te darei a herança de meus paes. E deitou-se na sua cama, e voltou o rosto, e não comeu pão.</p>
+<p><b>5.</b> Porém, vindo a elle Jezabel, sua mulher, lhe disse: Que ha, que está tão desgostoso o teu espirito, e não comes pão?</p>
+<p><b>6.</b> E elle lhe disse: Porque fallei a Naboth, o jezreelita, e lhe disse: Dá-me a tua vinha por dinheiro; ou, se te apraz, te darei outra vinha em seu logar. Porém elle disse: Não te darei a minha vinha.</p>
+<p><b>7.</b> Então Jezabel, sua mulher lhe disse: Governas tu agora no reino de Israel? levanta-te, come pão, e alegre-se o teu coração: eu te darei a vinha de Naboth, o jezreelita.</p>
+<h4>Jezabel ordena a morte de Naboth.</h4>
+<p><b>8.</b> Então escreveu cartas em nome de Achab, e as sellou com o seu sinete; e mandou as cartas aos anciãos e aos nobres que havia na sua cidade e habitavam com Naboth.</p>
+<p><b>9.</b> E escreveu nas cartas, dizendo: Apregoae um jejum, e ponde a Naboth acima do povo.</p>
+<p><b>10.</b> E ponde defronte d’elle dois homens, filhos de Belial, que testemunhem contra elle, dizendo: Blasphemaste contra Deus e contra o rei: e trazei-o fóra, e apedrejae-o para que morra.</p>
+<p><b>11.</b> E os homens da sua cidade, os anciãos e os nobres que habitavam na sua cidade, fizeram como Jezabel lhes ordenara, conforme estava escripto nas cartas que lhes mandara.</p>
+<p><b>12.</b> Apregoaram um jejum, e pozeram a Naboth acima do povo.</p>
+<p><b>13.</b> Então vieram dois homens, filhos de Belial, e pozeram-se defronte d’elle; e os homens, filhos de Belial, testemunharam contra elle, contra Naboth, perante o povo, dizendo: Naboth blasphemou contra Deus e contra o rei. E o levaram para fóra da cidade, e o apedrejaram com pedras, e morreu.</p>
+<p><b>14.</b> Então enviaram a Jezabel, dizendo: Naboth foi apedrejado, e morreu.</p>
+<p><b>15.</b> E succedeu que, ouvindo Jezabel que já fôra apedrejado Naboth, e morrera, disse Jezabel a Achab: Levanta-te, e possue a vinha de Naboth, o jezreelita, a qual te recusou dar por dinheiro; porque Naboth não vive, mas é morto.</p>
+<p><b>16.</b> E succedeu que, ouvindo Achab, que já Naboth era morto, Achab se levantou, para descer para a vinha de Naboth, o jezreelita, para a possuir.</p>
+<h4>Deus manda Elias ameaçar a Achab.</h4>
+<p><b>17.</b> Então veiu a palavra do Senhor a Elias, o tesbita, dizendo:</p>
+<p><b>18.</b> Levanta-te, desce para encontrar-te com Achab, rei de Israel, que está em Samaria: eis que está na vinha de Naboth, aonde tem descido para a possuir.</p>
+<p><b>19.</b> E fallar-lhe-has, dizendo: Assim diz o Senhor: Porventura não mataste e tomaste a herança? Fallar-lhe-has mais, dizendo: Assim diz o Senhor: No logar em que os cães lamberam o sangue de Naboth os cães lamberão o teu sangue, o teu mesmo,</p>
+<p><b>20.</b> E disse Achab a Elias: Já me achaste, inimigo meu? E elle disse: Achei-te; porquanto já te vendeste para fazeres o que é mau aos olhos do Senhor.</p>
+<p><b>21.</b> Eis que trarei mal sobre ti, e arrancarei a tua posteridade, e arrancarei de Achab a todo o homem, como tambem o encerrado e o desamparado em Israel;</p>
+<p><b>22.</b> E farei a tua casa como a casa de Jeroboão, filho de Nebat, e como a casa de Baása, filho de Ahias: por causa da provocação, com que me provocaste e fizeste peccar a Israel.</p>
+<p><b>23.</b> E tambem ácerca de Jezabel fallou o Senhor, dizendo: Os cães comerão a Jezabel junto ao antemuro de Jezreel.</p>
+<p><b>24.</b> Aquelle que de Achab morrer na cidade os cães o comerão: e o que morrer no campo as aves do céu o comerão.</p>
+<p><b>25.</b> Porém ninguem fôra como Achab, que se vendera para fazer o que era máu aos olhos do Senhor: porque Jezabel, sua mulher, o incitava.</p>
+<p><b>26.</b> E fez grandes abominações, seguindo os idolos, conforme a tudo o que fizeram os amorrheos, os quaes o Senhor lançou fóra da sua possessão, de diante dos filhos de Israel.</p>
+<p><b>27.</b> Succedeu pois que Achab, ouvindo estas palavras, rasgou os seus vestidos, e cobriu a sua carne de sacco, e jejuou: e jazia em sacco, e andava mansamente.</p>
+<p><b>28.</b> Então veiu a palavra do Senhor a Elias tesbita, dizendo:</p>
+<p><b>29.</b> Não viste que Achab se humilha perante mim? porquanto pois se humilha perante mim, não trarei este mal nos seus dias, mas nos dias de seu filho trarei este mal sobre a sua casa.</p>
   `
 };
