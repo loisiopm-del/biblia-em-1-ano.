@@ -10538,5 +10538,224 @@ window.BIBLE_READINGS = {
 <p><b>35.</b> Quaes são elles, d’entre todos os deuses das terras, que livraram a sua terra da minha mão?  para que o Senhor livrasse a Jerusalem da minha mão?</p>
 <p><b>36.</b> Porém calou-se o povo, e não lhe respondeu uma só palavra; porque mandado do rei havia, dizendo: Não lhe respondereis.</p>
 <p><b>37.</b> Então Eliakim, filho d’Hilkias, o mordomo, e Sebna, o escrivão, e Joah, filho de Asaph, o chanceler,  vieram a Ezequias com os vestidos rasgados, e lhe fizeram saber as palavras de Rabsaké.</p>
+  `,
+  103: `
+<h3>2 Reis 19</h3>
+<h4>Ezequias ora na casa do Senhor.</h4>
+<p><b>1.</b> E aconteceu que Ezequias,  tendo-o ouvido, rasgou os seus vestidos, e se cubriu de sacco, e entrou na casa do Senhor.</p>
+<p><b>2.</b> Então enviou a Eliakim, o mordomo, e a Sebna, o escrivão, e os anciãos dos sacerdotes, cobertos de saccos,  ao propheta Isaias, filho de Amós.</p>
+<p><b>3.</b> E disseram-lhe: Assim diz Ezequias: Este dia é dia de angustia, e de vituperação, e de blasphemia; porque os filhos chegaram ao parto, e não ha força para parir.</p>
+<p><b>4.</b> Bem pode ser que o Senhor teu Deus  ouça todas as palavras de Rabsaké, a quem enviou o seu senhor, o rei da Assyria, para affrontar o Deus vivo, e para vituperal-o com as palavras que o Senhor teu Deus tem ouvido: faze pois oração pelo resto que se acha.</p>
+<p><b>5.</b> E os servos do rei Ezequias vieram a Isaias.</p>
+<p><b>6.</b> E Isaias  lhes disse: Assim direis a vosso senhor: Assim diz o Senhor: Não temas as palavras que ouviste,  com as quaes os servos do rei da Assyria me blasphemaram.</p>
+<p><b>7.</b> Eis que metterei n’elle  um espirito, e elle ouvirá um arroido, e voltará para a sua terra: á espada o farei cair na sua terra.</p>
+<p><b>8.</b> Voltou pois Rabsaké, e achou o rei da Assyria pelejando contra Libna,  porque tinha ouvido que se havia partido de Lachis.</p>
+<p><b>9.</b> E, ouvindo  elle dizer de Tirhaká, rei de Cus: Eis que ha saido para te fazer guerra; tornou a enviar mensageiros a Ezequias, dizendo:</p>
+<p><b>10.</b> Assim fallareis a Ezequias, rei de Judah, dizendo:  Não te engane o teu Deus, em quem confias, dizendo: Jerusalem não será entregue na mão do rei d’Assyria.</p>
+<p><b>11.</b> Eis que já tens ouvido o que fizeram os reis da Assyria a todas as terras,  destruindo-as totalmente, e tu te livrarás?</p>
+<p><b>12.</b> Porventura  as livraram os deuses das nações, a quem destruiram, como a Gozan e a Haran? e a Reseph,  e aos filhos de Eden, que estavam em Telassar?</p>
+<p><b>13.</b> Que é feito  do rei de Hamath, e do rei de Arpad, e do rei da cidade de Sepharvaim, Hena e Iva?</p>
+<p><b>14.</b> Recebendo  pois Ezequias as cartas das mãos dos mensageiros, e lendo-as, subiu á casa do Senhor, e Ezequias as estendeu perante o Senhor.</p>
+<p><b>15.</b> E orou Ezequias perante o Senhor, e disse: Ó Senhor Deus de Israel,  que habitas entre os cherubins, tu mesmo, só tu és Deus de todos os reinos da terra: tu fizeste os céus e a terra.</p>
+<p><b>16.</b> Inclina, Senhor, o teu ouvido, e ouve; abre, Senhor, os teus olhos, e olha:  e ouve as palavras de Sanherib, que enviou a este, para affrontar o Deus vivo.</p>
+<p><b>17.</b> Verdade é, ó Senhor, que os reis da Assyria assolaram as nações e as suas terras,</p>
+<p><b>18.</b> E lançaram os seus deuses no fogo; porquanto deuses não eram,  mas obra de mãos de homens, madeira e pedra; por isso os destruiram.</p>
+<p><b>19.</b> Agora pois, ó Senhor nosso Deus, sê servido de nos livrar da sua mão: e assim saberão todos os reinos da terra que só tu és o Senhor Deus.</p>
+<h4>Isaias conforta a Ezequias.</h4>
+<p><b>20.</b> Então Isaias, filho de Amós, mandou dizer a Ezequias: Assim diz o Senhor Deus de Israel:  O que me pediste ácerca de Sanherib, rei da Assyria, ouvi.</p>
+<p><b>21.</b> Esta é a palavra que o Senhor fallou d’elle:  A virgem, a filha de Sião, te despreza, de ti zomba;  a filha de Jerusalem menea a cabeça por detraz de ti.</p>
+<p><b>22.</b> A quem affrontaste e blasphemaste? E contra quem alçaste a voz, e ergueste os teus olhos ao alto?  Contra o Sancto de Israel?</p>
+<p><b>23.</b> Por meio de teus  mensageiros affrontaste o Senhor, e disseste: Com a multidão de meus carros subo eu ao alto dos montes, aos lados do Libano, e cortarei os seus altos cedros, e as suas mais formosas faias, e entrarei nas suas pousadas extremas, até no bosque do seu campo fertil.</p>
+<p><b>24.</b> Eu cavei, e bebi aguas estranhas; e com as plantas de meus pés sequei todos os rios dos logares fortes.</p>
+<p><b>25.</b> Porventura não ouviste que já d’antes fiz  isto, e já desde os dias antigos o formei? agora porém o fiz vir, para que fosses tu que reduzisses as cidades fortes a montões desertos.</p>
+<p><b>26.</b> Por isso os moradores d’ellas, com as mãos encolhidas, ficaram pasmados e confundidos: eram como a herva do campo, e a hortaliça verde, e o feno dos telhados, e o trigo queimado, antes que se levante.</p>
+<p><b>27.</b> Porém o teu assentar, e o teu sair, e o teu entrar, eu o sei, e o teu furor contra mim.</p>
+<p><b>28.</b> Por causa do teu furor contra mim, e porque a tua revolta subiu aos meus ouvidos; portanto porei o meu anzol no teu nariz,  e o meu freio nos teus beiços, e te farei voltar pelo caminho por onde vieste.</p>
+<p><b>29.</b> E isto te será por  signal: este anno se comerá o que nascer por si mesmo, e no anno seguinte o que d’ahi proceder; porém o terceiro anno semeae e segae, e plantae vinhas, e comei os seus fructos.</p>
+<p><b>30.</b> Porque o que escapou  da casa de Judah, e ficou de resto, tornará a lançar raizes para baixo, e dará fructo para cima.</p>
+<p><b>31.</b> Porque de Jerusalem sairá o restante, e do monte de Sião o que escapou:  o zelo do Senhor fará isto.</p>
+<p><b>32.</b> Portanto, assim diz o Senhor ácerca do rei d’Assyria: Não entrará n’esta cidade, nem lançará n’ella frecha alguma: tão pouco virá perante ella com escudo, nem levantará contra ella tranqueira alguma.</p>
+<p><b>33.</b> Pelo caminho por onde vier por elle voltará; porém n’esta cidade não entrará, diz o Senhor.</p>
+<p><b>34.</b> Porque eu ampararei a  esta cidade, para a livrar, por amor de mim e por amor do meu servo David.</p>
+<h4>Deus fere os syros e livra Judah.</h4>
+<p><b>35.</b> Succedeu  pois que n’aquella mesma noite saiu o anjo do Senhor, e feriu no arraial dos assyrios a cento e oitenta e cinco mil d’elles; e, levantando-se pela manhã cedo, eis que todos eram corpos mortos.</p>
+<p><b>36.</b> Então Sanherib, rei d’Assyria, partiu, e se foi, e voltou:  e ficou em Ninive.</p>
+<p><b>37.</b> E succedeu que, estando elle prostrado na casa de Nisroch, seu deus,  Adram-melech e Sarezer, seus filhos, o feriram á  espada; porém elles escaparam para a terra d’Ararat: e Esarhaddon, seu filho, reinou em seu logar.</p>
+<h3>2 Reis 20</h3>
+<h4>Ezequias adoece.</h4>
+<p><b>1.</b> N’aquelles dias  adoeceu Ezequias de morte: e o propheta Isaias, filho d’Amós, veiu a elle, e lhe disse: Assim diz o Senhor: Ordena a tua casa, porque morrerás, e não viverás.</p>
+<p><b>2.</b> Então virou o rosto para a parede, e orou ao Senhor, dizendo:</p>
+<p><b>3.</b> Ah, Senhor!  Sê servido de te lembrar de que andei diante de ti em verdade, e com o coração perfeito, e fiz o que era recto aos teus olhos. E chorou Ezequias muitissimo.</p>
+<p><b>4.</b> Succedeu pois que, não havendo Isaias ainda saido do meio do pateo, veiu a elle a palavra do Senhor, dizendo:</p>
+<p><b>5.</b> Volta, e dize a Ezequias,  chefe do meu povo: Assim diz o Senhor Deus de teu pae David: Ouvi a tua oração, e vi as tuas lagrimas; eis que eu te sararei; ao terceiro dia subirás á casa do Senhor.</p>
+<p><b>6.</b> E accrescentarei aos teus dias quinze annos, e das mãos do rei d’Assyria te livrarei, a ti e a esta cidade;  e ampararei esta cidade por amor de mim, e por amor de David, meu servo.</p>
+<p><b>7.</b> Disse mais Isaias:  Tomae uma pasta de figos. E a tomaram, e a pozeram sobre a chaga; e elle sarou.</p>
+<p><b>8.</b> E Ezequias disse a Isaias:  Qual é o signal de que o Senhor me sarará, e de que ao terceiro dia subirei á casa do Senhor?</p>
+<p><b>9.</b> E disse Isaias:  Isto te será signal, da parte do Senhor, de que o Senhor cumprirá a palavra que disse: Adiantar-se-ha a sombra dez graus, ou voltará dez graus atraz?</p>
+<p><b>10.</b> Então disse Ezequias: É facil que a sombra decline dez graus; não, mas volte a sombra dez graus atraz.</p>
+<p><b>11.</b> Então o propheta Isaias clamou ao Senhor;  e fez voltar a sombra dez graus atraz, pelos graus que tinha declinado nos graus do relogio de sol d’Achaz.</p>
+<h4>A embaixada do rei de Babylonia.</h4>
+<p><b>12.</b> N’aquelle tempo  enviou Berodac Baladan, filho de Baladan, rei de Babylonia, cartas e um presente a Ezequias; porque ouvira que Ezequias tinha estado doente.</p>
+<p><b>13.</b> E Ezequias  lhes deu ouvidos, e lhes mostrou toda a casa de seu thesouro, a prata, e o oiro, e as especiarias, e os melhores unguentos, e a sua casa d’armas, e tudo quanto se achou nos seus thesouros: coisa nenhuma houve que lhes não mostrasse, nem em sua casa, nem em todo o seu dominio.</p>
+<p><b>14.</b> Então o propheta Isaias veiu ao rei Ezequias, e lhe disse: Que disseram aquelles homens, e d’onde vieram a ti? E disse Ezequias: De um paiz mui remoto vieram, de Babylonia.</p>
+<p><b>15.</b> E disse elle: Que viram em tua casa? E disse Ezequias: Tudo quanto ha em minha casa viram:  coisa nenhuma ha nos meus thesouros que eu lhes não mostrasse.</p>
+<p><b>16.</b> Então disse Isaias a Ezequias: Ouve a palavra do Senhor:</p>
+<p><b>17.</b> Eis que veem dias em que tudo quanto houver em tua casa,  e o que enthesouraram teus paes até ao dia de hoje, será levado a Babylonia: não ficará coisa alguma, disse o Senhor.</p>
+<p><b>18.</b> E ainda até de teus filhos, que procederem de ti, e que tu gerares, tomarão,  para que sejam eunuchos no paço do rei de Babylonia.</p>
+<p><b>19.</b> Então disse Ezequias a Isaias:  Boa é a palavra do Senhor que disseste. Disse mais: E pois não o seria? pois em meus dias haverá paz e verdade.</p>
+<p><b>20.</b> Ora o mais dos successos de Ezequias, e todo o seu poder,  e como fez a piscina e o aqueducto, e como fez vir a agua á cidade, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>21.</b> E Ezequias dormiu  com seus paes: e Manasseh, seu filho, reinou em seu logar.</p>
+<h3>2 Reis 21</h3>
+<h4>A impiedade de Manasseh e as ameaças de Deus.</h4>
+<p><b>1.</b> Tinha Manasseh  doze annos de edade quando começou a reinar, e cincoenta e cinco annos reinou em Jerusalem: e era o nome de sua mãe Hephsiba.</p>
+<p><b>2.</b> E fez o que parecia mal aos olhos do Senhor,  conforme as abominações dos gentios que o Senhor desterrara de suas possessões de diante dos filhos d’Israel.</p>
+<p><b>3.</b> Porque tornou a edificar  os altos que Ezequias, seu pae, tinha destruido, e levantou altares a Baal, e fez um bosque como o que fizera Achab, rei d’Israel, e se inclinou diante de todo o exercito dos céus, e os serviu.</p>
+<p><b>4.</b> E edificou altares  na casa do Senhor, de que o Senhor tinha dito:  Em Jerusalem porei o meu nome.</p>
+<p><b>5.</b> Tambem edificou altares a todo o exercito dos céus em ambos os atrios da casa do Senhor.</p>
+<p><b>6.</b> E até fez passar a seu filho pelo fogo,  e adivinhava pelas nuvens, e era agoureiro, e ordenou adivinhos e feiticeiros:  e proseguiu em fazer mal aos olhos do Senhor, para o provocar á ira.</p>
+<p><b>7.</b> Tambem poz uma imagem de esculptura, do bosque que tinha feito, na casa de que o Senhor dissera a David e a Salomão, seu filho:  N’esta casa e em Jerusalem, que escolhi de todas as tribus d’Israel, porei o meu nome para sempre.</p>
+<p><b>8.</b> E mais não  farei mover o pé d’Israel d’esta terra que tenho dado a seus paes; comtanto sómente que tenham cuidado de fazer conforme tudo o que lhes tenho ordenado, e conforme toda a lei que Moysés, meu servo, lhes ordenou.</p>
+<p><b>9.</b> Porém não ouviram;  porque Manasseh de tal modo os fez errar, que fizeram peior do que as nações, que o Senhor tinha destruido de diante dos filhos de Israel.</p>
+<p><b>10.</b> Então o Senhor fallou pelo ministerio de seus servos, os prophetas, dizendo:</p>
+<p><b>11.</b> Porquanto  Manasseh, rei de Judah, fez estas abominações, fazendo peior do que quanto fizeram os amorrheos, que antes d’elle  foram, e até tambem a Judah fez peccar com os seus idolos;</p>
+<p><b>12.</b> Por isso assim diz o Senhor Deus de Israel: Eis que hei de trazer um mal sobre Jerusalem e Judah, que qualquer que ouvir,  lhe ficarão retinindo ambas as orelhas.</p>
+<p><b>13.</b> E estenderei sobre Jerusalem o cordel  de Samaria e o prumo da casa de Achab: e limparei a Jerusalem, como quem limpa a escudela, a limpa e a vira sobre a sua face.</p>
+<p><b>14.</b> E desampararei o resto da minha herança, entregal-os-hei na mão de seus inimigos; e far-se-hão roubo e despojo para todos os seus inimigos.</p>
+<p><b>15.</b> Porquanto fizeram o que parecia mal aos meus olhos, e me provocaram á ira, desde o dia em que seus paes sairam do Egypto até hoje.</p>
+<p><b>16.</b> De mais  d’isto, tambem Manasseh derramou muitissimo sangue innocente, até que encheu a Jerusalem de um ao outro extremo, afóra o seu peccado, com que fez peccar a Judah, fazendo o que parecia mal aos olhos do Senhor.</p>
+<p><b>17.</b> Quanto  ao mais dos filhos de Manasseh, e a tudo quanto fez mais, e ao seu peccado, que peccou, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>18.</b> E Manasseh  dormiu com seus paes, e foi sepultado no jardim da sua casa, no jardim de Uza: e Amon, seu filho, reinou em seu logar.</p>
+<h4>Amon é um mau rei, e os seus servos o matam.</h4>
+<p><b>19.</b> Tinha Amon  vinte e dois annos de edade quando começou a reinar, e dois annos reinou em Jerusalem: e era o nome de sua mãe Mesullemeth, filha d’Harus, de Jotba.</p>
+<p><b>20.</b> E fez o que parecia mal aos olhos do Senhor,  como fizera Manasseh, seu pae.</p>
+<p><b>21.</b> Porque andou em todo o caminho em que andara seu pae: e serviu os idolos, a que seu pae tinha servido, e se inclinou diante d’elles.</p>
+<p><b>22.</b> Assim deixou  ao Senhor, Deus de seus paes, e não andou no caminho do Senhor.</p>
+<p><b>23.</b> E os servos  de Amon conspiraram contra elle, e mataram o rei em sua casa.</p>
+<p><b>24.</b> Porém o povo da terra feriu a todos os que conspiraram contra o rei Amon: e o povo da terra poz a Josias, seu filho, rei em seu logar.</p>
+<p><b>25.</b> Quanto ao mais dos successos de Amon, que fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>26.</b> E o sepultaram na sua sepultura, no jardim de Usa:  e Josias, seu filho, reinou em seu logar.</p>
+<h3>2 Reis 22</h3>
+<h4>Josias repara o templo.</h4>
+<p><b>1.</b> Tinha Josias  oito annos d’edade quando começou a reinar, e reinou trinta e um annos em Jerusalem: e era o nome de sua mãe, Jedida, filha de Adais, de Boskath.</p>
+<p><b>2.</b> E fez o que era recto aos olhos do Senhor; e andou em todo o caminho de David, seu pae,  e não se apartou d’elle nem para a direita nem para a esquerda.</p>
+<p><b>3.</b> Succedeu pois que, no anno decimo oitavo do rei Josias,  o rei mandou ao escrivão Saphan, filho de Asalias, filho de Mesullam, á casa do Senhor, dizendo:</p>
+<p><b>4.</b> Sobe a Hilkias, o summo sacerdote, para que tome o dinheiro  que se trouxe á casa do Senhor, o qual os guardas do umbral da porta ajuntaram do povo,</p>
+<p><b>5.</b> E que o  dêem na mão dos que teem cargo da obra, e estão encarregados da casa do Senhor; para que o dêem áquelles que fazem a obra que ha na casa do Senhor, para repararem as  quebraduras da casa:</p>
+<p><b>6.</b> Aos carpinteiros, e aos edificadores, e aos pedreiros: e para comprar madeira e pedras lavradas, para repararem a casa.</p>
+<p><b>7.</b> Porém  com elles se não fez conta do dinheiro que se lhes entregara nas suas mãos, porquanto obravam com fidelidade.</p>
+<h4>Hilkias acha o livro da lei.</h4>
+<p><b>8.</b> Então disse o summo sacerdote Hilkias, ao escrivão Saphan:  Achei o livro da lei na casa do Senhor. E Hilkias deu o livro a Saphan, e elle o leu.</p>
+<p><b>9.</b> Então o escrivão Saphan veiu ao rei, e referiu ao rei a resposta; e disse: Teus servos ajuntaram o dinheiro que se achou na casa, e o entregaram na mão dos que teem cargo da obra, que estão encarregados da casa do Senhor.</p>
+<p><b>10.</b> Tambem Saphan, o escrivão, fez saber ao rei, dizendo: O sacerdote Hilkias me deu um livro. E Saphan o leu diante do rei.</p>
+<p><b>11.</b> Succedeu pois que, ouvindo o rei as palavras do livro da lei, rasgou os seus vestidos.</p>
+<p><b>12.</b> E o rei mandou a Hilkias, o sacerdote, e a Ahikam, filho de Saphan,  e a Acbor, filho de Micaias, e a Saphan, o escrivão, e a Asaias, o servo do rei, dizendo:</p>
+<p><b>13.</b> Ide, e consultae ao Senhor por mim, e pelo povo, e por todo o Judah, ácerca das palavras d’este livro que se achou;  porque grande é o furor do Senhor, que se accendeu contra nós; porquanto nossos paes não deram ouvidos ás palavras d’este livro, para fazerem conforme tudo quanto de nós está escripto.</p>
+<h4>Hulda, a prophetiza.</h4>
+<p><b>14.</b> Então foi o sacerdote Hilkias, e Ahikam, e Acbor, e Saphan, e Asaias á prophetiza Hulda, mulher de Sallum,  filho de Tikva, o filho de Harhas, o guarda das vestiduras (e ella habitava em Jerusalem, na segunda parte,) e lhe fallaram.</p>
+<p><b>15.</b> E ella lhes disse: Assim diz o Senhor, o Deus de Israel: Dizei ao homem que vos enviou a mim:</p>
+<p><b>16.</b> Assim diz o Senhor:  Eis que trarei mal sobre este logar, e sobre os seus moradores, a saber: todas as palavras do livro que leu o rei de Judah.</p>
+<p><b>17.</b> Porquanto me deixaram,  e queimaram incenso a outros deuses, para me provocarem á ira por todas as obras das suas mãos, o meu furor se accendeu contra este logar, e não se apagará.</p>
+<p><b>18.</b> Porém ao  rei de Judah, que vos enviou a consultar ao Senhor, assim lhe direis: Assim diz o Senhor o Deus de Israel ácerca das palavras, que ouviste:</p>
+<p><b>19.</b> Porquanto o teu  coração se enterneceu, e te humilhaste perante o Senhor, quando ouviste o que fallei contra este logar, e contra os seus moradores, que seria para assolação e para maldição,  e que rasgaste os teus vestidos, e choraste perante mim, tambem eu te ouvi, diz o Senhor.</p>
+<p><b>20.</b> Pelo que eis que eu te ajuntarei a teus paes,  e tu serás ajuntado em paz á tua sepultura, e os teus olhos não verão todo o mal que hei de trazer sobre este logar. Então tornaram a trazer ao rei a resposta.</p>
+  `,
+  104: `
+<h3>2 Reis 23</h3>
+<h4>Josias ajunta todo o povo e renova o pacto do Senhor.</h4>
+<p><b>1.</b> Então o rei enviou,  e todos os anciãos de Judah e de Jerusalem se ajuntaram a elle.</p>
+<p><b>2.</b> E o rei subiu á casa do Senhor, e com elle todos os homens de Judah, e todos o moradores de Jerusalem, e os sacerdotes, e os prophetas, e todo o povo, desde o mais pequeno até ao maior:  e leu aos ouvidos d’elles todas as palavras do livro do concerto, que se achou na casa do Senhor.</p>
+<p><b>3.</b> E o rei se poz  em pé junto á columna, e fez o concerto perante o Senhor, para andarem atraz do Senhor, e guardarem os seus mandamentos, e os seus testemunhos, e os seus estatutos, com todo o coração, e com toda a alma, confirmando as palavras d’este concerto, que estavam escriptas n’aquelle livro; e todo o povo esteve por este concerto.</p>
+<p><b>4.</b> E o rei mandou ao summo sacerdote Hilkias, e aos sacerdotes da segunda ordem, e aos guardas do umbral da porta, que se tirassem do templo do Senhor todos os vasos que se tinham feito para Baal,  e para o bosque, e para todo o exercito dos céus: e os queimou fóra de Jerusalem, nos campos de Cedron, e levou o pó d’elles a Bethel.</p>
+<p><b>5.</b> Tambem abrogou os sacerdotes que os reis de Judah estabeleceram para incensarem sobre os altos nas cidades de Judah, e ao redor de Jerusalem, como tambem os que incensavam a Baal, ao sol, e á lua, e aos mais planetas,  e a todo o exercito dos céus.</p>
+<p><b>6.</b> Tambem tirou da casa do  Senhor o bosque para fóra de Jerusalem até ao ribeiro de Cedron, e o queimou junto ao ribeiro de Cedron, e o desfez em pó,  e lançou o seu pó sobre as sepulturas dos filhos do povo.</p>
+<p><b>7.</b> Tambem derribou as casas dos rapazes escandalosos  que estavam na casa do Senhor, em que as mulheres teciam casinhas para o bosque.</p>
+<p><b>8.</b> E a todos os sacerdotes trouxe das cidades de Judah, e profanou os altos em que os sacerdotes incensavam,  desde Geba até Berseba: e derribou os altos das portas, o que estava á entrada da porta de Josué, o chefe da cidade, que estava á mão esquerda d’aquelle que entrava pela porta da cidade.</p>
+<p><b>9.</b> Mas  os sacerdotes dos altos não sacrificavam sobre o altar do Senhor em Jerusalem; porém comiam pães asmos no meio de seus irmãos.</p>
+<p><b>10.</b> Tambem profanou  a Topheth, que está no valle dos filhos de Hinnom; para que ninguem fizesse passar a seu filho, ou sua filha, pelo fogo a Molech.</p>
+<p><b>11.</b> Tambem tirou os cavallos que os reis de Judah tinham ordenado para o sol, á entrada da casa do Senhor, perto da camara de Nathan-melech, o eunucho, que estava no precinto: e os carros do sol queimou a fogo.</p>
+<p><b>12.</b> Tambem o rei derribou os altares que estavam sobre  o terraço do cenaculo de Achaz, os quaes fizeram os reis de Judah, como tambem o rei derribou os altares que fizera Manasseh nos dois atrios da casa do Senhor: e esmiuçados os tirou d’ali, e lançou o pó d’elles no ribeiro de Cedron.</p>
+<p><b>13.</b> O rei profanou tambem os altos que estavam defronte de Jerusalem, á mão direita do monte de Mashith, os quaes edificara Salomão,  rei d’Israel, a Astoreth, a abominação dos sidonios, e a Camos, a abominação dos moabitas, e a Milcom, a abominação dos filhos d’Ammon.</p>
+<p><b>14.</b> Similhantemente quebrou  as estatuas, e cortou os bosques, e encheu o seu logar com ossos de homens.</p>
+<h4>O altar de Bethel é profanado e derribado.</h4>
+<p><b>15.</b> E tambem o altar que estava em Bethel,  e o alto que fez Jeroboão, filho de Nebat, que tinha feito peccar a Israel, juntamente com aquelle altar tambem o alto derribou; queimando o alto, em pó o esmiuçou, e queimou o bosque.</p>
+<p><b>16.</b> E, virando-se Josias, viu as sepulturas que estavam ali no monte, e enviou, e tomou os ossos das sepulturas, e os queimou sobre aquelle altar, e assim o profanou,  conforme palavra do Senhor, que apregoara o homem de Deus, quando apregoou estas palavras.</p>
+<p><b>17.</b> Então disse: Que é este monumento que vejo? E o homens da cidade lhe disseram:  É a sepultura do homem de Deus que veiu de Judah, e apregoou estas coisas que fizeste contra este altar de Bethel.</p>
+<p><b>18.</b> E disse: Deixae-o estar; ninguem mexa nos seus ossos.  Assim deixaram estar os seus ossos com os ossos do propheta que viera de Samaria.</p>
+<p><b>19.</b> De mais d’isto tambem Josias tirou todas as casas dos altos que havia nas cidades  de Samaria, e que os reis d’Israel tinham feito para provocarem á ira; e lhes fez conforme todos os feitos que tinha feito em Bethel.</p>
+<p><b>20.</b> E sacrificou  todos os sacerdotes dos altos, que havia ali, sobre os altares, e queimou ossos de homens sobre elles: depois voltou a Jerusalem.</p>
+<h4>A celebração da paschoa.</h4>
+<p><b>21.</b> E o rei deu ordem a todo o povo, dizendo:  Celebrae a paschoa ao Senhor vosso Deus, como está escripto no livro do concerto.</p>
+<p><b>22.</b> Porque nunca se celebrou  tal paschoa como esta desde os dias dos juizes que julgaram a Israel, nem em todos os dias dos reis d’Israel, nem tão pouco dos reis de Judah.</p>
+<p><b>23.</b> Porém no anno decimo oitavo do rei Josias esta paschoa se celebrou ao Senhor em Jerusalem.</p>
+<p><b>24.</b> E tambem  os adivinhos, e os feiticeiros, e os terafins, e os idolos, e todas as abominações que se viam na terra de Judah e em Jerusalem, os extirpou Josias,  para confirmar as palavras da lei, que estavam escriptas no livro que o sacerdote Hilkias achara na casa do Senhor.</p>
+<p><b>25.</b> E antes d’elle não houve  rei similhante, que se convertesse ao Senhor com todo o seu coração, e com toda a sua alma, e com todas as suas forças, conforme toda a lei de Moysés: e depois d’elle nunca se levantou outro tal.</p>
+<p><b>26.</b> Todavia o Senhor se não tornou do ardor da sua grande ira, com que ardia a sua ira contra Judah,  por todas as provocações com que Manasseh o tinha provocado.</p>
+<p><b>27.</b> E disse o Senhor: Tambem a Judah hei de tirar de diante da minha face,  como tirei a Israel, e rejeitarei esta cidade de Jerusalem que elegi, como tambem a casa de que disse:  Estará ali o meu nome.</p>
+<p><b>28.</b> Ora o mais dos successos de Josias, e tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>29.</b> Nos seus  dias subiu Pharaó Neco, rei do Egypto, contra o rei d’Assyria, ao rio Euphrates: e o rei Josias lhe foi ao encontro; e, vendo-o elle, o matou em Megiddo.</p>
+<p><b>30.</b> E seus servos  o levaram morto de Megiddo, e o trouxeram a Jerusalem, e o sepultaram na sua sepultura: e o povo da terra tomou a Joachaz, filho de Josias, e o ungiram, e o fizeram rei em logar de seu pae.</p>
+<h4>Joachaz reina, e é levado captivo para o Egypto.</h4>
+<p><b>31.</b> Tinha Joachaz vinte e tres annos de edade quando começou a reinar, e tres mezes reinou em Jerusalem: e era o nome de sua mãe Hamutal,  filha de Jeremias, de Libna.</p>
+<p><b>32.</b> E fez o que parecia mal aos olhos do Senhor, conforme tudo o que fizeram seus paes.</p>
+<p><b>33.</b> Porém Pharaó Neco o mandou prender em Ribla,  em terra de Hamath, para que não reinasse em Jerusalem: e á terra impoz pena de cem talentos de prata e um talento de oiro.</p>
+<p><b>34.</b> Tambem Pharaó Neco  estabeleceu rei a Eliakim, filho de Josias, em logar de seu pae Josias, e lhe mudou o nome em Joaquim: porém a Joachaz tomou comsigo,  e veiu ao Egypto e morreu ali.</p>
+<p><b>35.</b> E Joaquim deu aquella prata  e aquelle oiro a Pharaó; porém fintou a terra, para dar esse dinheiro conforme o mandado de Pharaó: a cada um segundo a sua avaliação demandou a prata e o oiro do povo da terra, para o dar a Pharaó Neco.</p>
+<p><b>36.</b> Tinha Joaquim  vinte e cinco annos de edade quando começou a reinar, e reinou onze annos em Jerusalem: e era o nome de sua mãe Zebuda, filha de Pedaia, de Ruma.</p>
+<p><b>37.</b> E fez o que parecia mal aos olhos do Senhor, conforme tudo quanto fizeram seus paes.</p>
+<h3>2 Reis 24</h3>
+<p><b>1.</b> Nos seus dias  subiu Nabucodonosor, rei de Babylonia, e Joaquim ficou tres annos seu servo; depois se virou, e se rebellou contra elle.</p>
+<p><b>2.</b> E Deus enviou contra  elle as tropas dos chaldeos, e as tropas dos syros, e as tropas dos moabitas, e as tropas dos filhos d’Ammon; e as enviou contra Judah, para o destruir,  conforme a palavra do Senhor, que fallara pelo ministerio de seus servos, os prophetas.</p>
+<p><b>3.</b> E, na verdade, conforme o mandado do Senhor, assim succedeu a Judah, que a tirou de diante da sua face,  por causa dos peccados de Manasseh, conforme tudo quanto fizera.</p>
+<p><b>4.</b> Como tambem por  causa do sangue innocente que derramou, enchendo a Jerusalem de sangue innocente: e por isso o Senhor não quiz perdoar.</p>
+<p><b>5.</b> Ora o mais dos successos de Joaquim, e tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>6.</b> E Joaquim dormiu  com seus paes: e Joachin, seu filho, reinou em seu logar.</p>
+<p><b>7.</b> E o rei do Egypto  nunca mais saiu da sua terra; porque o rei de Babylonia tomou tudo quanto era do rei do Egypto, desde o rio do Egypto até ao rio Euphrates.</p>
+<h4>O principio da captividade de Judah.</h4>
+<p><b>8.</b> Tinha Joachin  dezoito annos de edade quando começou a reinar, e reinou tres mezes em Jerusalem: e era o nome de sua mãe, Nehustha, filha de Elnathan, de Jerusalem.</p>
+<p><b>9.</b> E fez o que parecia mal aos olhos do Senhor, conforme tudo quanto fizera seu pae.</p>
+<p><b>10.</b> N’aquelle tempo  subiram os servos de Nabucodonosor, rei de Babylonia, a Jerusalem, e a cidade foi cercada.</p>
+<p><b>11.</b> Tambem veiu Nabucodonosor, rei de Babylonia, contra a cidade, quando já os seus servos a estavam cercando.</p>
+<p><b>12.</b> Então saiu Joachin,  rei de Judah, ao rei de Babylonia, elle, e sua mãe, e seus servos, e seus principes, e seus eunuchos;  e o rei de Babylonia o tomou preso, no anno oitavo do seu reinado.</p>
+<p><b>13.</b> E tirou  d’ali todos os thesouros da casa do Senhor, e os thesouros da casa do rei: e fendeu todos os vasos d’oiro, que fizera Salomão, rei de Israel, no templo do Senhor, como o Senhor tinha dito.</p>
+<p><b>14.</b> E transportou  a toda a Jerusalem, como tambem a todos os principes, e a todos os homens valorosos, dez mil presos, e a todos os carpinteiros e ferreiros: ninguem ficou senão  o povo pobre da terra.</p>
+<p><b>15.</b> Assim transportou  Joachin a Babylonia; como tambem a mãe do rei, e as mulheres do rei, e os seus eunuchos, e os poderosos da terra levou presos de Jerusalem a Babylonia.</p>
+<p><b>16.</b> E todos  os homens, valentes, até sete mil, e carpinteiros e ferreiros até mil, e todos os varões dextros na guerra, a estes o rei de Babylonia, levou presos para Babylonia.</p>
+<p><b>17.</b> E o  rei de Babylonia estabeleceu a Mathanias, seu tio, rei em seu logar: e lhe mudou o nome em Zedekias.</p>
+<h4>Zedekias reina, e é levado, com o seu povo, captivo para Babylonia.</h4>
+<p><b>18.</b> Tinha Zedekias  vinte e um annos de edade quando começou a reinar, e reinou onze annos em Jerusalem: e era o nome de sua mãe Hamutal, filha de Jeremias, de Libna.</p>
+<p><b>19.</b> E fez o que parecia mal  aos olhos do Senhor, conforme tudo quanto fizera Joaquim.</p>
+<p><b>20.</b> Porque assim succedeu por causa da ira do Senhor contra Jerusalem, e contra Judah, até os rejeitar de diante da sua face:  e Zedekias se rebellou contra o rei de Babylonia.</p>
+<h3>2 Reis 25</h3>
+<p><b>1.</b> E succedeu  que, no non o anno do seu reinado, no mez decimo, aos dez do mez, Nabucodonosor, rei de Babylonia, veiu contra Jerusalem, elle e todo o seu exercito, e se acampou contra ella, e levantaram contra ella tranqueiras em redor.</p>
+<p><b>2.</b> E a cidade foi sitiada até ao undecimo anno do rei Zedekias.</p>
+<p><b>3.</b> Aos  nove do mez quarto, quando a cidade se via apertada da fome, nem havia pão para o povo da terra.</p>
+<p><b>4.</b> Então a cidade  foi arrombada, e todos os homens de guerra fugiram de noite pelo caminho da porta, entre os dois muros que estavam junto ao jardim do rei (porque os chaldeos estavam contra a cidade em redor),  e o rei se foi pelo caminho da campina.</p>
+<p><b>5.</b> Porém o exercito dos chaldeos perseguiu o rei, e o alcançaram nas campinas de Jericó: e todo o seu exercito se dispersou d’elle.</p>
+<p><b>6.</b> E tomaram o rei, e o fizeram subir ao rei de Babylonia, a Ribla:  e procederam contra elle.</p>
+<p><b>7.</b> E aos filhos de Zedekias degolaram diante dos seus olhos: e vasaram os olhos a Zedekias,  e o ataram com duas cadeias de bronze, e o levaram a Babylonia.</p>
+<p><b>8.</b> E no quinto  mez no setimo dia do mez (este era o anno decimo nono de Nabucodonosor rei de Babylonia), veiu Nebuzaradan, capitão da guarda, servo do rei de Babylonia, a Jerusalem,</p>
+<p><b>9.</b> E queimou  a casa do Senhor e a casa do rei, como tambem todas as casas de Jerusalem, e todas as casas dos grandes, queimou.</p>
+<p><b>10.</b> E todo o exercito dos chaldeos, que estava com o capitão da guarda,  derribou os muros em redor de Jerusalem.</p>
+<p><b>11.</b> E o mais do povo  que deixaram ficar na cidade, e os rebeldes que se renderam ao rei de Babylonia, e o mais da multidão, Nebuzaradan, o capitão da guarda, levou presos.</p>
+<p><b>12.</b> Porém dos mais pobres da terra deixou  o capitão da guarda ficar alguns para vinheiros e para lavradores.</p>
+<p><b>13.</b> Quebraram mais os chaldeos as columnas  de cobre que estavam na casa do Senhor, como tambem as bases e o mar de cobre que estavam na casa do Senhor: e levaram o seu bronze para Babylonia.</p>
+<p><b>14.</b> Tambem tomaram as caldeiras,  e as pás, e os apagadores, e os  perfumadores, e todos os vasos de cobre, com que se ministrava.</p>
+<p><b>15.</b> Tambem o capitão da guarda tomou os braseiros, e as bacias, o que era de puro oiro, em oiro e o que era de prata, em prata.</p>
+<p><b>16.</b> As duas columnas,  um mar, e as bases, que Salomão fizera para a casa do Senhor: o cobre de todos estes vasos não tinha peso.</p>
+<p><b>17.</b> A altura d’uma  columna era de dezoito covados, e sobre ella havia um capitel de cobre, e de altura tinha o capitel tres covados; e a rede, e as romãs em roda do capitel, tudo era de cobre; e similhante a esta era a outra columna com a rede.</p>
+<p><b>18.</b> Tambem o capitão da guarda tomou a  Seraias, primeiro sacerdote, e a Zephanias segundo sacerdote, e aos tres guardas do umbral da porta.</p>
+<p><b>19.</b> E da cidade tomou a um eunucho, que tinha cargo da gente de guerra,  e a cinco homens dos que viam a face do rei, e se acharam na cidade, como tambem ao escrivão-mór do exercito, que registrava o povo da terra para a guerra, e a sessenta homens do povo da terra, que se acharam na cidade.</p>
+<p><b>20.</b> E tomando-os Nebuzaradan, o capitão da guarda, os trouxe ao rei de Babylonia, a Ribla.</p>
+<p><b>21.</b> E o rei de Babylonia os feriu e os matou em Ribla, na terra de Hamath:  e Judah foi levado preso para fóra da sua terra.</p>
+<p><b>22.</b> Porém, quanto ao povo que ficava  na terra de Judah, e Nabucodonosor, rei de Babylonia, deixou ficar, poz sobre elle por maioral a Gedalias, filho de Ahikam, filho de Saphan.</p>
+<h4>Gedalias governa, mas Ishmael mata-o.</h4>
+<p><b>23.</b> Ouvindo pois os  capitães dos exercitos, elles e os seus homens, que o rei de Babylonia puzera a Gedalias por maioral, vieram a Gedalias, a Mispah, a saber: Ishmael, filho de Nethanias, e Johanan, filho de Kareath, e Seraias, filho de Tanhumeth, o netophatita, e Jazanias, filho do Maacatita, elles e os seus homens.</p>
+<p><b>24.</b> E Gedalias jurou a elles e aos seus homens, e lhes disse: Não temaes ser servos dos chaldeos; ficae na terra, e servi ao rei de Babylonia, e bem vos irá.</p>
+<p><b>25.</b> Succedeu, porém, que, no setimo mez,  veiu Ishmael, filho de Nethanias, o filho de Elisama, da semente real, e dez homens com elle, e feriram a Gedalias, e elle morreu, como tambem aos judeos, e aos chaldeos que estavam com elle em Mispah.</p>
+<p><b>26.</b> Então todo o povo se levantou, desde o mais pequeno até ao maior, como tambem os capitães dos exercitos, e vieram ao Egypto,  porque temiam os chaldeos.</p>
+<p><b>27.</b> Depois d’isto succedeu  que, no anno trinta e sete do captiveiro de Joaquim, rei de Judah, no mez duodecimo, aos vinte e sete do mez, Evil-merodac, rei de Babylonia, levantou, no anno em que reinou, a cabeça de Joaquim, rei de Judah,  da casa da prisão.</p>
+<p><b>28.</b> E lhe fallou benignamente: e poz o seu throno acima do throno dos reis que estavam com elle em Babylonia.</p>
+<p><b>29.</b> E lhe mudou os vestidos da prisão,  e de continuo comeu pão na sua presença todos os dias da sua vida.</p>
+<p><b>30.</b> E, quanto á sua subsistencia, pelo rei lhe foi dada subsistencia continua, a porção de cada dia no seu dia, todos os dias da sua vida.</p>
   `
 };
