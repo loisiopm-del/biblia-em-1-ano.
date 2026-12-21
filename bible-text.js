@@ -10757,5 +10757,454 @@ window.BIBLE_READINGS = {
 <p><b>28.</b> E lhe fallou benignamente: e poz o seu throno acima do throno dos reis que estavam com elle em Babylonia.</p>
 <p><b>29.</b> E lhe mudou os vestidos da prisão,  e de continuo comeu pão na sua presença todos os dias da sua vida.</p>
 <p><b>30.</b> E, quanto á sua subsistencia, pelo rei lhe foi dada subsistencia continua, a porção de cada dia no seu dia, todos os dias da sua vida.</p>
+  `,
+  105: `
+<h3>1 Crônicas 1</h3>
+<h4>Genealogia desde Adão até Noé. Os filhos de Noé, e seus descendentes.</h4>
+<p><b>1.</b> Adão, Seth,  Enos,</p>
+<p><b>2.</b> Canan, Mahalaleel, Jared,</p>
+<p><b>3.</b> Henoch, Methusalah, Lamech,</p>
+<p><b>4.</b> Noé, Sem, Cão, e Japhet.</p>
+<p><b>5.</b> Os filhos  de Japhet foram: Gomer, e Magog, e Madai, e Javan, e Tubal, e Mesech, e Tiras.</p>
+<p><b>6.</b> E os filhos de Gomer: Asquenaz, e Riphat, e Togarma.</p>
+<p><b>7.</b> E os filhos de Javan: Elisa, e Tarsis, e Chittim, e Dodanim.</p>
+<p><b>8.</b> Os filhos  de Cão: Cus, e Mitsraim, e Put e Canaan.</p>
+<p><b>9.</b> E os filhos de Cus eram Seba, e Havila, e Sabta, e Raema, e Sabtecha: e os filhos de Raema eram Seba e Dedan.</p>
+<p><b>10.</b> E Cus  gerou a Nemrod, que começou a ser poderoso na terra.</p>
+<p><b>11.</b> E Mitsraim gerou aos ludeos, e aos anameos, e aos lehabeos, e aos naphtuheos,</p>
+<p><b>12.</b> E aos pathruseos, e aos casluchros (dos quaes procederam os philisteos), e  aos caftoreos.</p>
+<p><b>13.</b> E Canaan  gerou a Sidon, seu primogenito, e a Het,</p>
+<p><b>14.</b> E aos jebuseos, e aos amorrheos, e aos girgaseos,</p>
+<p><b>15.</b> E aos heveos, e aos arkeos, e aos sineos,</p>
+<p><b>16.</b> E aos arvadeos, e aos zemareos, e aos hamatheos.</p>
+<p><b>17.</b> E foram os filhos  de Sem: Elam, e Assur, e Arphaxad, e Lud, e Aram, e Uz, e Hul, e Gether, e Mesech.</p>
+<p><b>18.</b> E Arphaxad gerou a Selah: e Selah gerou a Heber.</p>
+<p><b>19.</b> E a Heber nasceram dois filhos: o nome d’um foi Peleg, porquanto nos seus dias se repartiu a terra, e o nome de seu irmão era Joktan.</p>
+<p><b>20.</b> E Joktan  gerou a Almodad, e a Seleph, e a Hasarmaveth, e a Jarah,</p>
+<p><b>21.</b> E a Hadoram, e a Husal, e a Dikla,</p>
+<p><b>22.</b> E a Ebad, e a Abimael, e a Seba,</p>
+<p><b>23.</b> E a Ophir, e a Havila, e a Jobab: todos estes foram filhos de Joktan.</p>
+<p><b>24.</b> Sem,  Arphaxad, Selah,</p>
+<p><b>25.</b> Heber,  Peleg, Rehu,</p>
+<p><b>26.</b> Serug, Nahor, Thare,</p>
+<p><b>27.</b> Abrão,  que é Abrahão.</p>
+<p><b>28.</b> Os filhos de Abrahão foram Isaac e  Ishmael.</p>
+<p><b>29.</b> Estas são as suas gerações: o primogenito  de Ishmael foi Nebaioth, e Kedar, e Adbeel, e Mibsam,</p>
+<p><b>30.</b> Misma, e Duma, e Masca, Hadar e Tema,</p>
+<p><b>31.</b> Jetur, e Naphis e Kedma: estes foram os filhos de Ishmael.</p>
+<p><b>32.</b> Quanto aos filhos de  Ketura, concubina de Abrahão, esta pariu a Zimran, e a Joksan, e a Medan, e a Midian, e a Jisbak, e a Suah: e os filhos de Joksan foram Seba e Dedan.</p>
+<p><b>33.</b> E os filhos de Midian: Epha, e Epher, e Hanoch, e Abidah, e Eldah: todos estes foram filhos de Ketura.</p>
+<p><b>34.</b> Abrahão  pois gerou a Isaac: e foram os filhos de Isaac Esaú e Israel.</p>
+<p><b>35.</b> Os filhos  de Esaú: Eliphaz, Reuel, e Jehus, e Jalam, e Corah.</p>
+<p><b>36.</b> Os filhos  de Eliphaz: Teman, e Omar, e Zephi, e Gaetam, e Quenaz, e Timna, e Amalek.</p>
+<p><b>37.</b> Os filhos de Reuel: Nahath, Zerah, Samma, e Missa.</p>
+<p><b>38.</b> E os filhos de Seir: Lothan, e Sobal, e Zibeon, e Ana, e Dison, e Eser, e Disan.</p>
+<p><b>39.</b> E os filhos de Lothan: Hori e Homam; e a irmã de Lothan foi Timna.</p>
+<p><b>40.</b> Os filhos de Sobal eram Alian, e Manahath, e Ebel, Sephi e Onam: e os filhos de Zibeon eram Aya e Ana.</p>
+<p><b>41.</b> Os filhos de Ana foram Dison: e os filhos de  Dison foram Hamran, e Esban, e Ithran, e Cheran.</p>
+<p><b>42.</b> Os filhos de Eser eram Bilhan, e Zaavan, e Jaakan: os filhos de Disan eram Uz e Aran.</p>
+<p><b>43.</b> E estes são os reis  que reinaram na terra d’Edom, antes que reinasse rei sobre os filhos d’Israel: Bela, filho de Beor; e era o nome da sua cidade Dinhaba.</p>
+<p><b>44.</b> E morreu Bela, e reinou em seu logar Jobab, filho de Zerah, de Bosra.</p>
+<p><b>45.</b> E morreu Jobab, e reinou em seu logar Husam, da terra dos temanitas.</p>
+<p><b>46.</b> E morreu Husam, e reinou em seu logar Hadad, filho de Bedad: este feriu os midianitas no campo de Moab; e era o nome da sua cidade Avith.</p>
+<p><b>47.</b> E morreu Hadad, e reinou em seu logar Samla, de Masreka.</p>
+<p><b>48.</b> E morreu Samla,  e reinou em seu logar Saul, de Rehoboth, junto ao rio.</p>
+<p><b>49.</b> E morreu Saul, e reinou em seu logar Baal-hanan, filho de Acbor.</p>
+<p><b>50.</b> E, morrendo Baal-hanan, Hadad reinou em seu logar; e era o nome da sua cidade Pae: e o nome de sua mulher era Mehetabeel, filha de Matred, a filha de Mezahab.</p>
+<p><b>51.</b> E, morrendo Hadad, foram principes em Edom  o principe Timna, o principe Alya, o principe Jetheth,</p>
+<p><b>52.</b> O principe Aholibama, o principe Ela, o principe Pinon,</p>
+<p><b>53.</b> O principe Quenaz, o principe Teman, o principe Mibzar,</p>
+<p><b>54.</b> O principe Magdiel, o principe Iram: estes foram os principes d’Edom.</p>
+<h3>1 Crônicas 2</h3>
+<h4>Os doze filhos de Jacob, e os descendentes de Judah.</h4>
+<p><b>1.</b> Estes são os filhos de Israel:  Ruben, Simeão, Levi, Judah, Issacar e Zebulon;</p>
+<p><b>2.</b> Dan, José e Benjamin, Naphtali, Gad e Aser.</p>
+<p><b>3.</b> Os filhos de  Judah foram Er, e Onan, e Sela: estes tres lhe nasceram da filha de Sua, a cananea: e Er, o primogenito de Judah, foi mau aos olhos do Senhor, pelo que o matou.</p>
+<p><b>4.</b> Porém  Tamar, sua nora, lhe pariu a Perez e a Serah: todos os filhos de Judah foram cinco.</p>
+<p><b>5.</b> Os filhos de  Perez foram Hezron e Hamul.</p>
+<p><b>6.</b> E os filhos de Serah:  Zimri,  e Ethan, e Heman, e Calcol, e Dara: cinco ao todo.</p>
+<p><b>7.</b> E os filhos de  Carmi foram  Acar, o perturbador de Israel, que peccou no anathema.</p>
+<p><b>8.</b> E os filhos de Ethan foram Azarias.</p>
+<p><b>9.</b> E os filhos de Hezron, que lhe nasceram, foram Jerahmeel, e Ram, e Chelubai.</p>
+<p><b>10.</b> E Ram  gerou a Amminadab, e Amminadab gerou a Nahasson, principe dos filhos de Judah.</p>
+<p><b>11.</b> E Nahasson gerou a Salma, e Salma gerou a Booz.</p>
+<p><b>12.</b> E Booz gerou a Obed, e Obed gerou a Jessé.</p>
+<p><b>13.</b> E Jessé  gerou a Eliah, seu primogenito, e Abinadab, o segundo, e Simea, o terceiro,</p>
+<p><b>14.</b> Nathanael, o quarto, Radda, o quinto,</p>
+<p><b>15.</b> Osem, o sexto, David, o setimo.</p>
+<p><b>16.</b> E foram suas irmãs Zeruia e Abigail: e foram os filhos  de Zeruia: Abisai, e Joab, e Asael, tres.</p>
+<p><b>17.</b> E Abigail  pariu a Amasa: e o pae de Amasa foi Jether, o ishmaelita.</p>
+<p><b>18.</b> E Caleb, filho de Hezron, gerou filhos de Azuba, sua mulher, e de Jerioth: e os filhos d’esta foram estes: Jeser, e Sobab, e Ardon.</p>
+<p><b>19.</b> E morreu Azuba;  e Caleb tomou para si a Ephrath, a qual lhe pariu a Hur.</p>
+<p><b>20.</b> E Hur gerou a Uri, e Uri gerou a  Besaleel.</p>
+<p><b>21.</b> Então Hezron entrou á filha de Machir,  pae de Gilead, e, sendo elle de sessenta annos, a tomou: e ella lhe pariu a Segub.</p>
+<p><b>22.</b> E Segub gerou a Jair: e este tinha vinte e tres cidades na terra de Gilead.</p>
+<p><b>23.</b> E Gesur e Aram tomaram  d’elles as aldeias de Jair, e Kenath, e seus logares, sessenta cidades: todos estes foram filhos de Machir, pae de Gilead.</p>
+<p><b>24.</b> E, depois da morte de Hezron, em Caleb de Ephrata, Abia, mulher de Hezron, lhe pariu a  Ashur, pae de Tekoa.</p>
+<p><b>25.</b> E os filhos de Jerahmeel, primogenito de Hezron, foram Ram, o primogenito, e Buna, e Oren, e Osem, e Ahija.</p>
+<p><b>26.</b> Teve tambem Jerahmeel ainda outra mulher cujo nome era Atara: esta foi a mãe de Onam.</p>
+<p><b>27.</b> E foram os filhos de Ram, primogenito de Jerahmeel: Maas, e Jamin, e Eker.</p>
+<p><b>28.</b> E foram os filhos de Onam: Sammai e Judah; e os filhos de Sammai: Nadab e Abisur.</p>
+<p><b>29.</b> E era o nome da mulher de Abisur Abiail, que lhe pariu a Ahban e a Molid.</p>
+<p><b>30.</b> E foram os filhos de Nadab Seled e Appaim: e Seled morreu sem filhos.</p>
+<p><b>31.</b> E os filhos d’Appaim foram Ishi; e os filhos de Ishi: Sesan.  E os filhos de Sesan: Ahlai.</p>
+<p><b>32.</b> E os filhos de Jada, irmão de Sammai, foram Jether e Jonathan: e Jether morreu sem filhos.</p>
+<p><b>33.</b> E os filhos de Jonathan foram Peleth e Zaza: estes foram os filhos de Jerahmeel.</p>
+<p><b>34.</b> E Sesan não teve filhos, mas filhas: e tinha Sesan um servo egypcio, cujo nome era Jarha.</p>
+<p><b>35.</b> Deu pois Sesan sua filha por mulher a Jarha, seu servo: e lhe pariu a Attai.</p>
+<p><b>36.</b> E Attai gerou a Nathan, e Nathan gerou a  Zabad.</p>
+<p><b>37.</b> E Zabad gerou a Eflal, e Eflal gerou a Obed.</p>
+<p><b>38.</b> E Obed gerou a Jehu, e Jehu gerou a Azarias.</p>
+<p><b>39.</b> E Azarias gerou a Heles, e Heles gerou a Eleasa.</p>
+<p><b>40.</b> E Eleasa gerou a Sismai, e Sismai gerou a Sallum.</p>
+<p><b>41.</b> E Sallum gerou a Jekamias, e Jekamias gerou a Elisama.</p>
+<p><b>42.</b> E foram os filhos de Caleb, irmão de Jerahmeel, Mesa, seu primogenito (este foi o pae de Ziph), e os filhos de Maresa, pae de Hebron.</p>
+<p><b>43.</b> E foram os filhos de Hebron: Korah, e Tappuah, e Rekem, e Sema.</p>
+<p><b>44.</b> E Sema gerou a Raham, pae de Jorkeam: e Rekem gerou a Sammai.</p>
+<p><b>45.</b> E foi o filho de Sammai Maon: e Maon foi pae de Bethzur.</p>
+<p><b>46.</b> E Epha, a concubina de Caleb, pariu a Haran, e a Mosa, e a Gazez: e Haran gerou a Gazez.</p>
+<p><b>47.</b> E foram os filhos de Johdai: Regem, e Jotham, e Gesan, e Pelet, e Epha, e Saaph.</p>
+<p><b>48.</b> De Maaca, concubina, gerou Caleb a Seber e a Tirhana.</p>
+<p><b>49.</b> E a mulher de Saaph, pae de Madmanna, pariu a Seva, pae de Machbena e pae de Gibea; e foi a filha de Caleb  Acsa.</p>
+<p><b>50.</b> Estes foram os filhos de Caleb, filho de Hur, o primogenito de Ephrata: Sobal, pae de Kiriath-jearim,</p>
+<p><b>51.</b> Salma, pae dos bethlehemitas, Hareph, pae de Beth-gader.</p>
+<p><b>52.</b> E foram os filhos de Sobal, pae de Kiriath-jearim: Haroe e metade dos menuhitas.</p>
+<p><b>53.</b> E as familias de Kiriath-jearim foram os jethreos, e os putheos, e os sumatheos, e os misraeos: d’estes sairam os zoratheos, e os esthaoleos.</p>
+<p><b>54.</b> Os filhos de Salma foram Bethlehem e os nethophatitas, Atroth, e Beth-joab, e metade dos manahthitas, e os zoritas.</p>
+<p><b>55.</b> E as familias dos escribas que habitavam em Jabez foram os thirathitas, os simathitas, e os sucathitas: estes são os kineos, que vieram de Hammath, pae da casa de Rechab.</p>
+<h3>1 Crônicas 3</h3>
+<h4>Descendentes de David.</h4>
+<p><b>1.</b> E Estes foram os filhos de David, que lhe nasceram em Hebron: o primogenito, Amnon,  de Ahinoam, a jizreelita; o segundo, Daniel, de Abigail, a carmelita;</p>
+<p><b>2.</b> O terceiro, Absalão, filho de Maaca, filha de Talmai, rei de Gesur; o quarto, Adonias, filho de Haggith;</p>
+<p><b>3.</b> O quinto, Sephatias, d’Abital; o sexto, Ithream, de Egla,  sua mulher.</p>
+<p><b>4.</b> Seis lhe nasceram em Hebron,  porque ali reinou sete annos e seis mezes: e trinta e tres annos reinou em Jerusalem.</p>
+<p><b>5.</b> E estes lhe nasceram em Jerusalem:  Simea, e Sobab, e Nathan, e Salomão: estes quatro lhe nasceram de  Bath-sua, filha de Ammiel.</p>
+<p><b>6.</b> Nasceram-lhe mais Ibehar, e Elisama, e Eliphelet,</p>
+<p><b>7.</b> E Nogath, e Nepheg, e Japhia,</p>
+<p><b>8.</b> E Elisama, e Eliad, e Eliphelet,  nove.</p>
+<p><b>9.</b> Todos estes foram filhos de David, afóra os filhos das concubinas, e Tamar,  irmã d’elles.</p>
+<p><b>10.</b> E filho de Salomão foi  Roboão; e seu filho Abias; e seu filho Asa; e seu filho Josaphat;</p>
+<p><b>11.</b> E seu filho Jorão; e seu filho Achazias; e seu filho Joás;</p>
+<p><b>12.</b> E seu filho Amasias; e seu filho Jotham;</p>
+<p><b>13.</b> E seu filho Achaz; e seu filho Ezequias; e seu filho Manassés;</p>
+<p><b>14.</b> E seu filho Amon; e seu filho Josias.</p>
+<p><b>15.</b> E os filhos de Josias foram: o primogenito, Johanan; o segundo, Joaquim; o terceiro, Zedekias; o quarto, Sallum.</p>
+<p><b>16.</b> E os filhos de  Joaquim: Jechonias, seu filho, e Zedekias, seu filho.</p>
+<p><b>17.</b> E os filhos de Jechonias: Assir, e seu filho Sealthiel.</p>
+<p><b>18.</b> Os filhos d’este foram: Malchiram, e Pedaia, e Senazzar, Jekamias, Hosama, e Nedabias.</p>
+<p><b>19.</b> E os filhos de Pedaia: Zorobabel e Simei; e os filhos de Zorobabel: Messullam, e Hananias, e Selomith, sua irmã,</p>
+<p><b>20.</b> E Hasuba, e Obel, e Berechias, e Hasadias, e Jusab-hesed, cinco.</p>
+<p><b>21.</b> E os filhos de Hananias: Pelatias e Jesaias: os filhos de Rephaias, os filhos d’Arnan, os filhos de Obadias, e os filhos de Secanias.</p>
+<p><b>22.</b> E os filhos de Secanias foram Semaias: e os filhos de Semaias:  Hattus, e Igeal, e Bariah, e Nearias, e Saphat, seis.</p>
+<p><b>23.</b> E os filhos de Nearias: Elioenai, e Ezequias, e Azrikam, tres.</p>
+<p><b>24.</b> E os filhos de Elioenai: Hodavias, e Eliasib, e Pelaias, e Akkub, e Johanan, e Delaias, e Anani, sete.</p>
+  `,
+  106: `
+<h3>1 Crônicas 4</h3>
+<h4>Os descendentes de Judah.</h4>
+<p><b>1.</b> Os filhos de Judah foram:  Perez, e Hezron, e Carmi, e Hur, e Sobal.</p>
+<p><b>2.</b> E Reaias, filho de Sobal, gerou a Jahath, e Jahath gerou a Ahumai e a Lahad: estas são as familias dos zorathisas.</p>
+<p><b>3.</b> E estes foram os filhos do pae de Etam: Jezreel, e Isma, e Idbas: e era o nome de sua irmã Hazzelelponi.</p>
+<p><b>4.</b> E mais Penuel, pae de Gedor, e Ezer, pae de Husa: estes foram os filhos de  Hur, o primogenito de Ephrata, pae de Beth-lehem.</p>
+<p><b>5.</b> E tinha Ashur,  pae de Tekoa, duas mulheres: Hela e Naara.</p>
+<p><b>6.</b> E Naara lhe pariu a Ahuzzam, e a Hepher, e a Temeni, e a Haahastari; estes foram os filhos de Naara.</p>
+<p><b>7.</b> E os filhos de Hela: Zereth, Jesohar, e Ethnan.</p>
+<p><b>8.</b> E Kos gerou a Anub e a Zobeba: e as familias d’Aharhel, filho de Harum.</p>
+<p><b>9.</b> E foi  Jabes mais illustre do que seus irmãos: e sua mãe chamou o seu nome Jabes, dizendo: Porquanto com dôres o pari.</p>
+<p><b>10.</b> Porque Jabes invocou o Deus de Israel, dizendo: Se me abençoares muitissimo, e meus termos amplificares, e a tua mão fôr comigo, e fizeres que do mal não seja afflicto! E Deus lhe concedeu o que lhe tinha pedido.</p>
+<p><b>11.</b> E Chelub, irmão de Suha, gerou a Mehir: este é o pae de Esthon.</p>
+<p><b>12.</b> E Esthon gerou a Bethrapha, e a Peseah, e a Tehinna, pae de Ir-nahas: estes foram os homens de Reca.</p>
+<p><b>13.</b> E foram os filhos de Kenas:  Othniel e Seraias; e filhos de Othniel: Hathath.</p>
+<p><b>14.</b> E Meonothai gerou a Ophra, e Seraias gerou a Joab, pae dos do valle  dos artifices; porque foram artifices.</p>
+<p><b>15.</b> E foram os filhos de Caleb, filho de Jefone: Iru, Ela, e Naam: e os filhos de Ela, a saber, Kenas.</p>
+<p><b>16.</b> E os filhos de Jehalelel: Ziph, e Zipha, e Tiria e Asareel.</p>
+<p><b>17.</b> E os filhos de Ezra: Jether, e Mered, e Epher, e Jalon: e ella pariu a Miriam, e Sammai, e Isbah, pae de Esthemo.</p>
+<p><b>18.</b> E sua mulher, judia, pariu a Jered, pae de Gedor, e a Heber, pae de Soco, e a Jekuthiel, pae de Zanohah; e estes foram os filhos de Bitia, filha de Pharaó, que Mered tomou.</p>
+<p><b>19.</b> E foram os filhos da mulher de Hodias, irmã de Naham: Abikeila, o garmita, e Esthemo, o maacatita.</p>
+<p><b>20.</b> E os filhos de Simeão: Amnon, e Rinna, e Ben-hanan, e Tilon: e os filhos de Ishi: Zoheth e Benzoheth.</p>
+<p><b>21.</b> Os filhos de Sela,  filho de Judah: Er, pae de Lecha, e Lada, pae de Maresa, e as familias da casa dos obreiros de linho, em casa de Asbea.</p>
+<p><b>22.</b> Como tambem Jokim, e os homens de Cozeba, e Joás, e Saraph (que dominaram sobre os moabitas), e Jasubi-lehem: porém estas coisas já são antigas.</p>
+<p><b>23.</b> Estes foram oleiros, e habitavam nas hortas e nos cerrados: estes ficaram ali com o rei na sua obra.</p>
+<p><b>24.</b> Os filhos de Simeão foram Nemuel, e Jamin, e Jarib, e Zera, e Saul,</p>
+<p><b>25.</b> Cujo filho foi Sallum, e seu filho Mibsam, e seu filho Misma.</p>
+<p><b>26.</b> E os filhos de Misma foram: Hammuel, seu filho, cujo filho foi Zaccur, e seu filho Simei.</p>
+<p><b>27.</b> E Simei teve dezeseis filhos, e seis filhas, porém seus irmãos não tiveram muitos filhos: e toda a sua familia não se multiplicou tanto como as dos filhos de Judah.</p>
+<p><b>28.</b> E habitaram em  Berseba, e em Moluda, e em Hasar-sual,</p>
+<p><b>29.</b> E em Bilha, e em Esem, e em Tholad,</p>
+<p><b>30.</b> E em Bethuel, e em Horma, e em Ziklag,</p>
+<p><b>31.</b> E em Beth-marcaboth, e em Hasar-susim, e Beth-biri, e em Saaraim: estas foram as suas cidades, até que David reinou.</p>
+<p><b>32.</b> E foram as suas aldeias: Etam, e Ain, e Rimmon, e Tochen, e Asan: cinco cidades.</p>
+<p><b>33.</b> E todas as suas aldeias, que estavam em redor d’estas cidades, até Baal, estas foram as suas habitações e suas genealogias para elles.</p>
+<p><b>34.</b> Porém Mesobab, e Jamlech, e Josa, filho de Amasias,</p>
+<p><b>35.</b> E Joel, e Jehu, filho de Josibias, filho de Seraias, filho de Asiel,</p>
+<p><b>36.</b> E Elioenai, e Jaakoba, e Jeshoaias, e Asaias, e Adiel, e Jesimiel, e Benaias,</p>
+<p><b>37.</b> E Ziza, filho de Siphi, filho de Allon, filho de Jedaias, filho de Simri, filho de Semaia:</p>
+<p><b>38.</b> Estes, registrados por seus nomes, foram principes nas suas familias: e as familias de seus paes se multiplicaram abundantemente.</p>
+<p><b>39.</b> E chegaram até á entrada de Gedor, ao oriente do valle, a buscar pasto para as suas ovelhas.</p>
+<p><b>40.</b> E acharam pasto fertil e terra espaçosa, e quieta, e descançada; porque os de Cão habitaram ali d’antes.</p>
+<p><b>41.</b> Estes pois, que estão descriptos por seus nomes, vieram nos dias de Ezequias, rei de Judah,  e feriram as tendas e habitações dos que se acharam ali, e as destruiram totalmente até ao dia d’hoje, e habitaram em seu logar: porque ali havia pasto para as suas ovelhas.</p>
+<p><b>42.</b> Tambem d’elles, dos filhos de Simeão, quinhentos homens foram ás montanhas de Seir; e a Pelatias, e a Nearias, e a Rephaias, e a Uzziel, filhos de Ishi, levaram por cabeças.</p>
+<p><b>43.</b> E feriram o restante dos que escaparam dos amalekitas, e habitaram ali até ao dia d’hoje.</p>
+<h3>1 Crônicas 5</h3>
+<p><b>1.</b> Quanto aos filhos de Ruben, o primogenito de Israel;—porque elle era  o primogenito, mas porque profanara  a cama de seu pae, deu-se a sua primogenitura aos filhos de José, filho de Israel; para assim não ser contado na genealogia da primogenitura.</p>
+<p><b>2.</b> Porque Judah foi poderoso  entre seus irmãos, e d’elle vem o principe; porém a primogenitura foi de José;—</p>
+<p><b>3.</b> Foram pois os filhos de  Ruben, o primogenito de Israel: Hanoch, e Pallu, e Hezron, e Carmi.</p>
+<p><b>4.</b> Os filhos de Joel: Semaias, seu filho, Gog, seu filho, Simei seu filho,</p>
+<p><b>5.</b> Micha, seu filho, Reaia, seu filho, Baal, seu filho,</p>
+<p><b>6.</b> Beera, seu filho, o qual Tilgath-pilneser, rei da Assyria, levou preso: este foi principe dos rubenitas.</p>
+<p><b>7.</b> Quanto a seus irmãos para suas familias,  quando pozeram nas genealogias segundo as suas descendencias, foram chefes Jeiel e Zacharias,</p>
+<p><b>8.</b> E Bela, filho de Azaz, filho de Sema, filho de Joel, que habitou em  Aroer até Nebo e Baal-meon,</p>
+<p><b>9.</b> Tambem habitou da banda do oriente, até á entrada do deserto, desde o rio Euphrates; porque seu gado se tinha multiplicado na terra  de Gilead.</p>
+<p><b>10.</b> E nos dias de Saul fizeram guerra aos  hagarenos, que cairam pela sua mão: e elles habitaram nas suas tendas defronte de toda a banda oriental de Gilead.</p>
+<p><b>11.</b> E os filhos de Gad habitaram defronte d’elles, na terra de  Basan, até Salcha.</p>
+<p><b>12.</b> Joel foi chefe, e Sapham o segundo: porém Jaanai e Saphat ficaram em Basan.</p>
+<p><b>13.</b> E seus irmãos, segundo as suas casas paternas, foram: Michael, e Mesullam, e Seba, e Jorai, e Jachan, e Zia, e Eber, sete.</p>
+<p><b>14.</b> Estes foram os filhos de Abiail, filho de Huri, filho de Jaroah, filho de Gilead, filho de Michael, filho de Jesisai, filho de Jahdo, filho de Buz;</p>
+<p><b>15.</b> Ahi, filho de Abdiel, filho de Guni, foi chefe da casa de seus paes.</p>
+<p><b>16.</b> E habitaram em Gilead, em Basan, e nos logares da sua jurisdicção; como tambem em todos os arrabaldes de  Saron, até ás suas saidas.</p>
+<p><b>17.</b> Todos estes foram registrados, segundo as suas genealogias, nos dias de Jothão,  rei de Judah, e nos dias de Jeroboão, rei de Israel.</p>
+<p><b>18.</b> Dos filhos de Ruben, e dos gaditas, e da meia tribu de Manassés, homens muito bellicosos, que traziam escudo e espada, e entesavam o arco, e eram destros na guerra: quarenta e quatro mil e setecentos e sessenta, que sahiam á peleja.</p>
+<p><b>19.</b> E fizeram guerra aos hagarenos,  como a Jetur, e a Naphis e a Nodab.</p>
+<p><b>20.</b> E  foram ajudados contra elles, e os hagarenos e todos quantos estavam com elles foram entregues em sua mão; porque clamaram a Deus na peleja, e lhes deu ouvidos, porquanto confiaram n’elle.</p>
+<p><b>21.</b> E levaram preso o seu gado: seus camelos, cincoenta mil, e duzentas e cincoenta mil ovelhas, e dois mil jumentos, e cem mil almas de homens.</p>
+<p><b>22.</b> Porque muitos feridos cairam, porque de Deus era a peleja;  e habitaram em seu logar, até ao captiveiro.</p>
+<p><b>23.</b> E os filhos da meia tribu de Manassés habitaram n’aquella terra: de Basan até Baal-hermon, e Senir, e o monte de Hermon, elles se multiplicaram.</p>
+<p><b>24.</b> E estes foram cabeças de suas casas paternas, a saber: Hepher, e Ishi, e Eliel, e Azriel, e Jeremias, e Hodavias, e Jahdiel, homens valentes, homens de nome, e chefes das casas de seus paes.</p>
+<p><b>25.</b> Porém transgrediram contra o Deus de seus paes:  e fornicaram após os deuses dos povos da terra, os quaes Deus destruira de diante d’elles.</p>
+<p><b>26.</b> Pelo que o Deus de Israel suscitou o espirito de Pul,  rei d’Assyria, e o espirito de Tiglath-pilneser, rei d’Assyria, que os levaram presos, a saber: os rubenitas e gaditas, e a meia tribu de Manassés; e os trouxeram a  Halah, e a Habor, e a Hara, e ao rio de Gozan, até ao dia de hoje.</p>
+<h3>1 Crônicas 6</h3>
+<h4>Descendentes de Levi, seu ministerio e suas cidades.</h4>
+<p><b>1.</b> Os filhos de Levi foram:  Gerson, Kohath, e Merari.</p>
+<p><b>2.</b> E os filhos de Kohath:  Amram, e Ishar, e Hebron, e Uzziel.</p>
+<p><b>3.</b> E os filhos d’Amram: Aarão,  e Moysés, e Miriam: e os filhos d’Aarão: Nadab, e Abihu, e Eleazar, e Ithamar.</p>
+<p><b>4.</b> E Eleazar gerou a Phineas, e Phineas gerou a Abisua,</p>
+<p><b>5.</b> E Abisua gerou a Bukki, e Bukki gerou a Uzzi,</p>
+<p><b>6.</b> E Uzzi gerou a Zerahias, e Zerahias gerou a Meraioth,</p>
+<p><b>7.</b> E Meraioth gerou a Amarias, e Amarias gerou a Ahitub,</p>
+<p><b>8.</b> E Ahitub  gerou a Zadok, e Zadok gerou a Ahimaas,</p>
+<p><b>9.</b> E Ahimaas gerou a Azarias, e Azarias gerou a Johanan,</p>
+<p><b>10.</b> E Johanan gerou a Azarias: este é o que administrou  o sacerdocio na casa que Salomão tinha edificado em Jerusalem.</p>
+<p><b>11.</b> E Azarias  gerou a Amarias, e Amarias gerou a Ahitub,</p>
+<p><b>12.</b> E Ahitub gerou a Zadok, e Zadok gerou a Sallum,</p>
+<p><b>13.</b> E Sallum gerou a Hilkias, e Hilkias gerou a Azarias,</p>
+<p><b>14.</b> E Azarias gerou  a Seraias, e Seraias gerou a Josadak,</p>
+<p><b>15.</b> E Josadak foi levado captivo quando o Senhor levou  presos a Judah e a Jerusalem pela mão de Nabucodonozor.</p>
+<p><b>16.</b> Os filhos de Levi foram  pois Gersom, Kohath, e Merari.</p>
+<p><b>17.</b> E estes são os nomes dos filhos de Gersom: Libni e Simei.</p>
+<p><b>18.</b> E os filhos de Kohath: Amram, e Ishar, e Hebron, e Uzziel.</p>
+<p><b>19.</b> Os filhos de Merari: Maheli e Musi: estas são as familias dos levitas, segundo seus paes.</p>
+<p><b>20.</b> De Gersom: Libni, seu filho, Jahath, seu filho, Zimma,  seu filho,</p>
+<p><b>21.</b> Joah, seu filho, Iddo, seu filho, Zerah, seu filho, Jeaterai, seu filho.</p>
+<p><b>22.</b> Os filhos de Kohath foram: Amminadab, seu filho, Korah, seu filho, Assir, seu filho,</p>
+<p><b>23.</b> Elkana, seu filho, Ebiasaph, seu filho, Assir, seu filho,</p>
+<p><b>24.</b> Tahath, seu filho, Uriel, seu filho, Uzias, seu filho, e Saul, seu filho.</p>
+<p><b>25.</b> E os filhos d’Elkana: Amasai  e Ahimoth.</p>
+<p><b>26.</b> Quanto a Elkana: os filhos d’Elkana foram Zophai, seu filho, e seu filho Nahath,</p>
+<p><b>27.</b> Seu filho Eliab,  seu filho Jeroham, seu filho Elkana.</p>
+<p><b>28.</b> E os filhos de Samuel:  Vasni, seu primogenito, e o segundo Abias.</p>
+<p><b>29.</b> Os filhos de Merari: Maheli, seu filho Libni, seu filho Simei, seu filho Uzza,</p>
+<p><b>30.</b> Seu filho Simea, seu filho Haggias, seu filho Asaias.</p>
+<p><b>31.</b> Estes são pois os que David constituiu para o officio do canto na casa do Senhor,  depois que a arca teve repouso.</p>
+<p><b>32.</b> E ministravam diante do tabernaculo da tenda da congregação com cantares, até que Salomão edificou a casa do Senhor em Jerusalem: e estiveram, segundo o seu costume, no seu ministerio.</p>
+<p><b>33.</b> Estes são pois os que ali estavam com seus filhos: dos filhos dos kohathitas, Heman, o cantor, filho de Joel, filho de Samuel,</p>
+<p><b>34.</b> Filho d’Elkana, filho de Jeroham, filho d’Eliel, filho de Toa,</p>
+<p><b>35.</b> Filho de Zuph, filho d’Elkana, filho de Mahath, filho de Amasai,</p>
+<p><b>36.</b> Filho d’Elkana, filho de Joel, filho de Azarias, filho de Zephanias,</p>
+<p><b>37.</b> Filho de Tahat, filho d’Assir, filho d’Ebiasaph,  filho de Korah,</p>
+<p><b>38.</b> Filho de Ishar, filho de Kohat, filho de Levi, filho d’Israel.</p>
+<p><b>39.</b> E seu irmão Asaph estava á sua direita: e era Asaph filho de Berequias, filho de Simea,</p>
+<p><b>40.</b> Filho de Michael, filho de Baeseias, filho de Malchias,</p>
+<p><b>41.</b> Filho d’Ethni,  filho de Zerah, filho de Adaias,</p>
+<p><b>42.</b> Filho d’Ethan, filho de Zimma, filho de Simei,</p>
+<p><b>43.</b> Filho de Jahath, filho de Gersom, filho de Levi.</p>
+<p><b>44.</b> E seus irmãos, os filhos de Merari, estavam á esquerda; a saber: Ethan, filho de Kisi, filho de Abdi, filho de Malluch,</p>
+<p><b>45.</b> Filho de Hasabias, filho de Amazias, filho de Hilkias,</p>
+<p><b>46.</b> Filho d’Amsi, filho de Bani, filho de Semer,</p>
+<p><b>47.</b> Filho de Maheli, filho de Musi, filho de Merari, filho de Levi.</p>
+<p><b>48.</b> E seus irmãos, os levitas, foram postos para todo o ministerio do tabernaculo da casa de Deus.</p>
+<p><b>49.</b> E Aarão e seus filhos offereceram sobre  o altar do holocausto e sobre o altar do incenso, por toda a obra do logar sanctissimo, e para fazer expiação por Israel, conforme tudo quanto Moysés, servo de Deus, tinha ordenado.</p>
+<p><b>50.</b> E estes foram os filhos de Aarão: seu filho Eleazar, seu filho Phinéas, seu filho Abisua,</p>
+<p><b>51.</b> Seu filho Bukki, seu filho Uzzi, seu filho Serahias,</p>
+<p><b>52.</b> Seu filho Meraioth, seu filho Amarias, seu filho Ahitub,</p>
+<p><b>53.</b> Seu filho Zadok, seu filho Ahimaas.</p>
+<p><b>54.</b> E estas  foram as suas habitações, segundo os seus castellos, no seu termo, a saber: dos filhos d’Aarão, da familia dos kohathitas, porque n’elles caiu a sorte.</p>
+<p><b>55.</b> Deram-lhes  pois a Hebron, na terra de Judah, e os seus arrabaldes que a rodeiam.</p>
+<p><b>56.</b> Porém o territorio  da cidade e as suas aldeias deram a Caleb, filho de Jefoné.</p>
+<p><b>57.</b> E aos filhos d’Aarão deram  as cidades de refugio: Hebron, e Libna e os seus arrabaldes, e Jattir, e Esthemo e os seus arrabaldes,</p>
+<p><b>58.</b> E Hilen e os seus arrabaldes, e Debir e os seus arrabaldes,</p>
+<p><b>59.</b> E Asan e os seus arrabaldes, e Beth-semes e os seus arrabaldes.</p>
+<p><b>60.</b> E da tribu de Benjamin, Geba e os seus arrabaldes, e Allemeth e os seus arrabaldes, e Anathoth e os seus arrabaldes: todas as suas cidades, pelas suas familias, foram treze cidades.</p>
+<p><b>61.</b> Mas os filhos de Kohath,  que restaram da familia da tribu, da meia tribu, de meio Manassés, por sorte tiveram dez cidades.</p>
+<p><b>62.</b> E os filhos de Gersom, segundo as suas familias, da tribu de Issacar, e da tribu de Aser, e da tribu de Naphtali, e da tribu de Manassés, em Basan, tiveram treze cidades.</p>
+<p><b>63.</b> Os filhos de Merari, segundo as suas familias, da tribu de Ruben, e da tribu de Gad, e da tribu de Zebulon, por sorte, tiveram  doze cidades.</p>
+<p><b>64.</b> Assim deram os filhos de Israel aos levitas estas cidades e os seus arrabaldes.</p>
+<p><b>65.</b> E deram-lhes por sorte estas cidades, da tribu dos filhos de Judah, da tribu dos filhos de Simeão, e da tribu dos filhos de Benjamin, ás quaes deram os seus nomes.</p>
+<p><b>66.</b> E quanto ao mais  das familias dos filhos de Kohath, as cidades do seu termo se lhes deram da tribu de Ephraim.</p>
+<p><b>67.</b> Porque lhes deram  as cidades de refugio, Sichem e os seus arrabaldes, nas montanhas de Ephraim, como tambem Gezer e os seus arrabaldes.</p>
+<p><b>68.</b> E Jokmeam  e os seus arrabaldes, e Beth-horon e os seus arrabaldes,</p>
+<p><b>69.</b> E Aijalon e os seus arrabaldes, e Gath-rimmon e os seus arrabaldes.</p>
+<p><b>70.</b> E da meia tribu de Manassés, Aner e os seus arrabaldes, e Bileam e os seus arrabaldes: estas cidades tiveram os que ficaram da familia dos filhos de Kohath.</p>
+<p><b>71.</b> Os filhos de Gersom, da familia da meia tribu de Manassés, tiveram a Golan, em Basan, e os seus arrabaldes, e Astharoth e os seus arrabaldes.</p>
+<p><b>72.</b> E da tribu de Issacar, Kedes e os seus arrabaldes, e Dobrath e os seus arrabaldes,</p>
+<p><b>73.</b> E Ramoth e os seus arrabaldes, e Anem e os seus arrabaldes.</p>
+<p><b>74.</b> E da tribu de Aser, Masal e os seus arrabaldes, e Abdon e os seus arrabaldes,</p>
+<p><b>75.</b> E Hukok e os seus arrabaldes, e Rehob e os seus arrabaldes.</p>
+<p><b>76.</b> E da tribu de Naphtali, Kedes, em Galilea, e os seus arrabaldes, e Hammon e os seus arrabaldes, e Kiriathaim e os seus arrabaldes.</p>
+<p><b>77.</b> Os que ficaram dos filhos de Merari, da tribu de Zabulon, tiveram a Rimmon e os seus arrabaldes, a Tabor e os seus arrabaldes.</p>
+<p><b>78.</b> E d’além do Jordão, da banda de Jericó, ao oriente de Jordão, da tribu de Ruben, a Beser, no deserto, e os seus arrabaldes, e a Jassa e os seus arrabaldes,</p>
+<p><b>79.</b> E a Kedmoth e os seus arrabaldes, e a Mephaath e os seus arrabaldes.</p>
+<p><b>80.</b> E da tribu de Gad, a Ramoth, em Gilead, e os seus arrabaldes, e a Mahanaim e os seus arrabaldes,</p>
+<p><b>81.</b> E a Hesbon e os seus arrabaldes, e a Jazer e os seus arrabaldes.</p>
+<h3>1 Crônicas 7</h3>
+<h4>Descendentes de Issacar.</h4>
+<p><b>1.</b> E quanto aos filhos de Issacar, foram: Tola,  e Pua, Jasib, e Simron, quatro.</p>
+<p><b>2.</b> E os filhos de Tola foram: Uzzi, e Rephaias, e Jeriel, e Jahmai, e Ibsam, e Samuel, chefes das casas de seus paes, de Tola, varões de valor nas suas gerações:  o seu numero nos dias de David foi de vinte e dois mil e seiscentos.</p>
+<p><b>3.</b> E quanto aos filhos de Uzzi, houve Izraias; e os filhos de Izraias foram Michael e Obadias, e Joel, e Issias; todos estes cinco chefes.</p>
+<p><b>4.</b> E houve com elles nas suas gerações, segundo as suas casas paternas, em tropas de gente de guerra, trinta e seis mil; porque tiveram muitas mulheres e filhos.</p>
+<p><b>5.</b> E seus irmãos, em todas as familias de Issacar, varões de valor, foram oitenta e sete mil, todos contados pelas suas genealogias.</p>
+<h4>De Benjamin.</h4>
+<p><b>6.</b> Os filhos de Benjamin  foram: Bela, e Becher, e Jediael, tres.</p>
+<p><b>7.</b> E os filhos de Bela: Esbon, e Uzzi, e Uzziel, e Jerimoth, e Iri, cinco chefes da casa dos paes, varões de valor, que foram contados pelas suas genealogias, vinte e dois mil e trinta e quatro.</p>
+<p><b>8.</b> E os filhos de Becher: Zemira, e Joás, e Elezer, e Elioenai, e Omri, e Jeremoth, e Abias, e Anathoth, e Alameth: todos estes foram filhos de Becher.</p>
+<p><b>9.</b> E foram contados pelas suas genealogias, segundo as suas gerações, e chefes das casas de seus paes, varões de valor, vinte mil e duzentos.</p>
+<p><b>10.</b> E foram os filhos de Jediael, Bilhan; e os filhos de Bilhan foram Jeus, e Benjamin, e Ehud, e Chenaana, e Zethan, e Tarsis, e Ahisahar.</p>
+<p><b>11.</b> Todos estes filhos de Jediael foram chefes das familias dos paes, varões de valor, dezesete mil e duzentos, que sahiam no exercito á peleja.</p>
+<p><b>12.</b> E Suppim,  e Huppim, filho de Ir, e Husim, dos filhos d’Aher.</p>
+<p><b>13.</b> Os filhos de Naphtali: Jahsiel, e Guni, e Jezer, e Sallum,  filhos de Bilha.</p>
+<h4>De Manassés.</h4>
+<p><b>14.</b> Os filhos de Manassés: Asriel, que a mulher de Gilead pariu (porém a sua concubina, a syra, pariu a Machir, pae de Gilead.</p>
+<p><b>15.</b> E Machir tomou a irmã de Huppim e Suppim por mulher, e era o seu nome Maaca), e foi o nome do segundo Selophad; e Selophad teve filhas.</p>
+<p><b>16.</b> E Maaca, mulher de Machir, pariu um filho, e chamou o seu nome Perez: e o nome de seu irmão foi Seres: e foram seus filhos Ulam e Rekem.</p>
+<p><b>17.</b> E os filhos d’Ulam,  Bedan: estes foram os filhos de Gilead, filho de Machir, filho de Manassés.</p>
+<p><b>18.</b> E quanto á sua irmã Hammolecheth, pariu a Ishod, e a  Abiezer, e a Mahla.</p>
+<p><b>19.</b> E foram os filhos de Semida: Ahian, e Sechem, e Likhi, e Aniam.</p>
+<p><b>20.</b> E os filhos  de Ephraim: Suthelah, e seu filho Bered, e seu filho Tahath, e seu filho Elada, e seu filho Tahath,</p>
+<p><b>21.</b> E seu filho Zabad, e seu filho Suthelah, e Ezer, e Elead; e os homens de Gath, naturaes da terra, os mataram, porque desceram para tomar os seus gados.</p>
+<p><b>22.</b> Pelo que Ephraim, seu pae, por muitos dias os chorou; e vieram seus irmãos para o consolar.</p>
+<p><b>23.</b> Depois entrou a sua mulher, e ella concebeu, e pariu um filho; e chamou o seu nome Beria; porque ia mal na sua casa.</p>
+<p><b>24.</b> E sua filha foi Sera, que edificou a Beth-horon, a baixa e a alta, como tambem a Uzzen-sera.</p>
+<p><b>25.</b> E foi seu filho Rephah, e Reseph, e Telah, seu filho, e Tahan, seu filho,</p>
+<p><b>26.</b> Seu filho Ladan, seu filho Ammihud, seu filho Elisama,</p>
+<p><b>27.</b> Seu filho Nun, seu filho Josué.</p>
+<p><b>28.</b> E foi a sua possessão e habitação Beth-el e os logares da sua jurisdicção: e ao oriente Naaran,  e ao occidente Gezer e os logares da sua jurisdicção, e Sichem e os logares da sua jurisdicção, até Azza e os logares da sua jurisdicção;</p>
+<p><b>29.</b> E da banda dos filhos de Manassés,  Beth-sean e os logares da sua jurisdicção, Taanach e os logares da sua jurisdicção, Megiddo e os logares da sua jurisdicção, Dor e os logares da sua jurisdicção: n’estas habitaram os filhos de José, filho de Israel.</p>
+<h4>De Aser.</h4>
+<p><b>30.</b> Os  filhos de Aser foram: Imna, e Isva, e Isvi, e Beria, e Sera, sua irmã.</p>
+<p><b>31.</b> E os filhos de Beria: Heber e Malchiel: este foi o pae de Birzavith.</p>
+<p><b>32.</b> E Heber gerou a Jaflet,  e a Somer, e a Hotham, e a Sua, sua irmã.</p>
+<p><b>33.</b> E foram os filhos de Jaflet: Pasach, e Bimhal e Asvath; estes foram os filhos de Jaflet.</p>
+<p><b>34.</b> E os filhos de Semer:  Ahi, Rohega, Jehubba, e Aram.</p>
+<p><b>35.</b> E os filhos de seu irmão Helem: Zophah, e Imna, e Seles, e Amal.</p>
+<p><b>36.</b> Os filhos de Zophah: Suah, e Harnepher, e Sual, e Beri, e Imra,</p>
+<p><b>37.</b> Beser, e Hod, e Samma, e Silsa, e Ithran, e Beera.</p>
+<p><b>38.</b> E os filhos de Jether: Jefone, e Pispa e Ara.</p>
+<p><b>39.</b> E os filhos de Ulla: Arah, e Hanniel e Risia.</p>
+<p><b>40.</b> Todos estes foram filhos de Aser, chefes das casas paternas, escolhidos varões de valor, chefes dos principes, e contados nas suas genealogias, no exercito para a guerra; foi seu numero de vinte e seis mil homens.</p>
+  `,
+  107: `
+<h3>1 Crônicas 8</h3>
+<h4>Descendentes de Benjamin e de Saul.</h4>
+<p><b>1.</b> E Benjamin gerou a Bela,  seu primogenito, a Asbel o segundo, e a Ahrah o terceiro,</p>
+<p><b>2.</b> A Noha o quarto, e a Rapha o quinto.</p>
+<p><b>3.</b> E Bela teve estes filhos: Addar, e Gera, e Abihud,</p>
+<p><b>4.</b> E Abisua, e Naaman, e Ahoah,</p>
+<p><b>5.</b> E Gera, e Sephuphan, e Huram.</p>
+<p><b>6.</b> E estes foram os filhos de Ehud: estes foram chefes dos paes dos moradores de Geba; e os transportaram  a Manahath,</p>
+<p><b>7.</b> E a Naaman, e Ahias, e Gera; a estes transportou; e gerou a Uzza e a Ahihud.</p>
+<p><b>8.</b> E Saharaim (depois de os enviar), na terra de Moab, gerou filhos d’Husim e Baara, suas mulheres.</p>
+<p><b>9.</b> E de Hodes, sua mulher, gerou a Jobab, e a Zibia, e a Mesa, e a Malcam,</p>
+<p><b>10.</b> E a Jeus, e a Sachias, e a Mirma: estes foram seus filhos, chefes dos paes.</p>
+<p><b>11.</b> E de Husim gerou a Abitud e a Elpaal.</p>
+<p><b>12.</b> E foram os filhos d’Elpaal: Eber, e Misam, e Semer: este edificou a Ono e a Lod e os logares da sua jurisdicção.</p>
+<p><b>13.</b> E Beria e Sema  foram cabeças dos paes dos moradores de Aijalon; estes afugentaram os moradores de Gath.</p>
+<p><b>14.</b> E Ahio, e Sasak, e Jeremoth,</p>
+<p><b>15.</b> E Zebadias, e Arad, e Eder,</p>
+<p><b>16.</b> E Michael, e Ispa, e Joha, foram filhos de Beria:</p>
+<p><b>17.</b> E Zebadias, e Mesullam, e Hizki, e Heber,</p>
+<p><b>18.</b> E Ismerai, e Izlias, e Jobab, filhos de Elpaal:</p>
+<p><b>19.</b> E Jakim, e Zichri, e Zabdi,</p>
+<p><b>20.</b> E Elienai, e Zillethai, e Eliel,</p>
+<p><b>21.</b> E Adaias, e Beraias, e Simrath, filhos de Simei:</p>
+<p><b>22.</b> E Ispan, e Eber, e Eliel,</p>
+<p><b>23.</b> E Abdon, e Zichri, e Hanan,</p>
+<p><b>24.</b> E Hananias, e Elam, e Anthothija,</p>
+<p><b>25.</b> E Iphdias, e Penuel, filhos de Sasak:</p>
+<p><b>26.</b> E Samserai, e Seharias, e Athalias,</p>
+<p><b>27.</b> E Jaaresias, e Elias, e Zichri, filhos de Jeroham.</p>
+<p><b>28.</b> Estes foram chefes dos paes, segundo as suas gerações, e estes habitaram em Jerusalem.</p>
+<p><b>29.</b> E em Gibeon habitou o pae de Gibeon:  e era o nome de sua mulher Maaka;</p>
+<p><b>30.</b> E seu filho primogenito Abdon; depois Zur, e Kis, e Baal, e Nadab,</p>
+<p><b>31.</b> E Gedor, e Ahio, e Zecher.</p>
+<p><b>32.</b> E Mikloth gerou a Simea: e tambem estes, defronte de seus irmãos, habitaram em Jerusalem com seus irmãos.</p>
+<p><b>33.</b> E Ner  gerou a Kis, e Kis gerou a Saul; e Saul gerou a Jonathan, e a Malchi-sua, e a Abinadab, e a Es-baal.</p>
+<p><b>34.</b> E filho de Jonathan foi Merib-baal:  e Merib-baal gerou a Micha.</p>
+<p><b>35.</b> E os filhos de Micha foram: Pithon, e Melech, e Tarea, e Achaz.</p>
+<p><b>36.</b> E Achaz gerou  a Joadda, e Joadda gerou a Alemeth, e a Azmaveth, e a Zimri; e Zimri gerou a Mosa,</p>
+<p><b>37.</b> E Mosa gerou a Bina, cujo filho foi  Rapha, cujo filho foi Elasa, cujo filho foi Asel.</p>
+<p><b>38.</b> E teve Asel seis filhos, e estes foram os seus nomes: Azrikam, e Boceru, e Ishmael, e Searias, e Obadias, e Hanan: todos estes foram filhos de Asel.</p>
+<p><b>39.</b> E os filhos de Esek, seu irmão: Ulam, seu primogenito, Jeus o segundo, e Eliphelet o terceiro.</p>
+<p><b>40.</b> E foram os filhos de Ulam varões heroes, valentes, e frecheiros destros; e tiveram muitos filhos, e filhos de filhos, cento e cincoenta: todos estes foram dos filhos de Benjamin.</p>
+<h3>1 Crônicas 9</h3>
+<h4>Habitantes de Jerusalem depois da volta do captiveiro.</h4>
+<p><b>1.</b> E todo  o Israel foi contado por genealogia: eis que estão escriptos no livro dos reis de Israel: e os de Judah foram transportados a Babylonia, por causa da sua transgressão.</p>
+<p><b>2.</b> E os primeiros habitadores,  que moravam na sua possessão e nas suas cidades, foram os israelitas, os sacerdotes, os levitas, e os nethineos.</p>
+<p><b>3.</b> Porém dos filhos de  Judah, e dos filhos de Benjamin, e dos filhos de Ephraim e Manasseh, habitaram em Jerusalem:</p>
+<p><b>4.</b> Uthai, filho de Ammihud, filho de Omri, filho de Imri, filho de Bani, dos filhos de Peres, filho de Judah;</p>
+<p><b>5.</b> E dos silonitas: Assias o primogenito, e seus filhos;</p>
+<p><b>6.</b> E dos filhos de Zerah: Jeuel, e seus irmãos, seiscentos e noventa;</p>
+<p><b>7.</b> E dos filhos de Benjamin: Sallu, filho de Mesullam, filho de Hodavias, filho de Hassenua,</p>
+<p><b>8.</b> E Ibneias, filho de Jeroham, e Ela, filho de Uzzi, filho de Michri, e Mesullam, filho de Sephatias, filho de Reuel, filho d’Ibnijas;</p>
+<p><b>9.</b> E seus irmãos, segundo as suas gerações, novecentos e cincoenta e seis: todos estes homens foram cabeças dos paes nas casas de seus paes.</p>
+<p><b>10.</b> E dos sacerdotes:  Jedaias, e Jehoiarib, e Jachin,</p>
+<p><b>11.</b> E Azarias, filho de Hilkias, filho de Mesullam, filho de Zadok, filho de Meraioth, filho de Ahitub, maioral da casa de Deus:</p>
+<p><b>12.</b> Adaias, filho de Jeroham, filho de Pashur, filho de Malchias, e Masai, filho de Adiel, filho de Jahzera, filho de Mesullam, filho de Mesillemith, filho de Immer;</p>
+<p><b>13.</b> Como tambem seus irmãos, cabeças nas casas de seus paes, mil, setecentos e sessenta, varões valentes para a obra do ministerio da casa de Deus.</p>
+<p><b>14.</b> E dos levitas: Semaias, filho de Hassub, filho de Azrikam, filho de Hasabias, dos filhos de Merari;</p>
+<p><b>15.</b> E Bakbakkar, Heres, e Galal; e Matthanias, filho de Micha, filho de Zichri, filho de Asaph;</p>
+<p><b>16.</b> E Obadias, filho de Semaias, filho de Galal, filho de Jeduthun; e Berechias, filho de Asa, filho de Elkana, morador das aldeias dos netophathitas.</p>
+<p><b>17.</b> E foram porteiros: Sallum, e Akkub, e Talmon, e Ahiman, e seus irmãos, cuja cabeça era Sallum.</p>
+<p><b>18.</b> E até áquelle tempo estavam de guarda á porta do rei para o oriente; estes foram os porteiros entre os arraiaes dos filhos de Levi.</p>
+<p><b>19.</b> E Sallum, filho de Kore, filho de Ebiasaph, filho de Korah, e seus irmãos da casa de seu pae, os korahitas, tinham cargo da obra do ministerio, e eram guardas dos umbraes do tabernaculo: e seus paes foram capitães do arraial do Senhor, e guardadores da entrada.</p>
+<p><b>20.</b> Phineas,  filho de Eleazar, d’antes entre elles guia, com o qual era o Senhor,</p>
+<p><b>21.</b> E Zacharias, filho de Meselemias porteiro da porta da tenda da congregação.</p>
+<p><b>22.</b> Todos estes, escolhidos para serem porteiros dos umbraes, foram duzentos e doze: e foram estes, segundo as suas aldeias, postos em suas genealogias;  e David e Samuel, o vidente, os constituiram no seu cargo.</p>
+<p><b>23.</b> Estavam pois elles, e seus filhos, ás portas da casa do Senhor, na casa da tenda, junto aos guardas.</p>
+<p><b>24.</b> Os porteiros estavam aos quatro ventos: ao oriente, ao occidente, ao norte, e ao sul.</p>
+<p><b>25.</b> E seus irmãos estavam nas suas aldeias, e no setimo dia,  de tempo em tempo, entravam a servir com elles.</p>
+<p><b>26.</b> Porque havia n’aquelle officio quatro porteiros-móres que eram levitas, e tinham cargo das camaras e dos thesouros da casa de Deus.</p>
+<p><b>27.</b> E de noite ficavam á roda da casa de Deus, porque a guarda lhes estava encarregada, e tinham cargo de abrir, e isto cada manhã.</p>
+<p><b>28.</b> E alguns d’elles tinham cargo dos vasos do ministerio, porque por conta os traziam e por conta os tiravam.</p>
+<p><b>29.</b> Porque d’elles alguns havia que tinham cargo dos  vasos e de todos os vasos sagrados; como tambem da flor de farinha, e do vinho, e do azeite, e do incenso, e da especiaria.</p>
+<p><b>30.</b> E dos filhos dos sacerdotes eram os obreiros da confecção  das especiarias.</p>
+<p><b>31.</b> E Mattithias, d’entre os levitas, o primogenito de Sallum, o korahita,  tinha cargo da obra que se fazia em sartãs.</p>
+<p><b>32.</b> E dos filhos dos kohatitas,  de seus irmãos houve alguns que tinham cargo dos pães da proposição, para os prepararem em todos os sabbados.</p>
+<p><b>33.</b> D’estes foram tambem os cantores,  cabeças dos paes entre os levitas nas camaras, exemptos de serviços; porque de dia e de noite estava a seu cargo occuparem-se n’aquella obra.</p>
+<p><b>34.</b> Estes foram cabeças dos paes entre os levitas, chefes em suas gerações: estes habitaram em Jerusalem.</p>
+<p><b>35.</b> Porém em Gibeon habitaram Jeiel, pae de Gibeon (e era o nome de sua mulher  Maaca),</p>
+<p><b>36.</b> E seu filho primogenito Abdon: depois Zur, e Kis, e Baal, e Ner, e Nadab,</p>
+<p><b>37.</b> E Gedor, e Ahio, e Zacharias, e Mikloth.</p>
+<p><b>38.</b> E Mikloth gerou a Simeão: e tambem estes, defronte de seus irmãos, habitaram em Jerusalem com seus irmãos.</p>
+<p><b>39.</b> E Ner  gerou a Kis, e Kis gerou a Saul, e Saul gerou a Jonathan, e a Malchi-sua, e a Abinadab, e a Es-baal.</p>
+<p><b>40.</b> E filho de Jonathan foi Merib-baal: e Merib-baal gerou a Micha.</p>
+<p><b>41.</b> E os filhos de Micha foram Pithon, e Melech,  e Tarea.</p>
+<p><b>42.</b> E Achaz gerou a Jaera, e Jaera gerou a Alemeth, e a Azmaveth, e a Zimri: e Zimri gerou a Mosa.</p>
+<p><b>43.</b> E Mosa gerou a Binea, cujo filho foi Rephaias, cujo filho foi Elasa, cujo filho foi Asel.</p>
+<p><b>44.</b> E teve Asel seis filhos, e estes foram os seus nomes: Azrikam, e Boceru, e Ishmael, e Seraias, e Obadias, e Hanan: estes foram os filhos d’Asel.</p>
+<h3>1 Crônicas 10</h3>
+<h4>A morte de Saul e de seus filhos.</h4>
+<p><b>1.</b> E os philisteos  pelejaram com Israel: e os homens de Israel fugiram de diante dos philisteos, e cairam feridos nas montanhas de Gilboa.</p>
+<p><b>2.</b> E os philisteos apertaram com Saul e com seus filhos, e feriram os philisteos a Jonathan, e a Abinadab, e a Malchisua, filhos de Saul.</p>
+<p><b>3.</b> E a peleja se aggravou contra Saul, e os frecheiros o acharam: e temeu muito aos frecheiros.</p>
+<p><b>4.</b> Então disse Saul ao seu escudeiro: Arranca a tua espada, e atravessa-me com ella; para que porventura não venham estes incircumcisos e escarneçam de mim. Porém o seu escudeiro não quiz, porque temia muito; então tomou Saul a espada, e se lançou sobre ella.</p>
+<p><b>5.</b> Vendo pois o seu escudeiro que Saul estava morto, tambem elle se lançou sobre a espada, e morreu.</p>
+<p><b>6.</b> Assim morreram Saul e seus tres filhos; e toda a sua casa morreu juntamente.</p>
+<p><b>7.</b> E, vendo todos os homens de Israel, que estavam no valle, que haviam fugido, e que Saul e seus filhos eram mortos, deixaram as suas cidades, e fugiram: então vieram os philisteos, e habitaram n’ellas.</p>
+<p><b>8.</b> E succedeu que, no dia seguinte, vindo os philisteos a despojar os mortos, acharam a Saul e a seus filhos estirados nas montanhas de Gilboa.</p>
+<p><b>9.</b> E o despojaram, e tomaram a sua cabeça e as suas armas, e as enviaram pela terra dos philisteos em redor, para o annunciarem a seus idolos e ao povo.</p>
+<p><b>10.</b> E pozeram  as suas armas na casa do seu deus, e a sua cabeça affixaram na casa de Dagon.</p>
+<p><b>11.</b> Ouvindo pois toda a Jabes de Gilead tudo quanto os philisteos fizeram a Saul,</p>
+<p><b>12.</b> Então todos os homens bellicosos se levantaram, e tomaram o corpo de Saul, e os corpos de seus filhos, e os trouxeram a Jabes; e sepultaram os seus ossos debaixo d’um carvalho em Jabes, e jejuaram sete dias.</p>
+<p><b>13.</b> Assim morreu Saul por causa da sua transgressão com que transgrediu contra  o Senhor, por causa da palavra do Senhor, a qual não havia guardado; e tambem porque buscou a adivinhadora para a consultar.</p>
+<p><b>14.</b> E não buscou ao Senhor, pelo que o matou, e transferiu  o reino a David, filho de Jessé.</p>
   `
 };
