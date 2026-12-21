@@ -12036,5 +12036,243 @@ window.BIBLE_READINGS = {
 <p><b>17.</b> Porém, quanto aos filhos de Israel, que habitavam nas cidades de Judah, sobre elles reinou Roboão.</p>
 <p><b>18.</b> Então o rei Roboão enviou a Hadoram, que tinha cargo dos tributos; porém os filhos d’Israel o apedrejaram com pedras, de que morreu: então o rei Roboão se esforçou a subir para o seu carro, e fugiu para Jerusalem.</p>
 <p><b>19.</b> Assim se rebellaram  os israelitas contra a casa de David, até ao dia d’hoje.</p>
+  `,
+  117: `
+<h3>2 Crônicas 11</h3>
+<h4>Deus prohibe fazer guerra contra as dez tribus.</h4>
+<p><b>1.</b> Vindo pois Roboão  a Jerusalem, ajuntou da casa de Judah e Benjamin cento e oitenta mil escolhidos, dextros na guerra para pelejarem contra Israel, e para restituirem o reino a Roboão.</p>
+<p><b>2.</b> Porém a palavra  do Senhor veiu a Semaias, homem de Deus, dizendo:</p>
+<p><b>3.</b> Falla a Roboão, filho de Salomão, rei de Judah, e a todo o Israel, em Judah e Benjamin, dizendo:</p>
+<p><b>4.</b> Assim diz o Senhor: Não subireis, nem pelejareis contra os vossos irmãos, tornae cada um á sua casa; porque de mim proveiu isto. E ouviram as palavras do Senhor, e tornaram d’irem contra Jeroboão.</p>
+<p><b>5.</b> E Roboão habitou em Jerusalem: e edificou cidades para fortalezas, em Judah.</p>
+<p><b>6.</b> Edificou pois a Bethlehem, e a Etam, e a Tekoa,</p>
+<p><b>7.</b> E a Beth-zur, e a Soco, e a Adullam,</p>
+<p><b>8.</b> E a Gath, e a Maresa, e a Ziph,</p>
+<p><b>9.</b> E a Adoraim, e a Lachis, e a Azeka,</p>
+<p><b>10.</b> E a Zora, e a Aijalon, e a Hebron, que estavam em Judah e em Benjamin; cidades fortes.</p>
+<p><b>11.</b> E fortificou estas fortalezas e poz n’ellas maioraes, e armazens de viveres, e d’azeite, e de vinho.</p>
+<p><b>12.</b> E poz em cada cidade pavezes e lanças; fortificou-as em grande maneira: e Judah e Benjamin foram seus.</p>
+<h4>Todos os que temem a Deus veem a Jerusalem.</h4>
+<p><b>13.</b> Tambem os sacerdotes, e os levitas, que havia em todo o Israel, se ajuntaram a elle de todos os seus termos.</p>
+<p><b>14.</b> Porque os levitas deixaram os seus  arrabaldes, e a sua possessão, e vieram a Judah e a Jerusalem (porque Jeroboão e seus filhos os lançaram fóra para que não ministrassem ao Senhor.</p>
+<p><b>15.</b> E elle  constituiu para si sacerdotes, para os altos, e para os demonios, e para os bezerros, que fizera.)</p>
+<p><b>16.</b> Depois d’esses  tambem de todas as tribus d’Israel, os que deram o seu coração a buscarem ao Senhor Deus d’Israel, vieram a Jerusalem, para offerecerem sacrificios ao Senhor Deus de seus paes.</p>
+<p><b>17.</b> Assim  fortaleceram o reino de Judah e corroboraram a Roboão, filho de Salomão, por tres annos: porque tres annos andaram no caminho de David e Salomão.</p>
+<p><b>18.</b> E Roboão tomou para si, por mulher, a Mahalat, filha de Jerimoth, filho de David; e a Abihail, filha d’Eliab, filho de Jessé.</p>
+<p><b>19.</b> A qual lhe pariu filhos, a Jeus, e a Samarias, e a Zaham,</p>
+<p><b>20.</b> E depois d’ella  tomou a Maaca, filha d’Absalão; esta lhe pariu a Abias, e a Atthai, e a Ziza, e a Selomith.</p>
+<p><b>21.</b> E amava Roboão mais a Maaca, filha d’Absalão, do que a todas as suas outras mulheres e concubinas; porque elle tinha tomado dezoito mulheres, e sessenta concubinas; e gerou vinte e oito filhos, e sessenta filhas.</p>
+<p><b>22.</b> E Roboão poz  por cabeça a Abias, filho de Maaca, para ser maioral entre os seus irmãos; porque o queria fazer rei.</p>
+<p><b>23.</b> E usou de prudencia, e de todos os seus filhos alguns espalhou por todas as terras de Judah e Benjamin, por todas as cidades fortes; e deu-lhes viveres em abundancia: e lhes desejou uma multidão de mulheres.</p>
+<h3>2 Crônicas 12</h3>
+<h4>Deus castiga Roboão por causa da idolatria.</h4>
+<p><b>1.</b> Succedeu pois  que, havendo Roboão confirmado o reino, e havendo-se fortalecido, deixou a lei do Senhor, e com elle todo o Israel.</p>
+<p><b>2.</b> Pelo que succedeu,  no anno quinto do rei Roboão, que Sisak, rei do Egypto, subiu contra Jerusalem (porque tinham transgredido contra o Senhor)</p>
+<p><b>3.</b> Com mil e duzentos carros, e com sessenta mil cavalleiros; e era innumeravel a gente que vinha com elle do Egypto,  de lybios, suchitas e ethiopes.</p>
+<p><b>4.</b> E tomou as cidades fortes, que Judah tinha; e veiu a Jerusalem.</p>
+<p><b>5.</b> Então veiu Semaias, o propheta, a  Roboão e aos principes de Judah que se ajuntaram em Jerusalem por causa de Sisak, e disse-lhes: Assim diz o Senhor: Vós me deixastes a mim, pelo que eu tambem vos deixei na mão de Sisak.</p>
+<p><b>6.</b> Então se humilharam os principes d’Israel, e o rei,  e disseram: O Senhor é justo.</p>
+<p><b>7.</b> Vendo pois o Senhor que se humilhavam, veiu a palavra do Senhor  a Semaias, dizendo: Humilharam-se, não os destruirei; antes em breve lhes darei logar d’escaparem, para que o meu furor se não derrame sobre Jerusalem, por mão de Sisak.</p>
+<p><b>8.</b> Porém  serão seus servos: para que conheçam a differença da minha servidão e da servidão dos reinos da terra.</p>
+<p><b>9.</b> Subiu pois  Sisak, rei do Egypto, contra Jerusalem, e tomou os thesouros da casa do Senhor, e os thesouros da casa do rei; levou tudo: tambem tomou os escudos d’oiro, que Salomão fizera.</p>
+<p><b>10.</b> E fez o rei Roboão em logar d’elles escudos de cobre, e os entregou  na mão dos capitães da guarda, que guardavam a porta da casa do rei.</p>
+<p><b>11.</b> E succedeu que, entrando o rei na casa do Senhor, vinham os da guarda, e os traziam, e os tornavam a pôr na camara da guarda.</p>
+<p><b>12.</b> E humilhando-se elle, a ira do Senhor se desviou d’elle, para que o não destruisse de todo; porque ainda em Judah havia boas coisas.</p>
+<p><b>13.</b> Fortificou-se pois o rei Roboão em Jerusalem, e reinou; porque Roboão era da edade  de quarenta e um annos, quando começou a reinar; e dezesete annos reinou em Jerusalem, a cidade que o Senhor escolheu d’entre todas as tribus d’Israel, para pôr ali o seu nome; e era o nome de sua mãe Naama, ammonita.</p>
+<p><b>14.</b> E fez o que era mal; porquanto não preparou o seu coração para buscar ao Senhor.</p>
+<p><b>15.</b> Os successos pois de Roboão, assim os primeiros, como os ultimos, porventura não estão escriptos nos livros de Semaias, o propheta,  e de Iddo, o vidente, na relação das genealogias? E havia guerras entre Roboão e Jeroboão em todos os seus dias.</p>
+<p><b>16.</b> E Roboão dormiu com seus paes, e foi sepultado na cidade de David: e  Abias, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 13</h3>
+<h4>Abias reina e peleja contra Jeroboão.</h4>
+<p><b>1.</b> No  anno decimo oitavo do rei Jeroboão reinou Abias sobre Israel.</p>
+<p><b>2.</b> Tres annos reinou em Jerusalem; e era o nome de sua mãe  Michaia, filha d’Uriel de Gibea: e houve guerra entre Abias e Jeroboão.</p>
+<p><b>3.</b> E Abias ordenou a peleja com um exercito de varões bellicosos, de quatrocentos mil homens escolhidos: e Jeroboão dispoz contra elle a batalha de oitocentos mil homens escolhidos, todos varões valentes.</p>
+<p><b>4.</b> E poz-se Abias em pé em cima do monte de  Zemaraim, que está na montanha d’Ephraim, e disse: Ouvi-me, Jeroboão e todo o Israel:</p>
+<p><b>5.</b> Porventura não vos convem saber que o Senhor Deus d’Israel  deu para sempre a David a soberania sobre Israel, a elle e a seus filhos, por um concerto de sal?</p>
+<p><b>6.</b> Comtudo levantou-se Jeroboão, filho de Nebat, servo de Salomão, filho de David, e se  rebellou contra seu senhor.</p>
+<p><b>7.</b> E ajuntaram-se a  elle homens vadios, filhos de Belial; e fortificaram-se contra Roboão, filho de Salomão, sendo Roboão ainda mancebo, e terno de coração, e não se podia esforçar contra elles.</p>
+<p><b>8.</b> E agora cuidaes d’esforçar-vos contra o reino do Senhor, que está na mão dos filhos de David: bem sois vós uma grande multidão, e tendes comvosco os bezerros d’oiro que  Jeroboão vos fez para deuses.</p>
+<p><b>9.</b> Não  lançastes vós fora os sacerdotes do Senhor, os filhos d’Aarão, e os levitas, e não fizestes para vós sacerdotes, como as gentes das outras terras? qualquer que vem a consagrar-se com um novilho e sete carneiros logo se faz sacerdote d’aquelles que não são deuses.</p>
+<p><b>10.</b> Porém, quanto a nós, o Senhor é nosso Deus, e nunca o deixámos: e os sacerdotes, que ministram ao Senhor são filhos d’Aarão, e os levitas se occupam na sua obra.</p>
+<p><b>11.</b> E queimam ao Senhor cada  manhã e cada tarde holocaustos, incenso aromatico, com os pães da proposição sobre a mesa pura, e o castiçal d’oiro, e as suas alampadas para se accenderem cada tarde, porque nós temos cuidado do serviço do Senhor nosso Deus; porém vós o deixastes.</p>
+<p><b>12.</b> E eis-que Deus está comnosco na dianteira, como tambem  os seus sacerdotes, tocando com as trombetas, para dar alarme contra vós, ó filhos d’Israel; não pelejeis contra o Senhor Deus de vossos paes; porque não prosperareis.</p>
+<p><b>13.</b> Mas Jeroboão fez uma emboscada em volta, para darem sobre elles por detraz; de maneira que estavam defronte de Judah e a emboscada por detraz d’elles.</p>
+<p><b>14.</b> Então Judah olhou, e eis-que tinham a pelejar por diante e por detraz: então clamaram ao Senhor; e os sacerdotes tocaram as trombetas.</p>
+<p><b>15.</b> E os homens de Judah gritaram: e succedeu que, gritando os homens de Judah, Deus  feriu a Jeroboão e a todo o Israel diante d’Abias e de Judah.</p>
+<p><b>16.</b> E os filhos d’Israel fugiram de diante de Judah; e Deus os entregou na sua mão.</p>
+<p><b>17.</b> De maneira que Abias e o seu povo fez grande estrago entre elles; porque cairam feridos d’Israel quinhentos mil homens escolhidos.</p>
+<p><b>18.</b> E foram abatidos os filhos d’Israel n’aquelle tempo; e os filhos de Judah  prevaleceram porque confiaram no Senhor Deus de seus paes.</p>
+<p><b>19.</b> E Abias seguiu após Jeroboão; e tomou a Bethel com os logares da sua jurisdicção, e a Jesana com os logares da sua jurisdicção, e a Ephron  com os logares da sua jurisdicção.</p>
+<p><b>20.</b> E Jeroboão não reteve mais nenhuma força nos dias d’Abias: porém o Senhor  o feriu, e morreu.</p>
+<p><b>21.</b> Abias pois se fortificou, e tomou para si quatorze mulheres, e gerou vinte e dois filhos e dezeseis filhas.</p>
+<p><b>22.</b> Os mais successos pois d’Abias, tanto os seus caminhos como as suas palavras, estão escriptos na  historia do propheta Iddo.</p>
+  `,
+  118: `
+<h3>2 Crônicas 14</h3>
+<h4>Asa reina, e vence a Zera o ethiope.</h4>
+<p><b>1.</b> E Abias dormiu com seus paes e o sepultaram na cidade de David; e  Asa, seu filho, reinou em seu logar: nos seus dias esteve a terra em paz dez annos.</p>
+<p><b>2.</b> E Asa fez o que era bom e recto aos olhos do Senhor seu Deus.</p>
+<p><b>3.</b> Porque tirou os altares dos deuses estranhos,  e os altos: e quebrou   as estatuas, e cortou os bosques.</p>
+<p><b>4.</b> E mandou a Judah que buscassem ao Senhor Deus de seus paes, e que observassem a lei e o mandamento.</p>
+<p><b>5.</b> Tambem tirou de todas as cidades de Judah os altos e as imagens do sol: e o reino esteve quieto diante d’elle.</p>
+<p><b>6.</b> E edificou cidades fortes em Judah: porque a terra estava quieta, e não havia guerra contra elle n’aquelles annos; porquanto o Senhor lhe dera repouso.</p>
+<p><b>7.</b> Disse pois a Judah: Edifiquemos estas cidades, e cerquemol-as de muros e torres, portas e ferrolhos, emquanto a terra ainda está quieta diante de nós, pois buscámos ao Senhor nosso Deus; buscámol-o, e deu-nos repouso em redor. Edificaram, pois, e prosperaram.</p>
+<p><b>8.</b> Tinha pois Asa um exercito de trezentos mil de Judah que traziam pavez e lança; e duzentos e oitenta mil de Benjamin, que traziam escudo e atiravam d’arco; todos estes eram varões valentes.</p>
+<p><b>9.</b> E Zera, o ethiope,  saiu contra elles, com um exercito de mil milhares, e trezentos carros, e chegou até Maresa.</p>
+<p><b>10.</b> Então Asa saiu contra elle: e ordenaram a batalha no valle de Zephatha, junto a Maresa.</p>
+<p><b>11.</b> E  Asa clamou ao Senhor seu Deus, e disse: Senhor, nada para ti é ajudar, quer o poderoso quer o de nenhuma força; ajuda-nos, pois, Senhor nosso Deus, porque em ti confiamos, e no teu nome viemos contra esta multidão: Senhor, tu és nosso Deus, não prevaleça contra ti o homem.</p>
+<p><b>12.</b> E  o Senhor feriu os ethiopes diante d’Asa e diante de Judah: e fugiram os ethiopes.</p>
+<p><b>13.</b> E Asa, e o povo que estava com elle os perseguiram até  Gerar, e cairam tantos dos ethiopes, que já não havia n’elles vigor algum; porque foram quebrantados diante do Senhor, e diante do seu exercito: e levaram d’ali mui grande despojo.</p>
+<p><b>14.</b> E feriram todas as cidades nos arredores de Gerar; porque  o terror do Senhor estava sobre elles; e saquearam todas as cidades, porque havia n’ellas muita preza.</p>
+<p><b>15.</b> Tambem feriram as  malhadas do gado; e levaram ovelhas em abundancia, e camelos, e voltaram para Jerusalem.</p>
+<h3>2 Crônicas 15</h3>
+<h4>Asa abole a idolatria e renova o pacto do Senhor.</h4>
+<p><b>1.</b> Então veiu  o Espirito de Deus sobre Azarias, filho d’Obed.</p>
+<p><b>2.</b> E saiu ao encontro d’Asa, e disse-lhe: Ouvi-me, Asa, e todo o Judah e Benjamin:  O Senhor está comvosco, emquanto vós estaes com elle, e, se o buscardes, o achareis; porém, se o deixardes, vos deixará.</p>
+<p><b>3.</b> E Israel esteve por  muitos dias sem o verdadeiro Deus, e sem sacerdote que o ensinasse, e sem lei.</p>
+<p><b>4.</b> Mas  quando na sua angustia se convertiam ao Senhor, Deus d’Israel, e o buscavam, o achavam.</p>
+<p><b>5.</b> E n’aquelles  tempos não havia paz, nem para o que sahia, nem para o que entrava, mas muitas perturbações sobre todos os habitantes d’aquellas terras.</p>
+<p><b>6.</b> Porque gente contra gente, e cidade  contra cidade se despedaçavam; porque Deus os perturbara com toda a angustia.</p>
+<p><b>7.</b> Mas esforçae-vos, e não desfaleçam as vossas mãos; porque a vossa obra tem uma recompensa.</p>
+<p><b>8.</b> Ouvindo pois Asa estas palavras, e a prophecia do propheta, filho d’Obed, esforçou-se, e tirou as abominações de toda a terra de Judah e de Benjamin, como tambem das cidades que tomára nas  montanhas d’Ephraim: e renovou o altar do Senhor, que estava diante do portico do Senhor.</p>
+<p><b>9.</b> E ajuntou a todo o Judah, e Benjamin, e com elles  os estrangeiros d’Ephraim e Manasseh, e de Simeão; porque d’Israel descahiam a elle em grande numero, vendo que o Senhor seu Deus era com elle.</p>
+<p><b>10.</b> E ajuntaram-se em Jerusalem no terceiro mez; no anno decimo do reinado d’Asa.</p>
+<p><b>11.</b> E no mesmo dia offereceram em sacrificio  ao Senhor, do despojo que trouxeram, seiscentos bois e seis mil ovelhas.</p>
+<p><b>12.</b> E entraram no  concerto de buscarem o Senhor, Deus de seus paes, com todo o seu coração, e com toda a sua alma;</p>
+<p><b>13.</b> E de que todo aquelle  que não buscasse ao Senhor, Deus d’Israel, morresse; desde o menor até ao maior, e desde o homem até á mulher.</p>
+<p><b>14.</b> E juraram ao Senhor, em alta voz, com jubilo e com trombetas e buzinas.</p>
+<p><b>15.</b> E todo o Judah se alegrou d’este juramento; porque com todo o seu coração juraram,  e com toda a sua vontade o buscaram, e o acharam: e o Senhor lhes deu repouso em redor.</p>
+<p><b>16.</b> E tambem a Maaca,  mãe do rei Asa, elle a depoz, para que não fosse mais rainha; porquanto fizera a Aserá um horrivel idolo; e Asa destruiu o seu horrivel idolo, e o despedaçou, e o queimou junto ao ribeiro de Cedron.</p>
+<p><b>17.</b> Os altos porém não se tiraram d’Israel;  comtudo o coração d’Asa foi perfeito todos os seus dias.</p>
+<p><b>18.</b> E trouxe as coisas que tinha consagrado seu pae, e as coisas que mesmo tinha consagrado á casa de Deus: prata, e oiro, e vasos.</p>
+<p><b>19.</b> E não houve guerra até ao anno trigesimo quinto do reino d’Asa.</p>
+<h3>2 Crônicas 16</h3>
+<h4>Asa e o rei da Syria pelejam contra Baása.</h4>
+<p><b>1.</b> No anno trigesimo sexto do reinado d’Asa, Baása,  rei d’Israel, subiu contra Judah e edificou a Rama, para ninguem deixar sair nem entrar a Asa, rei de Judah.</p>
+<p><b>2.</b> Então tirou a Asa a prata e o oiro dos thesouros da casa de Deus, e da casa do rei; e enviou a Benhadad, rei da Syria, que habitava em Damasco, dizendo:</p>
+<p><b>3.</b> Alliança ha entre mim e ti, como houve entre meu pae e teu: eis que te envio prata e oiro; vae, pois, e anniquila a tua alliança com Baása, rei d’Israel, para que se retire de sobre mim.</p>
+<p><b>4.</b> E Benhadad deu ouvidos ao rei Asa, e enviou o capitão dos exercitos que tinha, contra as cidades d’Israel, e feriram a Ijon, e a Dan, e a Abelmaim; e a todas as cidades das munições de Naphtali.</p>
+<p><b>5.</b> E succedeu que, ouvindo-o Baása, deixou d’edificar a Rama; e descontinuou a sua obra.</p>
+<p><b>6.</b> Então o rei Asa tomou a todo o Judah e levaram as pedras de Rama, e a sua madeira, com que Baása edificara; e edificou com isto a Geba e a Mispah.</p>
+<p><b>7.</b> N’aquelle mesmo tempo veiu Hanani,  o vidente, a Asa rei de Judah, e disse-lhe: Porquanto confiaste no rei da Syria, e não confiaste no Senhor teu Deus, portanto o exercito do rei da Syria escapou da tua mão.</p>
+<p><b>8.</b> Porventura não foram os ethiopes  e os lybios um grande exercito, com muitissimos carros e cavalleiros? confiando tu porém no Senhor, elle os entregou nas tuas mãos.</p>
+<p><b>9.</b> Porque, quanto ao Senhor, seus olhos  passam por toda a terra, para mostrar-se forte para com aquelles cujo coração é perfeito para com elle; n’isto pois fizeste loucamente  porque desde agora haverá guerras contra ti.</p>
+<p><b>10.</b> Porém Asa se indignou contra  o vidente, e lançou-o na casa do tronco; porque d’isto grandemente se alterou contra elle; tambem Asa no mesmo tempo opprimiu a alguns do povo.</p>
+<p><b>11.</b> E eis que os  successos d’Asa, tanto os primeiros, como os ultimos, estão escriptos no livro dos reis de Judah e Israel.</p>
+<p><b>12.</b> E caiu Asa doente de seus pés no anno trinta e nove do seu reinado; grande por extremo era a sua enfermidade, e comtudo na sua enfermidade não buscou  ao Senhor, mas antes aos medicos.</p>
+<p><b>13.</b> E Asa dormiu com seus paes; e morreu no anno quarenta e um do seu reinado.</p>
+<p><b>14.</b> E o sepultaram no seu sepulchro, que tinha cavado para si na cidade de David, havendo-o deitado na cama, que se enchera de cheiros e  especiarias preparadas segundo a arte dos perfumistas: e fizeram-lhe queima mui grande.</p>
+<h3>2 Crônicas 17</h3>
+<h4>Josaphat e o seu cuidado em instruir o povo.</h4>
+<p><b>1.</b> E Josaphat  seu filho reinou em seu logar; e fortificou-se contra Israel.</p>
+<p><b>2.</b> E poz gente de guerra em todas as cidades fortes de Judah e poz guarnições na terra de Judah, como tambem nas cidades d’Ephraim, que Asa seu pae  tinha tomado.</p>
+<p><b>3.</b> E o Senhor foi com Josaphat; porque andou nos primeiros caminhos de David seu pae, e não buscou a Baalim.</p>
+<p><b>4.</b> Antes buscou ao Deus de seu pae, e andou nos seus mandamentos, e  não segundo as obras d’Israel.</p>
+<p><b>5.</b> E o Senhor confirmou o reino na sua mão, e todo o Judah deu presentes a Josaphat: e teve riquezas e  gloria em abundancia.</p>
+<p><b>6.</b> E exaltou-se o seu coração nos caminhos do Senhor  e ainda de mais tirou os altos e os bosques de Judah.</p>
+<p><b>7.</b> E no terceiro anno do seu reinado enviou elle os seus principes, a Benchail, e a Obadias, e a Zacharias, e a Nathanael, e a Michaia, para ensinarem  nas cidades de Judah.</p>
+<p><b>8.</b> E com elles os levitas, Semaias e Nethanias, e Zebadias, e Asael, e Semiramoth, e Jonathan, e Adonias, e Tobias, e Tobadonias, levitas: e com elles os sacerdotes, Elisama e Jorão.</p>
+<p><b>9.</b> E ensinaram em  Judah e tinham comsigo o livro da lei do Senhor: e rodearam todas as cidades de Judah, e ensinaram entre o povo.</p>
+<p><b>10.</b> E veiu  o temor do Senhor sobre todos os reinos das terras, que estavam em roda de Judah e não guerrearam contra Josaphat.</p>
+<p><b>11.</b> E alguns d’entre os philisteos traziam presentes  a Josaphat, com o dinheiro do tributo: tambem os arabios lhe trouxeram gado miudo; sete mil e setecentos carneiros, e sete mil e setecentos bodes.</p>
+<p><b>12.</b> Cresceu pois Josaphat e se engrandeceu extremamente: e edificou fortalezas e cidades de munições em Judah.</p>
+<p><b>13.</b> E teve muitas obras nas cidades de Judah e gente de guerra, varões valentes em Jerusalem.</p>
+<p><b>14.</b> E este é o numero d’elles segundo as casas de seu paes: em Judah eram chefes dos milhares: o chefe Adna, e com elle trezentos mil varões valentes;</p>
+<p><b>15.</b> E após elle o chefe Johanan, e com elle duzentos e oitenta mil;</p>
+<p><b>16.</b> E após elle Amasias, filho de Zichri, que voluntariamente se  entregou ao Senhor, e com elle duzentos mil varões valentes:</p>
+<p><b>17.</b> E de Benjamin Eliada, varão valente, e com elle duzentos mil, armados d’arco e d’escudo;</p>
+<p><b>18.</b> E após elle Jozabad: e com elle cento e oitenta mil armados para a guerra.</p>
+<p><b>19.</b> Estes estavam no serviço do rei; afóra os que  o rei tinha posto nas cidades fortes por todo o Judah.</p>
+  `,
+  119: `
+<h3>2 Crônicas 18</h3>
+<h4>Alliança entre Josaphat e Achab.</h4>
+<p><b>1.</b> Tinha pois Josaphat riquezas  e gloria em abundancia: e aparentou-se com Achab.</p>
+<p><b>2.</b> E ao cabo d’alguns  annos desceu elle para Achab a Samaria; e Achab matou ovelhas e bois em abundancia, para elle e para o povo que vinha com elle: e o persuadiu a subir com elle a Ramoth-gilead.</p>
+<p><b>3.</b> Porque Achab, rei d’Israel, disse a Josaphat rei de Judah: Irás tu commigo a Ramoth-gilead? e elle lhe disse: Como tu és, serei eu; e o meu povo, como o teu povo; seremos comtigo n’esta guerra.</p>
+<p><b>4.</b> Disse mais Josaphat ao rei d’Israel: Consulta  hoje, peço-te, a palavra do Senhor.</p>
+<p><b>5.</b> Então o rei d’Israel ajuntou os prophetas, quatrocentos homens, e disse-lhes: Iremos á guerra contra Ramoth-gilead, ou deixal-o-hei? E elles disseram: Sobe; porque Deus a dará na mão do rei.</p>
+<p><b>6.</b> Disse porém Josaphat: Não ha ainda aqui propheta algum do Senhor, para que o consultemos?</p>
+<p><b>7.</b> Então o rei d’Israel disse a Josaphat: Ainda ha um homem por quem podemos consultar ao Senhor; porém eu o aborreço; porque nunca prophetiza de mim bem, senão sempre mal; este é Micha, filho de Imla. E disse Josaphat: Não falle o rei assim.</p>
+<p><b>8.</b> Então chamou o rei d’Israel um  eunucho, e disse: Traze aqui depressa a Micha filho de Imla.</p>
+<p><b>9.</b> E o rei d’Israel, e Josaphat rei de Judah estavam assentados cada um no seu throno, vestidos de vestiduras, e estavam assentados na praça á entrada da porta de Samaria, e todos os prophetas prophetizavam na sua presença.</p>
+<p><b>10.</b> E Zedekias, filho de Canana, fez para si uns cornos de ferro, e disse: Assim diz o Senhor: Com estes escornearás aos syros, até de todo os consumires.</p>
+<p><b>11.</b> E todos os prophetas prophetizavam o mesmo, dizendo: Sobe a Ramoth-gilead, e prosperarás; porque o Senhor a dará na mão do rei.</p>
+<p><b>12.</b> E o mensageiro, que foi chamar a Micha, lhe fallou, dizendo: Eis-que as palavras dos prophetas, a uma bocca, são boas para com o rei: seja pois tambem a tua palavra como a d’um d’elles, e falla o que é bom.</p>
+<p><b>13.</b> Porém Micha disse: Vive o Senhor, que o que meu Deus  me disser, isso fallarei.</p>
+<p><b>14.</b> Vindo pois ao rei, o rei lhe disse: Micha, iremos a Ramoth-gilead á guerra, ou deixal-o-hei? E elle disse: Subi, e prosperareis; e serão dados na vossa mão.</p>
+<p><b>15.</b> E o rei lhe disse: Até quantas vezes te conjurarei, para que me não falles senão a verdade no nome do Senhor?</p>
+<p><b>16.</b> Então disse elle: Vi a todo o Israel disperso pelos montes, como ovelhas que não teem pastor: e disse o Senhor: Estes não teem senhor; torne cada um em paz para sua casa.</p>
+<p><b>17.</b> Então o rei d’Israel disse a Josaphat: Não te disse eu, que este não prophetizaria de mim bem, porém mal?</p>
+<p><b>18.</b> Disse mais: Pois ouvi a palavra do Senhor: Vi ao Senhor assentado no seu throno, e a todo o exercito celestial em pé á sua mão direita, e á sua esquerda.</p>
+<p><b>19.</b> E disse o Senhor: Quem persuadirá a Achab rei d’Israel, a que suba, e caia em Ramoth-gilead? disse mais: Um diz d’esta maneira, e outro diz d’outra.</p>
+<p><b>20.</b> Então saiu um espirito  e se apresentou diante do Senhor, e disse: Eu o persuadirei. E o Senhor lhe disse: Com que?</p>
+<p><b>21.</b> E elle disse: Eu sairei, e serei um espirito de mentira na bocca de todos os seus prophetas. E disse o Senhor: Tu o persuadirás, e tambem prevalecerás; sae, e faze-o assim.</p>
+<p><b>22.</b> Agora pois, eis que o Senhor enviou um espirito  de mentira na bocca d’estes teus prophetas: e o Senhor fallou o mal a teu respeito.</p>
+<p><b>23.</b> Então Zedekias, filho de Canana, se chegou, e  feriu a Micha no queixo; e disse: Porque caminho passou de mim o Espirito do Senhor para fallar a ti?</p>
+<p><b>24.</b> E disse Micha: Eis que o verás n’aquelle dia, quando andares de camara em camara, para te esconderes.</p>
+<p><b>25.</b> Então disse o rei d’Israel: Tomae a Micha, e tornae a leval-o a Amon, o governador da cidade, e a Joás filho do rei.</p>
+<p><b>26.</b> E direis: Assim diz o rei: Mettei  este homem na casa do carcere; e sustentae-o com pão de angustia, e com agua d’angustia, até que eu volte em paz.</p>
+<p><b>27.</b> E disse Micha: Se é que tornares em paz, o Senhor não tem fallado por mim. Disse mais: Ouvi, povos todos!</p>
+<h4>A guerra contra Ramoth-gilead e a morte de Achab.</h4>
+<p><b>28.</b> Subiram pois o rei d’Israel e Josaphat rei de Judah, a Ramoth-gilead.</p>
+<p><b>29.</b> E disse o rei d’Israel a Josaphat: Disfarçando-me eu, então entrarei na peleja; tu porém veste as tuas vestiduras. Disfarçou-se pois o rei d’Israel, e entraram na peleja.</p>
+<p><b>30.</b> Deu ordem porém o rei da Syria aos capitães dos carros que tinha, dizendo: Não pelejareis nem contra pequeno, nem contra grande: senão só contra o rei d’Israel.</p>
+<p><b>31.</b> Succedeu pois que, vendo os capitães dos carros a Josaphat, disseram: Este é o rei d’Israel, e o cercaram para pelejarem; porém Josaphat clamou, e o Senhor o ajudou. E Deus os desviou d’elle.</p>
+<p><b>32.</b> Porque succedeu que, vendo os capitães dos carros, que não era o rei d’Israel, tornaram de seguil-o.</p>
+<p><b>33.</b> Então um homem armou o arco na sua simplicidade, e feriu o rei d’Israel entre as junturas e a couraça: então disse ao carreteiro: Vira a tua mão, e tira-me do exercito, porque estou mui ferido.</p>
+<p><b>34.</b> E aquelle dia cresceu a peleja, mas o rei d’Israel susteve-se em pé no carro defronte dos syros até á tarde; e morreu ao tempo do pôr do sol.</p>
+<h3>2 Crônicas 19</h3>
+<h4>O propheta Jehu reprehende a Josaphat.</h4>
+<p><b>1.</b> E Josaphat, rei de Judah, voltou á sua casa em paz a Jerusalem.</p>
+<p><b>2.</b> E Jehu, filho d’Hanani,  o vidente, lhe saiu ao encontro, e disse ao rei Josaphat: Devias tu ajudar ao impio, e amar aquelles que ao Senhor aborrecem? por isso virá sobre ti  grande ira de diante do Senhor.</p>
+<p><b>3.</b> Boas coisas comtudo se acharam  em ti; porque tiraste os bosques da terra, e preparaste  o teu coração, para buscar a Deus.</p>
+<p><b>4.</b> Habitou pois Josaphat em Jerusalem: e tornou a passar pelo povo desde Berseba até as montanhas d’Ephraim, e fez com que tornassem ao Senhor Deus de seus paes.</p>
+<p><b>5.</b> E estabeleceu juizes na terra, em todas as cidades fortes, de cidade em cidade.</p>
+<p><b>6.</b> E disse aos juizes: Vede o que fazeis;  porque não julgaes da parte do homem, senão da parte do Senhor, e elle está comvosco no negocio do juizo.</p>
+<p><b>7.</b> Agora pois, seja o temor do Senhor comvosco: guardae-o, e fazei-o; porque não ha no Senhor nosso Deus  iniquidade nem acceitação de pessoas, nem acceitação de presentes.</p>
+<p><b>8.</b> E tambem estabeleceu Josaphat a alguns dos levitas  e dos sacerdotes e dos chefes dos paes d’Israel sobre o juizo do Senhor, e sobre as causas judiciaes: e tornaram a Jerusalem.</p>
+<p><b>9.</b> E deu-lhes ordem, dizendo: Assim fazei  no temor do Senhor com fidelidade, e com coração inteiro.</p>
+<p><b>10.</b> E em toda a  differença que vier a vós de vossos irmãos que habitam nas suas cidades, entre sangue e sangue, entre lei e mandamento, entre estatutos e juizos, e admoestae-os, que se não façam culpados para com o Senhor, e não venha grande ira sobre  vós, e sobre vossos irmãos: fazei assim, e não vos fareis culpados.</p>
+<p><b>11.</b> E eis que Amarias, o summo sacerdote, presidirá sobre vós em todo o  negocio do Senhor; e Zebadias, filho d’Ishmael, principe da casa de Judah, em todo o negocio do rei; tambem os officiaes, os levitas, estão perante vós: esforçae-vos,  pois, e fazei-o; e o Senhor será com os bons.</p>
+<h3>2 Crônicas 20</h3>
+<h4>Deus concede a Josaphat victoria sobre os seus inimigos.</h4>
+<p><b>1.</b> E succedeu que, depois d’isto, os filhos de Moab, e os filhos d’Ammon, e com elles outros de mais dos ammonitas, vieram á peleja contra Josaphat.</p>
+<p><b>2.</b> Então vieram alguns que deram aviso a Josaphat, dizendo: Vem contra ti uma grande multidão d’além do mar e da Syria: e eis-que já estão em Hatson-thamar,  que é Engedi.</p>
+<p><b>3.</b> Então Josaphat temeu, e poz-se a buscar o Senhor; e apregoou  jejum em todo o Judah.</p>
+<p><b>4.</b> E Judah se ajuntou, para pedir soccorro ao Senhor: tambem de todas as cidades de Judah vieram para buscarem ao Senhor.</p>
+<p><b>5.</b> E poz-se Josaphat em pé na congregação de Judah e de Jerusalem, na casa do Senhor, diante do pateo novo.</p>
+<p><b>6.</b> E disse: Ah Senhor, Deus de nossos paes, porventura não és tu Deus nos céus?  pois tu és Dominador sobre todos os reinos das gentes, e na tua mão ha força e potencia, e não ha quem te possa resistir.</p>
+<p><b>7.</b> Porventura, ó Deus  nosso, não lançaste tu fóra os moradores d’esta terra, de diante do teu povo Israel, e a déste á semente d’Abrahão, teu amigo, para sempre?</p>
+<p><b>8.</b> E habitaram n’ella; e edificaram-te n’ella um sanctuario ao teu nome, dizendo:</p>
+<p><b>9.</b> Se algum  mal nos sobrevier, espada, juizo, peste, ou fome, nós nos apresentaremos diante d’esta casa e diante de ti; pois teu nome  está n’esta casa; e clamaremos a ti na nossa angustia, e tu nos ouvirás e livrarás.</p>
+<p><b>10.</b> Agora, pois, eis que os filhos d’Ammon e de Moab, e os das montanhas de Seir,  pelos quaes não permittiste passar a Israel, quando vinham da terra do Egypto; mas d’elles se desviaram e não os destruiram;</p>
+<p><b>11.</b> Eis que nos dão o pago, vindo para lançar-nos fóra da tua herança, que nos fizeste herdar.</p>
+<p><b>12.</b> Ah Deus nosso, porventura não os  julgarás? porque em nós não ha força perante esta grande multidão que vem contra nós, e não sabemos nós o que faremos; porém os nossos olhos estão postos em ti.</p>
+<p><b>13.</b> E todo o Judah estava em pé perante o Senhor, como tambem as suas creanças, as suas mulheres, e os seus filhos.</p>
+<p><b>14.</b> Então veiu  o espirito do Senhor, no meio da congregação, sobre Jahaziel, filho de Zacharias, filho de Benaias, filho de Jehiel, filho de Mattanias, levita, dos filhos de Asaf,</p>
+<p><b>15.</b> E disse: Dae ouvidos todo o Judah, e vós, moradores de Jerusalem, e tu, ó rei Josaphat: assim o Senhor vos diz: Não temaes, nem vos assusteis  por causa d’esta grande multidão; pois a peleja não é vossa, senão de Deus.</p>
+<p><b>16.</b> Ámanhã descereis contra elles; eis que sobem pela ladeira de Zis, e os achareis no fim do valle, diante do deserto de Jeruel.</p>
+<p><b>17.</b> N’esta peleja não  tereis que pelejar: parae-vos, estae em pé, e vêde a salvação do Senhor para comvosco, ó Judah e Jerusalem; não temaes, nem vos assusteis, ámanhã sahi-lhes ao encontro, porque  o Senhor será comvosco.</p>
+<p><b>18.</b> Então Josaphat  se prostrou com o rosto em terra: e todo o Judah e os moradores de Jerusalem se lançaram perante o Senhor, adorando ao Senhor.</p>
+<p><b>19.</b> E levantaram-se os levitas, dos filhos dos kohathitas, e dos filhos dos korathitas, para louvarem ao Senhor Deus d’Israel, com grande voz até ao alto.</p>
+<p><b>20.</b> E pela manhã cedo se levantaram e sairam ao deserto de Tekoa: e, saindo elles, poz-se em pé Josaphat, e disse: Ouvi-me, ó Judah, e vós, moradores de Jerusalem:  Crede no Senhor vosso Deus, e estareis seguros; crede nos seus prophetas, e sereis prosperados.</p>
+<p><b>21.</b> E aconselhou-se com o povo, e ordenou cantores para o Senhor, que louvassem  a Magestade sancta, saindo diante dos armados, e dizendo: Louvae ao Senhor, porque a sua benignidade dura para sempre.</p>
+<p><b>22.</b> E, ao tempo que começaram com jubilo e louvor, o Senhor poz emboscadas  contra os filhos d’Ammon e de Moab, e os das montanhas de Seir, que vieram contra Judah e foram desbaratados.</p>
+<p><b>23.</b> Porque os filhos d’Ammon e de Moab se levantaram contra os moradores das montanhas de Seir, para os destruir e exterminar: e, acabando elles com os moradores de Seir, ajudaram uns aos outros a destruir-se.</p>
+<p><b>24.</b> Entretanto chegou Judah á atalaia do deserto: e olharam para a multidão, e eis que eram corpos mortos, que jaziam em terra, e nenhum escapou.</p>
+<p><b>25.</b> E vieram Josaphat e o seu povo para saquear os seus despojos, e acharam n’elles fazenda e cadaveres em abundancia, assim como vasos preciosos, e tomaram para si tanto, que não podiam levar mais: e tres dias saquearam o despojo, porque era muito.</p>
+<p><b>26.</b> E ao quarto dia se ajuntaram no valle de  Beracha; porque ali louvaram o Senhor; por isso chamaram o nome d’aquelle logar o valle de Beracha, até ao dia d’hoje.</p>
+<p><b>27.</b> Então voltaram todos os homens de Judah e de Jerusalem, e Josaphat á frente d’elles, para virem a Jerusalem com alegria: porque o Senhor os alegrara ácerca  dos seus inimigos.</p>
+<p><b>28.</b> E vieram a Jerusalem com alaudes, e com harpas, e com trombetas, para a casa do Senhor.</p>
+<p><b>29.</b> E veiu o temor  de Deus sobre todos os reinos d’aquellas terras, ouvindo elles que o Senhor havia pelejado contra os inimigos d’Israel.</p>
+<p><b>30.</b> E o reino de Josaphat ficou quieto: e o seu Deus lhe  deu repouso em redor.</p>
+<p><b>31.</b> E Josaphat  reinou sobre Judah: era da edade de trinta e cinco annos quando começou a reinar e vinte e cinco annos reinou em Jerusalem; e era o nome de sua mãe, Azuba, filha de Silhi.</p>
+<p><b>32.</b> E andou no caminho d’Asa, seu pae, e não se desviou d’elle, fazendo o que era recto nos olhos do Senhor.</p>
+<p><b>33.</b> Comtudo os altos se não tiraram,  porque o povo não tinha ainda preparado o seu coração para com o Deus de seus paes.</p>
+<p><b>34.</b> Ora o resto dos successos de Josaphat, assim primeiros, como ultimos, eis que está escripto nas notas de Jehu, filho de Hanani, que lhe fizeram apontar  no livro dos reis de Israel.</p>
+<p><b>35.</b> Porém depois d’isto  Josaphat, rei de Judah, se alliou com Achazias, rei de Israel, que obrou com toda a impiedade.</p>
+<p><b>36.</b> E alliou-se com elle, para fazerem navios que fossem a Tharsis: e fizeram os navios em Esion-geber.</p>
+<p><b>37.</b> Porém Eliezer, filho de Dodava, de Maresa, prophetizou contra Josaphat, dizendo: Porquanto te alliaste com Achazias, o Senhor despedaçou as tuas obras. E os navios  se quebraram, e não poderam ir a Tharsis.</p>
   `
 };
