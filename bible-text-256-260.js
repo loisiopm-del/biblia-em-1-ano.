@@ -1,6 +1,42 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  256: `<h3>Lamentações de Jeremias 1</h3>
+  256: `<h3>Jeremias 52</h3>
+<h4>O cerco, tomada e destruição de Jerusalem.</h4>
+<p><b>1.</b> Era Zedekias da edade de vinte e um annos quando começou a reinar, e reinou onze annos em Jerusalem: e o nome de sua mãe era Hamutal, filha de Jeremias, de Libna.</p>
+<p><b>2.</b> E fez o que era mal aos olhos do Senhor, conforme tudo o que fizera Joaquim.</p>
+<p><b>3.</b> Porque succedeu, por causa da ira do Senhor contra Jerusalem e Judah, até que elle os lançou de diante d’elle, que se rebellou Zedekias contra o rei de Babylonia.</p>
+<p><b>4.</b> E aconteceu, no anno nono do seu reinado, no mez decimo, no decimo dia do mez, que veiu Nabucodonozor, rei de Babylonia, contra Jerusalem, elle e todo o seu exercito, e se acamparam contra ella, e levantaram contra ella tranqueiras ao redor.</p>
+<p><b>5.</b> Assim esteve cercada a cidade, até ao anno undecimo do rei Zedekias.</p>
+<p><b>6.</b> No mez quarto, aos nove do mez, quando já a fome prevaleceu na cidade, e o povo da terra não tinha pão,</p>
+<p><b>7.</b> Então a cidade foi arrombada, e todos os homens de guerra fugiram, e sairam da cidade de noite, pelo caminho da porta, entre os dois muros que estavam junto ao jardim do rei (porque os chaldeos estavam contra a cidade ao redor), e foram-se pelo caminho da campina.</p>
+<p><b>8.</b> Porém o exercito dos chaldeos seguiu o rei, e alcançaram a Zedekias nas campinas de Jericó, e todo o seu exercito se espalhou d’elle.</p>
+<p><b>9.</b> E prenderam o rei, e o fizeram subir ao rei de Babylonia, a Ribla, na terra de Hamath, o qual pronunciou juizos contra elle.</p>
+<p><b>10.</b> E o rei de Babylonia degolou os filhos de Zedekias diante dos seus olhos, e tambem degolou a todos os principes de Judah em Ribla.</p>
+<p><b>11.</b> E cegou os olhos a Zedekias, e o atou com duas cadeias de bronze; e o rei de Babylonia o levou a Babylonia, e o poz na casa do carcere até ao dia da sua morte.</p>
+<p><b>12.</b> E no quinto mez, no decimo dia do mez (este era o decimo nono anno do rei Nabucodonozor, rei de Babylonia), veiu Nebuzaradan, capitão da guarda, que assistia na presença do rei de Babylonia, a Jerusalem.</p>
+<p><b>13.</b> E queimou a casa do Senhor, e a casa do rei; e tambem a todas as casas de Jerusalem, e a todas as casas dos grandes queimou a fogo.</p>
+<p><b>14.</b> E todo o exercito dos chaldeos, que estava com o capitão da guarda, derribou a todos os muros de Jerusalem ao redor.</p>
+<p><b>15.</b> E dos mais pobres do povo, e o resto do povo, que deixaram ficar na cidade, e os rebeldes que se haviam passado ao rei de Babylonia, e o resto da multidão, Nebuzaradan, capitão da guarda, levou presos.</p>
+<p><b>16.</b> Mas dos mais pobres da terra deixou Nebuzaradan, capitão da guarda, ficar alguns, para serem vinhateiros e lavradores.</p>
+<p><b>17.</b> Quebraram mais os chaldeos as columnas de bronze, que estavam na casa do Senhor, e as bases, e o mar de bronze, que estavam na casa do Senhor, e levaram todo o bronze para Babylonia.</p>
+<p><b>18.</b> Tambem tomaram os caldeirões, e as pás, e os garfos, e as bacias, e os perfumadores, e todos os vasos de bronze, com que se ministrava.</p>
+<p><b>19.</b> E tomou o capitão da guarda os copos, e os incensarios, e as bacias, e os caldeirões e os castiçaes, e os perfumadores, e as galhetas: assim o que era de puro oiro em oiro, como o que era de prata maciça em prata.</p>
+<p><b>20.</b> As duas columnas, o unico mar, e os doze bois de bronze, que estavam no logar das bases, que fizera o rei Salomão para a casa do Senhor: o bronze d’elles, de todos estes vasos, não tinha peso.</p>
+<p><b>21.</b> Quanto ás columnas, a altura de uma columna era de dezoito covados, e um fio de doze covados a cercava; e era a sua grossura de quatro dedos, e era oca.</p>
+<p><b>22.</b> E havia sobre ella um capitel de bronze, e a altura do capitel era de cinco covados, e a rede e as romãs em roda do capitel tudo era de bronze; e similhante a esta era o da outra columna, com as romãs.</p>
+<p><b>23.</b> E havia noventa e seis romãs em cada banda: as romãs todas eram um cento, em roda da rede.</p>
+<p><b>24.</b> Tomou tambem o capitão da guarda a Seraias, o sacerdote primeiro, e a Sofonias, o sacerdote segundo, e aos tres guardas do umbral da porta.</p>
+<p><b>25.</b> E da cidade tomou a um eunucho que tinha cargo da gente de guerra, e a sete homens dos que viam a face do rei, que se acharam na cidade, como tambem o escrivão-mór do exercito, que registrava o povo da terra para a guerra, e a sessenta homens do povo da terra, que se acharam no meio da cidade.</p>
+<p><b>26.</b> Tomando-os pois Nebuzaradan, capitão da guarda, os trouxe ao rei de Babylonia, a Ribla.</p>
+<p><b>27.</b> E o rei de Babylonia os feriu e os matou em Ribla, na terra de Hamath: assim Judah foi levado da sua terra em captiveiro.</p>
+<p><b>28.</b> Este é o povo que Nabucodonozor levou captivo no setimo anno: tres mil e vinte e tres judeos.</p>
+<p><b>29.</b> No anno decimo oitavo de Nabucodonozor levou elle em captiveiro de Jerusalem oitocentas e trinta e duas almas.</p>
+<p><b>30.</b> No anno vinte e tres de Nabucodonozor, levou Nebuzaradan, capitão da guarda, em captiveiro dos judeos, setecentas e quarenta e cinco almas: todas as almas são quatro mil e seiscentas.</p>
+<p><b>31.</b> Succedeu pois no anno trigesimo setimo do captiveiro de Joaquim, rei de Judah, no mez duodecimo, aos vinte e cinco do mez, que exalçou Evil-merodach, rei de Babylonia, no anno primeiro do seu reinado, a cabeça de Joaquim, rei de Judah, e o tirou da casa da prisão;</p>
+<p><b>32.</b> E fallou com elle benignamente, e poz o seu throno acima dos thronos dos reis que estavam com elle em Babylonia;</p>
+<p><b>33.</b> E lhe mudou os vestidos da sua prisão; e comeu pão sempre na sua presença, todos os dias da sua vida.</p>
+<p><b>34.</b> E, quanto á sua pitança, foi-lhe dada pitança ordinaria do rei de Babylonia, porção quotidiana, no seu dia, até o dia da sua morte, todos os dias da sua vida.</p>
+<h3>Lamentações de Jeremias 1</h3>
 <h4>A humilhação de Jerusalem; os peccados e afflicções do povo.</h4>
 <p>ALEPH.</p>
 <p><b>1.</b> Como assim solitaria está assentada aquella cidade, d’antes tão populosa! tornou-se como viuva; a que foi grande entre as nações, como a princeza entre as provincias, tornou-se tributaria!</p>
@@ -91,8 +127,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p>SCHIN.</p>
 <p><b>21.</b> Jazem em terra pelas ruas o moço e o velho, as minhas virgens e os meus mancebos vieram a cair á espada: tu os mataste no dia da tua ira; degolaste e não te apiedaste.</p>
 <p>TAU.</p>
-<p><b>22.</b> Convocaste os meus temores em redor como n’um dia de solemnidade; nem houve alguem no dia da ira do Senhor que escapasse, nem quem ficasse: aos que trouxe nas mãos e sustentei o meu inimigo os consumiu.</p>
-<h3>Lamentações de Jeremias 3</h3>
+<p><b>22.</b> Convocaste os meus temores em redor como n’um dia de solemnidade; nem houve alguem no dia da ira do Senhor que escapasse, nem quem ficasse: aos que trouxe nas mãos e sustentei o meu inimigo os consumiu.</p>`,
+  257: `<h3>Lamentações de Jeremias 3</h3>
 <h4>A tristeza de Jeremias; elle convida o povo a reconhecer o seu peccado, e a voltar para Deus para obter misericordia.</h4>
 <p>ALEPH.</p>
 <p><b>1.</b> Eu sou aquelle homem que viu a afflicção pela vara do seu furor.</p>
@@ -181,8 +217,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p>TAU.</p>
 <p><b>64.</b> Rende-lhes recompensa, Senhor, conforme a obra das suas mãos.</p>
 <p><b>65.</b> Dá-lhes ancia de coração, maldição tua sobre elles.</p>
-<p><b>66.</b> Na tua ira persegue-os, e desfal-os de debaixo dos céus do Senhor.</p>`,
-  257: `<h3>Lamentações de Jeremias 4</h3>
+<p><b>66.</b> Na tua ira persegue-os, e desfal-os de debaixo dos céus do Senhor.</p>
+<h3>Lamentações de Jeremias 4</h3>
 <h4>As grandes afflicções de varias classes de pessoas.</h4>
 <p>ALEPH.</p>
 <p><b>1.</b> Como se escureceu o oiro! como se mudou o oiro fino e bom! como estão espalhadas as pedras do sanctuario ao canto de todas as ruas!</p>
@@ -251,8 +287,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>19.</b> Tu, Senhor, permaneces eternamente, e o teu throno de geração em geração.</p>
 <p><b>20.</b> Porque te esquecerias de nós para sempre? porque nos desampararias tanto tempo?</p>
 <p><b>21.</b> Converte-nos, Senhor, a ti, e nos converteremos: renova os nossos dias como d’antes.</p>
-<p><b>22.</b> Porque nos rejeitarias totalmente? te enfurecerias contra nós em tão grande maneira?</p>
-<h3>Ezequiel 1</h3>
+<p><b>22.</b> Porque nos rejeitarias totalmente? te enfurecerias contra nós em tão grande maneira?</p>`,
+  258: `<h3>Ezequiel 1</h3>
 <h4>A primeira visão dos cherubins.</h4>
 <p><b>1.</b> E aconteceu que aos trinta annos, no quarto mez, no dia quinto do mez, estando eu no meio dos captivos, junto ao rio Chebar, se abriram os céus, e eu vi visões de Deus.</p>
 <p><b>2.</b> No quinto dia do mez (que foi no quinto anno do captiveiro do rei Joachim),</p>
@@ -281,8 +317,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>25.</b> E ouviu-se uma voz por cima do firmamento, que ficava por cima das suas cabeças: parando elles, abaixavam as suas azas.</p>
 <p><b>26.</b> E por cima do firmamento, que ficava por cima das suas cabeças, havia uma similhança de throno, como d’uma saphira; e sobre a similhança do throno uma similhança ao aspecto d’um homem, que estava por cima, sobre elle.</p>
 <p><b>27.</b> E vi como a côr de ambar, como o aspecto do fogo pelo interior d’elle, desde o aspecto dos seus lombos, e d’ahi para cima; e, desde o aspecto dos seus lombos e d’ahi para baixo, vi como a similhança do fogo, e um resplandor ao redor d’elle.</p>
-<p><b>28.</b> Como o aspecto do arco que apparece na nuvem no dia da chuva, assim era o aspecto do resplandor em redor: este era o aspecto da similhança da gloria do Senhor: e, vendo-a eu, cahi sobre o meu rosto, e ouvi a voz de quem fallava.</p>`,
-  258: `<h3>Ezequiel 2</h3>
+<p><b>28.</b> Como o aspecto do arco que apparece na nuvem no dia da chuva, assim era o aspecto do resplandor em redor: este era o aspecto da similhança da gloria do Senhor: e, vendo-a eu, cahi sobre o meu rosto, e ouvi a voz de quem fallava.</p>
+<h3>Ezequiel 2</h3>
 <h4>A vocação de Ezequiel. Visão do rolo de livro.</h4>
 <p><b>1.</b> E disse-me: Filho do homem, põe-te sobre os teus pés, e fallarei comtigo.</p>
 <p><b>2.</b> Então entrou em mim o espirito, fallando elle comigo, que me poz sobre os meus pés, e ouvi o que me fallava.</p>
@@ -322,8 +358,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Então entrou em mim o espirito, e me poz sobre os meus pés, e fallou comigo, e me disse: Entra, encerra-te dentro da tua casa.</p>
 <p><b>25.</b> Porque tu, ó filho do homem, eis que porão cordas sobre ti, e te ligarão com ellas: não sairás pois ao meio d’elles.</p>
 <p><b>26.</b> E eu farei que a tua lingua se pegue ao teu paladar, e ficarás mudo, e não lhes servirás de varão que reprehenda; porque casa rebelde são elles.</p>
-<p><b>27.</b> Mas, quando eu fallar comtigo, abrirei a tua bocca, e lhes dirás: Assim diz o Senhor: Quem ouvir ouça, e quem deixar de ouvir, deixe; porque casa rebelde são elles.</p>
-<h3>Ezequiel 4</h3>
+<p><b>27.</b> Mas, quando eu fallar comtigo, abrirei a tua bocca, e lhes dirás: Assim diz o Senhor: Quem ouvir ouça, e quem deixar de ouvir, deixe; porque casa rebelde são elles.</p>`,
+  259: `<h3>Ezequiel 4</h3>
 <h4>Predicção do cerco de Jerusalem.</h4>
 <p><b>1.</b> Tu pois, ó filho do homem, toma um tijolo, e pôl-o-has diante de ti, e grava n’elle a cidade de Jerusalem.</p>
 <p><b>2.</b> E põe contra ella um cerco, e edifica contra ella uma fortificação, e levanta contra ella uma tranqueira, e põe contra ella arraiaes, e põe-lhe vaevens em redor.</p>
@@ -341,8 +377,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Então disse eu: Ah! Senhor, Senhor! eis que a minha alma não foi contaminada, porque nunca comi coisa morta, nem despedaçada, desde a minha mocidade até agora: nem carne abominavel entrou na minha bocca.</p>
 <p><b>15.</b> E disse-me: Vê, tenho-te dado bosta de vaccas, em logar de esterco de homem; e com ella prepararás o teu pão.</p>
 <p><b>16.</b> Então me disse: Filho do homem, eis que eu quebranto o sustento de pão em Jerusalem, e comerão o pão por peso, e com desgosto; e a agua beberão por medida, e com espanto;</p>
-<p><b>17.</b> Para que o pão e a agua lhes falte, e se espantem uns com os outros, e se consumam nas suas maldades.</p>`,
-  259: `<h3>Ezequiel 5</h3>
+<p><b>17.</b> Para que o pão e a agua lhes falte, e se espantem uns com os outros, e se consumam nas suas maldades.</p>
+<h3>Ezequiel 5</h3>
 <p><b>1.</b> E tu, ó filho do homem, toma uma faca aguda, uma navalha de barbeiro, e tomal-a-has, e a farás passar por cima da tua cabeça e da tua barba: então tomarás uma balança, e repartirás os cabellos.</p>
 <p><b>2.</b> A terça parte queimarás no fogo, no meio da cidade, quando se cumprirem os dias do cerco: então tomarás outra terça parte, e feril-a-has com uma espada ao redor d’ella; e a outra terça parte espalharás ao vento; porque desembainharei a espada atraz d’elles.</p>
 <p><b>3.</b> Tambem tomarás d’elles um pequeno numero, e atal-os-has nas bordas do teu vestido.</p>
@@ -375,8 +411,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> Assim diz o Senhor JEHOVAH: Bate com a mão, e pateia com o teu pé, e dize: Ah, por todas as abominações das maldades da casa d’Israel! porque cairão á espada, e de fome, e de peste.</p>
 <p><b>12.</b> O que estiver longe morrerá de peste, e o que está perto cairá á espada; e o que ficar de resto e cercado morrerá de fome: e cumprirei o meu furor contra elles.</p>
 <p><b>13.</b> Então sabereis que eu sou o Senhor, quando estiverem os seus traspassados no meio dos seus idolos, em redor dos seus altares, em todo o outeiro alto, em todos os cumes dos montes, e debaixo de toda a arvore verde, e debaixo de todo o carvalho espesso, no logar onde offereciam perfume de cheiro suave a todos os seus idolos.</p>
-<p><b>14.</b> E estenderei a minha mão sobre elles, e farei a terra assolada, e mais assolada do que o deserto da banda de Diblath, em todas as suas habitações: e saberão que eu sou o Senhor.</p>
-<h3>Ezequiel 7</h3>
+<p><b>14.</b> E estenderei a minha mão sobre elles, e farei a terra assolada, e mais assolada do que o deserto da banda de Diblath, em todas as suas habitações: e saberão que eu sou o Senhor.</p>`,
+  260: `<h3>Ezequiel 7</h3>
 <h4>O fim vem! O fim vem!</h4>
 <p><b>1.</b> Depois veiu a palavra do Senhor a mim, dizendo:</p>
 <p><b>2.</b> E tu, ó filho do homem, assim diz o Senhor JEHOVAH ácerca da terra d’Israel: Vem o fim, o fim vem sobre os quatro cantos da terra.</p>
@@ -404,8 +440,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E farei vir os pessimos de entre as nações, e possuirão as suas casas: e farei cessar a arrogancia dos valentes, e os que os sanctificam serão profanados.</p>
 <p><b>25.</b> Vem a destruição, e buscarão a paz, porém não a ha.</p>
 <p><b>26.</b> Miseria sobre miseria virá, e se levantará rumor sobre rumor: então buscarão do propheta uma visão, porém do sacerdote perecerá a lei como tambem dos anciãos o conselho.</p>
-<p><b>27.</b> O rei lamentará, e o principe se vestirá de assolação, e as mãos do povo da terra se conturbarão; conforme o seu caminho lhes farei, e com os seus juizos os julgarei; e saberão que eu sou o Senhor.</p>`,
-  260: `<h3>Ezequiel 8</h3>
+<p><b>27.</b> O rei lamentará, e o principe se vestirá de assolação, e as mãos do povo da terra se conturbarão; conforme o seu caminho lhes farei, e com os seus juizos os julgarei; e saberão que eu sou o Senhor.</p>
+<h3>Ezequiel 8</h3>
 <h4>As abominações no sanctuario.</h4>
 <p><b>1.</b> Succedeu pois, no sexto anno, no mez sexto, no quinto dia do mez, estando eu assentado na minha casa, e os anciãos de Judah assentados diante de mim, que ali a mão do Senhor JEHOVAH caiu sobre mim.</p>
 <p><b>2.</b> E olhei, e eis uma similhança como aspecto de fogo; desde o aspecto dos seus lombos, e d’ahi para baixo, era fogo; e dos seus lombos e d’ahi para cima como aspecto de um resplandor como de côr de ambar;</p>
@@ -437,29 +473,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> Succedeu pois que, havendo-os ferido, e ficando eu de resto, cahi sobre a minha face, e clamei, e disse: Ah! Senhor JEHOVAH! dar-se-ha caso que destruas todo o restante de Israel, derramando a tua indignação sobre Jerusalem?</p>
 <p><b>9.</b> Então me disse: A maldade da casa de Israel e de Judah é grandissima, e a terra se encheu de sangue e a cidade se encheu de perversidade; porque dizem: O Senhor deixou a terra, e o Senhor não vê.</p>
 <p><b>10.</b> Pois tambem, emquanto a mim, não poupará o meu olho, nem me compadecerei: sobre a cabeça d’elles farei recair o seu caminho.</p>
-<p><b>11.</b> E eis que o homem que estava vestido de linho, a cuja cinta estava o tinteiro, tornou com a resposta, dizendo: Fiz como me mandaste.</p>
-<h3>Ezequiel 10</h3>
-<h4>A segunda visão dos cherubins.</h4>
-<p><b>1.</b> Depois olhei, e eis que no firmamento, que estava por cima da cabeça dos cherubins, appareceu sobre elles como uma pedra de safira, como o aspecto da similhança d’um throno.</p>
-<p><b>2.</b> E fallou ao homem vestido de linho, dizendo: Vae por entre as rodas, até debaixo do cherubim, e enche os punhos de brazas accesas d’entre os cherubins, e espalha-as sobre a cidade. E elle entrou á minha vista.</p>
-<p><b>3.</b> E os cherubins estavam ao lado direito da casa, quando entrou aquelle homem; e uma nuvem encheu o atrio interior.</p>
-<p><b>4.</b> Então se levantou a gloria do Senhor de sobre o cherubim para o umbral da casa; e encheu-se a casa d’uma nuvem, e o atrio se encheu do resplandor da gloria do Senhor.</p>
-<p><b>5.</b> E o estrondo das azas dos cherubins se ouviu até ao atrio exterior, como a voz do Deus Todo-poderoso, quando falla.</p>
-<p><b>6.</b> Succedeu pois que, dando elle ordem ao homem vestido de linho, dizendo: Toma fogo d’entre as rodas, d’entre os cherubins, entrou elle, e se poz junto ás rodas.</p>
-<p><b>7.</b> Então estendeu um cherubim a sua mão de entre os cherubins para o fogo que estava entre os cherubins; e o tomou, e o poz nas mãos do que estava vestido de linho; o qual o tomou, e saiu.</p>
-<p><b>8.</b> E appareceu nos cherubins uma similhança de mão de homem debaixo das suas azas.</p>
-<p><b>9.</b> Então olhei, e eis quatro rodas junto aos cherubins, uma roda junto a um cherubim, e outra roda junto a outro cherubim; e o aspecto das rodas era como côr de pedra de turqueza.</p>
-<p><b>10.</b> E, quanto ao seu aspecto, as quatro tinham uma mesma similhança; como se estivera uma roda no meio d’outra roda.</p>
-<p><b>11.</b> Andando estes, andavam est’ outras pelos quatro lados d’elles; não se viravam quando andavam, mas para o logar para onde olhava a cabeça para esse andavam; não se viravam quando andavam.</p>
-<p><b>12.</b> E todo o seu corpo, e as suas costas, e as suas mãos, e as suas azas, e as rodas, as rodas que os quatro tinham, estavam cheias d’olhos em redor.</p>
-<p><b>13.</b> E, quanto ás rodas, a ellas se lhes chamou a meus ouvidos Galgal.</p>
-<p><b>14.</b> E cada um tinha quatro rostos: o rosto do primeiro era rosto de cherubim, e o rosto do segundo rosto de homem, e do terceiro era rosto de leão, e do quarto rosto de aguia.</p>
-<p><b>15.</b> E os cherubins se elevaram ao alto: estes são os mesmos animaes que vi junto ao rio de Chebar.</p>
-<p><b>16.</b> E, andando os cherubins, andavam as rodas juntamente com elles; e, levantando os cherubins as suas azas, para se elevarem de sobre a terra, tambem as rodas não se separavam d’elles.</p>
-<p><b>17.</b> Parando elles, paravam ellas; e, elevando-se elles, elevavam-se ellas, porque o espirito de vida estava n’ellas.</p>
-<p><b>18.</b> Então saiu a gloria do Senhor de sobre o umbral da casa do Senhor, e parou sobre os cherubins.</p>
-<p><b>19.</b> E os cherubins alçaram as suas azas, e se elevaram da terra aos meus olhos, quando sairam; e as rodas os acompanhavam: e cada um parou á entrada da porta oriental da casa do Senhor; e a gloria do Deus de Israel estava em cima sobre elles.</p>
-<p><b>20.</b> Estes são os animaes que vi debaixo do Deus de Israel, junto ao rio de Chebar, e conheci que eram cherubins.</p>
-<p><b>21.</b> Cada um tinha quatro rostos e cada um quatro azas, e a similhança de mãos de homem debaixo das suas azas.</p>
-<p><b>22.</b> E a similhança dos seus rostos era a dos rostos que eu tinha visto junto ao rio de Chebar, o aspecto d’elles e elles mesmos: cada um andava ao direito do seu rosto.</p>`
+<p><b>11.</b> E eis que o homem que estava vestido de linho, a cuja cinta estava o tinteiro, tornou com a resposta, dizendo: Fiz como me mandaste.</p>`
 });
