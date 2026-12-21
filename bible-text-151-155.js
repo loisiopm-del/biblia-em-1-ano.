@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  151: `<h3>Psalmo 4</h3>
+151: `<h3>Psalmo 4</h3>
 <h4>David ora a Deus na sua angustia.</h4>
 <p><b>1.</b> Ouve-me; quando eu clamo, ó Deus da minha justiça, na angustia me déste largueza; tem misericordia de mim e ouve a minha oração.</p>
 <p><b>2.</b> Filhos dos homens, até quando convertereis a minha gloria em infamia? até quando amareis a vaidade e buscareis a mentira? (Selah).</p>
@@ -36,7 +36,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> Apartae-vos de mim todos os que obraes a iniquidade; porque o Senhor já ouviu a voz do meu pranto.</p>
 <p><b>9.</b> O Senhor já ouviu a minha supplica; o Senhor acceitará a minha oração.</p>
 <p><b>10.</b> Envergonhem-se e perturbem-se todos os meus inimigos; tornem atraz e envergonhem-se n’um momento.</p>`,
-  152: `<h3>Psalmo 7</h3>
+152: `<h3>Psalmo 7</h3>
 <h4>David confia em Deus e protesta a sua innocencia.</h4>
 <p><b>1.</b> Senhor, meu Deus, em ti confio: salva-me de todos os que me perseguem, e livra-me;</p>
 <p><b>2.</b> Para que elle não arrebate a minha alma, como leão, despedaçando-a, sem que haja quem a livre;</p>
@@ -88,7 +88,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> Porque o necessitado não será esquecido para sempre, nem a expectação dos miseraveis perecerá perpetuamente.</p>
 <p><b>19.</b> Levanta-te, Senhor; não prevaleça o homem; sejam julgadas as gentes diante da tua face.</p>
 <p><b>20.</b> Põe-os em medo, Senhor, para que saibam as nações que não são mais do que homens (Selah).</p>`,
-  153: `<h3>Psalmo 10</h3>
+153: `<h3>Psalmo 10</h3>
 <h4>A audacia dos perseguidores, e o refugio em Deus.</h4>
 <p><b>1.</b> Porque estás ao longe, Senhor? Porque te escondes nos tempos de angustia?</p>
 <p><b>2.</b> Os impios na sua arrogancia perseguem furiosamente o miseravel; sejam apanhados nas ciladas que machinaram.</p>
@@ -127,7 +127,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>6.</b> As palavras do Senhor são palavras puras, como prata refinada em fornalha de barro, purificada sete vezes.</p>
 <p><b>7.</b> Tu os guardarás, Senhor; d’esta geração os livrarás para sempre.</p>
 <p><b>8.</b> Os impios andam cercando, emquanto os mais vis dos filhos dos homens são exaltados.</p>`,
-  154: `<h3>Psalmo 13</h3>
+154: `<h3>Psalmo 13</h3>
 <h4>David, na sua extrema tristeza, recorre a Deus e confia n’elle.</h4>
 <p><b>1.</b> Até quando te esquecerás de mim, Senhor? para sempre? até quando esconderás de mim o teu rosto?</p>
 <p><b>2.</b> Até quando consultarei com a minha alma, tendo tristeza no meu coração cada dia? Até quando se exaltará sobre mim o meu inimigo?</p>
@@ -151,7 +151,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>3.</b> Aquelle que não murmura com a sua lingua, nem faz mal ao seu proximo, nem acceita nenhum opprobrio contra o seu proximo.</p>
 <p><b>4.</b> Em cujos olhos o reprobo é desprezado; mas honra aos que temem ao Senhor. Aquelle que jura com damno seu, e comtudo não muda.</p>
 <p><b>5.</b> Aquelle que não dá o seu dinheiro á usura, nem recebe peitas contra o innocente: quem faz isto nunca será abalado.</p>`,
-  155: `<h3>Psalmo 16</h3>
+155: `<h3>Psalmo 16</h3>
 <h4>A confiança e felicidade do crente e a certeza da vida eterna.</h4>
 <p><b>1.</b> Guarda-me, ó Deus, porque em ti confio.</p>
 <p><b>2.</b> A minha alma disse ao Senhor: Tu és o meu Senhor, a minha bondade não chega á tua presença,</p>
