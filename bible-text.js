@@ -11782,5 +11782,259 @@ window.BIBLE_READINGS = {
 <p><b>28.</b> E morreu  n’uma boa velhice, cheio de dias, riquezas e gloria: e Salomão seu filho, reinou em seu logar.</p>
 <p><b>29.</b> Os successos pois do rei David, assim os primeiros como os ultimos, eis que estão escriptos nas chronicas de Samuel, o vidente, e nas chronicas do propheta Nathan, e nas chronicas de Gad, o vidente;</p>
 <p><b>30.</b> Juntamente com todo o seu reino e o seu poder;  e os tempos que passaram sobre elle, e sobre Israel, e sobre todos os reinos d’aquellas terras.</p>
+  `,
+  114: `
+<h3>2 Crônicas 1</h3>
+<h4>Salomão offerece sacrificios.</h4>
+<p><b>1.</b> E Salomão,  filho de David, se esforçou no seu reino; e o Senhor seu Deus era com elle, e o magnificou grandemente.</p>
+<p><b>2.</b> E fallou Salomão a todo o Israel, aos capitães  de milhares e das centenas, e aos juizes, e a todos os principes em todo o Israel, chefes dos paes.</p>
+<p><b>3.</b> E foram Salomão e toda a congregação com elle ao alto que estava em  Gibeon; porque ali estava a tenda da congregação de Deus, que Moysés, servo do Senhor, tinha feito no deserto.</p>
+<p><b>4.</b> Mas David tinha feito  subir a arca de Deus de Kiriath-jearim ao logar que David lhe tinha preparado; porque lhe tinha armado uma tenda em Jerusalem.</p>
+<p><b>5.</b> Tambem o altar de  cobre que tinha feito Besaleel, filho d’Uri, filho d’Hur, estava ali diante do tabernaculo do Senhor: e Salomão e a congregação  o visitavam.</p>
+<p><b>6.</b> E Salomão offereceu ali sacrificios perante o Senhor, sobre o altar de cobre que estava na tenda da congregação,  e offereceu sobre elle mil holocaustos.</p>
+<h4>Salomão pede a Deus sabedoria.</h4>
+<p><b>7.</b> N’aquella  mesma noite Deus appareceu a Salomão, e disse-lhe: Pede o que quizeres que eu te dê.</p>
+<p><b>8.</b> E Salomão disse a Deus: Tu usaste de grande beneficencia com meu pae David: e a mim me fizeste  rei em seu logar.</p>
+<p><b>9.</b> Agora pois, ó Senhor Deus, confirme-se a tua palavra, dada a meu pae David;  porque tu me fizeste reinar sobre um povo numeroso como o pó da terra.</p>
+<p><b>10.</b> Dá-me  pois agora sabedoria e conhecimento, para que possa sair e entrar perante este povo: porque quem poderia julgar a este teu tão grande povo?</p>
+<p><b>11.</b> Então Deus  disse a Salomão: Porquanto houve isto no teu coração, e não pediste riquezas, fazenda, ou honra, nem a morte dos que te aborrecem, nem tão pouco pediste muitos dias de vida, mas pediste para ti sabedoria e conhecimento, para poderes julgar a meu povo, sobre o qual te puz rei,</p>
+<p><b>12.</b> Sabedoria e conhecimento te são dados: e te darei  riquezas, e fazenda, e honra, qual nenhuns reis antes de ti tiveram: e depois de ti taes não haverá.</p>
+<h4>As forças e as riquezas de Salomão.</h4>
+<p><b>13.</b> Assim Salomão veiu a Jerusalem, do alto que está em Gibeon, de diante da tenda da congregação: e reinou sobre Israel.</p>
+<p><b>14.</b> E Salomão ajuntou  carros e cavalleiros, e teve mil e quatrocentos carros, e doze mil cavalleiros: e pôl-os nas cidades dos carros, e junto ao rei em Jerusalem.</p>
+<p><b>15.</b> E fez o rei que  houvesse oiro e prata em Jerusalem como pedras: e cedros em tanta abundancia como  figueiras bravas que ha pelas campinas.</p>
+<p><b>16.</b> E os cavallos,  que tinha Salomão, se traziam do Egypto, e,  quanto ao fio de linho os mercadores do rei tomavam o fio de linho por um certo preço.</p>
+<p><b>17.</b> E faziam subir e sair do Egypto cada carro por seiscentos siclos de prata, e cada cavallo por cento e cincoenta; e assim por meio d’elles os tiravam para todos os reis dos hetheos, e para os reis da Syria.</p>
+<h3>2 Crônicas 2</h3>
+<h4>Salomão pede a Hirão, rei de Tyro, que o ajude na construcção do templo.</h4>
+<p><b>1.</b> E determinou  Salomão edificar uma casa ao nome do Senhor, como tambem uma casa para o seu reino.</p>
+<p><b>2.</b> E contou Salomão  setenta mil homens de carga, e oitenta mil, que cortassem na montanha; e tres mil e seiscentos inspectores sobre elles.</p>
+<p><b>3.</b> E Salomão enviou a Hurão, rei de Tyro, dizendo:  Como usaste com David meu pae, e lhe mandaste cedros, para edificar-se uma casa em que morasse, assim tambem usa comigo.</p>
+<p><b>4.</b> Eis-que estou  para edificar uma casa ao nome do Senhor meu Deus, para lhe consagrar, para queimar perante elle incenso aromatico, e para o pão continuo da proposição, e para os holocaustos da manhã e da tarde, para  os sabbados, e para as luas novas, e para as festividades do Senhor nosso Deus: o que é perpetuamente a obrigação d’Israel.</p>
+<p><b>5.</b> E a casa que estou para edificar ha de ser grande; porque o nosso Deus é maior do que todos os deuses.</p>
+<p><b>6.</b> Porém  quem teria a força, para lhe edificar uma casa? visto que os céus e até os céus dos céus o não podem conter: e quem sou eu, que lhe edificasse casa, salvo para queimar incenso perante elle?</p>
+<p><b>7.</b> Manda-me pois agora um homem sabio para obrar em oiro, e em prata, e em bronze, e em ferro, e em purpura, e em carmezim, e em azul; e que saiba lavrar ao buril, juntamente com os sabios que estão comigo em Judah e em Jerusalem,  os quaes David meu pae preparou.</p>
+<p><b>8.</b> Manda-me  tambem madeira de cedros, faias, e  algums do Libano; porque bem sei eu que os teus servos sabem cortar madeira no Libano; e eis-que os meus servos estarão com os teus servos.</p>
+<p><b>9.</b> E isso para prepararem muita madeira; porque a casa que estou para fazer ha de ser grande e maravilhosa.</p>
+<p><b>10.</b> E  eis-que a teus servos, os cortadores, que cortarem a madeira, darei vinte mil coros de trigo malhado, e vinte mil coros de cevada, e vinte mil batos de vinho, e vinte mil batos d’azeite.</p>
+<p><b>11.</b> E Hurão, rei de Tyro, respondeu por escripto, e enviou a Salomão, dizendo: Porquanto o Senhor ama  o seu povo, te poz sobre elle rei.</p>
+<p><b>12.</b> Disse mais Hurão; Bemdito seja  o Senhor Deus d’Israel, que fez os céus e a terra; o que deu ao rei David um filho sabio, de grande prudencia e entendimento, que edifique casa ao Senhor, e para o seu reino.</p>
+<p><b>13.</b> Agora pois envio um homem sabio de grande entendimento, a saber  Hurão Abihu,</p>
+<p><b>14.</b> Filho  d’uma mulher das filhas de Dan, e cujo pae foi homem de Tyro; este sabe lavrar em oiro, e em prata, em bronze, em ferro, em pedras e em madeira, em purpura, em azul, e em linho fino, e em carmezim, e é capaz para toda a obra do buril, e para todas as engenhosas invenções, qualquer coisa que se lhe propuzer, juntamente com os teus sabios, e os sabios de David, meu senhor, teu pae.</p>
+<p><b>15.</b> Agora pois,  meu senhor, mande para os seus servos o trigo, e a cevada, e o azeite, e o vinho, de que fallou.</p>
+<p><b>16.</b> E nós  cortaremos tanta madeira no Libano, quanta houveres mister, e t’a traremos em jangadas pelo mar a Japho, e tu a farás subir a Jerusalem.</p>
+<p><b>17.</b> E Salomão  contou a todos os homens estranhos, que havia na terra d’Israel, conforme a conta  com que os contara David seu pae: e acharam-se cento e cincoenta e tres mil e seiscentos.</p>
+<p><b>18.</b> E fez d’elles setenta mil carreteiros, e oitenta mil cortadores na montanha: como tambem tres mil e seiscentos inspectores, para fazerem trabalhar o povo.</p>
+<h3>2 Crônicas 3</h3>
+<h4>A construcção do templo começa.</h4>
+<p><b>1.</b> E começou Salomão  a edificar a casa do Senhor em Jerusalem, no monte de Moria, onde o Senhor se tinha mostrado a David seu pae, no logar que David tinha preparado na  eira d’Ornan, jebuseo.</p>
+<p><b>2.</b> E começou a edificar no segundo mez, no dia segundo, no anno quarto do seu reinado.</p>
+<p><b>3.</b> E estes foram os fundamentos  que Salomão poz para edificar a casa de Deus: o comprimento em covados, segundo a medida primeira, de sessenta covados, e a largura de vinte covados.</p>
+<p><b>4.</b> E o alpendre,  que estava na frente, de comprimento segundo a largura da casa, era de vinte covados, e a altura de cento e vinte: o que dentro cobriu com oiro puro.</p>
+<p><b>5.</b> E a casa grande cobriu  com madeira de faia; e então a cobriu com oiro fino: e fez sobre ella palmas e cadeias.</p>
+<p><b>6.</b> Tambem a casa adornou de pedras preciosas para ornamento: e o oiro era oiro de Parvaim.</p>
+<p><b>7.</b> Tambem na casa cobriu as traves, os umbraes, e as suas paredes, e as suas portas, com oiro: e lavrou cherubins nas paredes.</p>
+<p><b>8.</b> Fez mais a casa  da sanctidade das sanctidades, cujo comprimento, segundo a largura da casa, era de vinte covados, e a sua largura de vinte covados: e cobriu-a de oiro fino, do peso de seiscentos talentos.</p>
+<p><b>9.</b> O peso dos pregos era de cincoenta siclos d’oiro: e os cenaculos cobriu d’oiro.</p>
+<h4>Os dois cherubins.</h4>
+<p><b>10.</b> Tambem fez  na casa da sanctidade das sanctidades dois cherubins  de feição d’andantes, e cobriu-os d’oiro.</p>
+<p><b>11.</b> E, quanto ás azas dos cherubins, o seu comprimento era de vinte covados; a aza d’um d’elles de cinco covados, e tocava na parede da casa; e a outra aza de cinco covados, e tocava na aza do outro cherubim.</p>
+<p><b>12.</b> Tambem a aza do outro cherubim era de cinco covados, e tocava na parede da casa: era tambem a outra aza de cinco covados, e estava pegada á aza do outro cherubim.</p>
+<p><b>13.</b> E as azas d’estes cherubins se estendiam vinte covados: e estavam postos em pé, e os seus rostos virados para a casa.</p>
+<p><b>14.</b> Tambem fez o véu  de azul, e purpura, e carmezim, e linho fino: e poz sobre elle cherubins.</p>
+<p><b>15.</b> Fez tambem diante da casa duas columnas  de trinta e cinco covados d’altura; e o capitel, que estava sobre cada uma, era de cinco covados.</p>
+<p><b>16.</b> Tambem fez as cadeias, como no oraculo, e as poz sobre as cabeças das columnas; fez tambem cem romãs, as quaes poz entre as cadeias.</p>
+<p><b>17.</b> E levantou as  columnas diante do templo, uma á direita, e outra á esquerda; e chamou o nome da que estava á direita  Jachin, e o nome da que estava á esquerda Boaz.</p>
+<h3>2 Crônicas 4</h3>
+<h4>O altar e o mar de bronze.</h4>
+<p><b>1.</b> Tambem fez  um altar de metal de vinte covados de comprimento, e de vinte covados de largura, e de dez covados d’altura.</p>
+<p><b>2.</b> Fez tambem  o mar de fundição, de dez covados d’uma borda até a outra, redondo ao redor, e de cinco covados d’alto; cingia-o em roda um cordão de trinta covados.</p>
+<p><b>3.</b> E por baixo  d’elle havia figuras de bois, que ao redor o cingiam, e por dez covados cercavam aquelle mar ao redor: e tinha duas carreiras de bois, fundidos na sua fundição.</p>
+<p><b>4.</b> E estava sobre doze bois, tres que olhavam para o norte, e tres que olhavam para o occidente, e tres que olhavam para o sul, e tres que olhavam para o oriente; e o mar estava posto sobre elles: e as suas partes posteriores eram para a banda de dentro.</p>
+<p><b>5.</b> E tinha um palmo de grossura, e a sua borda foi feita como a borda d’um copo, ou como uma flôr de lis, da capacidade de tres mil batos.</p>
+<p><b>6.</b> Tambem fez  dez pias; e poz cinco á direita, e cinco á esquerda, para lavarem n’ellas; o que pertencia ao holocausto o lavavam n’ellas: porém o mar era para que os sacerdotes se lavassem n’elle.</p>
+<p><b>7.</b> Fez  tambem dez castiçaes d’oiro, segundo a sua forma, e pôl-os no templo, cinco á direita, e cinco á esquerda.</p>
+<p><b>8.</b> Tambem fez  dez mesas, e pôl-as no templo, cinco á direita, e cinco á esquerda: tambem fez cem bacias d’oiro.</p>
+<p><b>9.</b> Fez mais  o pateo dos sacerdotes, e o pateo grande: como tambem as portadas para o pateo, e as suas portas cobriu de cobre.</p>
+<p><b>10.</b> E  o mar poz ao lado direito, para a banda do oriente, defronte do sul.</p>
+<p><b>11.</b> Tambem Hurão  fez as caldeiras, e as pás, e as bacias: assim acabou Hurão de fazer a obra, que fazia para o rei Salomão, na casa de Deus.</p>
+<p><b>12.</b> As duas columnas, e os globos, e os dois capiteis  sobre as cabeças das columnas: e as duas redes, para cobrir os dois globos dos capiteis, que estavam sobre a cabeça das columnas.</p>
+<p><b>13.</b> E as quatrocentas  romãs para as duas redes: duas carreiras de romãs para cada rede, para cobrirem os dois globos dos capiteis que estavam em cima das columnas.</p>
+<p><b>14.</b> Tambem fez  as bases: e as pias poz sobre as bases;</p>
+<p><b>15.</b> Um mar, e os doze bois debaixo d’elle;</p>
+<p><b>16.</b> Similhantemente os potes, e as pás, e os garfos, e todos os seus vasos, fez Hurão Abihu  ao rei Salomão, para a casa do Senhor, de cobre purificado.</p>
+<p><b>17.</b> Na campina  do Jordão os fundiu o rei na terra argillosa, entre Succoth e Zeredatha.</p>
+<p><b>18.</b> E fez Salomão todos  estes vasos em grande abundancia: porque o peso do cobre se não esquadrinhava.</p>
+<p><b>19.</b> Fez  tambem Salomão todos os vasos que eram para a casa de Deus: como tambem o altar d’oiro, e as mesas, sobre as quaes estavam os pães da proposição.</p>
+<p><b>20.</b> E os castiçaes com as suas alampadas d’oiro finissimo, para as accenderem segundo  o costume, perante o oraculo.</p>
+<p><b>21.</b> E as flores,  e as alampadas, e os  espivitadores d’oiro, do mais perfeito oiro.</p>
+<p><b>22.</b> Como tambem os  garfos, e as bacias, e as  taças, e os incensarios d’oiro finissimo: e quanto á entrada da casa, as suas portas de dentro da sanctidade das sanctidades, e as portas da casa do templo, eram d’oiro.</p>
+  `,
+  115: `
+<h3>2 Crônicas 5</h3>
+<p><b>1.</b> Assim se acabou toda a obra, que Salomão fez para a casa do Senhor, então trouxe  Salomão as coisas consagradas de seu pae David, e a prata, e o oiro, e todos os vasos, e pôl-os entre os thesouros da casa de Deus.</p>
+<h4>A arca é levada para o sanctuario do templo.</h4>
+<p><b>2.</b> Então  Salomão convocou em Jerusalem os anciãos de Israel, e a todos os chefes das tribus, os principes dos paes entre os filhos d’Israel, para fazerem  subir a arca do concerto do Senhor, da cidade de David, que é Sião.</p>
+<p><b>3.</b> E todos os homens  d’Israel se congregaram ao rei na festa, que era no setimo mez.</p>
+<p><b>4.</b> E vieram todos os anciãos d’Israel; e os levitas levantaram a arca.</p>
+<p><b>5.</b> E fizeram subir a arca, e a tenda da congregação, com todos os vasos sagrados, que estavam na tenda: os sacerdotes e os levitas os fizeram subir.</p>
+<p><b>6.</b> Então o rei Salomão, e toda a congregação d’Israel, que se tinha congregado com elle diante da arca, sacrificaram carneiros, e bois, que se não podiam contar, nem numerar, por causa da sua multidão.</p>
+<p><b>7.</b> Assim trouxeram os sacerdotes a arca do concerto do Senhor ao seu logar, ao oraculo da casa, á  sanctidade das sanctidades, até debaixo das azas dos cherubins.</p>
+<p><b>8.</b> Porque os cherubins estendiam ambas as azas sobre o logar da arca, e os cherubins por cima cobriam a arca e os seus varaes.</p>
+<p><b>9.</b> Então os varaes sobresairam para que as pontas dos varaes da arca se vissem perante o oraculo, mas não se vissem de fóra: e esteve ali até o dia d’hoje.</p>
+<p><b>10.</b> Na arca não havia, senão sómente as duas taboas, que Moysés tinha posto junto a  Horeb, quando o Senhor fez concerto com os filhos d’Israel, saindo elles do Egypto.</p>
+<p><b>11.</b> E succedeu que, saindo os sacerdotes do sanctuario (porque todos os sacerdotes, que se acharam, se sanctificaram, sem guardarem as suas turmas.</p>
+<p><b>12.</b> E  os levitas, cantores de todos elles, d’Asaph, d’Heman, de Jeduthun, e de seus filhos, e de seus irmãos, vestidos de linho fino, com cymbalos, e com alaudes, e com harpas, estavam em pé para o oriente do altar; e  com elles até cento e vinte sacerdotes, que tocavam as trombetas),</p>
+<p><b>13.</b> Elles uniformemente tocavam as trombetas, e cantavam para fazerem ouvir uma só voz, bemdizendo e louvando ao Senhor: e levantando elles a voz com trombetas, e cymbalos, e outros instrumentos musicos, e bemdizendo ao Senhor, porque era bom,  porque a sua benignidade durava para sempre, a casa se encheu d’uma nuvem, a saber: a casa do Senhor.</p>
+<p><b>14.</b> E não podiam os sacerdotes ter-se em pé, para ministrar, por causa da nuvem: porque  a gloria do Senhor encheu a casa de Deus.</p>
+<h3>2 Crônicas 6</h3>
+<h4>Salomão abençoa o povo e dá graças ao Deus de Israel.</h4>
+<p><b>1.</b> Então  disse Salomão: O Senhor tem dito que habitaria nas trevas.</p>
+<p><b>2.</b> E eu te tenho edificado uma casa para morada, e um logar para a tua eterna habitação.</p>
+<p><b>3.</b> Então o rei virou o seu rosto, e abençoou a toda a congregação d’Israel, e toda a congregação d’Israel estava em pé.</p>
+<p><b>4.</b> E elle disse: Bemdito seja o Senhor Deus d’Israel, que fallou pela sua bocca a David meu pae; e pelas suas mãos o cumpriu, dizendo:</p>
+<p><b>5.</b> Desde o dia em que tirei a meu povo da terra do Egypto, não escolhi cidade alguma de todas as tribus d’Israel, para edificar n’ella uma casa em que estivesse o meu nome; nem escolhi homem algum para ser chefe do meu povo, Israel.</p>
+<p><b>6.</b> Porém escolhi  a Jerusalem, para que ali estivesse o meu nome; e escolhi a David, para que tivesse cargo do meu povo, Israel.</p>
+<p><b>7.</b> Tambem David  meu pae teve no seu coração o edificar uma casa ao nome do Senhor, Deus d’Israel.</p>
+<p><b>8.</b> Porém o Senhor disse a David meu pae: Porquanto tiveste no teu coração o edificar uma casa ao meu nome, bem fizeste, de ter isto no teu coração.</p>
+<p><b>9.</b> Comtudo tu não edificarás a casa, mas teu filho, que ha de proceder de teus lombos, esse edificará a casa ao meu nome.</p>
+<p><b>10.</b> Assim confirmou o Senhor a sua palavra, que elle fallou; porque eu me levantei em logar de David meu pae, e me assentei sobre o throno d’Israel, como o Senhor disse, e edifiquei a casa ao nome do Senhor, Deus d’Israel.</p>
+<p><b>11.</b> E puz n’ella a arca, em que está o concerto do Senhor  que fez com os filhos d’Israel.</p>
+<h4>A oração de Salomão.</h4>
+<p><b>12.</b> E poz-se  em pé perante o altar do Senhor, defronte de toda a congregação d’Israel, e estendeu as suas mãos.</p>
+<p><b>13.</b> Porque Salomão tinha feito uma base de metal, de cinco covados de comprimento, e de cinco covados de largura, e de tres covados d’altura, e a tinha posto no meio do pateo, e poz-se n’ella em pé, e ajoelhou-se de joelhos em presença de toda a congregação d’Israel, e estendeu as suas mãos para o céu:</p>
+<p><b>14.</b> E disse: Ó Senhor, Deus d’Israel, não ha Deus similhante  a ti, nem nos céus nem na terra; que guardas o concerto e a beneficencia aos teus servos que caminham perante ti de todo o seu coração.</p>
+<p><b>15.</b> Que guardaste  ao teu servo David, meu pae, o que lhe fallaste: porque tu pela tua bocca o disseste, e pela tua mão o cumpriste, como se vê n’este dia.</p>
+<p><b>16.</b> Agora pois, Senhor, Deus d’Israel, guarda ao teu servo David, meu pae, o que fallaste, dizendo: Nunca faltará  de ti varão de diante de mim que se assente sobre o throno d’Israel; tão sómente que teus filhos guardem seu caminho, andando na minha lei, como tu andaste diante de mim.</p>
+<p><b>17.</b> E agora, Senhor Deus d’Israel, verifique-se a tua palavra, que fallaste ao teu servo, a David.</p>
+<p><b>18.</b> Mas verdadeiramente habitará Deus com os homens na terra? eis que  os céus e o céu dos céus não te podem conter, quanto menos esta casa que tenho edificado?</p>
+<p><b>19.</b> Attende pois á oração do teu servo, e á sua supplica, ó Senhor meu Deus: para ouvires o clamor, e a oração, que o teu servo ora perante ti.</p>
+<p><b>20.</b> Que os teus olhos estejam dia e noite abertos sobre este logar, de que disseste que ali porias o teu nome; para ouvires a oração que o teu servo orar n’este logar.</p>
+<p><b>21.</b> Ouve pois as supplicas do teu servo, e do teu povo Israel, que orarem n’este logar; e ouve tu do logar da tua habitação, desde os céus; ouve pois, e perdoa.</p>
+<p><b>22.</b> Quando alguem peccar contra o seu proximo, e lhe impuzer juramento de maldição, para se amaldiçoar a si mesmo, e o juramento de maldição vier perante o teu altar, n’esta casa,</p>
+<p><b>23.</b> Ouve tu então desde os céus, e obra, e julga a teus servos, pagando ao impio, lançando o seu proceder sobre a sua cabeça: e justificando ao justo, dando-lhe segundo a sua justiça.</p>
+<p><b>24.</b> Quando tambem o teu povo Israel fôr ferido diante do inimigo, por ter peccado contra ti, e elles se converterem, e confessarem o teu nome, e orarem e supplicarem perante ti n’esta casa,</p>
+<p><b>25.</b> Então ouve tu desde os céus, e perdoa os peccados de teu povo Israel; e fal-os tornar á terra que lhes tens dado a elles e a seus paes.</p>
+<p><b>26.</b> Quando os céus se  cerrarem, e não houver chuva, por terem peccado contra ti, e orarem n’este logar, e confessarem teu nome, e se converterem dos seus peccados, quando tu os affligires,</p>
+<p><b>27.</b> Então ouve tu desde os céus, e perdoa o peccado de teus servos, e do teu povo Israel, ensinando-lhes o bom caminho, em que andem; e dá chuva sobre a tua terra, que déste ao teu povo em herança.</p>
+<p><b>28.</b> Havendo fome  na terra, havendo peste, havendo queimadura dos trigos, ou ferrugem, gafanhotos, ou lagarta, cercando-a algum dos seus inimigos nas terras das suas portas, ou quando houver qualquer praga, ou qualquer enfermidade,</p>
+<p><b>29.</b> Toda a oração, e toda a supplica, que qualquer homem fizer, ou todo o teu povo Israel, conhecendo cada um a sua praga, e a sua dôr, e estender as suas mãos para esta casa,</p>
+<p><b>30.</b> Então ouve tu desde os céus, do assento da tua habitação, e perdoa, e dá a cada um conforme a todos os seus caminhos, segundo conheces  o seu coração (pois só tu conheces o coração dos filhos dos homens),</p>
+<p><b>31.</b> A fim de que te temam, para andarem nos teus caminhos, todos os dias que viverem na terra que déste a nossos paes.</p>
+<p><b>32.</b> Assim tambem ao estrangeiro, que  não fôr do teu povo Israel, mas vier de terras remotas por amor do teu grande nome, e da tua poderosa mão, e do teu braço estendido: vindo elles e orando n’esta casa,</p>
+<p><b>33.</b> Então ouve tu desde os céus, do assento da tua habitação, e faze conforme a tudo o que o estrangeiro te supplicar; a fim de que todos os povos da terra conheçam o teu nome, e te temam, como o teu povo Israel; e afim de saberem que pelo teu nome é chamada esta casa que edifiquei.</p>
+<p><b>34.</b> Quando o teu povo sair á guerra contra os seus inimigos, pelo caminho que os enviares, e orarem a ti para a banda d’esta cidade que escolheste, e d’esta casa, que edifiquei ao teu nome;</p>
+<p><b>35.</b> Ouve então desde os céus a sua oração, e a sua supplica, e executa o seu direito.</p>
+<p><b>36.</b> Quando peccarem contra ti (pois não ha homem  que não peque), e tu te indignares contra elles, e os entregares diante do inimigo, para que os que os captivarem os levem em captiveiro para alguma terra, remota ou visinha,</p>
+<p><b>37.</b> E na terra, para onde forem levados em captiveiro, tornarem em si, e se converterem, e na terra do seu captiveiro, a ti supplicarem, dizendo: Peccámos, perversamente fizemos, e impiamente obrámos;</p>
+<p><b>38.</b> E se converterem a ti com todo o seu coração e com toda a sua alma, na terra do seu captiveiro, a que os levaram presos, e orarem para a banda da sua terra, que déste a seus paes, e d’esta cidade que escolheste, e d’esta casa que edifiquei ao teu nome,</p>
+<p><b>39.</b> Ouve então desde os céus, do assento da tua habitação, a sua oração e as suas supplicas, e executa o seu direito; e perdoa ao teu povo que houver peccado contra ti.</p>
+<p><b>40.</b> Agora pois, ó meu Deus, estejam os teus olhos abertos, e os teus ouvidos attentos á oração d’este logar.</p>
+<p><b>41.</b> Levanta-te pois agora, Senhor Deus, para o teu repouso,  tu e a arca da tua fortaleza: os teus sacerdotes, ó Senhor Deus, sejam vestidos de salvação, e os teus sanctos se  alegrem do bem.</p>
+<p><b>42.</b> Ah! Senhor Deus, não faças virar o rosto do teu ungido: lembra-te  das misericordias de David teu servo.</p>
+<h3>2 Crônicas 7</h3>
+<h4>O fogo e a gloria de Deus são os signaes da sua approvação.</h4>
+<p><b>1.</b> E acabando  Salomão de orar, desceu o fogo do céu, e consumiu o holocausto e os sacrificios: e a gloria do Senhor encheu a casa.</p>
+<p><b>2.</b> E  os sacerdotes não podiam entrar na casa do Senhor; porque a gloria do Senhor tinha enchido a casa do Senhor.</p>
+<p><b>3.</b> E todos os filhos d’Israel vendo descer o fogo, e a gloria do Senhor sobre a casa, encurvaram-se com o rosto em terra sobre o pavimento, e adoraram e louvaram ao Senhor: porque é bom, porque a sua benignidade dura para sempre.</p>
+<p><b>4.</b> E  o rei e todo o povo offereciam sacrificios perante o Senhor.</p>
+<p><b>5.</b> E o rei Salomão offereceu sacrificios de bois, vinte e dois mil, e d’ovelhas cento e vinte mil: e o rei e todo o povo consagraram a casa de Deus.</p>
+<p><b>6.</b> E os sacerdotes segundo as suas turmas estavam  em pé; como tambem os levitas com os instrumentos musicos do Senhor, que o rei David tinha feito, para louvarem ao Senhor, porque a sua benignidade dura para sempre, quando David o louvava pelo ministerio d’elles: e os sacerdotes tocavam  as trombetas defronte d’elles, e todo o Israel estava em pé.</p>
+<p><b>7.</b> E Salomão  sanctificou o meio do pateo, que estava diante da casa do Senhor; porquanto ali tinha elle offerecido os holocaustos e a gordura dos sacrificios pacificos; porque no altar de metal, que Salomão tinha feito, não podia caber o holocausto, e a offerta de manjares, e a gordura.</p>
+<p><b>8.</b> E n’aquelle mesmo tempo celebrou  Salomão a festa sete dias e todo o Israel com elle, uma mui grande congregação, desde a entrada d’Hamath, até ao  rio do Egypto.</p>
+<p><b>9.</b> E ao dia oitavo celebraram o  dia de prohibição; porque sete dias celebraram a consagração do altar, e sete dias a festa.</p>
+<p><b>10.</b> E  no dia vigesimo terceiro do setimo mez, deixou ir o povo para as suas tendas, alegres e de bom animo, pelo bem que o Senhor tinha feito a David, e a Salomão, e a seu povo Israel.</p>
+<h4>Deus apparece a Salomão pela segunda vez e lhe faz promessas.</h4>
+<p><b>11.</b> Assim Salomão acabou  a casa do Senhor, e a casa do rei: e tudo quanto Salomão intentou fazer na casa do Senhor e na sua casa prosperamente o effeituou.</p>
+<p><b>12.</b> E o Senhor appareceu de noite a Salomão, e disse-lhe: Ouvi a tua oração, e  escolhi para mim este logar para casa de sacrificio.</p>
+<p><b>13.</b> Se eu cerrar os  céus, e não houver chuva; ou se ordenar aos gafanhotos que consumam a terra; ou se enviar a peste entre o meu povo:</p>
+<p><b>14.</b> E se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e buscar a minha face  e se converter dos seus maus caminhos, então eu ouvirei  dos céus, e perdoarei os seus peccados, e sararei a sua terra.</p>
+<p><b>15.</b> Agora  estarão abertos os meus olhos e attentos os meus ouvidos á oração d’este logar.</p>
+<p><b>16.</b> Porque agora escolhi  e sanctifiquei esta casa, para que o meu nome esteja n’ella perpetuamente: e n’ella estarão fixos os meus olhos e o meu coração todos os dias.</p>
+<p><b>17.</b> E, quanto  a ti, se andares diante de mim, como andou David teu pae, e fizeres conforme a tudo o que te ordenei, e guardares os meus estatutos e os meus juizos,</p>
+<p><b>18.</b> Tambem confirmarei o throno do teu reino, conforme o concerto que fiz com David, teu pae, dizendo: Não  te faltará varão que domine em Israel.</p>
+<p><b>19.</b> Porém  se vós vos desviardes, e deixardes os meus estatutos, e os meus mandamentos, que vos tenho proposto, e fordes, e servirdes a outros deuses, e vos prostrardes a elles,</p>
+<p><b>20.</b> Então os arrancarei da minha terra que lhes dei, e lançarei da minha presença esta casa que consagrei ao meu nome, e farei com que seja por proverbio e mote entre todas as gentes.</p>
+<p><b>21.</b> E d’esta casa, que fôra tão exaltada, qualquer que passar por ella se espantará e dirá:  Porque fez o Senhor assim com esta terra e com esta casa?</p>
+<p><b>22.</b> E dirão: Porquanto deixaram ao Senhor Deus de seus paes, que os tirou da terra do Egypto, e se deram a outros deuses, e se prostraram a elles, e os serviram: por isso elle trouxe sobre elles todo este mal.</p>
+  `,
+  116: `
+<h3>2 Crônicas 8</h3>
+<h4>Salomão edifica cidades.</h4>
+<p><b>1.</b> E succedeu,  ao cabo de vinte annos, nos quaes Salomão edificou a casa do Senhor, e a sua propria casa,</p>
+<p><b>2.</b> Que Salomão edificou as cidades que Hurão lhe tinha dado; e fez habitar n’ellas os filhos d’Israel.</p>
+<p><b>3.</b> Depois foi Salomão a Hamath Zoba, e a tomou.</p>
+<p><b>4.</b> Tambem  edificou a Tadmor no deserto, e todas as cidades das munições, que edificou em Hamath.</p>
+<p><b>5.</b> Edificou tambem a alta Beth-horon, e a baixa Beth-horon; cidades fortes com muros, portas e ferrolhos;</p>
+<p><b>6.</b> Como tambem a Baalath, e todas as cidades das munições, que Salomão tinha, e todas as cidades dos carros e as cidades dos cavalleiros; e tudo quanto, conforme ao seu desejo, Salomão quiz edificar em Jerusalem, e no Libano, e em toda a terra do seu dominio.</p>
+<h4>Salomão faz tributarios os hetheos.</h4>
+<p><b>7.</b> Quanto a todo o povo,  que tinha ficado dos hetheos, e amorrheos, e pherezeos, e heveos, e jebuseos, que não eram d’Israel,</p>
+<p><b>8.</b> Dos seus filhos, que ficaram depois d’elles na terra, os quaes os filhos d’Israel não destruiram, Salomão os fez tributarios, até ao dia d’hoje.</p>
+<p><b>9.</b> Porém dos filhos d’Israel, a quem Salomão não fez servos para sua obra (mas eram homens de guerra, chefes dos seus capitães, e chefes dos seus carros, e dos seus cavalleiros),</p>
+<p><b>10.</b> D’estes pois eram os chefes dos officiaes que o rei Salomão  tinha, duzentos e cincoenta, que presidiam sobre o povo.</p>
+<p><b>11.</b> E Salomão fez subir  a filha de Pharaó da cidade de David para a casa que lhe tinha edificado; porque disse: Minha mulher não morará na casa de David, rei d’Israel, porquanto sanctos são os logares nos quaes entrou a arca do Senhor.</p>
+<p><b>12.</b> Então Salomão offereceu holocaustos ao Senhor, sobre o altar do Senhor, que tinha edificado diante do portico;</p>
+<p><b>13.</b> E isto segundo a ordem de cada dia,  offerecendo o mandamento de Moysés, nos sabbados e nas luas novas, e nas solemnidades,  tres vezes no anno: na festa dos pães asimos, e na festa das semanas, e na festa das tendas.</p>
+<p><b>14.</b> Tambem, conforme á ordem de David seu pae, ordenou as turmas  dos sacerdotes nos seus ministerios, como tambem as dos levitas ácerca de suas guardas, para louvarem a Deus, e ministrarem diante dos sacerdotes, segundo a ordenação de cada dia, e os porteiros  pelas suas turmas a cada porta; porque tal era o mandado de David, o homem de Deus.</p>
+<p><b>15.</b> E não se desviaram do mandado do rei aos sacerdotes e levitas, em negocio nenhum, nem ácerca dos thesouros.</p>
+<p><b>16.</b> Assim se preparou toda a obra de Salomão, desde o dia da fundação da casa do Senhor, até se acabar: e assim se aperfeiçoou a casa do Senhor.</p>
+<p><b>17.</b> Então foi Salomão  a Esion-geber, e a Eloth, á praia do mar, na terra d’Edom.</p>
+<p><b>18.</b> E enviou-lhe Hurão,  por mão de seus servos, navios, e servos praticos do mar, e foram com os servos de Salomão a Ophir, e tomaram de lá quatrocentos e cincoenta talentos d’oiro: e os trouxeram ao rei Salomão.</p>
+<h3>2 Crônicas 9</h3>
+<h4>A rainha de Saba vem ver a Salomão.</h4>
+<p><b>1.</b> E ouvindo  a rainha de Saba a fama de Salomão, veiu a Jerusalem, provar a Salomão com enigmas, com um mui grande exercito, e camelos carregados d’especiarias, e oiro em abundancia e pedras preciosas; e veiu a Salomão, e fallou com elle de tudo o que tinha no seu coração.</p>
+<p><b>2.</b> E Salomão lhe declarou todas as suas palavras: e nenhuma coisa se occultou a Salomão, que lhe não declarasse.</p>
+<p><b>3.</b> Vendo pois a rainha de Saba a sabedoria de Salomão, e a casa que edificara;</p>
+<p><b>4.</b> E as iguarias da sua mesa, e o assentar dos seus servos, e o estar dos seus creados, e os vestidos d’elles; e os seus copeiros, e os vestidos d’elles; e a sua subida pela qual elle subia á casa do Senhor,  ella ficou como fóra de si.</p>
+<p><b>5.</b> Então disse ao rei: Foi verdade a palavra que ouvi na minha terra ácerca dos teus feitos e da tua sabedoria.</p>
+<p><b>6.</b> Porém não cria as suas palavras, até que vim, e meus olhos o viram, e eis-que me não disseram a metade da grandeza da tua sabedoria: sobrepujaste á fama que ouvi.</p>
+<p><b>7.</b> Bemaventurados os teus homens, e bemaventurados estes teus servos, que estão sempre diante de ti, e ouvem a tua sabedoria!</p>
+<p><b>8.</b> Bemdito seja o Senhor teu Deus, que se agradou em ti para te pôr como rei sobre o seu throno, pelo Senhor teu Deus: porquanto teu Deus ama a Israel, para estabelecel-o perpetuamente; e poz-te por rei sobre elles, para fazeres juizo e justiça.</p>
+<p><b>9.</b> E deu ao rei cento e vinte talentos d’oiro, e especiarias em grande abundancia, e pedras preciosas: e nunca houve taes especiarias, quaes a rainha de Saba deu ao rei Salomão.</p>
+<p><b>10.</b> E tambem os servos d’Hurão, e os servos de Salomão, que de Ophir tinham trazido  oiro, trouxeram madeira d’algum, e pedras preciosas.</p>
+<p><b>11.</b> E fez o rei corredores de madeira d’algum, para a casa do Senhor, e para a casa do rei, como tambem harpas e alaudes para os cantores, quaes nunca d’antes se viram na terra de Judah.</p>
+<p><b>12.</b> E o rei Salomão deu á rainha de Saba tudo quanto lhe agradou, e o que lhe pediu, alem do que ella mesma trouxera ao rei: assim virou-se e foi para a sua terra, ella e os seus servos.</p>
+<h4>As riquezas e a magnificencia de Salomão.</h4>
+<p><b>13.</b> E era o peso do oiro, que vinha em um anno a Salomão, seiscentos e sessenta e seis talentos d’oiro,</p>
+<p><b>14.</b> Afóra do que os negociantes e mercadores traziam: tambem todos os reis da Arabia, e os principes da mesma terra traziam a Salomão oiro e prata.</p>
+<p><b>15.</b> Tambem fez Salomão duzentos pavezes d’oiro batido: para cada pavez mandou pesar seiscentos siclos d’oiro batido.</p>
+<p><b>16.</b> Como tambem trezentos escudos d’oiro batido; para cada escudo mandou pezar trezentos siclos d’oiro: e Salomão os poz na casa do bosque do Libano.</p>
+<p><b>17.</b> Fez mais o rei um grande throno de marfim; e o cobriu d’oiro puro.</p>
+<p><b>18.</b> E o throno tinha seis degráus, e um estrado d’oiro, pegado ao throno, e encostos d’ambas as bandas no logar do assento: e dois leões estavam junto aos encostos.</p>
+<p><b>19.</b> E doze leões estavam ali d’ambas as bandas, sobre os seis degraus: outro tal se não fez em nenhum reino.</p>
+<p><b>20.</b> Tambem todos os vasos de beber do rei Salomão eram d’oiro, e todos os vasos da casa do bosque do Libano, d’oiro puro: a prata reputava-se por nada nos dias de Salomão.</p>
+<p><b>21.</b> Porque, indo os navios do rei com os servos d’Hurão, a Tharsis, tornavam os navios de Tharsis, uma vez em tres annos, e traziam oiro e prata, marfim, e bugios, e pavões.</p>
+<p><b>22.</b> Assim excedeu o rei Salomão todos os reis da terra, em riqueza e sabedoria.</p>
+<p><b>23.</b> E todos os reis da terra procuravam ver o rosto de Salomão, para ouvirem a sua sabedoria, que Deus lhe dera no seu coração.</p>
+<p><b>24.</b> E elles traziam cada um o seu presente, vasos d’oiro, e vestidos, armaduras, e especiarias, cavallos e mulos: cada coisa d’anno em anno.</p>
+<p><b>25.</b> Teve tambem Salomão  quatro mil estrebarias de cavallos e carros, e doze mil cavalleiros: e pôl-os nas cidades dos carros, e com o rei em Jerusalem.</p>
+<p><b>26.</b> E dominava  sobre todos os reis, desde o rio até á terra dos philisteos, e até ao termo do Egypto.</p>
+<p><b>27.</b> Tambem o rei fez  que houvesse prata em Jerusalem como pedras, e cedros em tanta abundancia como  as figueiras bravas que ha pelas campinas.</p>
+<p><b>28.</b> E do Egypto e de todas aquellas terras traziam  cavallos a Salomão.</p>
+<h4>A morte de Salomão.</h4>
+<p><b>29.</b> Os mais successos pois de Salomão, tanto os primeiros como os ultimos, porventura não estão escriptos no livro das fallas de Nathan, o propheta, e na prophecia d’Ahias, o silonita, e nas visões de Iddo, o vidente, ácerca de Jeroboão, filho de Nebat?</p>
+<p><b>30.</b> E reinou  Salomão em Jerusalem quarenta annos sobre todo o Israel.</p>
+<p><b>31.</b> E dormiu Salomão com seus paes, e o sepultaram na cidade de David seu pae: e Roboão, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 10</h3>
+<h4>A revolta de dez tribus de Israel.</h4>
+<p><b>1.</b> E foi  Roboão a Sichem, porque todo o Israel tinha vindo a Sichem para o fazerem rei.</p>
+<p><b>2.</b> Succedeu pois que, ouvindo-o Jeroboão, filho de Nebat (o qual estava então no Egypto  para onde fugira da presença do rei Salomão), voltou Jeroboão do Egypto.</p>
+<p><b>3.</b> Porque enviaram a elle, e o chamaram: e veiu pois Jeroboão com todo o Israel: e fallaram a Roboão dizendo:</p>
+<p><b>4.</b> Teu pae fez duro o nosso jugo, allivia tu pois agora a dura servidão de teu pae, e o pesado jugo d’elle, que nos tinha imposto, e servir-te-hemos.</p>
+<p><b>5.</b> E elle lhes disse: D’aqui a tres dias tornae a mim. Então o povo se foi.</p>
+<p><b>6.</b> E teve Roboão conselho com os anciãos, que estiveram perante Salomão seu pae, emquanto viveu, dizendo: Como aconselhaes vós que se responda a este povo?</p>
+<p><b>7.</b> E elles lhe fallaram, dizendo: Se te fizeres benigno e affavel com este povo, e lhes fallares boas palavras, todos os dias serão teus servos.</p>
+<p><b>8.</b> Porém elle deixou o conselho, que os anciãos lhe deram: e teve conselho com os mancebos, que haviam crescido com elle, e estavam perante elle.</p>
+<p><b>9.</b> E disse-lhes: Que aconselhaes vós, que respondamos a este povo? que me fallou, dizendo: Allivia-nos o jugo que teu pae nos impoz?</p>
+<p><b>10.</b> E os mancebos, que com elle haviam crescido, lhe fallaram, dizendo: Assim dirás a este povo, que te fallou, dizendo: Teu pae aggravou o nosso jugo, tu porém allivia-nos: assim pois lhes fallarás: O meu dedo minimo é mais grosso do que os lombos de meu pae.</p>
+<p><b>11.</b> Assim que se meu pae vos fez carregar d’um jugo pesado, eu ainda accrescentarei sobre o vosso jugo: meu pae vos castigou com açoites, porém eu vos castigarei com escorpiões.</p>
+<p><b>12.</b> Veiu pois Jeroboão, e todo o povo a Roboão, no terceiro dia, como o rei tinha ordenado, dizendo: Tornae a mim ao terceiro dia.</p>
+<p><b>13.</b> E o rei lhe respondeu asperamente: porque o rei Roboão deixou o conselho dos anciãos.</p>
+<p><b>14.</b> E fallou-lhes conforme ao conselho dos mancebos, dizendo: Meu pae aggravou o vosso jugo, porém eu lhe accrescentarei mais: meu pae vos castigou com açoites, porém eu vos castigarei com escorpiões.</p>
+<p><b>15.</b> Assim o rei não deu ouvidos ao povo,  porque esta mudança vinha de Deus, para que o Senhor confirmasse a sua palavra, a qual fallara pelo ministerio d’Ahias, o silonita, a Jeroboão, filho de Nebat.</p>
+<p><b>16.</b> Vendo pois todo o Israel, que o rei lhes não dava ouvidos, então o povo respondeu ao rei, dizendo: Que parte temos nós com David? já não temos herança no filho d’Isai; Israel, cada um ás suas tendas! Olha agora pela tua casa, ó David. Assim todo o Israel se foi para as suas tendas.</p>
+<p><b>17.</b> Porém, quanto aos filhos de Israel, que habitavam nas cidades de Judah, sobre elles reinou Roboão.</p>
+<p><b>18.</b> Então o rei Roboão enviou a Hadoram, que tinha cargo dos tributos; porém os filhos d’Israel o apedrejaram com pedras, de que morreu: então o rei Roboão se esforçou a subir para o seu carro, e fugiu para Jerusalem.</p>
+<p><b>19.</b> Assim se rebellaram  os israelitas contra a casa de David, até ao dia d’hoje.</p>
   `
 };
