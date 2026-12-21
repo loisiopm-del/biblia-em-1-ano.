@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  51: `
+51: `
 <h3>Deuteronômio 10</h3>
 <p><b>1.</b> N’aquele mesmo tempo me disse o Senhor: Alisa duas tábuas de pedra, como as primeiras, e sobe a mim a este monte, e faze-te uma arca de madeira:</p>
 <p><b>2.</b> E n’aquelas tábuas escreverei as palavras que estavam nas primeiras tábuas que quebraste, e as porás na arca.</p>
@@ -110,7 +110,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Também nada se pegará á tua mão do anathema, para que o Senhor se aparte do ardor da sua ira, e te faça misericordia, e tenha piedade de ti, e te multiplique, como jurou a teus pães;</p>
 <p><b>18.</b> Quando ouvires a voz do Senhor teu Deus, para guardar todos os seus mandamentos, que hoje te ordeno; para fazer o que fôr reto aos olhos do Senhor teu Deus.</p>
   `,
-  52: `
+52: `
 <h3>Deuteronômio 14</h3>
 <p><b>1.</b> Filhos sois do Senhor vosso Deus: não vos dareis golpes, nem poreis calva entre vossos olhos por causa de algum morto.</p>
 <p><b>2.</b> Porque és povo santo ao Senhor teu Deus: e o Senhor te escolheu, de todos os povos que ha sobre a face da terra, para lhe seres o seu povo proprio.</p>
@@ -189,7 +189,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Não plantarás nenhum bosque d’árvores junto ao altar do Senhor teu Deus, que fizeres para ti,</p>
 <p><b>22.</b> Nem levantarás estatua, a qual aborrece o Senhor teu Deus.</p>
   `,
-  53: `
+53: `
 <h3>Deuteronômio 17</h3>
 <p><b>1.</b> Não sacrificarás ao Senhor teu Deus, boi ou gado miudo em que haja defeito ou alguma coisa má; pois abominação é ao Senhor teu Deus.</p>
 <p><b>2.</b> Quando no meio de ti, em alguma das tuas portas que te dá o Senhor teu Deus, se achar algum homem ou mulher que fizer mal aos olhos do Senhor teu Deus, traspassando o seu concerto,</p>
@@ -257,7 +257,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> Para que os que ficarem o ouçam e temam, e nunca mais tornem a fazer tal mal no meio de ti.</p>
 <p><b>21.</b> O teu olho não poupará: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.</p>
   `,
-  54: `
+54: `
 <h3>Deuteronômio 20</h3>
 <p><b>1.</b> Quando saíres à peleja contra teus inimigos, e vires cavalos, e carros, e povo maior em número do que tu, deles não terás temor; pois o Senhor teu Deus, que te tirou da terra do Egito, está contigo.</p>
 <p><b>2.</b> E será que, quando vos achegardes à peleja, o sacerdote se adiantará, e falará ao povo,</p>
@@ -335,7 +335,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Então o homem que se deitou com ela dará ao pai da moça cinquenta siclos de prata: e porquanto a humilhou, lhe será por mulher; não a poderá despedir em todos os seus dias.</p>
 <p><b>30.</b> Nenhum homem tomará a mulher de seu pai, nem descobrirá a ourela de seu pai.</p>
   `,
-  55: `
+55: `
 <h3>Deuteronômio 23</h3>
 <p><b>1.</b> O quebrado de quebradura, e o castrado, não entrará na congregação do Senhor.</p>
 <p><b>2.</b> Nenhum bastardo entrará na congregação do Senhor: nem ainda a sua decima geração entrará na congregação do Senhor.</p>
@@ -426,7 +426,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E o Senhor hoje te fez dizer que lhe serás por povo seu proprio, como te tem dito, e que guardarás todos os seus mandamentos.</p>
 <p><b>19.</b> Para assim te exaltar sobre todas as nações que fez, para louvor, e para fama, e para glória, e para que sejas um povo santo ao Senhor teu Deus, como tem dito.</p>
   `,
-  56: `
+56: `
 <h3>Deuteronômio 27</h3>
 <p><b>1.</b> E deram ordem, Moisés e os anciãos, ao povo de Israel, dizendo: Guardae todos estes mandamentos que hoje vos ordeno:</p>
 <p><b>2.</b> Será pois que, no dia em que passares o Jordão á terra que te dér o Senhor teu Deus, levantar-te-has umas pedras grandes, e as caiarás com cal.</p>
@@ -554,7 +554,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> E o Senhor os tirou da sua terra com ira, e com indignação, e com grande furor, e os lançou em outra terra, como n’este dia se vê.</p>
 <p><b>29.</b> As coisas encobertas são para o Senhor nosso Deus; porém as reveladas são para nós e para nossos filhos para sempre, para fazer todas as palavras d’esta lei.</p>
   `,
-  57: `
+57: `
 <h3>Deuteronômio 30</h3>
 <p><b>1.</b> E será que, sobrevindo-te todas estas coisas, a benção ou a maldição, que tenho posto diante de ti, e te recordares d’elas entre todas as nações, para onde te lançar o Senhor teu Deus;</p>
 <p><b>2.</b> E te converteres ao Senhor teu Deus, e deres ouvidos á sua voz, conforme a tudo o que eu te ordeno hoje, tu e teus filhos, com todo o teu coração, e com toda a tua alma;</p>
@@ -661,7 +661,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>51.</b> Porquanto traspassastes contra mim no meio dos filhos de Israel, ás águas da contenção em Cades, no deserto de Zin: pois me não santificastes no meio doe filhos de Israel.</p>
 <p><b>52.</b> Pelo que verás a terra diante de ti, porém não entrarás n’ela, na terra que darei aos filhos de Israel.</p>
   `,
-  58: `
+58: `
 <h3>Deuteronômio 33</h3>
 <p><b>1.</b> Esta, porém, é a benção com que Moisés, homem de Deus, abençoou os filhos de Israel antes da sua morte.</p>
 <p><b>2.</b> Disse pois: O Senhor veio de Sinai, e lhes subiu de Seir; resplandeceu desde o monte Paran, e veio com dez milhares de santos: á sua direita havia para eles o fogo da lei.</p>
@@ -725,7 +725,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Como em tudo ouvimos a Moisés, assim te ouviremos a ti: tão somente que o Senhor teu Deus seja contigo, como foi com Moisés.</p>
 <p><b>18.</b> Todo o homem, que fôr rebelde á tua boca, e não ouvir as tuas palavras em tudo quanto lhe mandares, morrerá: tão somente esforça-te, e tem bom animo.</p>
   `,
-  59: `
+59: `
 <h3>Josué 2</h3>
 <p><b>1.</b> E enviou Josué, filho de Nun, dois homens desde Sittim a espiar secretamente, dizendo: Andae, considerae a terra, e a Jericó. Foram pois, e entraram na casa d’uma mulher prostituta, cujo nome era Rahab, e dormiram ali.</p>
 <p><b>2.</b> Então deu-se noticia ao rei de Jericó, dizendo: Eis-que esta noite vieram aqui uns homens dos filhos d’Israel, para espiar a terra.</p>
@@ -811,7 +811,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> E disse ele: Não, mas venho agora como principe do exército do Senhor. Então Josué se prostrou sobre o seu rosto na terra, e o adorou, e disse-lhe: Que diz meu senhor ao seu servo?</p>
 <p><b>15.</b> Então disse o principe do exército do Senhor a Josué: Descalça os sapatos de teus pés, porque o lugar em que estás é santo. E fez Josué assim.</p>
   `,
-  60: `
+60: `
 <h3>Josué 6</h3>
 <p><b>1.</b> Ora Jericó cerrou-se, e estava cerrada por causa dos filhos de Israel: nenhum saía nem entrava.</p>
 <p><b>2.</b> Então disse o Senhor a Josué: Olha, tenho dado na tua mão a Jericó e ao seu rei, os seus valentes e valorosos.</p>
@@ -905,7 +905,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>35.</b> Palavra nenhuma houve, de tudo o que Moisés ordenara, que Josué não lesse perante toda a congregação de Israel, e das mulheres, e dos meninos, e dos estrangeiros, que andavam no meio deles.</p>
   `
 ,
-  61: `
+61: `
 <h3>Josué 9</h3>
 <p><b>1.</b> E sucedeu que, ouvindo isto todos os reis, que estavam aquém do Jordão, nas montanhas, e nas campinas, em toda a costa do grande mar, em frente do Líbano, os heteus, e os amorreus, os cananeus, os ferezeus, os heveus, e os jebuseus,</p>
 <p><b>2.</b> Se ajuntaram eles de comum acordo, para pelejar contra Josué e contra Israel.</p>
@@ -1003,105 +1003,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Nenhum dos enaquins ficou de resto na terra dos filhos de Israel: somente ficaram de resto em Gaza, em Gath, e em Asdod.</p>
 <p><b>23.</b> Assim Josué tomou toda esta terra, conforme a tudo o que o Senhor tinha dito a Moisés; e Josué a deu em herança aos filhos de Israel, conforme às suas divisões, conforme às suas tribos: e a terra repousou da guerra.</p>
   `,
-  61: `
-<h3>Josué 9</h3>
-<p><b>1.</b> E sucedeu que, ouvindo isto todos os reis, que estavam aquém do Jordão, nas montanhas, e nas campinas, em toda a costa do grande mar, em frente do Líbano, os heteus, e os amorreus, os cananeus, os ferezeus, os heveus, e os jebuseus,</p>
-<p><b>2.</b> Se ajuntaram eles de comum acordo, para pelejar contra Josué e contra Israel.</p>
-<p><b>3.</b> E os moradores de Gibeão ouvindo o que Josué fizera com Jericó e com Hai,</p>
-<p><b>4.</b> Usaram também de astúcia, e foram e se fingiram embaixadores: e tomaram sacos velhos sobre os seus jumentos, e odres de vinho velhos, e rotos, e remendados;</p>
-<p><b>5.</b> E nos seus pés sapatos velhos e manchados, e vestidos velhos sobre si: e todo o pão que traziam para o caminho era seco e bolorento.</p>
-<p><b>6.</b> E vieram a Josué, ao arraial, a Gilgal, e lhe disseram, a ele e aos homens de Israel: Vimos de uma terra distante; fazei pois agora concerto conosco.</p>
-<p><b>7.</b> E os homens de Israel responderam aos heveus: Porventura habitais no meio de nós; como pois faremos concerto convosco?</p>
-<p><b>8.</b> Então disseram a Josué: Nós somos teus servos. E disse-lhes Josué: Quem sois vós, e de onde vindes?</p>
-<p><b>9.</b> E lhe responderam: Teus servos vieram de uma terra mui distante, por causa do nome do Senhor teu Deus: porquanto ouvimos a sua fama, e tudo quanto fez no Egito;</p>
-<p><b>10.</b> E tudo quanto fez aos dois reis dos amorreus, que estavam além do Jordão, a Sehon rei de Hesbon, e a Og, rei de Basã, que estava em Astaroth.</p>
-<p><b>11.</b> Pelo que nossos anciãos e todos os moradores da nossa terra nos falaram, dizendo: Tomae convosco em vossas mãos provisão para o caminho, e ide-lhes ao encontro: e dizei-lhes: Nós somos vossos servos; fazei pois agora concerto conosco.</p>
-<p><b>12.</b> Este nosso pão tomamos quente das nossas casas para nossa provisão, no dia em que saimos para vir a vós: e eil-o aqui agora já seco e bolorento:</p>
-<p><b>13.</b> E estes odres, que enchemos de vinho, eram novos, e eil-os aqui já rotos: e estes nossos vestidos e nossos sapatos já se têm envelhecido, por causa do mui longo caminho.</p>
-<p><b>14.</b> Então aqueles homens tomaram da sua provisão: e não pediram conselho à boca do Senhor.</p>
-<p><b>15.</b> E Josué fez paz com eles, e fez um concerto com eles, que lhes daria a vida: e os príncipes da congregação lhes prestaram juramento.</p>
-<p><b>16.</b> E sucedeu que, ao fim de três dias, depois de fazerem concerto com eles, ouviram que eram seus vizinhos, e que moravam no meio deles.</p>
-<p><b>17.</b> Porque, partindo os filhos de Israel, chegaram às suas cidades ao terceiro dia: e suas cidades eram Gibeão, e Cefira, e Beeroth, e Kiriath-jearim.</p>
-<p><b>18.</b> E os filhos de Israel os não feriram; porquanto os príncipes da congregação lhes juraram pelo Senhor Deus de Israel: pelo que toda a congregação murmurava contra os príncipes.</p>
-<p><b>19.</b> Então todos os príncipes disseram a toda a congregação: Nós juramos-lhes pelo Senhor Deus de Israel: pelo que não podemos tocal-os.</p>
-<p><b>20.</b> Isto, porém, lhes faremos: dar-lhes-hemos a vida; para que não haja grande ira sobre nós, por causa do juramento que já lhes temos jurado.</p>
-<p><b>21.</b> Disseram-lhes pois os príncipes: Vivam, e sejam rachadores de lenha e tiradores de água para toda a congregação, como os príncipes lhes têm dito.</p>
-<p><b>22.</b> E Josué os chamou, e falou-lhes dizendo: Porque nos enganastes, dizendo: Mui longe de vós habitamos, morando vós no meio de nós?</p>
-<p><b>23.</b> Agora pois sereis malditos: e de entre vós não deixará de haver servos, nem rachadores de lenha, nem tiradores de água, para a casa do meu Deus.</p>
-<p><b>24.</b> Então responderam a Josué, e disserem: Porquanto com certeza foi anunciado aos teus servos que o Senhor teu Deus ordenou a Moisés, seu servo, que a vós daria toda esta terra, e destruiria todos os moradores da terra diante de vós, tememos muito por nossas vidas por causa de vós; por isso fizemos assim.</p>
-<p><b>25.</b> E eis que agora estamos na tua mão: faze aquilo que te pareça bom e reto que se nos faça.</p>
-<p><b>26.</b> Assim pois lhes fez: e livrou-os das mãos dos filhos de Israel, e não os mataram.</p>
-<p><b>27.</b> E, naquele dia, Josué os deu como rachadores de lenha e tiradores de água para a congregação e para o altar do Senhor, até ao dia de hoje, no lugar que escolhesse.</p>
-<h3>Josué 10</h3>
-<p><b>1.</b> E sucedeu que, ouvindo Adonizedek, rei de Jerusalém, que Josué tomara a Hai, e a tinha destruido totalmente, e fizera a Hai e ao seu rei como tinha feito a Jericó e ao seu rei, e que os moradores de Gibeão fizeram paz com os israelitas, e estavam no meio deles,</p>
-<p><b>2.</b> Temeram muito: porque Gibeão era uma cidade grande como uma das cidades reaes, e ainda maior do que Hai, e todos os seus homens valentes.</p>
-<p><b>3.</b> Pelo que Adonizedek, rei de Jerusalém, enviou a Hoham, rei de Hebron, e a Piram, rei de Jarmuth, e a Jafia, rei de Lachis, e a Debir, rei de Eglon, dizendo:</p>
-<p><b>4.</b> Subi a mim, e ajudae-me, e firamos a Gibeão: porquanto fez paz com Josué e com os filhos de Israel.</p>
-<p><b>5.</b> Então se ajuntaram, e subiram cinco reis dos amorreus, o rei de Jerusalém, o rei de Hebron, o rei de Jarmuth, o rei de Lachis, o rei de Eglon, eles e todos os seus exércitos: e sitiaram a Gibeão e pelejaram contra ela.</p>
-<p><b>6.</b> Enviaram pois os homens de Gibeão a Josué ao arraial de Gilgal, dizendo: Não retires as tuas mãos de teus servos; sobe apressadamente a nós, e livra-nos, e ajuda-nos, porquanto todos os reis dos amorreus, que habitam na montanha, se ajuntaram contra nós.</p>
-<p><b>7.</b> Então subiu Josué de Gilgal, ele e toda a gente de guerra com ele, e todos os valentes e valorosos.</p>
-<p><b>8.</b> E o Senhor disse a Josué: Não os temas, porque os tenho dado na tua mão: nenhum deles parará diante de ti.</p>
-<p><b>9.</b> E Josué lhes sobreveio de repente, porque toda a noite veio subindo desde Gilgal.</p>
-<p><b>10.</b> E o Senhor os conturbou diante de Israel, e os feriu de grande ferida em Gibeão; e seguiu-os pelo caminho que sobe a Bethoron, e os feriu até Azeka e a Makeda.</p>
-<p><b>11.</b> E sucedeu que, fugindo eles diante de Israel, à descida de Bethoron, o Senhor lançou sobre eles, do céu, grandes pedras até Azeka, e morreram: e foram muitos mais os que morreram das pedras da saraiva do que os que os filhos de Israel mataram à espada.</p>
-<p><b>12.</b> Então Josué falou ao Senhor, no dia em que o Senhor deu os amorreus na mão dos filhos de Israel, e disse aos olhos dos israelitas: Sol, detem-te em Gibeão, e tu, lua, no vale de Ajalon.</p>
-<p><b>13.</b> E o sol se deteve, e a lua parou, até que o povo se vingou de seus inimigos. Isto não está escrito no livro do reto? O sol pois se deteve no meio do céu, e não se apressou a pôr-se, quase um dia inteiro.</p>
-<p><b>14.</b> E não houve dia semelhante a este, nem antes nem depois dele, ouvindo o Senhor assim a voz de um homem: porque o Senhor pelejava por Israel.</p>
-<p><b>15.</b> E tornou-se Josué, e todo o Israel com ele, ao arraial a Gilgal.</p>
-<p><b>16.</b> aqueles cinco reis, porém, fugiram, e se esconderam numa cova em Makeda.</p>
-<p><b>17.</b> E foi anunciado a Josué, dizendo: Acharam-se os cinco reis escondidos numa cova em Makeda.</p>
-<p><b>18.</b> Disse pois Josué: Arrojae grandes pedras à boca da cova, e ponde sobre ela homens que os guardem:</p>
-<p><b>19.</b> Porém vos não vos detenhaes; segui os vossos inimigos, e feri os que ficaram atraz: não os deixeis entrar nas suas cidades, porque o Senhor vosso Deus já vol-os deu na vossa mão.</p>
-<p><b>20.</b> E sucedeu que, acabando Josué e os filhos de Israel de os ferir a grande ferida, até consumil-os, e que os que ficaram deles se retiraram às cidades fortes,</p>
-<p><b>21.</b> Todo o povo se tornou em paz a Josué, ao arraial em Makeda: não havendo ninguém que movesse a sua lingua contra os filhos de Israel.</p>
-<p><b>22.</b> Depois disse Josué: Abri a boca da cova, e trazei-me aqueles cinco reis para fora da cova.</p>
-<p><b>23.</b> Fizeram pois assim, e trouxeram-lhe aqueles cinco reis para fora da cova: o rei de Jerusalém, o rei de Hebron, o rei de Jarmuth, o rei de Lachis, e o rei de Eglon.</p>
-<p><b>24.</b> E sucedeu que, trazendo aqueles reis a Josué, Josué chamou todos os homens de Israel, e disse aos capitães da gente de guerra, que com ele foram: Chegae, ponde os vossos pés sobre os pescoços destes reis. E chegaram, e puseram os seus pés sobre os seus pescoços.</p>
-<p><b>25.</b> Então Josué lhes disse: Não temaes, nem vos espanteis: esforçae-vos e animae-vos; porque assim o fará o Senhor a todos os vossos inimigos, contra os quaes pelejardes.</p>
-<p><b>26.</b> E, depois disto, Josué os feriu e os matou, e os enforcou em cinco madeiros: e ficaram enforcados nos madeiros até à tarde.</p>
-<p><b>27.</b> E sucedeu que, ao tempo do pôr do sol, deu Josué ordem que os tirassem dos madeiros: e lançaram-nos na cova onde se esconderam: e puseram grandes pedras à boca da cova, que ainda ali estão até ao mesmo dia de hoje.</p>
-<p><b>28.</b> E naquele mesmo dia tomou Josué a Makeda, e feriu-a a fio de espada, e destruiu o seu rei, a eles, e a toda a alma que nela havia; nada deixou de resto: e fez ao rei de Makeda como fizera ao rei de Jericó.</p>
-<p><b>29.</b> Então Josué e todo o Israel com ele passou de Makeda a Libna, e pelejou contra Libna;</p>
-<p><b>30.</b> E também o Senhor a deu na mão de Israel, a ela e a seu rei, e a feriu a fio de espada, a ela e a toda a alma que nela havia; nada deixou de resto: e fez ao seu rei como fizera ao rei de Jericó.</p>
-<p><b>31.</b> Então Josué, e todo o Israel com ele, passou de Libna a Lachis: e a sitiou, e pelejou contra ela;</p>
-<p><b>32.</b> E o Senhor deu a Lachis na mão de Israel, e tomou-a no dia seguinte, e a feriu a fio de espada, a ela, e a toda a alma que nela havia, conforme a tudo o que fizera a Libna.</p>
-<p><b>33.</b> Então Horan, rei de Gezer, subiu a ajudar a Lachis: porém Josué o feriu, a ele e ao seu povo, até que nenhum lhe deixou de resto.</p>
-<p><b>34.</b> E Josué, e todo o Israel com ele, passou de Lachis a Eglon: e a sitiaram, e pelejaram contra ela:</p>
-<p><b>35.</b> E no mesmo dia a tomaram, e a feriram a fio de espada; e a toda a alma, que nela havia, destruiu totalmente no mesmo dia: conforme a tudo o que fizera a Lachis.</p>
-<p><b>36.</b> Depois Josué, e todo o Israel com ele, subiu de Eglon a Hebron, e pelejaram contra ela;</p>
-<p><b>37.</b> E a tomaram, e a feriram ao fio de espada, assim ao seu rei como a todas as suas cidades; e a toda a alma, que nelas havia, a ninguém deixou com vida, conforme a tudo o que fizera a Eglon: e a destruiu totalmente, a ela e a toda a alma que nela havia.</p>
-<p><b>38.</b> Então Josué, e todo o Israel com ele, tornou a Debir, e pelejou contra ela;</p>
-<p><b>39.</b> E tomou-a com o seu rei, e a todas as suas cidades, e as feriram a fio de espada, e a toda a alma que nelas havia destruiram totalmente, nada deixou de resto: como fizera a Hebron, assim fez a Debir e ao seu rei, e como fizera a Libna e ao seu rei.</p>
-<p><b>40.</b> Assim feriu Josué toda aquela terra, as montanhas, o sul, e as campinas, e as descidas das águas, e a todos os seus reis; nada deixou de resto: mas tudo o que tinha fôlego destruiu, como ordenara o Senhor Deus de Israel.</p>
-<p><b>41.</b> E Josué os feriu desde Cades-barnea, e até Gaza: como também toda a terra de Gosen, e até Gibeão.</p>
-<p><b>42.</b> E de uma vez tomou Josué todos estes reis, e as suas terras: porquanto o Senhor Deus de Israel pelejava por Israel.</p>
-<p><b>43.</b> Então Josué, e todo o Israel com ele, se tornou ao arraial em Gilgal.</p>
-<h3>Josué 11</h3>
-<p><b>1.</b> sucedeu depois disto que, ouvindo-o Jabin, rei de Hazor, enviou a Jobab, rei de Madon, e ao rei de Simron, e ao rei de Acsaph;</p>
-<p><b>2.</b> E os reis, que estavam ao norte, nas montanhas, e na campina para o sul de Cinneroth, e nas planicies, e em Naphoth-dor, da banda do mar;</p>
-<p><b>3.</b> Ao cananeus do oriente e do ocidente; e ao amorreus, e ao heteus, e ao ferezeus, e ao jebuseus nas montanhas: e ao heveus ao pé de Hermon, na terra de Mispah.</p>
-<p><b>4.</b> Sairam pois estes, e todos os seus exércitos com eles, muito povo, como a areia que está na praia do mar em multidão: e muitissimos cavalos e carros.</p>
-<p><b>5.</b> Todos estes reis se ajuntaram, e vieram e se acamparam junto às águas de Merom, para pelejarem contra Israel.</p>
-<p><b>6.</b> E disse o Senhor a Josué: Não temas diante deles; porque àmanhã a esta mesma hora eu os darei todos feridos diante dos filhos de Israel; os seus cavalos jarretarás, e os seus carros queimarás a fogo.</p>
-<p><b>7.</b> E Josué, e toda a gente de guerra com ele, veio apressadamente sobre eles às águas de Merom: e deram neles de repente.</p>
-<p><b>8.</b> E o Senhor os deu na mão de Israel, e os feriram, e os seguiram até à grande Sidon, e até Misrephoth-main, e até ao vale de Mispah ao oriente; feriram-os até não lhes deixarem nenhum.</p>
-<p><b>9.</b> E fez-lhes Josué como o Senhor lhe dissera: os seus cavalos jarretou, e os seus carros queimou a fogo,</p>
-<p><b>10.</b> E naquele mesmo tempo tornou Josué, e tomou a Hazor, e feriu à espada ao seu rei: porquanto Hazor antes era a cabeça de todos estes reinos.</p>
-<p><b>11.</b> E a toda a alma, que nela havia, feriram ao fio da espada, e totalmente os destruiram; nada restou do que tinha fôlego, e a Hazor queimou com fogo.</p>
-<p><b>12.</b> E Josué tomou todas as cidades destes reis, e todos os seus reis, e os feriu ao fio da espada, destruindo-os totalmente: como ordenara a Moisés servo do Senhor.</p>
-<p><b>13.</b> Tão somente não queimaram os israelitas as cidades que estavam sobre os seus outeiros: salvo somente Hazor, a qual Josué queimou.</p>
-<p><b>14.</b> E todos os despojos destas cidades, e o gado, os filhos de Israel saquearam para si: tão somente a todos os homens feriram ao fio da espada, até que os destruiram: nada do que fôlego tinha deixaram com vida.</p>
-<p><b>15.</b> Como ordenara o Senhor a Moisés seu servo, assim Moisés ordenou a Josué: e assim Josué o fez; nem uma só palavra tirou de tudo o que o Senhor ordenara a Moisés.</p>
-<p><b>16.</b> Assim Josué tomou toda aquela terra, as montanhas, e todo o sul, e toda a terra de Gosen, e as planicies, e as campinas, e as montanhas de Israel; e as suas planicies;</p>
-<p><b>17.</b> Desde o monte calvo, que sobe a Seir, até Baal-gad, no vale do Líbano, às raizes do monte de Hermon: também tomou todos os seus reis, e os feriu e os matou.</p>
-<p><b>18.</b> Por muitos dias Josué fez guerra contra todos estes reis.</p>
-<p><b>19.</b> Não houve cidade que fizesse paz com os filhos de Israel, senão os heveus, moradores de Gibeão: por guerra as tomaram todas.</p>
-<p><b>20.</b> Porquanto do Senhor vinha, que os seus corações endurecessem, para sairem ao encontro a Israel na guerra, para os destruir totalmente, para se não ter piedade deles; mas para os destruir a todos, como o Senhor tinha ordenado a Moisés.</p>
-<p><b>21.</b> naquele tempo veio Josué, e extirpou os enaquins das montanhas de Hebron, de Debir, de Anab, e de todas as montanhas de Judá, e de todas as montanhas de Israel: Josué os destruiu totalmente com as suas cidades.</p>
-<p><b>22.</b> Nenhum dos enaquins ficou de resto na terra dos filhos de Israel: somente ficaram de resto em Gaza, em Gath, e em Asdod.</p>
-<p><b>23.</b> Assim Josué tomou toda esta terra, conforme a tudo o que o Senhor tinha dito a Moisés; e Josué a deu em herança aos filhos de Israel, conforme às suas divisões, conforme às suas tribos: e a terra repousou da guerra.</p>
-  `,
-  62: `
+62: `
 <h3>Josué 12</h3>
 <p><b>1.</b> Estes pois são os reis da terra, aos quaes os filhos de Israel feriram e possuiram a sua terra além do Jordão ao nascente do sol: desde o ribeiro de Arnon, até ao monte de Hermon, e toda a planicie do oriente.</p>
 <p><b>2.</b> Sehon, rei dos amorreus, que habitava em Hesbon e que senhoreava desde Aroer, que está à borda do ribeiro de Arnon, e desde o meio do ribeiro, e desde a metade de Gilead, e até ao ribeiro de Jabbok, o termo dos filhos de Ammon;</p>
@@ -1178,7 +1080,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Portanto Hebron foi de Caleb, filho de Jefoné o kenezeo, em herança até ao dia de hoje: porquanto perseverara em seguir ao Senhor Deus de Israel.</p>
 <p><b>15.</b> E era antes o nome de Hebron Kiriath-arba, porque Arba foi um grande homem entre os anekins. E a terra repousou da guerra.</p>
   `,
-  63: `
+63: `
 <h3>Josué 15</h3>
 <p><b>1.</b> E foi a sorte da tribo dos filhos de Judá, segundo as suas famílias, até ao termo de Edom, o deserto de Sin para o sul, até a extremidade da banda do sul.</p>
 <p><b>2.</b> E foi o seu termo para o sul, desde a ribeira do mar salgado, desde a bahia que olha para o sul;</p>
@@ -1303,7 +1205,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>27.</b> E Rekem, e Irpeel, e Tharala,</p>
 <p><b>28.</b> E Sela, Eleph, e Jebusi (esta é Jerusalém), Gibeath e Kiriath: quatorze cidades com as suas aldeias: esta é a herança dos filhos de Benjamin, segundo as suas famílias.</p>
   `,
-  64: `
+64: `
 <h3>Josué 19</h3>
 <p><b>1.</b> E saiu a segunda sorte por Simeão, pela tribo dos filhos de Simeão, segundo as suas famílias: e foi a sua herança no meio da herança dos filhos de Judá.</p>
 <p><b>2.</b> E tiveram na sua herança: Beer-seba, e Seba, e Molada,</p>
@@ -1413,7 +1315,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>44.</b> E o Senhor lhes deu repouso em redor, conforme a tudo quanto jurara a seus pais; e nenhum de todos os seus inimigos ficou em pé diante deles; todos os seus inimigos o Senhor deu na sua mão.</p>
 <p><b>45.</b> Palavra alguma falhou de todas as boas palavras que o Senhor falara à casa de Israel: tudo se cumpriu.</p>
   `,
-  65: `
+65: `
 <h3>Josué 22</h3>
 <p><b>1.</b> Então Josué chamou os rubenitas, e os gaditas, e a meia tribo de Manassés,</p>
 <p><b>2.</b> E disse-lhes: Tudo quanto Moisés, o servo do Senhor, vos ordenou, guardastes: e à minha voz obedecestes em tudo quanto vos ordenei.</p>
@@ -1501,7 +1403,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>32.</b> também enterraram em Sichem os ossos de José, que os filhos de Israel trouxeram do Egito, naquela parte do campo que Jacob comprara aos filhos de Hemor, pai de Sichem, por cem peças de prata: porquanto foram em herança para os filhos de José.</p>
 <p><b>33.</b> faleceu também Eleazar, filho de Aarão, e o sepultaram no outeiro de Phineas, seu filho, que lhe fôra dado na montanha de Efraim.</p>
   `,
-  66: `
+66: `
 <h3>Juizes 1</h3>
 <p><b>1.</b> E sucedeu, depois da morte de Josué, que os filhos de Israel perguntaram ao Senhor, dizendo: Quem de entre nós primeiro subirá aos cananeus, para pelejar contra eles?</p>
 <p><b>2.</b> E disse o Senhor: Judá subirá: eis que lhe dei esta terra na sua mão.</p>
@@ -1596,7 +1498,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>30.</b> Assim foi subjugado Moab naquele dia debaixo da mão de Israel: e a terra socegou oitenta anos.</p>
 <p><b>31.</b> Depois dele foi Samgar, filho de Anath, que feriu a seiscentos homens dos filisteus com uma aguilhada de bois: e também ele libertou a Israel.</p>
   `,
-  67: `
+67: `
 <h3>Juizes 4</h3>
 <p><b>1.</b> Porém os filhos de Israel tornaram a fazer o que parecia mal aos olhos do Senhor, depois de falecer Ehud.</p>
 <p><b>2.</b> E vendeu-os o Senhor em mão de Jabin, rei de Canaan, que reinava em Hazor: e Sisera era o capitão do seu exército, o qual então habitava em Haroseth dos gentios.</p>
@@ -1722,7 +1624,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> também Gideon enviou mensageiros a todas as montanhas de Efraim, dizendo: Descei ao encontro dos midianitas, e tomae-lhes as águas até Beth-bara, a saber, o Jordão. Convocados pois todos os homens de Efraim, tomaram-lhes as águas até Beth-bara e o Jordão.</p>
 <p><b>25.</b> E prenderam a dois príncipes dos midianitas, a Oreb e a Zeeb; e mataram a Oreb na penha de Oreb, e a Zeeb mataram no lagar de Zeeb, e perseguiram aos midianitas: e trouxeram as cabeças de Oreb e de Zeeb a Gideon, além do Jordão.</p>
   `,
-  68: `
+68: `
 <h3>Juizes 8</h3>
 <p><b>1.</b> Então os homens de Efraim lhes disseram: Que é isto que nos fizeste, que não nos chamas te, quando foste pelejar contra os midianitas? E contenderam com ele fortemente.</p>
 <p><b>2.</b> Porém ele lhes disse: Que mais fiz eu agora do que vós? não são porventura os rabiscos de Efraim melhores do que a vindima de Abiezer?</p>
@@ -1837,7 +1739,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> E os filhos de Ammon se convocaram, e se puseram em campo em Gilead: e também os de Israel se congregaram, e se puseram em campo em Mispah.</p>
 <p><b>18.</b> Então o povo, os príncipes de Gilead disseram uns aos outros: Quem será o varão que começará a pelejar contra os filhos de Ammon? ele será por Cabeça de todos os moradores de Gilead.</p>
   `,
-  69: `
+69: `
 <h3>Juizes 11</h3>
 <p><b>1.</b> Era então Jefthe, o gileadita, valente e valoroso, porém filho de uma prostituta: mas Gilead gerara a Jefthe.</p>
 <p><b>2.</b> também a mulher de Gilead lhe pariu filhos, e, sendo os filhos desta mulher já grandes, expeliram a Jefthe, e lhe disseram: Não herdarás em casa de nosso pai, porque és filho de outra mulher.</p>
@@ -1922,7 +1824,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Depois pariu esta mulher um filho, e chamou o seu nome Sansão: e o menino cresceu, e o Senhor o abençoou.</p>
 <p><b>25.</b> E o espírito do Senhor o começou a impellir de quando em quando para o campo de Dan, entre Zora e Estaol.</p>
   `,
-  70: `
+70: `
 <h3>Juizes 14</h3>
 <p><b>1.</b> E desceu Sansão a Timnatha: e, vendo em Timnatha a uma mulher das filhas dos filisteus,</p>
 <p><b>2.</b> Subiu, e declarou-o a seu pai e sua mãe, e disse: Vi uma mulher em Timnatha, das filhas dos filisteus; agora pois, tomae-ma por mulher.</p>
@@ -2012,7 +1914,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> E consagrou Micah ao levita, e aquele rapaz lhe foi por sacerdote; e esteve em casa de Micah.</p>
 <p><b>13.</b> Então disse Micah: Agora sei que O Senhor me fará bem: porquanto tenho um levita por sacerdote.</p>
   `,
-  71: `
+71: `
 <h3>Juizes 18</h3>
 <p><b>1.</b> naqueles dias não havia rei em Israel: e nos mesmos dias a tribo dos daneos buscava para si herança para habitar; porquanto até àquele dia entre as tribos de Israel lhe não havia caido em herança bastante sorte.</p>
 <p><b>2.</b> E enviaram os filhos de Dan da sua tribo cinco homens dos seus confins, homens valorosos, de Zora e de Estaol, a espiar e rastejar a terra; e lhes disseram: Ide, rastejae a terra. E vieram à montanha de Efraim, até à casa de Micah, e passaram ali a noite.</p>
@@ -2126,7 +2028,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>47.</b> Porém seiscentos homens viraram as costas e fugiram para o deserto, à penha de Rimmon: e ficaram na penha de Rimmon quatro meses.</p>
 <p><b>48.</b> E os homens de Israel voltaram para os filhos de Benjamin, e os feriram ao fio da espada, desde os homens da cidade até aos animaes, até a tudo quanto se achava, como também a todas as cidades quantas se acharam puseram a fogo.</p>
   `,
-  72: `
+72: `
 <h3>Juizes 21</h3>
 <p><b>1.</b> Ora tinham jurado os homens de Israel em Mispah, dizendo: Nenhum de nós dará sua filha por mulher aos benjamitas.</p>
 <p><b>2.</b> veio pois o povo a Beth-el, e ali ficaram até à tarde diante de Deus: e levantaram a sua voz, e prantearam com grande pranto,</p>
@@ -2201,7 +2103,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> E disse Noemi a sua nora, Ruth: Melhor é, filha minha, que saias com as suas moças, para que noutro campo não te encontrem.</p>
 <p><b>23.</b> Assim, ajuntou-se com as moças de Boaz, para colher até que a sega das cevadas e dos trigos se acabou; e ficou com a sua sogra.</p>
   `,
-  73: `
+73: `
 <h3>Ruth 3</h3>
 <p><b>1.</b> E disse-lhe Noemi, sua sogra: Minha filha, não hei de eu buscar descanso, para que fiques bem?</p>
 <p><b>2.</b> Ora pois, não é Boaz, com cujas moças estiveste, de nossa parentela? eis que esta noite padejará a cevada na eira.</p>
@@ -2274,7 +2176,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>27.</b> Por este menino orava eu; e o Senhor me concedeu a minha petição, que eu lhe tinha pedido.</p>
 <p><b>28.</b> Pelo que também ao Senhor eu o entreguei, por todos os dias que viver: pois ao Senhor foi pedido. E ele adorou ali ao Senhor.</p>
   `,
-  74: `
+74: `
 <h3>I Samuel 2</h3>
 <p><b>1.</b> Então orou Anna, e disse: O meu coração exulta ao Senhor, o meu poder está exaltado no Senhor: a minha boca se dilatou sobre os meus inimigos, porquanto me alegro na tua salvação.</p>
 <p><b>2.</b> Não ha santo como é o Senhor; porque não ha outro fora de ti: e rocha nenhuma ha como o nosso Deus.</p>
@@ -2371,7 +2273,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> E enviaram, e congregaram a todos os príncipes dos filisteus, e disseram: Enviae a arca do Deus de Israel, e torne para o seu lugar, para que não mate nem a mim nem ao meu povo. Porque havia mortal vexação em toda a cidade, e a mão de Deus muito se aggravara ali.</p>
 <p><b>12.</b> E os homens que não morriam eram tão feridos com hemorrhoidas que o clamor da cidade subia até o céu.</p>
   `,
-  75: `
+75: `
 <h3>I Samuel 6</h3>
 <p><b>1.</b> Havendo pois estado a arca do Senhor na terra dos filisteus sete meses,</p>
 <p><b>2.</b> Os filisteus chamaram os sacerdotes e os adivinhadores, dizendo: Que faremos nós da arca do Senhor? fazei-nos saber com que a tornaremos a enviar ao seu lugar.</p>
