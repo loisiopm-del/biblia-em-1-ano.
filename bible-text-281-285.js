@@ -1,6 +1,22 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  281: `<h3>Oseas 11</h3>
+  281: `<h3>Oseas 10</h3>
+<p><b>1.</b> Israel é uma vide vasia; dá fructo para si mesmo: segundo a multidão do seu fructo, multiplicou os altares, segundo a bondade da sua terra, fizeram boas as estatuas.</p>
+<p><b>2.</b> Lisonjeia-os o seu coração, agora serão culpados: cortará os seus altares, e destruirá as suas estatuas.</p>
+<p><b>3.</b> Porque agora dirão: Não temos rei, porque não tememos ao Senhor: que, pois, nos faria o rei?</p>
+<p><b>4.</b> Fallaram palavras, jurando falsamente, fazendo um concerto: e florescerá o juizo como herva peçonhenta nos regos dos campos.</p>
+<p><b>5.</b> Os moradores de Samaria serão atemorisados pelo bezerro de Beth-aven; porque o seu povo lamentará por causa d’elle, como tambem os seus sacerdotes (que por causa d’elle se alegravam), por causa da sua gloria, que pois se foi d’ella.</p>
+<p><b>6.</b> Tambem a Assyria será levada como um presente ao rei Jareb: Ephraim ficará confuso, e Israel se envergonhará por causa do seu conselho.</p>
+<p><b>7.</b> O rei de Samaria será cortado como a escuma sobre a face da agua.</p>
+<p><b>8.</b> E os altos de Aven, peccado de Israel, serão destruidos: espinhos e cardos crescerão sobre os seus altares; e dirão aos montes: Cobri-nos! e aos outeiros: Cahi sobre nós!</p>
+<p><b>9.</b> Desde os dias de Gibeah peccaste, ó Israel; ali pararam: a peleja em Gibeah contra os filhos da perversidade não os accommetterá.</p>
+<p><b>10.</b> Eu os castigarei á medida do meu desejo; e congregar-se-hão contra elles os povos, quando os atar nos seus dois regos.</p>
+<p><b>11.</b> Porque Ephraim é uma bezerra acostumada, que gosta de trilhar; passei sobre a formosura do seu pescoço: porventura deixarei andar a cavallo Ephraim? Judah lavrará, Jacob lhe desfará os torrões.</p>
+<p><b>12.</b> Semeae para vós a justiça, segae para beneficencia, e lavrae o campo de lavoura; porque o tempo é de buscar ao Senhor, até que venha e chova a justiça sobre vós.</p>
+<p><b>13.</b> Lavrastes a impiedade, segastes a perversidade, e comestes o fructo da mentira; porque confiaste no teu caminho, na multidão dos teus valentes.</p>
+<p><b>14.</b> Portanto, entre os seus povos se levantará um grande tumulto, e todas as tuas fortalezas serão destruidas, como Shalman destruiu a Beth-arbel no dia da guerra: a mãe ali foi despedaçada com os filhos.</p>
+<p><b>15.</b> Assim vos fará Beth-el, por causa da malicia de vossa malicia: o rei de Israel de madrugada será totalmente destruido.</p>
+<h3>Oseas 11</h3>
 <h4>A ingratidão de Israel. Ameaças e promessas.</h4>
 <p><b>1.</b> Quando Israel era menino, eu o amei; e do Egypto chamei a meu filho.</p>
 <p><b>2.</b> Mas, como elles os chamavam, assim se iam da sua face: sacrificavam a baalins, e queimavam incenso ás imagens de esculptura.</p>
@@ -29,8 +45,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> Porventura não é Gilead iniquidade? pura vaidade são: em Gilgal sacrificam bois: os seus altares como montões de pedras são nos regos dos campos.</p>
 <p><b>12.</b> Jacob fugiu para o campo da Syria, e Israel serviu por sua mulher, e por sua mulher guardou o gado.</p>
 <p><b>13.</b> Mas o Senhor por um propheta fez subir a Israel do Egypto, e por um propheta foi elle guardado.</p>
-<p><b>14.</b> Ephraim porém mui amargosamente o irou: portanto deixará ficar sobre elle o seu sangue, e o seu Senhor lhe recompensará o seu opprobrio.</p>
-<h3>Oseas 13</h3>
+<p><b>14.</b> Ephraim porém mui amargosamente o irou: portanto deixará ficar sobre elle o seu sangue, e o seu Senhor lhe recompensará o seu opprobrio.</p>`,
+  282: `<h3>Oseas 13</h3>
 <h4>O peccado de Israel e o seu castigo.</h4>
 <p><b>1.</b> Quando Ephraim fallava, tremia-se; foi exalçado em Israel; mas quando se fez culpado em Baal, então morreu.</p>
 <p><b>2.</b> E agora accumularam peccados sobre peccados, e da sua prata fizeram uma imagem de fundição, idolos segundo o seu entendimento, que todos são obra de artifices, dos quaes dizem: Os homens que sacrificam beijem os bezerros.</p>
@@ -47,8 +63,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Dôres de mulher de parto lhe virão: elle é um filho insensato: porque não permanece o seu tempo na paridura.</p>
 <p><b>14.</b> Eu pois os remirei da violencia do inferno, e os resgatarei da morte: onde estão, ó morte, as tuas pestes? onde está ó inferno, a tua perdição? o arrependimento será escondido de meus olhos.</p>
 <p><b>15.</b> Ainda que elle dê fructo entre os irmãos, virá o vento leste, vento do Senhor, subindo do deserto, e seccar-se-ha a sua veia, e seccar-se-ha a sua fonte: elle saqueará o thesouro de todos os vasos desejaveis.</p>
-<p><b>16.</b> Samaria virá a ser deserta, porque se rebellou contra o seu Deus: cairão á espada, seus filhos serão despedaçados, e as suas gravidas serão fendidas pelo meio.</p>`,
-  282: `<h3>Oseas 14</h3>
+<p><b>16.</b> Samaria virá a ser deserta, porque se rebellou contra o seu Deus: cairão á espada, seus filhos serão despedaçados, e as suas gravidas serão fendidas pelo meio.</p>
+<h3>Oseas 14</h3>
 <h4>Exhortação ao arrependimento, e promessa de perdão.</h4>
 <p><b>1.</b> Converte-te, ó Israel, ao Senhor teu Deus; porque pelos teus peccados tens caido.</p>
 <p><b>2.</b> Tomae comvosco palavras, e convertei-vos ao Senhor: dizei-lhe: Tira toda a iniquidade, e recebe o bem; e pagaremos os bezerros dos nossos labios.</p>
@@ -80,8 +96,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> A novidade apodreceu debaixo dos seus torrões, os celleiros foram assolados, os armazens derribados, porque se seccou o trigo.</p>
 <p><b>18.</b> Como geme o gado, as manadas de vaccas estão confusas, porque não teem pasto: tambem os rebanhos de ovelhas são destruidos.</p>
 <p><b>19.</b> A ti, ó Senhor clamo, porque o fogo consumiu os pastos do deserto, e a chamma abrazou todas as arvores do campo.</p>
-<p><b>20.</b> Tambem todas as bestas do campo bramam a ti; porque os rios de agua se seccaram, e o fogo consumiu os pastos do deserto.</p>
-<h3>Joel 2</h3>
+<p><b>20.</b> Tambem todas as bestas do campo bramam a ti; porque os rios de agua se seccaram, e o fogo consumiu os pastos do deserto.</p>`,
+  283: `<h3>Joel 2</h3>
 <p><b>1.</b> Tocae a buzina em Sião, e clamae em alta voz no monte da minha sanctidade: perturbem-se todos os moradores da terra, porque o dia do Senhor vem, porque está perto:</p>
 <p><b>2.</b> Dia de trevas e de escuridade; dia de nuvens e grossas trevas; como a alva espalhada sobre os montes; povo grande e poderoso, qual desde o tempo antigo nunca houve, nem depois d’elle haverá mais até aos annos de geração em geração.</p>
 <p><b>3.</b> Diante d’elle um fogo consome, e atraz d’elle uma chamma abraza: a terra diante d’elle é como o jardim do Eden, mas atraz d’elle um deserto de assolação, nem tão pouco haverá coisa que d’ella escape.</p>
@@ -115,8 +131,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> E tambem sobre os servos e sobre as servas n’aquelles dias derramarei o meu Espirito.</p>
 <p><b>30.</b> E darei prodigios no céu, e na terra, sangue e fogo, e columnas de fumo.</p>
 <p><b>31.</b> O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrivel dia do Senhor.</p>
-<p><b>32.</b> E ha de ser que todo aquelle que invocar o nome do Senhor escapará; porque no monte de Sião e em Jerusalem haverá livramento, assim como o Senhor tem dito, e nos que restarem, os quaes o Senhor chamará.</p>`,
-  283: `<h3>Joel 3</h3>
+<p><b>32.</b> E ha de ser que todo aquelle que invocar o nome do Senhor escapará; porque no monte de Sião e em Jerusalem haverá livramento, assim como o Senhor tem dito, e nos que restarem, os quaes o Senhor chamará.</p>
+<h3>Joel 3</h3>
 <h4>Os juizos de Deus sobre as nações inimigas: Israel será restaurado.</h4>
 <p><b>1.</b> Porque, eis que n’aquelles dias, e n’aquelle tempo, em que farei tornar o captiveiro de Judah e de Jerusalem,</p>
 <p><b>2.</b> Então congregarei todas as nações, e as farei descer ao valle de Josaphat; e ali com ellas entrarei em juizo, por causa do meu povo, e da minha herança, Israel, a quem elles espalharam entre as nações e repartiram a minha terra.</p>
@@ -155,8 +171,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Por isso porei fogo a Teman, que consumirá os palacios de Bozra.</p>
 <p><b>13.</b> Assim diz o Senhor: Por tres transgressões dos filhos de Ammon, e por quatro, não o afastarei, porque fenderam as gravidas de Gilead, para dilatarem os seus termos.</p>
 <p><b>14.</b> Por isso porei fogo ao muro de Rabba, que consumirá os seus palacios, com alarido no dia da batalha, com tempestade no dia da tormenta.</p>
-<p><b>15.</b> E o seu rei irá para o captiveiro, elle e os seus principes juntamente, diz o Senhor.</p>
-<h3>Amós 2</h3>
+<p><b>15.</b> E o seu rei irá para o captiveiro, elle e os seus principes juntamente, diz o Senhor.</p>`,
+  284: `<h3>Amós 2</h3>
 <p><b>1.</b> Assim diz o Senhor: Por tres transgressões de Moab, e por quatro, não o afastarei, porque queimou os ossos do rei de Edom, até os tornar em cal.</p>
 <p><b>2.</b> Por isso porei fogo a Moab, e consumirá os palacios de Querioth: e Moab morrerá com grande estrondo, com alarido, com sonido de buzina.</p>
 <p><b>3.</b> E exterminarei o juiz do meio d’elle, e a todos os seus principes com elle matarei, diz o Senhor.</p>
@@ -172,8 +188,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Eis que eu vos apertarei no vosso logar como se aperta um carro cheio de manolhos.</p>
 <p><b>14.</b> Assim que perecerá a fugida ao ligeiro; nem o forte corroborará a sua força, nem o valente livrará a sua vida.</p>
 <p><b>15.</b> E não ficará em pé o que leva o arco, nem o ligeiro de pés se livrará, nem tão pouco o que vae montado a cavallo livrará a sua alma.</p>
-<p><b>16.</b> E o mais animoso entre os valentes fugirá nú n’aquelle dia, disse o Senhor.</p>`,
-  284: `<h3>Amós 3</h3>
+<p><b>16.</b> E o mais animoso entre os valentes fugirá nú n’aquelle dia, disse o Senhor.</p>
+<h3>Amós 3</h3>
 <h4>Os vicios e maldades de Israel: o annuncio de castigo.</h4>
 <p><b>1.</b> Ouvi esta palavra que o Senhor falla contra vós, filhos de Israel, a saber, contra toda a geração que fiz subir da terra do Egypto, dizendo:</p>
 <p><b>2.</b> De todas as gerações da terra a vós vos conheci só; portanto, todas as vossas injustiças visitarei sobre vós.</p>
@@ -203,8 +219,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>10.</b> Enviei a peste contra vós, á maneira do Egypto: os vossos mancebos matei á espada, e os vossos cavallos deixei levar presos, e o fedor dos vossos exercitos fiz subir aos vossos narizes; comtudo não vos convertestes a mim, disse o Senhor.</p>
 <p><b>11.</b> Subverti a alguns d’entre vós, como Deus subverteu a Sodoma e Gomorrah, sendo vós como um tição arrebatado do incendio; comtudo não vos convertestes a mim, disse o Senhor.</p>
 <p><b>12.</b> Portanto, assim te farei, ó Israel! Porquanto pois isto te farei, prepara-te, ó Israel, a encontrares o teu Deus.</p>
-<p><b>13.</b> Porque eis que o que fórma os montes, e cria o vento, e declara ao homem qual seja o seu pensamento, o que faz da manhã trevas, e piza os altos da terra, o Senhor Deus dos Exercitos é o seu nome.</p>
-<h3>Amós 5</h3>
+<p><b>13.</b> Porque eis que o que fórma os montes, e cria o vento, e declara ao homem qual seja o seu pensamento, o que faz da manhã trevas, e piza os altos da terra, o Senhor Deus dos Exercitos é o seu nome.</p>`,
+  285: `<h3>Amós 5</h3>
 <h4>Predicção da ruina de Israel.</h4>
 <p><b>1.</b> Ouvi esta palavra, que levanto sobre vós uma lamentação, ó casa de Israel.</p>
 <p><b>2.</b> A virgem de Israel caiu, nunca mais tornará a levantar-se: desamparada está na sua terra, não ha quem a levante.</p>
@@ -232,8 +248,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Corra porém o juizo como as aguas, e a justiça como o ribeiro impetuoso.</p>
 <p><b>25.</b> Haveis-me porventura offerecido sacrificios e offertas no deserto por quarenta annos, ó casa de Israel?</p>
 <p><b>26.</b> Antes levastes a tenda de vosso Moloch, e a estatua das vossas imagens, a estrella do vosso deus, que fizestes para vós mesmos.</p>
-<p><b>27.</b> Portanto vos levarei captivos, para além de Damasco, diz o Senhor, cujo nome é o Deus dos exercitos.</p>`,
-  285: `<h3>Amós 6</h3>
+<p><b>27.</b> Portanto vos levarei captivos, para além de Damasco, diz o Senhor, cujo nome é o Deus dos exercitos.</p>
+<h3>Amós 6</h3>
 <h4>A corrupção de Israel. Ameaças.</h4>
 <p><b>1.</b> Ai dos descançados em Sião, e dos seguros no monte de Samaria: que teem nome entre as primeiras das nações, e aos quaes se foi a casa de Israel!</p>
 <p><b>2.</b> Passae a Calne, e vêde; e d’ali ide á grande Hamath; e descei a Gath dos philisteos, se são melhores que estes reinos, ou maior o seu termo do que o vosso termo.</p>
@@ -267,21 +283,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> E respondeu Amós, e disse a Amazia: Eu não era propheta, nem filho de propheta, mas boieiro, e colhia figos bravos.</p>
 <p><b>15.</b> Porém o Senhor me tomou de detraz do gado, e o Senhor me disse: Vae-te, e prophetiza ao meu povo Israel.</p>
 <p><b>16.</b> Ora, pois, ouve a palavra do Senhor: Tu dizes: Não prophetizarás contra Israel, nem derramarás as tuas palavras contra a casa de Isaac.</p>
-<p><b>17.</b> Portanto assim diz o Senhor: Tua mulher se prostituirá na cidade, e teus filhos e tuas filhas cairão á espada, e a tua terra será repartida a cordel, e tu morrerás na terra immunda, e Israel certamente será levado captivo para fóra da sua terra.</p>
-<h3>Amós 8</h3>
-<h4>A visão d’um cesto de fructos. Ameaças contra Israel.</h4>
-<p><b>1.</b> O Senhor JEHOVAH assim me mostrou: e eis aqui um cesto de fructos do verão.</p>
-<p><b>2.</b> E disse: Que vês, Amós? E eu disse: Um cesto de fructos do verão. Então o Senhor me disse: Tem vindo o fim sobre o meu povo Israel; d’aqui por diante nunca mais passarei por elle.</p>
-<p><b>3.</b> Mas os canticos do templo serão ouvidos n’aquelle dia, diz o Senhor JEHOVAH: multiplicar-se-hão os cadaveres, em todos os logares, serão lançados fóra em silencio.</p>
-<p><b>4.</b> Ouvi isto, vós que anhelaes o abatimento do necessitado; e isto para destruirdes os miseraveis da terra:</p>
-<p><b>5.</b> Dizendo: Quando passará a lua nova, para vendermos o grão? e o sabbado, para abrirmos os celleiros de trigo? diminuindo o epha, e augmentando o siclo, e falsificando as balanças enganosas;</p>
-<p><b>6.</b> Para comprarmos os pobres por dinheiro, e os necessitados por um par de sapatos? então venderemos as cascas do trigo.</p>
-<p><b>7.</b> Jurou o Senhor pela gloria de Jacob: Eu me não esquecerei de todas as suas obras para sempre.</p>
-<p><b>8.</b> Por causa d’isto não se commoveria a terra? e não choraria todo aquelle que habita n’ella? certamente levantar-se-ha toda como um rio, e será arrojada, e será fundida como pelo rio do Egypto.</p>
-<p><b>9.</b> E succederá que, n’aquelle dia, diz o Senhor, farei que o sol se ponha ao meio dia, e a terra se entenebreça no dia da luz.</p>
-<p><b>10.</b> E tornarei as vossas festas em luto, e todos os vossos canticos em lamentações, e farei pôr sacco sobre todos os lombos, e calva sobre toda a cabeça; e farei que isso seja como luto do filho unico, e o seu fim como dia de amarguras.</p>
-<p><b>11.</b> Eis que veem dias, diz o Senhor JEHOVAH, em que enviarei fome sobre a terra, não fome de pão, nem sêde de agua, mas de ouvir as palavras do Senhor.</p>
-<p><b>12.</b> E irão vagabundos de um mar até outro mar, e do norte até ao oriente: correrão por toda a parte, buscando a palavra do Senhor, mas não a acharão.</p>
-<p><b>13.</b> N’aquelle dia as virgens formosas e os mancebos desmaiarão á sêde.</p>
-<p><b>14.</b> Os que juram pelo delicto de Samaria, e dizem: Vive o teu deus, ó Dan, e: Vive o caminho de Berseba; e cairão, e não se levantarão mais.</p>`
+<p><b>17.</b> Portanto assim diz o Senhor: Tua mulher se prostituirá na cidade, e teus filhos e tuas filhas cairão á espada, e a tua terra será repartida a cordel, e tu morrerás na terra immunda, e Israel certamente será levado captivo para fóra da sua terra.</p>`
 });
