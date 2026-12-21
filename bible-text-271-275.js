@@ -1,6 +1,57 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  271: `<h3>Ezequiel 41</h3>
+  271: `<h3>Ezequiel 40</h3>
+<h4>A restauração do templo: os atrios e os vestibulos.</h4>
+<p><b>1.</b> No anno vinte e cinco do nosso captiveiro, no principio do anno, no decimo dia do mez, quatorze annos depois que a cidade foi ferida, n’aquelle mesmo dia veiu sobre mim a mão do Senhor, e me levou para lá.</p>
+<p><b>2.</b> Em visões de Deus me levou á terra d’Israel, e me poz sobre um monte mui alto, e havia sobre elle como edificio de cidade para a banda do sul.</p>
+<p><b>3.</b> E, havendo-me levado ali, eis que um homem cujo parecer era como o parecer de cobre tinha um cordel de linho na sua mão e uma canna de medir; e elle estava em pé na porta.</p>
+<p><b>4.</b> E disse-me o homem: Filho do homem, vê com os teus olhos, e ouve com os teus ouvidos, e põe no teu coração tudo quanto eu te fizer vêr; porque afim de t’o mostrar foste tu aqui trazido: annuncia pois á casa de Israel tudo quanto tu vires.</p>
+<p><b>5.</b> E eis um muro fóra da casa em redor, e na mão do homem uma canna de medir, de seis covados, cada covado d’um covado e um palmo, e mediu a largura do edificio, d’uma canna, e a altura, d’uma canna.</p>
+<p><b>6.</b> Então veiu á porta que olhava para o caminho do oriente, e subiu pelos seus degraus; mediu o umbral da porta, uma canna de largo, e o outro umbral, d’uma canna de largo.</p>
+<p><b>7.</b> E cada camarinha era uma canna de comprido, e outra canna de largo, e entre as camarinhas havia cinco covados; e o umbral da porta, ao pé do vestibulo da porta, era d’uma canna, por dentro.</p>
+<p><b>8.</b> Tambem mediu o vestibulo da porta por dentro, d’uma canna.</p>
+<p><b>9.</b> Então mediu o outro alpendre da porta, de oito covados, e os seus pilares, de dois covados, e o vestibulo da porta, por dentro.</p>
+<p><b>10.</b> E as camarinhas da porta do caminho para o oriente eram tres d’esta e tres da outra banda, uma mesma medida era a das tres: tambem os pilares d’esta e da outra banda tinham a mesma medida.</p>
+<p><b>11.</b> Mediu mais a largura da entrada da porta, de dez covados; e o comprimento da porta, treze covados.</p>
+<p><b>12.</b> E o espaço de diante das camarinhas era de um covado, e de um covado o espaço da outra banda: e cada camarinha tinha seis covados d’uma e seis covados da outra banda.</p>
+<p><b>13.</b> Então mediu a porta desde o telhado d’uma camarinha até ao telhado da outra, vinte e cinco covados de largo, porta contra porta.</p>
+<p><b>14.</b> Tambem fez pilares de sessenta covados, a saber, para o pilar do atrio, em roda da porta.</p>
+<p><b>15.</b> E, desde a dianteira da porta da entrada até á dianteira do vestibulo da porta interior, havia cincoenta covados.</p>
+<p><b>16.</b> Fez tambem janellas de fechar nas camarinhas, e nos seus pilares, dentro da porta ao redor, e da mesma sorte nos vestibulos: e as janellas estavam á roda pela parte de dentro, e nos pilares havia palmas.</p>
+<p><b>17.</b> E elle me levou ao atrio exterior; e eis que havia n’elle camaras, e um solhado que estava feito no atrio em redor: trinta camaras havia n’aquelle solhado.</p>
+<p><b>18.</b> E o solhado da banda das portas era a par do comprimento das portas: o solhado estava debaixo.</p>
+<p><b>19.</b> E mediu a largura da dianteira do atrio interior, por fóra, cem covados, da banda do oriente e do norte.</p>
+<p><b>20.</b> E, quanto á porta que olhava para o caminho do norte, no atrio exterior, elle mediu o seu comprimento e a sua largura.</p>
+<p><b>21.</b> E as suas camarinhas, tres d’uma banda, e tres da outra, e os seus pilares e os seus vestibulos eram da medida da primeira porta: cincoenta covados era o seu comprimento, e a largura vinte e cinco covados.</p>
+<p><b>22.</b> E as suas janellas, e os seus vestibulos, e as suas palmas, eram da medida da porta que olhava para o caminho do oriente; e subiam a ella por sete degraus, e os seus vestibulos estavam diante d’ellas.</p>
+<p><b>23.</b> E estava a porta do atrio interior defronte da porta do norte e do oriente; e mediu de porta a porta cem covados.</p>
+<p><b>24.</b> Então elle me levou ao caminho do sul, e eis uma porta que olhava para o caminho do sul, e mediu os seus pilares e os seus vestibulos conforme estas medidas.</p>
+<p><b>25.</b> E tinha tambem janellas em redor dos seus vestibulos, como estas janellas: cincoenta covados o comprimento, e a largura vinte e cinco covados.</p>
+<p><b>26.</b> E de sete degraus eram as suas subidas, e os seus vestibulos diante d’ellas; e tinha umas palmas, uma d’uma banda e outra da outra banda, nos seus pilares.</p>
+<p><b>27.</b> Tambem havia uma porta no atrio interior para o caminho do sul; e mediu de porta a porta, para o caminho do sul, cem covados.</p>
+<p><b>28.</b> Então me levou ao atrio interior pela porta do sul; e mediu a porta do sul, conforme estas medidas.</p>
+<p><b>29.</b> E as suas camarinhas, e os seus pilares, e os seus vestibulos eram conforme estas medidas; e tinham tambem janellas ao redor dos seus vestibulos: o comprimento era de cincoenta covados, e a largura de vinte e cinco covados.</p>
+<p><b>30.</b> E havia vestibulos em redor: o comprimento era de vinte e cinco covados, e a largura de cinco covados.</p>
+<p><b>31.</b> E os seus vestibulos estavam no atrio exterior, e tinham palmas nos seus pilares; e de oito degraus eram as suas subidas.</p>
+<p><b>32.</b> Depois me levou ao atrio interior, para o caminho do oriente, e mediu a porta conforme estas medidas;</p>
+<p><b>33.</b> Como tambem as suas camarinhas, e os seus pilares, e os seus vestibulos, conforme estas medidas; e tinha tambem janellas em redor dos seus vestibulos: o comprimento de cincoenta covados, e a largura de vinte e cinco covados.</p>
+<p><b>34.</b> E os seus vestibulos estavam no atrio de fóra: tambem havia palmas nos seus pilares de uma e de outra banda; e eram as suas subidas de oito degraus.</p>
+<p><b>35.</b> Então me levou á porta do norte, e mediu conforme estas medidas;</p>
+<p><b>36.</b> As suas camarinhas, os seus pilares, e os seus vestibulos; tambem tinha janellas em redor: o comprimento era de cincoenta covados, e a largura de vinte e cinco covados.</p>
+<p><b>37.</b> E os seus pilares estavam no atrio exterior: tambem havia palmas nos seus pilares de uma e de outra banda; e eram as suas subidas de oito degraus.</p>
+<p><b>38.</b> E a sua camara e a sua porta estavam junto aos pilares das portas onde levavam o holocausto.</p>
+<p><b>39.</b> E no vestibulo da porta havia duas mesas de uma banda, e duas mesas da outra, para n’ellas se degolar o holocausto e o sacrificio pelo peccado e pela culpa.</p>
+<p><b>40.</b> Tambem da banda de fóra da subida para a entrada da porta do norte havia duas mesas; e da outra banda, que estava no vestibulo da porta, havia duas mesas.</p>
+<p><b>41.</b> Quatro mesas de uma, e quatro mesas da outra banda; aos lados da porta oito mesas, sobre as quaes immolavam.</p>
+<p><b>42.</b> E as quatro mesas para o holocausto eram de pedras lavradas: o comprimento era de um covado e meio, e a largura de um covado e meio, e a altura de um covado: e sobre ellas se punham os instrumentos com que immolavam o holocausto e o sacrificio.</p>
+<p><b>43.</b> E as pedras do lar eram de um palmo de grossura, postas na casa em redor, e sobre as mesas a carne da offerta.</p>
+<p><b>44.</b> E fóra da porta interior estavam as camaras dos cantores, no atrio de dentro, que estava da banda da porta do norte e olhava para o caminho do sul: uma estava á banda da porta do oriente, a qual olhava para o caminho do norte.</p>
+<p><b>45.</b> E elle me disse: Esta camara que olha para o caminho do sul é para os sacerdotes que teem a guarda do templo.</p>
+<p><b>46.</b> Mas a camara que olha para o caminho do norte é para os sacerdotes que teem a guarda do altar: estes são os filhos de Zadoc, que se chegam ao Senhor, d’entre os filhos de Levi, para o servir.</p>
+<p><b>47.</b> E mediu o atrio: o comprimento de cem covados e a largura de cem covados, quadrado; e o altar estava diante do templo.</p>
+<p><b>48.</b> Então me levou ao vestibulo do templo, e mediu a cada pilar do vestibulo, cinco covados de uma banda, e cinco covados da outra; e a largura da porta, tres covados de uma banda, e tres covados da outra.</p>
+<p><b>49.</b> O comprimento do vestibulo era de vinte covados, e a largura de onze covados, e com degraus, pelos quaes se subia; e havia columnas junto aos pilares, uma de uma banda e outra da outra.</p>
+<h3>Ezequiel 41</h3>
 <h4>A restauração do templo: o sanctuario.</h4>
 <p><b>1.</b> Então me levou ao templo, e mediu os pilares, seis covados de largura de uma banda, e seis covados de largura da outra, que era a largura da tenda.</p>
 <p><b>2.</b> E a largura da entrada, dez covados; e as bandas da entrada, cinco covados de uma banda e cinco covados da outra: tambem mediu o seu comprimento, de quarenta covados, e a largura, de vinte covados.</p>
@@ -49,8 +100,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Mediu a banda do norte, quinhentas cannas com a canna de medir ao redor.</p>
 <p><b>18.</b> A banda do sul tambem mediu, quinhentas cannas com a canna de medir.</p>
 <p><b>19.</b> Deu uma volta para a banda do occidente, e mediu quinhentas cannas com a canna de medir.</p>
-<p><b>20.</b> Pelas quatro bandas a mediu, e tinha um muro em redor, quinhentas cannas de comprimento, e quinhentas de largura, para fazer separação entre o sancto e o profano.</p>
-<h3>Ezequiel 43</h3>
+<p><b>20.</b> Pelas quatro bandas a mediu, e tinha um muro em redor, quinhentas cannas de comprimento, e quinhentas de largura, para fazer separação entre o sancto e o profano.</p>`,
+  272: `<h3>Ezequiel 43</h3>
 <h4>A restauração do templo: a gloria do Senhor.</h4>
 <p><b>1.</b> Então me levou á porta, á porta que olha para o caminho do oriente.</p>
 <p><b>2.</b> E eis que a gloria do Deus de Israel vinha do caminho do oriente; e a sua voz era como a voz de muitas aguas, e a terra resplandeceu por causa da sua gloria.</p>
@@ -79,8 +130,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E os offerecerás perante a face do Senhor; e os sacerdotes deitarão sal sobre elles, e os offerecerão em holocausto ao Senhor.</p>
 <p><b>25.</b> Por sete dias prepararás um bode de expiação cada dia: tambem prepararão um bezerro, e um carneiro do rebanho, sem mancha.</p>
 <p><b>26.</b> Por sete dias expiarão o altar, e o purificarão, e encherão as suas mãos.</p>
-<p><b>27.</b> E, cumprindo elles estes dias, será que, ao oitavo dia, e d’ali em diante, prepararão os sacerdotes sobre o altar os vossos holocaustos e os vossos sacrificios pacificos; e eu me deleitarei em vós, diz o Senhor JEHOVAH.</p>`,
-  272: `<h3>Ezequiel 44</h3>
+<p><b>27.</b> E, cumprindo elles estes dias, será que, ao oitavo dia, e d’ali em diante, prepararão os sacerdotes sobre o altar os vossos holocaustos e os vossos sacrificios pacificos; e eu me deleitarei em vós, diz o Senhor JEHOVAH.</p>
+<h3>Ezequiel 44</h3>
 <h4>A restauração do templo: reformas no ministerio do sanctuario.</h4>
 <p><b>1.</b> Então me fez voltar para o caminho da porta do sanctuario exterior, que olha para o oriente, a qual estava fechada.</p>
 <p><b>2.</b> E disse-me o Senhor: Esta porta estará fechada, não se abrirá, nem ninguem entrará por ella; porquanto o Senhor Deus de Israel entrou por ella: por isso estará fechada.</p>
@@ -139,8 +190,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> E o principe no mesmo dia, por si e por todo o povo da terra, preparará um bezerro de expiação pelo peccado.</p>
 <p><b>23.</b> E nos sete dias da festa preparará um holocausto ao Senhor, de sete bezerros e sete carneiros sem mancha, cada dia durante os sete dias; e o sacrificio de expiação d’um bode cada dia.</p>
 <p><b>24.</b> Tambem preparará uma offerta de manjares, a saber, um epha, para cada bezerro, e um epha para cada carneiro, e um hin de azeite para cada epha.</p>
-<p><b>25.</b> No setimo mez, no dia quinze do mez, na festa, fará o mesmo todos os sete dias, tanto o sacrificio pela expiação, como o holocausto, e como a offerta de manjares, e como o azeite.</p>
-<h3>Ezequiel 46</h3>
+<p><b>25.</b> No setimo mez, no dia quinze do mez, na festa, fará o mesmo todos os sete dias, tanto o sacrificio pela expiação, como o holocausto, e como a offerta de manjares, e como o azeite.</p>`,
+  273: `<h3>Ezequiel 46</h3>
 <p><b>1.</b> Assim diz o Senhor JEHOVAH: A porta do atrio interior, que olha para o oriente, estará fechada os seis dias que são de trabalho; porém no dia de sabbado ella se abrirá; tambem no dia da lua nova se abrirá.</p>
 <p><b>2.</b> E o principe entrará pelo caminho do vestibulo da porta, por fóra, e estará em pé na hombreira da porta; e os sacerdotes prepararão o seu holocausto, e os seus sacrificios pacificos, e elle se prostrará no umbral da porta, e sairá; porém a porta não se fechará até á tarde.</p>
 <p><b>3.</b> E o povo da terra se prostrará á entrada da mesma porta, nos sabbados e nas luas novas, diante do Senhor.</p>
@@ -164,8 +215,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Então me levou para fóra, para o atrio exterior, e me fez passar ás quatro esquinas do atrio: e eis que em cada esquina do atrio havia outro atrio.</p>
 <p><b>22.</b> Nas quatro esquinas do atrio havia outros atrios com chaminés de quarenta covados de comprimento e de trinta de largura: estas quatro esquinas tinham uma mesma medida.</p>
 <p><b>23.</b> E um muro havia ao redor d’ellas, ao redor das quatro: e havia cozinhas feitas por baixo dos muros ao redor.</p>
-<p><b>24.</b> E me disse: Estas são as casas dos cozinheiros, onde os ministros da casa cozerão o sacrificio do povo.</p>`,
-  273: `<h3>Ezequiel 47</h3>
+<p><b>24.</b> E me disse: Estas são as casas dos cozinheiros, onde os ministros da casa cozerão o sacrificio do povo.</p>
+<h3>Ezequiel 47</h3>
 <h4>A torrente das aguas purificadoras.</h4>
 <p><b>1.</b> Depois d’isto me fez voltar á entrada da casa, e eis que sahiam umas aguas debaixo do umbral da casa para o oriente; porque a face da casa olhava para o oriente, e as aguas desciam de debaixo, desde a banda direita da casa, da banda do sul do altar.</p>
 <p><b>2.</b> E elle me tirou pelo caminho da porta do norte, e me fez dar uma volta pelo caminho de fóra, até á porta exterior, pelo caminho que olha para o oriente; e eis que manavam umas aguas desde a banda direita.</p>
@@ -227,8 +278,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>32.</b> E da banda do oriente quatro mil e quinhentas medidas, e tres portas, a saber: a porta de José uma, a porta de Benjamin outra, a porta de Dan outra.</p>
 <p><b>33.</b> E da banda do sul quatro mil e quinhentas medidas, e tres portas: a porta de Simeão uma, a porta de Issacar outra, a porta de Zebulon outra.</p>
 <p><b>34.</b> Da banda do occidente quatro mil e quinhentas medidas, e as suas tres portas: a porta de Gad uma, a porta de Aser outra, a porta de Naphtali outra.</p>
-<p><b>35.</b> Dezoito mil medidas em redor; e o nome da cidade desde aquelle dia será: O Senhor está ali.</p>
-<h3>Daniel 1</h3>
+<p><b>35.</b> Dezoito mil medidas em redor; e o nome da cidade desde aquelle dia será: O Senhor está ali.</p>`,
+  274: `<h3>Daniel 1</h3>
 <h4>A educação de Daniel e outros jovens hebreos na côrte de Nabucodonozor.</h4>
 <p><b>1.</b> No anno terceiro do reinado de Joaquim, rei de Judah, veiu Nabucodonozor, rei de Babylonia, a Jerusalem, e a sitiou.</p>
 <p><b>2.</b> E o Senhor entregou nas suas mãos a Joaquim, rei de Judah, e uma parte dos vasos da casa de Deus, e os levou para a terra de Shinar, para a casa do seu deus, e poz os vasos na casa do thesouro do seu deus.</p>
@@ -250,8 +301,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E ao fim dos dias, em que o rei tinha dito que os trouxessem, o chefe dos eunuchos os trouxe diante de Nabucodonozor.</p>
 <p><b>19.</b> E o rei fallou com elles; porém entre todos elles não foram achados outros taes como Daniel, Hananias, Misael e Azarias; e assistiam diante do rei.</p>
 <p><b>20.</b> E em toda a materia de sabedoria e de intelligencia, que o rei lhes perguntou, os achou dez vezes mais doutos do que todos os magos ou astrologos que havia em todo o seu reino.</p>
-<p><b>21.</b> E Daniel esteve até ao primeiro anno do rei Cyro.</p>`,
-  274: `<h3>Daniel 2</h3>
+<p><b>21.</b> E Daniel esteve até ao primeiro anno do rei Cyro.</p>
+<h3>Daniel 2</h3>
 <h4>O decreto; o sonho do rei é interpretado por Daniel.</h4>
 <p><b>1.</b> E no segundo anno do reinado de Nabucodonozor sonhou Nabucodonosor sonhos; e o seu espirito se perturbou, e passou-se-lhe o seu somno.</p>
 <p><b>2.</b> E o rei mandou chamar os magos, e os astrologos, e os encantadores, e os chaldeos, para que declarassem ao rei os seus sonhos: os quaes vieram e se apresentaram diante do rei.</p>
@@ -333,8 +384,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>27.</b> E ajuntaram-se os sátrapas, os prefeitos, e os presidentes, e os capitães do rei, contemplando estes homens, como o fogo não tinha tido poder algum sobre os seus corpos: nem um só cabello da sua cabeça se tinha queimado, nem as suas capas se mudaram, nem cheiro de fogo tinha passado sobre elles.</p>
 <p><b>28.</b> Fallou Nabucodonozor, e disse: Bemdito seja o Deus de Sadrach, Mesach e Abed-nego, que enviou o seu anjo, e livrou os seus servos, que confiaram n’elle, pois violaram a palavra do rei, e entregaram os seus corpos, para que não servissem nem adorassem algum outro deus, senão o seu Deus.</p>
 <p><b>29.</b> Por mim pois se faz um decreto, que todo o povo, nação e lingua que disser blasphemia contra o Deus de Sadrach, Mesach e Abed-nego, seja despedaçado, e a sua casa seja feita um monturo; porquanto não ha outro Deus que possa livrar como este.</p>
-<p><b>30.</b> Então o rei fez prosperar a Sadrach, Mesach e Abed-nego, na provincia de Babylonia.</p>
-<h3>Daniel 4</h3>
+<p><b>30.</b> Então o rei fez prosperar a Sadrach, Mesach e Abed-nego, na provincia de Babylonia.</p>`,
+  275: `<h3>Daniel 4</h3>
 <h4>O edito do rei. O seu sonho d’uma arvore grande: a sua loucura.</h4>
 <p><b>1.</b> Nabucodonozor rei: a todos os povos, nações, e linguas, que moram em toda a terra: Paz vos seja multiplicada.</p>
 <p><b>2.</b> Pareceu-me bem fazer notorios os signaes e maravilhas que Deus, o Altissimo, tem feito para comigo.</p>
@@ -372,8 +423,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>34.</b> Mas ao fim d’aquelles dias eu, Nabucodonozor, levantei os meus olhos ao céu, e tornou-me a vir o meu entendimento, e eu bemdisse o Altissimo, e louvei e glorifiquei ao que vive para sempre, cujo dominio é um dominio sempiterno, e cujo reino é de geração em geração.</p>
 <p><b>35.</b> E todos os moradores da terra são reputados em nada, e segundo a sua vontade faz com o exercito do céu e os moradores da terra: não ha quem possa estorvar a sua mão, e lhe diga, Que fazes?</p>
 <p><b>36.</b> No mesmo tempo me tornou a vir o meu entendimento, e para a dignidade do meu reino tornou-me a vir a minha magestade e o meu resplandor; e me buscaram os meus capitães e os meus grandes; e fui restabelecido no meu reino, e se me accrescentou uma gloria maior do que nunca.</p>
-<p><b>37.</b> Agora pois eu, Nabucodonozor, louvo, e exalço, e glorifico ao rei do céu; porque todas as suas obras são verdade, e os seus caminhos juizo, e pode humilhar aos que andam na soberba.</p>`,
-  275: `<h3>Daniel 5</h3>
+<p><b>37.</b> Agora pois eu, Nabucodonozor, louvo, e exalço, e glorifico ao rei do céu; porque todas as suas obras são verdade, e os seus caminhos juizo, e pode humilhar aos que andam na soberba.</p>
+<h3>Daniel 5</h3>
 <h4>O banquete do rei Belshazzar. A mão mysteriosa.</h4>
 <p><b>1.</b> O rei Belshazzar deu um grande banquete aos seus mil grandes, e bebeu vinho na presença dos mil.</p>
 <p><b>2.</b> Havendo Belshazzar provado o vinho, mandou trazer os vasos de oiro e de prata, que Nabucodonozor, seu pae, tinha tirado do templo que estava em Jerusalem, para que bebessem por elles o rei, e os seus grandes, as suas mulheres e concubinas.</p>
@@ -435,35 +486,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>25.</b> Então o rei Dario escreveu a todos os povos, nações e linguas que moram em toda a terra: A paz vos seja multiplicada.</p>
 <p><b>26.</b> Da minha parte é feito um decreto, que em todo o dominio do meu reino tremam todos e temam perante o Deus de Daniel; porque elle é o Deus vivo e permanecente para sempre, e o seu reino não se pode destruir, e o seu dominio dura até ao fim.</p>
 <p><b>27.</b> Elle faz escapar e livra, e faz signaes e maravilhas no céu e na terra, o qual fez escapar a Daniel do poder dos leões.</p>
-<p><b>28.</b> Este Daniel, pois, prosperava no reinado de Dario, e no reinado de Cyro, o persa.</p>
-<h3>Daniel 7</h3>
-<h4>A visão dos quatro animaes symbolicos.</h4>
-<p><b>1.</b> No primeiro anno de Belshazzar, rei de Babylonia, teve Daniel um sonho e visões da sua cabeça estando na sua cama: escreveu logo o sonho, e relatou a summa das coisas.</p>
-<p><b>2.</b> Fallou Daniel, e disse: Eu estava vendo na minha visão da noite, e eis que os quatro ventos do céu combatiam no mar grande.</p>
-<p><b>3.</b> E quatro animaes grandes, differentes uns dos outros, subiam do mar.</p>
-<p><b>4.</b> O primeiro era como leão, e tinha azas de aguia: eu estava olhando, até que lhe foram arrancadas as azas; e foi levantado da terra, e posto em pé como um homem, e foi-lhe dado um coração de homem.</p>
-<p><b>5.</b> E eis aqui outro segundo animal, similhante a um urso, o qual se levantou de um lado, e tinha na bocca tres costellas entre os seus dentes, e foi-lhe dito assim: Levanta-te, devora muita carne.</p>
-<p><b>6.</b> Depois d’isto, eu estava olhando, e eis aqui outro, que era como leopardo, e tinha quatro azas de ave nas suas costas: tinha tambem este animal quatro cabeças, e foi-lhe dado dominio.</p>
-<p><b>7.</b> Depois d’isto, eu estava olhando nas visões da noite, e eis aqui o quarto animal, terrivel e espantoso, e muito forte, o qual tinha dentes grandes de ferro, devorava e fazia em pedaços, e pizava aos seus pés o que sobejava; e era differente de todos os animaes que foram antes d’elle, e tinha dez pontas.</p>
-<p><b>8.</b> Estando eu considerando as pontas, eis que outra ponta pequena subia entre ellas, e tres das pontas primeiras foram arrancadas de diante d’elle; e eis que n’esta ponta havia olhos, como olhos de homem, e uma bocca que fallava grandiosamente.</p>
-<p><b>9.</b> Eu estive olhando, até que foram postos uns thronos, e o ancião de dias se assentou: o seu vestido era branco como a neve, e o cabello da sua cabeça como a limpa lã; o seu throno chammas de fogo, e as rodas d’elle fogo ardente.</p>
-<p><b>10.</b> Um rio de fogo manava e sahia de diante d’elle: milhares de milhares o serviam, e milhões de milhões estavam em pé diante d’elle: assentou-se o juizo, e abriram-se os livros.</p>
-<p><b>11.</b> Então estive olhando, por causa da voz das grandes palavras que fallava a ponta: estive olhando até que mataram o animal, e o seu corpo foi desfeito, e entregue para ser queimado pelo fogo.</p>
-<p><b>12.</b> E, quanto aos outros animaes, foi-lhes tirado o dominio; todavia foi-lhes dado prolongação de vida até certo espaço de tempo.</p>
-<p><b>13.</b> Eu estava vendo nas minhas visões da noite, e eis que era vindo nas nuvens do céu um como o filho do homem: e chegou até ao ancião dos dias, e o fizeram chegar perante elle.</p>
-<p><b>14.</b> E foi-lhe dado o dominio e a honra, e o reino, e que todos os povos, nações e linguas o servissem: o seu dominio é um dominio eterno, que não passará, e o seu reino se não destruirá.</p>
-<p><b>15.</b> Quanto a mim, Daniel, o meu espirito foi abatido dentro do corpo, e as visões da minha cabeça me espantavam.</p>
-<p><b>16.</b> Cheguei-me a um dos que estavam em pé, e pedi-lhe a certeza ácerca de tudo isto. E elle me disse, e fez-me saber a interpretação das coisas.</p>
-<p><b>17.</b> Estes grandes animaes, que são quatro, são quatro reis, que se levantarão da terra.</p>
-<p><b>18.</b> Mas os sanctos do Altissimo receberão o reino, e possuirão o reino para todo o sempre, e de eternidade em eternidade.</p>
-<p><b>19.</b> Então tive desejo de ter certeza do quarto animal, que era differente de todos os outros, muito terrivel, cujos dentes eram de ferro, e as suas unhas de metal; que devorava, fazia em pedaços e pizava a pés o que sobrava.</p>
-<p><b>20.</b> Tambem das dez pontas que tinha na cabeça, e da outra que subia, de diante da qual cairam tres, d’aquella ponta, digo, que tinha olhos, e bocca que fallava grandiosamente, e cujo parecer era maior do que o das suas companheiras.</p>
-<p><b>21.</b> Eu olhava, e eis que esta ponta fazia guerra contra os sanctos, e os vencia.</p>
-<p><b>22.</b> Até que veiu o ancião de dias, e se deu o juizo aos sanctos do Altissimo, e chegou o tempo em que os sanctos possuiram o reino.</p>
-<p><b>23.</b> Disse assim: O quarto animal será o quarto reino na terra, o qual será differente de todos os reinos; e devorará toda a terra, e a pizará aos pés, e a fará em pedaços.</p>
-<p><b>24.</b> E, quanto ás dez pontas, d’aquelle mesmo reino se levantarão dez reis; e depois d’elles se levantará outro, o qual será differente dos primeiros, e abaterá a tres reis.</p>
-<p><b>25.</b> E fallará palavras contra o Altissimo, e destruirá os sanctos do Altissimo, e cuidará em mudar os tempos e a lei; e serão entregues na sua mão por um tempo, e tempos, e a metade d’um tempo.</p>
-<p><b>26.</b> E o juizo estará assentado, e tirarão o seu dominio, para o destruir e para o desfazer até ao fim.</p>
-<p><b>27.</b> E o reino, e o dominio, e a magestade dos reinos debaixo de todo o céu se dará ao povo dos sanctos do Altissimo: o seu reino será um reino eterno, e todos os dominios o servirão, e lhe obedecerão:</p>
-<p><b>28.</b> Até aqui foi o fim do negocio. Quanto a mim, Daniel, os meus pensamentos muito me espantavam, e mudou-se em mim o meu semblante; mas guardei o negocio no meu coração.</p>`
+<p><b>28.</b> Este Daniel, pois, prosperava no reinado de Dario, e no reinado de Cyro, o persa.</p>`
 });
