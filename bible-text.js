@@ -10321,5 +10321,222 @@ window.BIBLE_READINGS = {
 <p><b>19.</b> Ora o mais dos successos de Joás, e tudo quanto fez mais, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
 <p><b>20.</b> E levantaram-se os  seus servos, e conspiraram contra elle: e feriram a Joás na casa de Millo, que desce para Silla.</p>
 <p><b>21.</b> Porque Jozacar,  filho de Simeath, e Jozabad, filho de Somer, seus servos, o feriram, e morreu, e o sepultaram com seus paes na cidade de David: e Amasias,  seu filho, reinou em seu logar.</p>
+  `,
+  101: `
+<h3>2 Reis 13</h3>
+<h4>Joachaz e Jehoás, reis de Israel.</h4>
+<p><b>1.</b> No anno vinte e tres de Joás, filho d’Achazias, rei de Judah, começou a reinar Joachaz, filho de Jehu, sobre Israel, em Samaria, e reinou dezesete annos.</p>
+<p><b>2.</b> E fez o que parecia mal aos olhos do Senhor; porque seguiu os peccados de Jeroboão, filho de Nebat, que fez peccar a Israel; não se apartou d’elles.</p>
+<p><b>3.</b> Pelo que a ira  do Senhor se accendeu contra Israel: e deu-os na mão de Hazael, rei da Syria, e na mão de Ben-hadad, filho de Hazael, todos aquelles dias.</p>
+<p><b>4.</b> Porém Joachaz supplicou diante da face do Senhor:  e o Senhor o ouviu; pois viu a oppressão de Israel, porque os opprimia o rei da Syria.</p>
+<p><b>5.</b> E o Senhor deu um salvador a Israel,  e sairam de debaixo das mãos dos syros: e os filhos de Israel habitaram nas suas tendas, como d’antes.</p>
+<p><b>6.</b> (Comtudo não se apartaram dos peccados da casa de Jeroboão, que fez peccar a Israel; porém elle andou n’elles: e tambem o bosque ficou em pé  em Samaria.)</p>
+<p><b>7.</b> Porque não deixou a Joachaz mais povo, senão só cincoenta cavalleiros, e dez carros, e dez mil homens de pé: porquanto o rei da Syria os tinha destruido e os tinha feito como  o pó,  trilhando-os.</p>
+<p><b>8.</b> Ora o mais dos successos de Joachaz, e tudo quanto fez mais, e o seu poder, porventura não está escripto no livro das chronicas dos reis de Israel?</p>
+<p><b>9.</b> E Joachaz dormiu com seus paes, e o sepultaram em Samaria: e Jehoás, seu filho, reinou em seu logar.</p>
+<p><b>10.</b> No anno trinta e sete de Joás, rei de Judah, começou a reinar Jehoás, filho de Joachaz, sobre Israel, em Samaria, e reinou dezeseis annos.</p>
+<p><b>11.</b> E fez o que parecia mal aos olhos do Senhor: não se apartou de nenhum dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel, porém andou n’elles.</p>
+<p><b>12.</b> Ora  o mais dos successos de Jehoás, e tudo quanto fez mais, e o seu poder, com que pelejou contra Amasias, rei de Judah, porventura não está escripto no livro das chronicas dos reis de Israel?</p>
+<p><b>13.</b> E Jehoás dormiu com seus paes, e Jeroboão se assentou no seu throno: e Jehoás foi sepultado em Samaria, junto aos reis de Israel.</p>
+<h4>Eliseo adoece e Jehoás vem ter com elle.</h4>
+<p><b>14.</b> E Eliseo estava doente da sua doença de que morreu: e Jehoás, rei de Israel, desceu a elle, e chorou sobre o seu rosto, e disse: Meu pae, meu pae, o carro de Israel,  e seus cavalleiros!</p>
+<p><b>15.</b> E Eliseo lhe disse: Toma um arco e frechas. E tomou um arco e frechas.</p>
+<p><b>16.</b> Então disse ao rei de Israel: Põe a tua mão sobre o arco. E poz sobre elle a sua mão; e Eliseo poz as suas mãos sobre as mãos do rei.</p>
+<p><b>17.</b> E disse: Abre a janella para o oriente. E abriu-a. Então disse Eliseo: Atira. E atirou; e disse: A frecha do livramento do Senhor é a frecha do livramento contra os syros; porque ferirás os syros em  Afek, até os consumir.</p>
+<p><b>18.</b> Disse mais: Toma as frechas. E tomou-as. Então disse ao rei de Israel: Fere a terra. E feriu-a tres vezes, e cessou.</p>
+<p><b>19.</b> Então o homem de Deus se indignou muito contra elle, e disse: Cinco ou seis vezes a deverias ter ferido: então feririas os syros até os consumir: porém agora  só tres vezes ferirás os syros.</p>
+<h4>A morte de Eliseo.</h4>
+<p><b>20.</b> Depois morreu Eliseo, e o sepultaram. Ora as tropas dos moabitas invadiram a terra á entrada do anno.</p>
+<p><b>21.</b> E succedeu que, enterrando elles um homem, eis que viram uma tropa, e lançaram o homem na sepultura de Eliseo: e, caindo n’ella o homem, e tocando os ossos de Eliseo, reviveu, e se levantou sobre os seus pés.</p>
+<p><b>22.</b> E Hazael,  rei da Syria, opprimiu a Israel todos os dias de Jehoás.</p>
+<p><b>23.</b> Porém o Senhor teve  misericordia d’elles, e se compadeceu d’elles, e tornou para elles, por amor do seu concerto em Abrahão, Isaac e Jacob: e não os quiz destruir, e não os lançou ainda da sua presença.</p>
+<p><b>24.</b> E morreu Hazael, rei da Syria: e Ben-hadad, seu filho, reinou em seu logar.</p>
+<p><b>25.</b> E Jehoás, filho de Joachaz, tornou a tomar as cidades das mãos de Ben-hadad, que elle tinha tomado das mãos de Joachaz, seu pae, na guerra: tres vezes Jehoás  o feriu, e recuperou as cidades de Israel.</p>
+<h3>2 Reis 14</h3>
+<h4>Amasias mata os matadores de seu pae.</h4>
+<p><b>1.</b> No segundo  anno de Jehoás, filho de Joachaz, rei de Israel, começou a reinar Amasias, filho de Joás, rei de Judah.</p>
+<p><b>2.</b> Tinha vinte e cinco annos quando começou a reinar, e vinte e nove annos reinou em Jerusalem. E era o nome de sua mãe Joaddan, de Jerusalem.</p>
+<p><b>3.</b> E fez o que era recto aos olhos do Senhor, ainda que não como seu pae David: fez porém conforme tudo o que fizera Joás seu pae.</p>
+<p><b>4.</b> Tão sómente  os altos se não tiraram; porque ainda o povo sacrificava e queimava incenso nos altos.</p>
+<p><b>5.</b> Succedeu pois que, sendo já o reino confirmado na sua mão, matou os seus servos que tinham  morto o rei seu pae.</p>
+<p><b>6.</b> Porém os filhos dos matadores não matou, como está escripto no livro da lei de Moysés, no qual o Senhor deu ordem, dizendo:  Não matarão os paes por causa dos filhos, e os filhos não matarão por causa dos paes; mas cada um será morto pelo seu peccado.</p>
+<p><b>7.</b> Este feriu a  dez mil edomitas no valle do Sal, e tomou a Sela na guerra: e chamou o seu nome Jocteel, até ao dia d’hoje.</p>
+<p><b>8.</b> Então Amasias, enviou  mensageiros a Jehoás, filho de Joachaz, filho de Jehu, rei de Israel, dizendo: Vem, vejamo-nos cara a cara.</p>
+<p><b>9.</b> Porém Jehoás, rei de Israel, enviou a Amasias, rei de Judah, dizendo: O cardo que está no Libano enviou  ao cedro que está no Libano, dizendo: Dá tua filha por mulher a meu filho: mas os animaes do campo, que eram no Libano, passaram e pizaram o cardo.</p>
+<p><b>10.</b> Na verdade feriste os moabitas, e o teu coração  se ensoberbeceu: gloria-te d’isso, e fica em tua casa; e porque te entremetterias no mal, para caires tu, e Judah comtigo?</p>
+<p><b>11.</b> Mas Amasias não o ouviu; e subiu Jehoás, rei de Israel, e Amasias, rei de Judah, e viram-se cara a cara,  em Beth-semes, que está em Judah.</p>
+<p><b>12.</b> E Judah foi ferido diante de Israel, e fugiu cada um para as suas tendas.</p>
+<p><b>13.</b> E Jehoás, rei de Israel, tomou a Amasias, rei de Judah, filho de Joás, filho de Achazias, em Beth-semes: e veiu a Jerusalem, e rompeu o muro  de Jerusalem, desde a porta de Ephraim até á porta da esquina, quatrocentos covados.</p>
+<p><b>14.</b> E tomou todo o oiro  e a prata, e todos os vasos que se acharam na casa do Senhor e nos thesouros da casa do rei, como tambem os refens: e voltou para Samaria.</p>
+<p><b>15.</b> Ora  o mais dos successos de Jehoás, o que fez, e o seu poder, e como pelejou contra Amasias, rei de Judah, porventura não está escripto no livro das chronicas dos reis d’Israel?</p>
+<p><b>16.</b> E dormiu Jehoás com seus paes, e foi sepultado em Samaria, junto aos reis d’Israel: e Jeroboão, seu filho, reinou em seu logar.</p>
+<p><b>17.</b> E viveu Amasias,  filho de Jehoás, rei de Judah, depois da morte de Jehoás, filho de Joachaz, rei d’Israel, quinze annos.</p>
+<p><b>18.</b> Ora o mais dos successos de Amasias, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>19.</b> E conspiraram contra elle  em Jerusalem, e fugiu para Lachis; porém enviaram após elle até Lachis, e o mataram ali.</p>
+<p><b>20.</b> E o trouxeram em cima de cavallos: e o sepultaram em Jerusalem, junto a seus paes, na cidade de David.</p>
+<p><b>21.</b> E todo o povo de Judah tomou a Azarias,  que já era de dezeseis annos, e o fizeram rei em logar de Amasias, seu pae.</p>
+<p><b>22.</b> Este edificou a  Elath, e a restituiu a Judah, depois que o rei dormiu com seus paes.</p>
+<h4>O reinado de Jeroboão II.</h4>
+<p><b>23.</b> No decimo quinto anno de Amasias, filho de Joás, rei de Judah, começou a reinar em Samaria, Jeroboão, filho de Jehoás rei de Israel e reinou quarenta e um annos.</p>
+<p><b>24.</b> E fez o que parecia mal aos olhos do Senhor: nunca se apartou de nenhum dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel.</p>
+<p><b>25.</b> Tambem este restituiu  os termos d’Israel, desde a entrada de Hamath até ao mar da planicie: conforme a palavra do Senhor, Deus d’Israel, a qual fallara pelo ministerio de seu servo  Jonas, filho do propheta Amithai, o qual era de Gath-hepher.</p>
+<p><b>26.</b> Porque viu  o Senhor que a miseria d’Israel era mui amarga, e que nem havia encerrado, nem desamparado, nem quem ajudasse a Israel.</p>
+<p><b>27.</b> E ainda  não fallara o Senhor em apagar o nome d’Israel de debaixo do céu; porém os livrou por mão de Jeroboão, filho de Joás.</p>
+<p><b>28.</b> Ora o mais dos successos de Jeroboão, tudo quanto fez, e seu poder, como pelejou, e como  restituiu a Damasco e a Hamath, pertencentes a Judah, sendo rei em Israel, porventura não está escripto no livro das chronicas de Israel?</p>
+<p><b>29.</b> E Jeroboão dormiu com seus paes, com os reis de Israel:  e Zacharias, seu filho, reinou em seu logar.</p>
+<h3>2 Reis 15</h3>
+<h4>Azarias, rei de Judah.</h4>
+<p><b>1.</b> No anno vinte e sete de Jeroboão, rei d’Israel, começou a reinar Azarias,  filho d’Amasias, rei de Judah.</p>
+<p><b>2.</b> Tinha dezeseis annos quando começou a reinar, e cincoenta e dois annos reinou em Jerusalem: e era o nome de sua mãe Jecolia, de Jerusalem.</p>
+<p><b>3.</b> E fez o que era recto aos olhos do Senhor, conforme tudo o que fizera Amasias, seu pae.</p>
+<p><b>4.</b> Tão  sómente os altos se não tiraram: porque ainda o povo sacrificava e queimava incenso nos altos.</p>
+<p><b>5.</b> E o Senhor feriu  o rei, e ficou leproso até ao dia da sua morte; e habitou n’uma casa separada: porém Jothão, filho do rei, tinha o cargo da casa, julgando o povo da terra.</p>
+<p><b>6.</b> Ora o mais dos successos de Azarias, e tudo o que fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>7.</b> E Azarias dormiu com seus paes, e o sepultaram  junto a seus paes, na cidade de David: e Jothão, seu filho, reinou em seu logar.</p>
+<h4>Zacharias reina seis mezes.</h4>
+<p><b>8.</b> No anno trinta e oito d’Azarias, rei de Judah, reinou Zacharias, filho de Jeroboão, sobre Israel, em Samaria, seis mezes.</p>
+<p><b>9.</b> E fez o que parecia mal aos olhos do Senhor, como tinham feito seus paes; nunca se apartou dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel.</p>
+<p><b>10.</b> E Sallum, filho de Jabés, conspirou contra elle e o feriu diante do povo,  e o matou; e reinou em seu logar.</p>
+<p><b>11.</b> Ora o mais dos successos de Zacharias, eis que está escripto no livro das chronicas dos reis de Israel.</p>
+<p><b>12.</b> Esta foi a palavra do Senhor, que fallou a  Jehu, dizendo: Teus filhos, até á quarta geração, se assentarão sobre o throno d’Israel. E assim foi.</p>
+<h4>Sallum reina em Samaria um mez.</h4>
+<p><b>13.</b> Sallum, filho de Jabés, começou a reinar no anno trinta e nove de Uzias,  rei de Judah: e reinou um mez inteiro em Samaria.</p>
+<p><b>14.</b> Porque Menahem,  filho de Gadi, subiu de Tirza, e veiu a Samaria; e feriu a Sallum, filho de Jabés, em Samaria, e o matou, e reinou em seu logar.</p>
+<p><b>15.</b> Ora o mais dos successos de Sallum, e a conspiração que fez, eis que está escripto no livro das chronicas dos reis d’Israel.</p>
+<p><b>16.</b> Então Menahem feriu a  Tiphsah, e a todos os que n’ella havia, como tambem a seus termos desde Tirza, porque não lhe tinham aberto; e os feriu pois,  e a todas as mulheres gravidas fendeu pelo meio.</p>
+<h4>Menahem reina sobre Israel.</h4>
+<p><b>17.</b> Desde o anno trinta e nove de Azarias, rei de Judah, Menahem, filho de Gadi, começou a reinar sobre Israel, e reinou dez annos em Samaria.</p>
+<p><b>18.</b> E fez o que parecia mal aos olhos do Senhor: todos os seus dias se não apartou dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel.</p>
+<p><b>19.</b> Então veiu Pul,  rei d’Assyria, contra a terra: e Menahem deu a Pul mil talentos de prata, para que a sua mão fosse com elle,  a fim de firmar o reino na sua mão.</p>
+<p><b>20.</b> E Menahem tirou este dinheiro d’Israel, de todos os poderosos e ricos, para o dar ao rei da Assyria, por cada homem cincoenta siclos de prata: assim voltou o rei d’Assyria, e não ficou ali na terra.</p>
+<p><b>21.</b> Ora o mais dos successos de Menahem, e tudo quanto fez, porventura não está escripto no livro das chronicas dos reis d’Israel?</p>
+<p><b>22.</b> E Menahem dormiu com seus paes: e Pekaia, seu filho, reinou em seu logar.</p>
+<h4>Pekaia rei de Israel.</h4>
+<p><b>23.</b> No anno cincoenta de Azarias, rei de Judah, começou a reinar Pekaia, filho de Menahem, e reinou sobre Israel, em Samaria, dois annos.</p>
+<p><b>24.</b> E fez o que parecia mal aos olhos do Senhor: nunca se apartou dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel.</p>
+<p><b>25.</b> E Peka, filho de Remalias, seu capitão, conspirou contra elle, e o feriu em Samaria, no paço da casa do rei, juntamente com Argob e com Arieh, e com elle cincoenta homens dos filhos dos gileaditas: e o matou, e reinou em seu logar.</p>
+<p><b>26.</b> Ora o mais dos successos de Pekaia, e tudo quanto fez, eis que está escripto no livro das chronicas dos reis d’Israel.</p>
+<p><b>27.</b> No anno cincoenta e dois de Azarias, rei de Judah, começou a reinar Peka,  filho de Remalias, e reinou sobre Israel, em Samaria, vinte annos.</p>
+<p><b>28.</b> E fez o que parecia mal aos olhos do Senhor: nunca se apartou dos peccados de Jeroboão, filho de Nebat, que fez peccar a Israel.</p>
+<p><b>29.</b> Nos dias de Peka, rei de Israel, veiu Tiglath-pileser,  rei d’Assyria, e tomou a Ijon, e a Abel-beth-maaca, e a Janoah, e a Kedes, e a Hasor, e a Gilead, e a Galilea, e a toda a terra de Naphtali, e os levou a Assyria.</p>
+<p><b>30.</b> E Hoseas, filho de Ela, conspirou contra Peka, filho de Remalias, e o feriu, e o matou, e reinou em seu logar, no vigesimo anno de Jothão, filho de Uzias.</p>
+<p><b>31.</b> Ora o mais dos successos de Peka, e tudo quanto fez, eis que está escripto no livro das chronicas dos reis d’Israel.</p>
+<h4>Jothão rei de Judah.</h4>
+<p><b>32.</b> No anno segundo de Peka, filho de Remalias, rei d’Israel, começou a reinar Jothão,  filho de Uzias, rei de Judah.</p>
+<p><b>33.</b> Tinha vinte e cinco annos de edade quando começou a reinar, e reinou dezeseis annos em Jerusalem: e era o nome de sua mãe Jerusa, filha de Zadok.</p>
+<p><b>34.</b> E fez o que era recto aos olhos do Senhor:  fez conforme tudo quanto fizera seu pae Uzias.</p>
+<p><b>35.</b> Tão sómente os altos se não tiraram; porque ainda o povo sacrificava e queimava incenso nos altos:  este edificou a porta alta da casa do Senhor.</p>
+<p><b>36.</b> Ora o mais dos successos de Jothão, e tudo quanto fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>37.</b> N’aquelles dias começou o Senhor a enviar contra Judah,  a Resin, rei da Syria, e a Peka, filho de Remalias.</p>
+<p><b>38.</b> E Jothão dormiu com seus paes, e foi sepultado junto a seus paes, na cidade de David, seu pae: e Achaz, seu filho, reinou em seu logar.</p>
+  `,
+  102: `
+<h3>2 Reis 16</h3>
+<h4>Achaz, rei de Judah.</h4>
+<p><b>1.</b> No anno dezesete de Peka, filho de Remalias, começou a reinar Achaz,  filho de Jothão, rei de Judah.</p>
+<p><b>2.</b> Tinha Achaz vinte annos de edade quando começou a reinar, e reinou dezeseis annos em Jerusalem, e não fez o que era recto aos olhos do Senhor seu Deus, como David, seu pae.</p>
+<p><b>3.</b> Porque andou no caminho dos reis de Israel:  e até a seu filho fez passar pelo fogo, segundo as abominações dos gentios que o Senhor lançára fóra de diante dos filhos de Israel.</p>
+<p><b>4.</b> Tambem sacrificou, e queimou incenso nos altos  e nos outeiros, como tambem debaixo de todo o arvoredo.</p>
+<p><b>5.</b> Então subiu  Resin, rei da Syria, com Peka, filho de Remalias, rei de Israel, a Jerusalem, á peleja; e cercaram a Achaz, porém não o poderam vencer.</p>
+<p><b>6.</b> N’aquelle mesmo tempo Resin, rei da Syria,  restituiu Elath á Syria, e lançou fóra de Elath os judeus: e os syros vieram a Elath, e habitaram ali até ao dia d’hoje.</p>
+<p><b>7.</b> E Achaz enviou mensageiros  a Tiglath-pileser, rei da Assyria, dizendo: Eu sou teu servo e teu filho; sobe, e livra-me das mãos do rei da Syria, e das mãos do rei de Israel, que se levantam contra mim.</p>
+<p><b>8.</b> E tomou Achaz  a prata e o oiro que se achou na casa do Senhor e nos thesouros da casa do rei, e mandou um presente ao rei da Assyria.</p>
+<p><b>9.</b> E o rei da Assyria lhe deu ouvidos; pois o rei da Assyria  subiu contra Damasco, e tomou-a, e levou-os presos a Kir, e matou a Resin.</p>
+<h4>O altar de Damasco.</h4>
+<p><b>10.</b> Então o rei Achaz foi a Damasco, a encontrar-se com Tiglath-pileser, rei da Assyria, e, vendo um altar que estava em Damasco, o rei Achaz enviou ao sacerdote Urias a similhança do altar, e o modelo, conforme toda a sua feição.</p>
+<p><b>11.</b> E Urias, o sacerdote, edificou um altar conforme tudo o que o rei Achaz tinha ordenado de Damasco; assim o fez o sacerdote Urias, entretanto que o rei Achaz viesse de Damasco.</p>
+<p><b>12.</b> Vindo pois o rei de Damasco, o rei viu o altar; e o rei se chegou ao altar,  e sacrificou n’elle.</p>
+<p><b>13.</b> E queimou o seu holocausto, e a sua offerta de manjares, e derramou a sua libação: e espargiu o sangue dos seus sacrificios pacificos n’aquelle altar.</p>
+<p><b>14.</b> Porém o altar  de cobre, que estava perante o Senhor, tirou de diante da casa, de entre o seu altar e a casa do Senhor, e pôl-o ao lado do seu altar, da banda do norte.</p>
+<p><b>15.</b> E o rei Achaz mandou a Urias o sacerdote, dizendo:  No grande altar queima o holocausto de pela manhã, como tambem a offerta de manjares de noite, e o holocausto do rei, e a sua offerta de manjares, e o holocausto de todo o povo da terra, a sua offerta de manjares, e as suas offertas de bebida e todo o sangue dos holocaustos, e todo o sangue dos sacrificios espargirás n’elle; porém o altar de cobre será para mim, para inquirir d’elle.</p>
+<p><b>16.</b> E fez Urias, o sacerdote, conforme tudo quanto o rei Achaz lhe ordenara.</p>
+<p><b>17.</b> E o rei  Achaz cortou as cintas das bases, e de cima d’ellas tomou a pia, e o mar tirou de sobre os bois de cobre, que estavam debaixo d’elle, e pôl-o sobre um soalho de pedra.</p>
+<p><b>18.</b> Tambem a coberta do sabbado, que edificaram na casa, e a entrada de fóra do rei, retirou da casa do Senhor, por causa do rei da Assyria.</p>
+<p><b>19.</b> Ora o mais dos successos de Achaz, e o que fez, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>20.</b> E dormiu Achaz com seus paes,  e foi sepultado junto a seus paes, na cidade de David: e Ezequias, seu filho, reinou em seu logar.</p>
+<h3>2 Reis 17</h3>
+<h4>Hoseas, rei de Israel.</h4>
+<p><b>1.</b> No anno duodecimo de Achaz, rei de Judah, começou a reinar Hoseas,  filho de Ela, e reinou sobre Israel, em Samaria, nove annos.</p>
+<p><b>2.</b> E fez o que parecia mal aos olhos do Senhor, comtudo não como os reis de Israel que foram antes d’elle.</p>
+<p><b>3.</b> Contra elle subiu  Salmanasar, rei da Assyria: e Hoseas ficou sendo servo d’elle, e pagava-lhe presentes.</p>
+<p><b>4.</b> Porém o rei da Assyria achou em Hoseas conspiração; porque enviara mensageiros a So, rei do Egypto, e não pagava presentes ao rei da Assyria cada anno, como d’antes: então o rei d’Assyria o encerrou e aprisionou na casa do carcere.</p>
+<p><b>5.</b> Porque o rei da Assyria  subiu por toda a terra, e veiu até Samaria, e a cercou tres annos.</p>
+<p><b>6.</b> No anno nono  de Hoseas, o rei da Assyria tomou a Samaria, e transportou a Israel para a Assyria; e fel-os habitar em Halah, e em Habor, junto ao rio de Gozan, e nas cidades dos medos.</p>
+<p><b>7.</b> Porque succedeu, que os filhos de Israel peccaram contra o Senhor seu Deus, que os fizera subir da terra do Egypto, de debaixo da mão de Pharaó, rei do Egypto; e temeram a outros deuses,</p>
+<p><b>8.</b> E andaram nos  estatutos das nações que o Senhor lançara fóra de diante dos filhos de Israel, e nos dos reis de Israel, que elles fizeram.</p>
+<p><b>9.</b> E os filhos de Israel fizeram secretamente coisas que não eram rectas, contra o Senhor seu Deus; e edificaram altos em todas as suas cidades,  desde a torre das atalaias até á cidade forte.</p>
+<p><b>10.</b> E levantaram estatuas  e imagens do bosque, em todos os altos outeiros, e debaixo de todas as arvores verdes.</p>
+<p><b>11.</b> E queimaram ali incenso em todos os altos, como as nações, que o Senhor transportara de diante d’elles: e fizeram coisas ruins, para provocarem á ira o Senhor.</p>
+<p><b>12.</b> E serviram os idolos,  dos quaes o Senhor lhes disséra: Não fareis estas coisas.</p>
+<p><b>13.</b> E o Senhor protestou a Israel e a Judah, pelo ministerio de todos os prophetas e de todos os videntes,  dizendo: Converte-os de vossos maus caminhos, e guardae os meus mandamentos e os meus estatutos, conforme toda a lei que ordenei a vossos paes e que eu vos enviei pelo ministerio de meus servos, os prophetas.</p>
+<p><b>14.</b> Porém não deram ouvidos;  antes endureceram a sua cerviz, como a cerviz de seus paes, que não creram no Senhor seu Deus.</p>
+<p><b>15.</b> E rejeitaram os seus  estatutos, e o seu concerto, que fizera com seus paes, como tambem os seus testemunhos, com que protestara contra elle: e andaram após a vaidade, e ficaram vãos; como tambem após as nações, que estavam em roda d’elles, das quaes o Senhor lhes tinha ordenado que não fizessem como ellas.</p>
+<p><b>16.</b> E deixaram todos os mandamentos do Senhor seu Deus,  e fizeram imagens de fundição, dois bezerros: e fizeram um idolo do bosque, e se prostraram perante todo o exercito do céu, e serviram a Baal.</p>
+<p><b>17.</b> Tambem fizeram passar pelo fogo  a seus filhos e suas filhas, e deram-se a adivinhações, e criam em agouros; e venderam-se para fazer o que parecia mal aos olhos do Senhor, para o provocarem á ira.</p>
+<p><b>18.</b> Pelo que o Senhor muito se indignou sobre Israel, e os tirou de diante da sua face:  nada mais ficou, senão só a tribu de Judah.</p>
+<p><b>19.</b> Até Judah não  guardou os mandamentos do Senhor seu Deus; antes andaram nos estatutos de Israel, que elles fizeram.</p>
+<p><b>20.</b> Pelo que o Senhor rejeitou a toda a semente de Israel, e os opprimiu,  e os deu nas mãos dos despojadores, até que os tirou de diante da sua presença.</p>
+<p><b>21.</b> Porque  rasgou a Israel da casa de David, e fizeram rei a Jeroboão, filho de Nebat: e Jeroboão apartou a Israel de após o Senhor, e os fez peccar um grande peccado.</p>
+<p><b>22.</b> Assim andaram os filhos de Israel em todos os peccados de Jeroboão, que tinha feito: nunca se apartaram d’elles.</p>
+<p><b>23.</b> Até que o Senhor tirou a Israel de diante da sua presença,  como fallara pelo ministerio de todos os seus servos, os prophetas: assim foi Israel transportado da sua terra a Assyria até ao dia de hoje.</p>
+<h4>O rei da Assyria leva para Samaria muitos estrangeiros.</h4>
+<p><b>24.</b> E o rei da Assyria trouxe gente de Babel,  e de Cutha, e de Ava, e de Hamath e Sefarvaim, e a fez habitar nas cidades de Samaria, em logar dos filhos d’Israel: e tomaram a Samaria em herança, e habitaram nas suas cidades.</p>
+<p><b>25.</b> E succedeu que, no principio da sua habitação ali, não temeram ao Senhor: e mandou entre elles o Senhor leões, que mataram a alguns d’elles.</p>
+<p><b>26.</b> Pelo que fallaram ao rei da Assyria, dizendo: A gente que transportaste, e fizeste habitar nas cidades de Samaria, não sabe o costume do Deus da terra: pelo que mandou leões entre ellas, e eis que os matam, porquanto não sabem o culto do Deus da terra.</p>
+<p><b>27.</b> Então o rei d’Assyria mandou dizer: Levae ali um dos sacerdotes que transportastes de lá; e vão-se, e habitem lá: e elle lhes ensine o costume do Deus da terra.</p>
+<p><b>28.</b> Veiu pois um dos sacerdotes que transportaram de Samaria, e habitou em Bethel, e lhes ensinou como deviam temer ao Senhor.</p>
+<p><b>29.</b> Porém cada nação fez os seus deuses, e os pozeram nas casas dos altos que os samaritanos fizeram, cada nação nas suas cidades, nas quaes habitavam.</p>
+<p><b>30.</b> E os de Babel  fizeram Succoth-benoth; e os de Cutha fizeram Nergal; e os de Hamath fizeram Asima.</p>
+<p><b>31.</b> E os aveos  fizeram Nibha e Tartak: e os sepharvitas queimavam seus filhos a fogo, a Adram-melech, e a Anam-melech, deuses de Sepharvaim.</p>
+<p><b>32.</b> Tambem temiam ao Senhor:  e dos mais baixos se fizeram sacerdotes dos logares altos, os quaes lhes faziam o ministerio nas casas dos logares altos.</p>
+<p><b>33.</b> Assim que ao Senhor temiam,  e tambem a seus deuses serviam, segundo o costume das nações d’entre as quaes transportaram aquellas.</p>
+<p><b>34.</b> Até ao dia de hoje fazem segundo os primeiros costumes: não temem ao Senhor, nem fazem segundo os seus estatutos, e segundo as suas ordenanças, e segundo a lei, e segundo o mandamento que o Senhor ordenou aos filhos de Jacob,  a quem deu o nome d’Israel.</p>
+<p><b>35.</b> Comtudo o Senhor tinha feito um concerto com elles, e lhes ordenara, dizendo:  Não temereis a outros deuses, nem vos inclinareis diante d’elles, nem os servireis, nem lhes sacrificareis.</p>
+<p><b>36.</b> Mas o Senhor,  que vos fez subir da terra do Egypto com grande força e com braço estendido, a este temereis, e a elle vos inclinareis, e a elle sacrificareis.</p>
+<p><b>37.</b> E os estatutos, e as ordenanças, e a lei, e o mandamento, que vos escreveu,  tereis cuidado de fazer todos os dias: e não temereis a outros deuses.</p>
+<p><b>38.</b> E do concerto  que fiz comvosco vos não esquecereis: e não temereis a outros deuses.</p>
+<p><b>39.</b> Mas ao Senhor vosso Deus temereis, e elle vos livrará das mãos de todos os vossos inimigos.</p>
+<p><b>40.</b> Porém elles não ouviram; antes fizeram segundo o seu primeiro costume.</p>
+<p><b>41.</b> Assim estas  nações temiam ao Senhor e serviam as suas imagens de esculptura: tambem seus filhos, e os filhos de seus filhos, como fizeram seus paes, assim fazem elles até ao dia de hoje.</p>
+<h3>2 Reis 18</h3>
+<h4>Ezequias restabelece o culto do Senhor.</h4>
+<p><b>1.</b> E succedeu que, no terceiro anno de Hoseas, filho de Ela, rei de Israel, começou a reinar Ezequias,  filho de Achaz, rei de Judah.</p>
+<p><b>2.</b> Tinha vinte e cinco annos de edade quando começou a reinar, e vinte e nove annos reinou em Jerusalem:  e era o nome de sua mãe Abi, filha de Zacharias.</p>
+<p><b>3.</b> E fez o que era recto aos olhos do Senhor, conforme tudo o que fizera David, seu pae.</p>
+<p><b>4.</b> Este tirou  os altos, e quebrou as estatuas, e deitou abaixo os bosques, e fez em pedaços a serpente  de metal que Moysés fizera; porquanto até áquelle dia os filhos d’Israel lhe queimavam incenso, e lhe chamaram  Nehustan.</p>
+<p><b>5.</b> No  Senhor Deus d’Israel confiou, de maneira que depois d’elle não houve seu similhante entre todos os reis de Judah, nem entre os que foram antes d’elle.</p>
+<p><b>6.</b> Porque se chegou  ao Senhor, não se apartou de após elle, e guardou os mandamentos que o Senhor tinha dado a Moysés.</p>
+<p><b>7.</b> Assim foi o Senhor  com elle; para onde quer que saiu se conduzia com prudencia: e se rebellou contra o rei da Assyria, e não o serviu.</p>
+<p><b>8.</b> Elle feriu  os philisteos até Gaza, como tambem os termos d’ella, desde a torre dos atalaias até á cidade forte.</p>
+<p><b>9.</b> E succedeu, no quarto anno do rei Ezequias (que era o setimo anno de Hoseas, filho de Ela, rei d’Israel), que Salmanasar,  rei d’Assyria, subiu contra Samaria, e a cercou.</p>
+<p><b>10.</b> E a tomaram ao fim de tres annos, no anno sexto d’Ezequias,  que era o anno nono de Hoseas, rei d’Israel, quando tomaram Samaria.</p>
+<p><b>11.</b> E o rei d’Assyria  transportou a Israel para a Assyria: e os fez levar a Halah e a Habor, junto ao rio de Gozan, e ás cidades dos medos;</p>
+<p><b>12.</b> Porquanto  não obedeceram á voz do Senhor seu Deus, antes traspassaram o seu concerto; e tudo quanto Moysés, servo do Senhor, tinha ordenado, nem o ouviram nem o fizeram.</p>
+<h4>Sanherib invade Judah.</h4>
+<p><b>13.</b> Porém no anno  decimo quarto do rei Ezequias subiu  Sanherib, rei d’Assyria, contra todas as cidades fortes de Judah, e as tomou.</p>
+<p><b>14.</b> Então Ezequias, rei de Judah, enviou ao rei d’Assyria, a Lachis, dizendo: Pequei; torna-te de mim; tudo o que me impozeres levarei. Então o rei d’Assyria impoz a Ezequias, rei de Judah, trezentos talentos de prata e trinta talentos de oiro.</p>
+<p><b>15.</b> Assim deu Ezequias  toda a prata que se achou na casa do Senhor e nos thesouros da casa do rei.</p>
+<p><b>16.</b> N’aquelle tempo cortou Ezequias o oiro das portas do templo do Senhor, e das hombreiras, de que Ezequias, rei de Judah, as cobrira, e o deu ao rei d’Assyria.</p>
+<p><b>17.</b> Comtudo enviou o rei d’Assyria a Tartan, e a Rabsaris, e a Rabsaké, de Lachis, com um grande exercito ao rei Ezequias, a Jerusalem: e subiram, e vieram a Jerusalem; e, subindo e vindo elle, pararam ao pé do aqueducto da piscina superior, que está junto  ao caminho do campo do lavandeiro.</p>
+<p><b>18.</b> E chamaram o rei, e saiu a elles Eliakim, filho de Hilkias, o mordomo, e Sebna, o escrivão, e Joah, filho d’Asaph, o chanceler.</p>
+<p><b>19.</b> E Rabsaké lhes disse: Ora dizei a Ezequias: Assim diz o grande rei, o rei d’Assyria:  Que confiança é esta em que confias?</p>
+<p><b>20.</b> Dizes tu (porém palavra de beiços é): Ha conselho e poder para a guerra. Em quem pois agora confias, que contra mim te rebellas?</p>
+<p><b>21.</b> Eis que  agora tu confias n’aquelle bordão de cana quebrada, no Egypto, no qual, se alguem se encostar, entrar-lhe-ha pela mão e lh’a furará: assim é Pharaó, rei do Egypto, para com todos os que n’elle confiam.</p>
+<p><b>22.</b> Se porém me disserdes: No Senhor nosso Deus confiamos: porventura não é este aquelle cujos altos e cujos altares  Ezequias tirou, e disse a Judah e a Jerusalem: Perante este altar vos inclinareis em Jerusalem?</p>
+<p><b>23.</b> Ora pois dá agora refens ao meu senhor, o rei da Assyria, e dar-te-hei dois mil cavallos, se tu poderes dar cavalleiros para elles.</p>
+<p><b>24.</b> Como pois farias virar o rosto d’um só principe dos menores servos de meu senhor? Porém tu confias no Egypto, por causa dos carros e cavalleiros.</p>
+<p><b>25.</b> Agora pois subi eu porventura sem o Senhor contra este logar, para o destruir? O Senhor me disse: Sobe contra esta terra, e destroe-a.</p>
+<p><b>26.</b> Então disse Eliakim, filho de Hilkias, e Sebna, e Joah, a Rabsaké: Rogamos-te que falles aos teus servos em syriaco; porque bem o entendemos; e não nos falles em judaico, aos ouvidos do povo que está em cima do muro.</p>
+<p><b>27.</b> Porém Rabsaké lhes disse: Porventura mandou-me meu senhor só a teu senhor e a ti, para fallar estas palavras? e não antes aos homens, que estão sentados em cima do muro, para que juntamente comvosco comam o seu esterco e bebam a sua urina?</p>
+<p><b>28.</b> Rabsaké pois se poz em pé, e clamou em alta voz em judaico, e fallou, e disse: Ouvi a palavra do grande rei, do rei da Assyria.</p>
+<p><b>29.</b> Assim diz o rei:  Não vos engane Ezequias; porque não vos poderá livrar da sua mão;</p>
+<p><b>30.</b> Nem tão pouco vos faça Ezequias confiar no Senhor, dizendo: Certamente nos livrará o Senhor, e esta cidade não será entregue na mão do rei da Assyria.</p>
+<p><b>31.</b> Não deis ouvidos a Ezequias; porque assim diz o rei da Assyria: Contratae comigo por presentes, e sahi a mim, e coma cada um da sua vide, e da sua figueira, e beba cada um a agua da sua cisterna,</p>
+<p><b>32.</b> Até que eu venha, e vos leve para uma terra como a vossa, terra de trigo e de mosto,  terra de pão e de vinhas, terra de oliveiras, de azeite, e de mel; e assim vivereis, e não morrereis: e não deis ouvidos a Ezequias; porque vos incita, dizendo: O Senhor nos livrará.</p>
+<p><b>33.</b> Porventura  os deuses das nações poderam livrar, cada um a sua terra, das mãos do rei da Assyria?</p>
+<p><b>34.</b> Que é feito  dos deuses de Hamath e de Arpad? Que é feito dos deuses de Sepharvaim, Hena e Iva? porventura livraram a Samaria da minha mão?</p>
+<p><b>35.</b> Quaes são elles, d’entre todos os deuses das terras, que livraram a sua terra da minha mão?  para que o Senhor livrasse a Jerusalem da minha mão?</p>
+<p><b>36.</b> Porém calou-se o povo, e não lhe respondeu uma só palavra; porque mandado do rei havia, dizendo: Não lhe respondereis.</p>
+<p><b>37.</b> Então Eliakim, filho d’Hilkias, o mordomo, e Sebna, o escrivão, e Joah, filho de Asaph, o chanceler,  vieram a Ezequias com os vestidos rasgados, e lhe fizeram saber as palavras de Rabsaké.</p>
   `
 };
