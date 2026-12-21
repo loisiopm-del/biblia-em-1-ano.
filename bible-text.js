@@ -10100,5 +10100,226 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> Então elle entrou, e poz-se diante de seu senhor. E disse-lhe Eliseo: D’onde vens, Geazi? E disse: Teu servo não foi nem a uma nem a outra parte.</p>
 <p><b>26.</b> Porém elle lhe disse: Porventura não foi comtigo o meu coração, quando aquelle homem voltou de sobre o seu carro, a encontrar-te? Era isto tempo para tomares prata, e para tomares vestidos, e olivaes, e vinhas, e ovelhas, e bois e servos e servas?</p>
 <p><b>27.</b> Portanto a lepra de Naaman se pegará a  ti e á tua semente para sempre. Então saiu de diante d’elle leproso, branco como a neve.</p>
+  `,
+  99: `
+<h3>2 Reis 6</h3>
+<h4>O ferro d’um machado é feito fluctuar.</h4>
+<p><b>1.</b> E disseram os filhos  dos prophetas a Eliseo: Eis que o logar em que habitamos diante da tua face, nos é estreito.</p>
+<p><b>2.</b> Vamos pois até ao Jordão, e tomemos de lá, cada um de nós, uma viga, e façamo-nos ali um logar, para habitar ali: e disse elle: Ide.</p>
+<p><b>3.</b> E disse um: Serve-te d’ires com os teus servos. E disse: Eu irei.</p>
+<p><b>4.</b> E foi com elles: e, chegando elles ao Jordão, cortaram madeira.</p>
+<p><b>5.</b> E succedeu que, derribando um d’elles uma viga, o ferro caiu na agua: e clamou, e disse: Ai, meu senhor! porque era emprestado.</p>
+<p><b>6.</b> E disse o homem de Deus: Onde caiu? E mostrando-lhe elle o logar, cortou um páo, e o lançou  ali, e fez nadar o ferro.</p>
+<p><b>7.</b> E disse: Levanta-o. Então elle estendeu a sua mão e o tomou.</p>
+<h4>Eliseo adivinha os conselhos do rei da Syria.</h4>
+<p><b>8.</b> E o rei da Syria fazia guerra a Israel: e consultou com os seus servos, dizendo: Em tal e em tal logar estará o meu acampamento.</p>
+<p><b>9.</b> Mas o homem de Deus enviou ao rei de Israel, dizendo: Guarda-te de passares por tal logar; porque os syros desceram ali.</p>
+<p><b>10.</b> Pelo que o rei de Israel enviou áquelle logar, de que o homem de Deus lhe dissera, e de que o tinha avisado, e se guardou ali, não uma nem duas vezes.</p>
+<p><b>11.</b> Então se turbou com este incidente o coração do rei da Syria, e chamou os seus servos, e lhes disse: Não me fareis saber quem dos nossos é pelo rei de Israel?</p>
+<p><b>12.</b> E disse um dos seus servos: Não, ó rei meu senhor; mas o propheta Eliseo, que está em Israel, faz saber ao rei de Israel as palavras que tu fallas na tua camara de dormir.</p>
+<p><b>13.</b> E elle disse: Vae, e vê onde elle está, para que envie, e mande trazel-o. E fizeram-lhe saber, dizendo:  Eis que está em Dothan.</p>
+<p><b>14.</b> Então enviou para lá cavallos, e carros, e um grande exercito, os quaes vieram de noite, e cercaram a cidade.</p>
+<p><b>15.</b> E o moço do homem de Deus se levantou mui cedo, e saiu, e eis que um exercito tinha cercado a cidade com cavallos e carros; então o seu moço lhe disse: Ai, meu senhor! que faremos?</p>
+<p><b>16.</b> E elle disse: Não temas; porque mais são os que estão comnosco do que os que estão  com elles.</p>
+<p><b>17.</b> E orou Eliseo, e disse: Senhor, peço-te que lhe abras os olhos, para que veja. E o Senhor abriu os olhos do moço, e viu; e eis que o monte estava cheio de cavallos e  carros de fogo, em redor de Eliseo.</p>
+<p><b>18.</b> E, como desceram a elle, Eliseo orou ao Senhor, e disse:  Fere, peço-te, esta gente de cegueira. E feriu-a de cegueira, conforme a palavra de Eliseo.</p>
+<p><b>19.</b> Então Eliseo lhes disse: Não é este o caminho, nem é esta a cidade; segui-me, e guiar-vos-hei ao homem que buscaes. E os guiou a Samaria.</p>
+<p><b>20.</b> E succedeu que, chegando elles a Samaria, disse Eliseo: Ó Senhor, abre a estes os olhos para que vejam. O Senhor lhes abriu os olhos, para que vissem, e eis que estavam no meio de Samaria.</p>
+<p><b>21.</b> E, quando o rei de Israel os viu, disse a Eliseo: Feril-os-hei, feril-os-hei, meu pae?</p>
+<p><b>22.</b> Mas elle disse: Não os ferirás; feririas tu os que tomasses prisioneiros com a tua espada e com o teu arco?  põe-lhes diante pão e agua, para que comam e bebam, e se vão para seu senhor.</p>
+<p><b>23.</b> E apresentou-lhes um grande banquete, e comeram e beberam; e os despediu e foram para seu senhor: e não entraram mais tropas  de syros na terra d’Israel.</p>
+<h4>Samaria é cercada.</h4>
+<p><b>24.</b> E succedeu, depois d’isto, que Ben-hadad, rei da Syria, ajuntou todo o seu exercito: e subiu, e cercou a Samaria.</p>
+<p><b>25.</b> E houve grande fome em Samaria, porque eis que a cercaram, até que se vendeu uma cabeça d’um jumento por oitenta  peças de prata, e a quarta parte d’um cabo d’esterco de pombas por cinco peças de prata.</p>
+<p><b>26.</b> E succedeu que, passando o rei pelo muro, uma mulher lhe bradou, dizendo: Acode-me, ó rei meu senhor.</p>
+<p><b>27.</b> E elle lhe disse: Se o Senhor te não acode, d’onde te acudirei eu? da eira ou do lagar?</p>
+<p><b>28.</b> Disse-lhe mais o rei: Que tens? E disse ella: Esta mulher me disse: Dá cá o teu filho, para que hoje o comamos, e ámanhã comeremos o meu filho.</p>
+<p><b>29.</b> Cozemos pois  o meu filho, e o comemos; mas dizendo-lhe eu ao outro dia: Dá cá o teu filho, para que o comamos; escondeu o seu filho.</p>
+<p><b>30.</b> E succedeu que, ouvindo o rei as palavras d’esta mulher, rasgou os seus  vestidos, e ia passando pelo muro; e o povo viu que eis que trazia cilicio por dentro, sobre a sua carne.</p>
+<p><b>31.</b> E disse: Assim me faça  Deus, e outro tanto, se a cabeça de Eliseo, filho de Saphat, hoje ficar sobre elle.</p>
+<p><b>32.</b> Estava então Eliseo assentado em sua casa, e tambem os  anciãos estavam assentados com elle. E enviou o rei um homem de diante de si; mas, antes que o mensageiro viesse a elle, disse elle aos anciãos:  Vistes como o filho do homicida mandou tirar-me a cabeça? olhae pois que, quando vier o mensageiro lhe fecheis a porta, e o empuxeis para fóra com a porta; porventura não vem o ruido dos pés de seu senhor após elle?</p>
+<p><b>33.</b> E, estando elle ainda fallando com elles, eis que o mensageiro descia a elle; e disse: Eis que este mal vem do Senhor,  que mais pois esperaria do Senhor?</p>
+<h3>2 Reis 7</h3>
+<h4>Eliseo prediz a abundancia de viveres.</h4>
+<p><b>1.</b> Então disse Eliseo: Ouvi a palavra do Senhor: assim diz o Senhor: Ámanhã,  quasi a este tempo, uma medida de farinha haverá por um siclo, e duas medidas de cevada por um siclo, á porta de Samaria.</p>
+<p><b>2.</b> Porém um capitão,  em cuja mão o rei se encostava, respondeu ao homem de Deus e disse: Eis que ainda que o Senhor fizesse janellas no céu, poder-se-hia fazer isso? E elle disse: Eis que o verás com os teus olhos, porém d’ahi não comerás.</p>
+<p><b>3.</b> E quatro homens leprosos estavam á entrada  da porta, os quaes disseram uns aos outros: Para que estaremos nós aqui até morrermos?</p>
+<p><b>4.</b> Se dissermos: Entremos na cidade, ha fome na cidade, e morreremos ahi; e se ficarmos aqui, tambem morreremos: vamos nós pois agora, e demos comnosco no arraial dos syros: se nos deixarem viver, viveremos, e se nos matarem, tão sómente morreremos.</p>
+<p><b>5.</b> E levantaram-se ao crepusculo, para se irem ao arraial dos syros: e, chegando á entrada do arraial dos syros, eis que não havia ali ninguem.</p>
+<p><b>6.</b> Porque o Senhor fizera  ouvir no arraial dos syros ruido de carros e ruido de cavallos, como o ruido d’um grande exercito; de maneira que disseram uns aos outros: Eis que o rei d’Israel alugou contra nós os reis dos hetheos e  os reis dos egypcios, para virem contra nós.</p>
+<p><b>7.</b> Pelo que se levantaram,  e fugiram no crepusculo, e deixaram as suas tendas, e os seus cavallos, e os seus jumentos, e o arraial como estava: e fugiram para salvarem a sua vida.</p>
+<p><b>8.</b> Chegando pois estes leprosos á entrada do arraial, entraram n’uma tenda, e comeram e beberam e tomaram d’ali prata, e oiro, e vestidos, e foram e os esconderam: então voltaram, e entraram em outra tenda, e d’ali tambem tomaram, e o esconderam.</p>
+<p><b>9.</b> Então disseram uns para os outros: Não fazemos bem: este dia é dia de boas novas, e nos calamos; se esperarmos até á luz da manhã, algum mal nos sobrevirá; pelo que agora vamos, e o annunciemos á casa do rei.</p>
+<p><b>10.</b> Vieram pois, e bradaram aos porteiros da cidade, e lhes annunciaram, dizendo: Fomos ao arraial dos syros e eis que lá não havia ninguem, nem voz de homem, porém só cavallos atados, e jumentos atados, e as tendas como estavam d’antes.</p>
+<p><b>11.</b> E chamaram os porteiros, e o annunciaram dentro da casa do rei.</p>
+<p><b>12.</b> E o rei se levantou de noite, e disse a seus servos: Agora vos farei saber o que é que os syros nos fizeram: bem sabem elles que esfaimados estamos, pelo que sairam do arraial, a esconder-se pelo campo, dizendo: Quando sairem da cidade, então os tomaremos vivos, e entraremos na cidade.</p>
+<p><b>13.</b> Então um dos seus servos respondeu e disse: Tomem-se pois cinco dos cavallos do resto que ficaram aqui dentro (eis que são como toda a multidão dos israelitas que ficaram aqui de resto, e eis que são como toda a multidão dos israelitas que já pereceram) e enviemol-os, e vejamos.</p>
+<p><b>14.</b> Tomaram pois dois cavallos de carro; e o rei os enviou após o exercito dos syros, dizendo: Ide, e vêde.</p>
+<p><b>15.</b> E foram após elles até ao Jordão, e eis que todo o caminho estava cheio de vestidos e de aviamentos, que os syros, apressando-se, lançaram fóra: e voltaram os mensageiros, e o annunciaram ao rei:</p>
+<p><b>16.</b> Então saiu o povo, e saqueou o arraial dos syros: e havia uma medida de farinha por um siclo, e duas medidas de cevada por um siclo, conforme  a palavra do Senhor.</p>
+<p><b>17.</b> E pozera o rei á porta o capitão em cuja mão se encostava; e o povo o atropellou na porta, e morreu, como fallara o  homem de Deus, o que fallou quando o rei descera a elle.</p>
+<p><b>18.</b> Porque assim succedeu como o homem de Deus fallara ao rei dizendo: Ámanhã, quasi a este tempo,  haverá duas medidas de cevada por um siclo, e uma medida de farinha por um siclo, á porta de Samaria.</p>
+<p><b>19.</b> E aquelle capitão respondeu ao homem de Deus, e disse: Eis que ainda que o Senhor fizesse janellas no céu, poder-se-hia isso fazer conforme essa palavra? E elle disse: Eis que o verás com os teus olhos, porém d’ahi não comerás.</p>
+<p><b>20.</b> E assim lhe succedeu, porque o povo o atropellou á porta, e morreu.</p>
+<h3>2 Reis 8</h3>
+<h4>A sunamita volta para a sua terra.</h4>
+<p><b>1.</b> E fallou Eliseo áquella mulher cujo  filho vivificara, dizendo: Levanta-te, e vae-te, tu e a tua familia, e peregrina onde poderes peregrinar; porque o Senhor chamou  a fome, a qual tambem virá á terra por sete annos.</p>
+<p><b>2.</b> E levantou-se a mulher, e fez conforme a palavra do homem de Deus: porque foi ella com a sua familia, e peregrinou na terra dos philisteos sete annos.</p>
+<p><b>3.</b> E succedeu que, ao cabo dos sete annos, a mulher voltou da terra dos philisteos, e saiu a clamar ao rei pela sua casa e pelas suas terras.</p>
+<p><b>4.</b> Ora o rei fallava  a Geazi, moço do homem de Deus, dizendo: Conta-me, peço-te, todas as grandes obras que Eliseo tem feito.</p>
+<p><b>5.</b> E succedeu que, contando elle ao rei  como vivificara a um morto, eis que a mulher cujo filho vivificara clamou ao rei pela sua casa e pelas suas terras: então disse Geazi: Ó rei meu senhor, esta é a mulher, e este o seu filho a quem Eliseo vivificou.</p>
+<p><b>6.</b> E o rei perguntou á mulher, e ella lh’o contou: então o rei lhe deu um eunucho, dizendo: Faze-lhe restituir tudo quanto era seu, e todas as rendas das terras desde o dia em que deixou a terra até agora.</p>
+<h4>Hazael mata a Benhadad.</h4>
+<p><b>7.</b> Depois veiu Eliseo a Damasco, estando Benhadad, rei da Syria, doente; e lh’o annunciaram, dizendo: O homem de Deus é chegado aqui.</p>
+<p><b>8.</b> Então o rei disse a  Hazael: Toma um presente na tua mão, e vae a encontrar-te com o homem de Deus; e pergunta  por elle ao Senhor, dizendo: Hei de eu sarar d’esta doença?</p>
+<p><b>9.</b> Foi pois Hazael a encontrar-se com elle, e tomou um presente na sua mão, a saber: de todo o bom de Damasco, quarenta camelos carregados; e veiu, e se poz diante d’elle, e disse: Teu filho Benhadad, rei da Syria, me enviou a ti, a dizer: Sararei eu d’esta doença?</p>
+<p><b>10.</b> E Eliseo lhe disse: Vae, e dize-lhe: Certamente não sararás. Porque o Senhor me tem mostrado que  certamente morrerá.</p>
+<p><b>11.</b> E affirmou a sua vista, e fitou os olhos n’elle até se envergonhar:  e chorou o homem de Deus.</p>
+<p><b>12.</b> Então disse Hazael: Porque chora, meu senhor? E elle disse: Porque sei o mal que  has de fazer aos filhos d’Israel: porás fogo ás suas fortalezas, e os seus mancebos matarás á espada, e os seus meninos  despedaçarás, e as suas prenhadas fenderás.</p>
+<p><b>13.</b> E disse Hazael: Pois que é teu servo,  que não é mais do que um cão, para fazer tão grande coisa? E disse Eliseo: O Senhor me tem mostrado  que tu has de ser rei da Syria.</p>
+<p><b>14.</b> Então partiu de Eliseo, e veiu a seu senhor, o qual lhe disse: Que te disse Eliseo? E disse elle: Disse-me que certamente sararás.</p>
+<p><b>15.</b> E succedeu ao outro dia que tomou um cobertor, e o molhou na agua, e o estendeu sobre o seu rosto, e morreu: e Hazael reinou em seu logar.</p>
+<h4>O reinado de Jorão.</h4>
+<p><b>16.</b> E no anno quinto de  Jorão, filho de Achab, rei de Israel, reinando ainda Josaphat em Judah, começou a reinar Jehorão, filho de Josaphat, rei de Judah.</p>
+<p><b>17.</b> Era elle da edade de trinta  e dois annos quando começou a reinar, e oito annos reinou em Jerusalem.</p>
+<p><b>18.</b> E andou no caminho dos reis d’Israel, como tambem fizeram os da casa de Achab, porque tinha por mulher a filha  de Achab, e fez o que parecia mal aos olhos do Senhor.</p>
+<p><b>19.</b> Porém o Senhor não quiz destruir a Judah por amor de David, seu servo,  como lhe tinha dito que lhe daria para sempre uma lampada a seus filhos.</p>
+<p><b>20.</b> Nos seus dias se rebellaram os  edomitas de debaixo do mando de Judah, e  pozeram sobre si um rei.</p>
+<p><b>21.</b> Pelo que Jehorão passou a Zair, e todos os carros com elle: e elle se levantou de noite, e feriu os edomitas que estavam ao redor d’elle, e os capitães dos carros; e o povo se foi para as suas tendas.</p>
+<p><b>22.</b> Todavia os edomitas ficaram rebeldes de debaixo do mando de Judah até ao dia de hoje: então tambem se rebellou  Libna no mesmo tempo.</p>
+<p><b>23.</b> O mais dos successos de Jehorão, e tudo quanto fez, porventura não está escripto no livro das chronicas de Judah?</p>
+<p><b>24.</b> E Jehorão dormiu com seus paes, e foi sepultado com seus paes na cidade de David:  e Achazias, seu filho, reinou em seu logar.</p>
+<h4>O reinado de Achazias.</h4>
+<p><b>25.</b> No anno doze de Jorão, filho de Achab, rei d’Israel, começou a reinar Achazias, filho de Jehorão, rei de Judah.</p>
+<p><b>26.</b> Era Achazias  de vinte e dois annos de edade quando começou a reinar, e reinou um anno em Jerusalem: e era o nome de sua mãe Athalia, filha de Omri, rei d’Israel.</p>
+<p><b>27.</b> E andou  no caminho da casa de Achab, e fez mal aos olhos do Senhor, como a casa de Achab, porque era genro da casa de Achab.</p>
+<p><b>28.</b> E foi com  Jorão, filho de Achab, a Ramoth de Gilead, á peleja contra Hazael, rei da Syria; e os syros feriram a Jorão.</p>
+<p><b>29.</b> Então  se voltou o rei Jorão para se curar em Jizreel das feridas que os syros lhe fizeram em Rama, quando pelejou contra Hazael, rei da Syria; e desceu Achazias,  filho de Jehorão, rei de Judah, para ver a Jorão, filho de Achab, em Jizreel, porquanto estava doente.</p>
+<h3>2 Reis 9</h3>
+<h4>Jehu é ungido rei de Israel e mata a Jorão e a Jezabel.</h4>
+<p><b>1.</b> Então o propheta Eliseo chamou um dos filhos  dos prophetas, e lhe disse: Cinge os teus lombos, e toma esta almotolia de azeite na tua mão, e vae-te a Ramoth de Gilead;</p>
+<p><b>2.</b> E, chegando lá, vê onde está Jehu, filho de Josaphat, filho de Nimsi: e entra, e faze que elle se levante do meio de seus irmãos,  e leva-o á camara interior.</p>
+<p><b>3.</b> E toma  a almotolia de azeite, e derrama-o sobre a sua cabeça, e dize: Assim diz o Senhor: Ungi-te rei sobre Israel. Então abre a porta, e foge, e não te detenhas.</p>
+<p><b>4.</b> Foi pois o mancebo, o joven propheta, a Ramoth de Gilead.</p>
+<p><b>5.</b> E, entrando elle, eis que os capitães do exercito estavam assentados ali; e disse: Capitão, tenho uma palavra que te dizer. E disse Jehu: A qual de todos nós? E disse: A ti, capitão!</p>
+<p><b>6.</b> Então se levantou, e entrou na casa, e derramou o azeite sobre a sua cabeça, e lhe disse:  Assim diz o Senhor Deus de Israel: Ungi-te rei sobre o povo do Senhor, sobre Israel.</p>
+<p><b>7.</b> E ferirás a casa de Achab, teu senhor, para que eu vingue  o sangue de meus servos, os prophetas, e o sangue de todos os servos do Senhor da mão de Jezabel.</p>
+<p><b>8.</b> E toda a casa de Achab perecerá;  e destruirei d’Achab todo o varão, tanto o encerrado como o desamparado em Israel.</p>
+<p><b>9.</b> Porque á casa d’Achab hei de fazer como á casa de Jeroboão,  filho de Nebat, e como á casa de Baása, filho d’Ahias.</p>
+<p><b>10.</b> E os cães comerão a Jezabel no pedaço  de campo de Jizreel; não haverá quem a enterre. Então abriu a porta, e fugiu.</p>
+<p><b>11.</b> E, saindo Jehu aos servos do seu senhor, disseram-lhe: Vae tudo bem? porque veiu a ti  este louco? E elle lhes disse: Bem conheceis o homem e o seu fallar.</p>
+<p><b>12.</b> Mas elles disseram: É mentira; agora faze-nol-o saber. E disse: Assim e assim me fallou, dizendo: Assim diz o Senhor: Ungi-te rei sobre Israel.</p>
+<p><b>13.</b> Então se apressaram, e tomou cada  um o seu vestido, e o poz debaixo d’elle, no mais alto degrau: e tocaram a buzina, e disseram: Jehu reina!</p>
+<p><b>14.</b> Assim Jehu, filho de Josaphat, filho de Nimsi, conspirou contra Jorão. Tinha porém Jorão cercado a Ramoth de Gilead, elle e todo o Israel, por causa de Hazael, rei da Syria.</p>
+<p><b>15.</b> Porém o rei Jorão voltou  para se curar em Jizreel das feridas que os syros lhe fizeram, quando pelejou contra Hazael, rei da Syria. E disse Jehu: Se é da vossa vontade, ninguem saia da cidade, nem escape, para ir denunciar isto em Jizreel.</p>
+<p><b>16.</b> Então Jehu subiu a um carro, e foi-se a Jizreel, porque Jorão estava deitado ali: e tambem Achazias,  rei de Judah, descera para vêr a Jorão.</p>
+<p><b>17.</b> E o atalaia estava na torre de Jizreel, e viu a tropa de Jehu, que vinha, e disse: Vejo uma tropa. Então disse Jorão: Toma um cavalleiro, e envia-lh’o ao encontro; e diga: Ha paz?</p>
+<p><b>18.</b> E o cavalleiro lhe foi ao encontro, e disse: Assim diz o rei: Ha paz? E disse Jehu: Que tens tu que fazer com a paz? Vira-te para traz de mim. E o atalaia o fez saber, dizendo: Chegou a elles o mensageiro, porém não volta.</p>
+<p><b>19.</b> Então enviou outro cavalleiro; e, chegando este a elles, disse: Assim diz o rei: Ha paz? E disse Jehu: Que tens tu que fazer com a paz? Vira-te para traz de mim.</p>
+<p><b>20.</b> E o atalaia o fez saber, dizendo: Tambem este chegou a elles, porém não volta; e o andar parece como o andar de Jehu, filho de Nimsi, porque anda furiosamente.</p>
+<p><b>21.</b> Então disse Jorão: Apparelha o carro. E apparelharam o seu carro. E saiu Jorão,  rei de Israel, e Achazias, rei de Judah, cada um em seu carro, e sairam ao encontro a Jehu, e o acharam no pedaço de campo de Naboth, o jizreelita.</p>
+<p><b>22.</b> E succedeu que, vendo Jorão a Jehu, disse: Ha paz, Jehu? E disse elle: Que paz, emquanto as fornicações da tua mãe Jezabel e as suas feitiçarias são tantas?</p>
+<p><b>23.</b> Então Jorão voltou as mãos, e fugiu; e disse a Achazias: Traição ha, Achazias.</p>
+<p><b>24.</b> Mas Jehu entesou o seu arco com toda a força, e feriu a Jorão entre os braços, e a frecha lhe saiu pelo coração; e se encurvou no seu carro.</p>
+<p><b>25.</b> Então Jehu disse a Bidkar, seu capitão: Toma-o, lança-o no pedaço do campo de Naboth, o jizreelita; porque, lembra-te de que, indo eu e tu juntos a cavallo após seu pae, Achab,  o Senhor poz sobre elle esta carga, dizendo:</p>
+<p><b>26.</b> Por certo que se eu não visse hontem á tarde o sangue de Naboth e o sangue de seus filhos, diz o Senhor, tambem não t’o  pagaria n’este pedaço de campo, diz o Senhor. Agora, pois, toma-o, e lança-o n’este pedaço de campo, conforme a palavra do Senhor.</p>
+<p><b>27.</b> O que vendo Achazias, rei de Judah, fugiu pelo caminho da casa do jardim, porém Jehu seguiu após elle, e disse: Tambem feri a este no carro á subida de Gur, que está junto a Jibleam. E fugiu a  Megiddo, e morreu ali.</p>
+<p><b>28.</b> E seus servos o levaram n’um carro a Jerusalem, e o sepultaram na sua sepultura junto a seus paes, na cidade de David.</p>
+<p><b>29.</b> (E no anno undecimo de Jorão, filho d’Achab, começou Achazias a reinar sobre Judah.)</p>
+<p><b>30.</b> E Jehu veiu a Jizreel, o que ouvindo Jezabel, se pintou em volta dos olhos,  e enfeitou a sua cabeça, e olhou pela janella.</p>
+<p><b>31.</b> E, entrando Jehu pelas portas, disse ella: Teve paz Zimri,  que matou a seu senhor?</p>
+<p><b>32.</b> E levantou elle o rosto para a janella e disse: Quem é comigo? quem? E dois ou tres eunuchos olharam para elle.</p>
+<p><b>33.</b> Então disse elle: Lançae-a d’alto abaixo. E lançaram-a d’alto abaixo: e foram salpicados com o seu sangue a parede e os cavallos, e elle a atropellou.</p>
+<p><b>34.</b> Entrando elle pois, e havendo comido e bebido, disse: Olhae por aquella maldita, e sepultae-a,  porque é filha de rei.</p>
+<p><b>35.</b> E foram para a sepultar; porém não acharam d’ella senão sómente a caveira, e os pés, e as palmas das mãos.</p>
+<p><b>36.</b> Então voltaram, e lh’o fizeram saber; e elle disse: Esta é a palavra do Senhor, a qual fallou pelo ministerio de Elias, o tesbita, seu servo, dizendo: No pedaço do  campo de Jizreel os cães comerão a carne de Jezabel.</p>
+<p><b>37.</b> E o cadaver de Jezabel será como esterco sobre o campo, no pedaço de Jizreel: que se não possa dizer: Esta é Jezabel.</p>
+  `,
+  100: `
+<h3>2 Reis 10</h3>
+<h4>Jehu extermina a casa de Achab.</h4>
+<p><b>1.</b> E Achab tinha setenta filhos em Samaria: e Jehu escreveu cartas, e as enviou a Samaria, aos chefes de Jizreel, aos anciãos, e aos aios de Achab, dizendo:</p>
+<p><b>2.</b> Logo, em chegando a vós esta carta, pois estão comvosco os filhos de vosso senhor, como tambem os carros, e os cavallos, e a cidade fortalecida, e as armas,</p>
+<p><b>3.</b> Olhae pelo melhor e mais recto dos filhos de vosso senhor, o qual ponde sobre o throno de seu pae, e pelejae pela casa de vosso senhor.</p>
+<p><b>4.</b> Porém elles temeram muitissimo, e disseram: Eis que dois reis não poderam parar diante d’elle; como pois poderemos nós resistir-lhe?</p>
+<p><b>5.</b> Então o que tinha cargo da casa, e o que tinha cargo da cidade, e os anciãos, e os aios enviaram a Jehu, dizendo: Teus servos somos, e tudo quanto nos disseres faremos; a ninguem poremos rei: faze o que for bom aos teus olhos.</p>
+<p><b>6.</b> Então segunda vez lhe escreveu outra carta, dizendo: Se sois meus, e ouvirdes a minha voz, tomae as cabeças dos homens, filhos de vosso senhor, e ámanhã, a este tempo vinde a mim a Jizreel (e os filhos do rei, setenta homens, estavam com os grandes da cidade, que os mantinham.)</p>
+<p><b>7.</b> Succedeu pois que, chegada a elles a carta, tomaram os filhos do rei, e os mataram, setenta homens: e pozeram as  suas cabeças n’uns cestos, e lh’as mandaram a Jizreel.</p>
+<p><b>8.</b> E um mensageiro veiu, e lhe annunciou dizendo: Trouxeram as cabeças dos filhos do rei. E elle disse: Ponde-as em dois montões á entrada da porta, até ámanhã.</p>
+<p><b>9.</b> E succedeu que pela manhã, saindo elle, parou, e disse a todo o povo: Vós sois justos:  eis que eu conspirei contra o meu senhor, e o matei; mas quem feriu a todos estes?</p>
+<p><b>10.</b> Sabei pois agora  que, da palavra do Senhor, que o Senhor fallou contra a casa de Achab, nada cairá em terra, porque o Senhor tem feito o que fallou  pelo ministerio de seu servo Elias.</p>
+<p><b>11.</b> Tambem Jehu feriu a todos os restantes da casa de Achab em Jizreel, como tambem a todos os seus grandes, e os seus conhecidos, e seus sacerdotes, até que nenhum lhe deixou ficar de resto.</p>
+<p><b>12.</b> Então se levantou e partiu, e foi a Samaria. E, estando no caminho, em  Beth-eked dos pastores,</p>
+<p><b>13.</b> Jehu achou  os irmãos de Achazias, rei de Judah, e disse: Quem sois vós? E elles disseram: Os irmãos de Achazias somos; e descemos a saudar os filhos do rei e os filhos da rainha.</p>
+<p><b>14.</b> Então disse elle: Apanhae-os vivos. E elles os apanharam vivos, e os mataram junto ao poço de Beth-eked, quarenta e dois homens; e a nenhum d’elles deixou de resto.</p>
+<h4>Jehu encontra a Jonadab e mata os servos de Baal.</h4>
+<p><b>15.</b> E, partindo d’ali, encontrou a  Jonadab, filho de Recab, que lhe vinha ao encontro, o qual saudou e lhe disse: Recto é o teu coração, como o meu coração é com o teu coração? E disse Jonadab: É. Então se é, dá-me  a mão. E deu-lhe a mão, e fel-o subir comsigo ao carro.</p>
+<p><b>16.</b> E disse: Vae comigo, e verás o meu zelo  para com o Senhor. E o pozeram no seu carro.</p>
+<p><b>17.</b> E, chegando a Samaria, feriu  a todos os que ficaram de Achab em Samaria, até que o destruiu, conforme a  palavra do Senhor, que dissera a Elias,</p>
+<p><b>18.</b> E ajuntou Jehu a todo o povo, e disse-lhe: Pouco serviu  Achab a Baal; Jehu porém muito o servirá.</p>
+<p><b>19.</b> Pelo que chamae-me agora todos os prophetas de Baal,  todos os seus servos e todos os seus sacerdotes; não falte nenhum, porque tenho um grande sacrificio a Baal; todo aquelle que faltar não viverá. Porém Jehu fazia isto com astucia, para destruir os servos de Baal.</p>
+<p><b>20.</b> Disse mais Jehu: Consagrae a Baal uma assembléa solemne. E a apregoaram.</p>
+<p><b>21.</b> Tambem Jehu enviou por todo o Israel: e vieram todos os servos de Baal, e nenhum homem d’elles ficou que não viesse: e entraram na  casa de Baal, e encheu-se a casa de Baal, d’um lado ao outro.</p>
+<p><b>22.</b> Então disse ao que tinha cargo das vestimentas: Tira as vestimentas para todos os servos de Baal. E elle lhes tirou para fóra as vestimentas.</p>
+<p><b>23.</b> E entrou Jehu com Jonadab, filho de Recab, na casa de Baal, e disse aos servos de Baal: Examinae, e vede bem, que porventura nenhum dos servos do Senhor aqui haja comvosco, senão sómente os servos de Baal.</p>
+<p><b>24.</b> E, entrando elles a fazerem sacrificios e holocaustos, Jehu preparou da parte de fóra oitenta homens, e disse-lhes: Se escapar algum dos homens que eu entregar em vossas mãos, a vossa vida  será pela vida d’elle.</p>
+<p><b>25.</b> E succedeu que, acabando de fazer o holocausto, disse Jehu aos da sua guarda, e aos capitães: Entrae, feri-os, não escape nenhum. E os feriram ao fio da espada; e os da guarda e os capitães os lançaram fóra, e se foram á cidade, á casa de Baal.</p>
+<p><b>26.</b> E tiraram  as estatuas da casa de Baal,  e as queimaram.</p>
+<p><b>27.</b> Tambem quebraram a estatua de Baal: e derrubaram a casa de Baal, e fizeram d’ella  latrinas, até ao dia d’hoje.</p>
+<p><b>28.</b> E assim Jehu destruiu a Baal de Israel.</p>
+<p><b>29.</b> Porém não se apartou Jehu de seguir os peccados de Jeroboão, filho de Nebat, que fez peccar a Israel, a saber: dos bezerros  d’oiro, que estavam em Bethel e em Dan.</p>
+<p><b>30.</b> Pelo que disse o Senhor a Jehu: Porquanto bem obraste em fazer o que é recto aos meus olhos e, conforme tudo quanto eu tinha no meu coração, se fizesse á casa de Achab,  teus filhos até á quarta geração se assentarão no throno de Israel.</p>
+<p><b>31.</b> Mas Jehu não teve cuidado de andar com todo o seu coração na lei do Senhor Deus de Israel, nem se apartou dos peccados  de Jeroboão, que fez peccar a Israel.</p>
+<p><b>32.</b> N’aquelles dias começou o Senhor a diminuir os termos d’Israel;  porque Hazael os feriu em todas as fronteiras d’Israel,</p>
+<p><b>33.</b> Desde o Jordão até ao nascente do sol, a toda a terra de Gilead; os gaditas, e os rubenitas, e os manassitas, desde Aroer, que está junto ao ribeiro d’Arnon, a saber, Gilead, e  Basan.</p>
+<p><b>34.</b> Ora o mais dos successos de Jehu, e tudo quanto fez, e todo o seu poder, porventura não está escripto no livro das chronicas d’Israel?</p>
+<p><b>35.</b> E Jehu dormiu com seus paes, e o sepultaram em Samaria: e Joachaz, seu filho, reinou em seu logar.</p>
+<p><b>36.</b> E os dias que Jehu reinou sobre Israel em Samaria foram vinte e oito annos.</p>
+<h3>2 Reis 11</h3>
+<h4>Athalia manda matar a familia real—Joás escapa e é ungido rei.</h4>
+<p><b>1.</b> Vendo pois Athalia,  mãe de Achazias, que seu filho era morto, levantou-se, e destruiu toda a semente real.</p>
+<p><b>2.</b> Mas Josebath, filha do rei Jorão, irmã de Achazias, tomou a Joás, filho de Achazias, e o furtou d’entre os filhos do rei, aos quaes matavam, e o poz, a elle e á sua ama na recamara, e o escondeu d’Athalia, e assim não o mataram.</p>
+<p><b>3.</b> E esteve com ella escondido na casa do Senhor seis annos: e Athalia reinava sobre a terra.</p>
+<p><b>4.</b> E no setimo  anno enviou Joiada, e tomou os centuriões, com os capitães, e com os da guarda, e os metteu comsigo na casa do Senhor: e fez com elles um concerto e os ajuramentou na casa do Senhor, e lhes mostrou o filho do rei.</p>
+<p><b>5.</b> E deu-lhes ordem, dizendo: Esta é a obra que vós haveis de fazer: uma terça parte de vós, que entra no sabbado, fará a guarda da casa do rei:</p>
+<p><b>6.</b> E outra terça parte estará á porta Sur; e a outra terça parte á porta detraz  dos da guarda: assim fareis a guarda d’esta casa, affastando a todos.</p>
+<p><b>7.</b> E as duas partes de vós, a saber, todos os que saem no sabbado, farão a guarda da casa do Senhor junto ao rei.</p>
+<p><b>8.</b> E rodeareis o rei, cada um com as suas armas nas mãos, e aquelle que entrar entre as fileiras o matarão; e vós estareis com o rei quando sair e quando entrar.</p>
+<p><b>9.</b> Fizeram pois os centuriões  conforme tudo quanto ordenara o sacerdote Joiada, tomando cada um os seus homens, tanto aos que entravam no sabbado como aos que sahiam no sabbado; e vieram ao sacerdote Joiada.</p>
+<p><b>10.</b> E o sacerdote deu aos centuriões as lanças, e os escudos que haviam sido do rei David, que estavam na casa do Senhor.</p>
+<p><b>11.</b> E os da guarda se pozeram, cada um com as armas na mão, desde o lado direito da casa até ao lado esquerdo da casa, da banda do altar, e da banda da casa, junto ao rei em redor.</p>
+<p><b>12.</b> Então elle tirou o filho do rei, e lhe poz a corôa, e lhe deu o testemunho; e o fizeram rei, e o ungiram, e bateram as mãos, e disseram:  Viva o rei!</p>
+<p><b>13.</b> E Athalia, ouvindo  a voz dos da guarda e do povo, entrou ao povo na casa do Senhor.</p>
+<p><b>14.</b> E olhou, e eis que o rei estava junto á columna, conforme o  costume, e os capitães e as trombetas junto ao rei, e todo o povo da terra estava alegre e tocava as trombetas: então Athalia rasgou os seus vestidos, e clamou: Traição! Traição!</p>
+<p><b>15.</b> Porém o sacerdote Joiada deu ordem aos centuriões que commandavam as tropas, e disse-lhes: Tirae-a para fóra das fileiras, e a quem a seguir matae-o á espada. Porque o sacerdote disse: Não a matem na casa do Senhor.</p>
+<p><b>16.</b> E lançaram-lhe as mãos a ella, e foi pelo caminho da entrada dos cavallos á casa do rei, e ali a mataram.</p>
+<p><b>17.</b> E Joiada  fez um concerto entre o Senhor e o rei e o povo, que seria o povo do Senhor; como tambem entre o rei e o povo.</p>
+<p><b>18.</b> Então todo o povo da terra entrou na casa de  Baal, e a derribaram, como tambem os seus altares, e as suas imagens totalmente quebraram, e a Mattan, sacerdote de Baal, mataram perante os altares: então o sacerdote poz officiaes sobre a casa do Senhor.</p>
+<p><b>19.</b> E tomou os centuriões, e os capitães, e os da guarda, e todo o povo da terra: e conduziram da casa do Senhor o rei, e vieram, pelo caminho da porta dos da guarda, á casa do rei, e se assentou no throno dos reis.</p>
+<p><b>20.</b> E todo o povo da terra se alegrou, e a cidade repousou, depois que mataram a Athalia á espada junto á casa do rei.</p>
+<p><b>21.</b> Era Joás da edade de sete annos quando o fizeram rei.</p>
+<h3>2 Reis 12</h3>
+<h4>Joás manda reparar o templo.</h4>
+<p><b>1.</b> No anno setimo de Jehu começou a reinar  Joás, e quarenta annos reinou em Jerusalem: e era o nome de sua mãe Zibia, de Berseba.</p>
+<p><b>2.</b> E fez Joás o que era recto aos olhos do Senhor todos os dias em que o sacerdote Joiada o dirigia.</p>
+<p><b>3.</b> Tão sómente os  altos se não tiraram: porque ainda o povo sacrificava e queimava incenso nos altos.</p>
+<p><b>4.</b> E disse Joás aos sacerdotes: Todo o dinheiro  das coisas sanctas que se trouxer á casa do Senhor, a saber, o dinheiro d’aquelle que passa o arrolamento, o dinheiro de cada uma das pessoas, segundo a sua avaliação, e todo o dinheiro que trouxer cada um voluntariamente  para a casa do Senhor,</p>
+<p><b>5.</b> Os sacerdotes o recebam, cada um dos seus conhecidos; e elles reparem as  quebraduras da casa, segundo toda a quebradura que se achar n’ella.</p>
+<p><b>6.</b> Succedeu porém que, no anno vinte e tres do rei Joás, os sacerdotes ainda  não tinham reparado as quebraduras da casa.</p>
+<p><b>7.</b> Então o rei Joás chamou  o sacerdote Joiada e os mais sacerdotes, e lhes disse: Porque não reparaes as quebraduras da casa? Agora, pois, não tomeis mais dinheiro de vossos conhecidos, mas dae-o pelas quebraduras da casa.</p>
+<p><b>8.</b> E consentiram os sacerdotes em não tomarem mais dinheiro do povo, nem em repararem as quebraduras da casa.</p>
+<p><b>9.</b> Porem o sacerdote Joiada tomou uma  arca,  e fez um buraco na tampa; e a poz ao pé do altar, á mão direita dos que entravam na casa do Senhor: e os sacerdotes que guardavam a entrada da porta mettiam ali todo o dinheiro que se trazia á casa do Senhor.</p>
+<p><b>10.</b> Succedeu pois que, vendo elles que já havia muito dinheiro na arca, o escrivão do rei subia com o summo sacerdote, e contavam e ensacavam o dinheiro que se achava na casa do Senhor.</p>
+<p><b>11.</b> E o dinheiro, depois de pesado, davam nas mãos dos que faziam a obra, que tinham a seu cargo a casa do Senhor: e elles o distribuiam aos carpinteiros, e aos edificadores que reparavam a casa do Senhor;</p>
+<p><b>12.</b> Como tambem aos pedreiros e aos cabouqueiros, e para se comprar madeira e pedras de cantaria para repararem as quebraduras da casa do Senhor, e para tudo quanto para a casa se dava para a repararem.</p>
+<p><b>13.</b> Todavia, do  dinheiro que se trazia á casa do Senhor não se faziam nem taças de prata, nem garfos, nem bacias, nem trombetas, nem nenhum vaso de oiro ou vaso de prata para a casa do Senhor.</p>
+<p><b>14.</b> Porque o davam aos que faziam a obra, e reparavam com elle a casa do Senhor.</p>
+<p><b>15.</b> Tambem não pediam contas  aos homens em cujas mãos entregavam aquelle dinheiro, para o dar aos que faziam a obra, porque obravam com fidelidade.</p>
+<p><b>16.</b> Mas o dinheiro de sacrificio por delictos, e o dinheiro  por sacrificio de peccados, se não trazia á casa do Senhor; porém era para os sacerdotes.</p>
+<p><b>17.</b> Então subiu Hazael,  rei da Syria, e pelejou contra Gath, e a tomou: depois Hazael fez rosto a marchar contra Jerusalem.</p>
+<p><b>18.</b> Porém Joás, rei de Judah, tomou todas  as coisas sanctas que Josaphat, e Jorão, e Achazias, seus paes, reis de Judah, consagraram, como tambem todo o oiro que se achou nos thesouros da casa do Senhor e na casa do rei: e o mandou a Hazael, rei da Syria; e então se retirou de Jerusalem.</p>
+<p><b>19.</b> Ora o mais dos successos de Joás, e tudo quanto fez mais, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>20.</b> E levantaram-se os  seus servos, e conspiraram contra elle: e feriram a Joás na casa de Millo, que desce para Silla.</p>
+<p><b>21.</b> Porque Jozacar,  filho de Simeath, e Jozabad, filho de Somer, seus servos, o feriram, e morreu, e o sepultaram com seus paes na cidade de David: e Amasias,  seu filho, reinou em seu logar.</p>
   `
 };
