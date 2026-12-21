@@ -1,6 +1,36 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  276: `<h3>Daniel 8</h3>
+  276: `<h3>Daniel 7</h3>
+<h4>A visão dos quatro animaes symbolicos.</h4>
+<p><b>1.</b> No primeiro anno de Belshazzar, rei de Babylonia, teve Daniel um sonho e visões da sua cabeça estando na sua cama: escreveu logo o sonho, e relatou a summa das coisas.</p>
+<p><b>2.</b> Fallou Daniel, e disse: Eu estava vendo na minha visão da noite, e eis que os quatro ventos do céu combatiam no mar grande.</p>
+<p><b>3.</b> E quatro animaes grandes, differentes uns dos outros, subiam do mar.</p>
+<p><b>4.</b> O primeiro era como leão, e tinha azas de aguia: eu estava olhando, até que lhe foram arrancadas as azas; e foi levantado da terra, e posto em pé como um homem, e foi-lhe dado um coração de homem.</p>
+<p><b>5.</b> E eis aqui outro segundo animal, similhante a um urso, o qual se levantou de um lado, e tinha na bocca tres costellas entre os seus dentes, e foi-lhe dito assim: Levanta-te, devora muita carne.</p>
+<p><b>6.</b> Depois d’isto, eu estava olhando, e eis aqui outro, que era como leopardo, e tinha quatro azas de ave nas suas costas: tinha tambem este animal quatro cabeças, e foi-lhe dado dominio.</p>
+<p><b>7.</b> Depois d’isto, eu estava olhando nas visões da noite, e eis aqui o quarto animal, terrivel e espantoso, e muito forte, o qual tinha dentes grandes de ferro, devorava e fazia em pedaços, e pizava aos seus pés o que sobejava; e era differente de todos os animaes que foram antes d’elle, e tinha dez pontas.</p>
+<p><b>8.</b> Estando eu considerando as pontas, eis que outra ponta pequena subia entre ellas, e tres das pontas primeiras foram arrancadas de diante d’elle; e eis que n’esta ponta havia olhos, como olhos de homem, e uma bocca que fallava grandiosamente.</p>
+<p><b>9.</b> Eu estive olhando, até que foram postos uns thronos, e o ancião de dias se assentou: o seu vestido era branco como a neve, e o cabello da sua cabeça como a limpa lã; o seu throno chammas de fogo, e as rodas d’elle fogo ardente.</p>
+<p><b>10.</b> Um rio de fogo manava e sahia de diante d’elle: milhares de milhares o serviam, e milhões de milhões estavam em pé diante d’elle: assentou-se o juizo, e abriram-se os livros.</p>
+<p><b>11.</b> Então estive olhando, por causa da voz das grandes palavras que fallava a ponta: estive olhando até que mataram o animal, e o seu corpo foi desfeito, e entregue para ser queimado pelo fogo.</p>
+<p><b>12.</b> E, quanto aos outros animaes, foi-lhes tirado o dominio; todavia foi-lhes dado prolongação de vida até certo espaço de tempo.</p>
+<p><b>13.</b> Eu estava vendo nas minhas visões da noite, e eis que era vindo nas nuvens do céu um como o filho do homem: e chegou até ao ancião dos dias, e o fizeram chegar perante elle.</p>
+<p><b>14.</b> E foi-lhe dado o dominio e a honra, e o reino, e que todos os povos, nações e linguas o servissem: o seu dominio é um dominio eterno, que não passará, e o seu reino se não destruirá.</p>
+<p><b>15.</b> Quanto a mim, Daniel, o meu espirito foi abatido dentro do corpo, e as visões da minha cabeça me espantavam.</p>
+<p><b>16.</b> Cheguei-me a um dos que estavam em pé, e pedi-lhe a certeza ácerca de tudo isto. E elle me disse, e fez-me saber a interpretação das coisas.</p>
+<p><b>17.</b> Estes grandes animaes, que são quatro, são quatro reis, que se levantarão da terra.</p>
+<p><b>18.</b> Mas os sanctos do Altissimo receberão o reino, e possuirão o reino para todo o sempre, e de eternidade em eternidade.</p>
+<p><b>19.</b> Então tive desejo de ter certeza do quarto animal, que era differente de todos os outros, muito terrivel, cujos dentes eram de ferro, e as suas unhas de metal; que devorava, fazia em pedaços e pizava a pés o que sobrava.</p>
+<p><b>20.</b> Tambem das dez pontas que tinha na cabeça, e da outra que subia, de diante da qual cairam tres, d’aquella ponta, digo, que tinha olhos, e bocca que fallava grandiosamente, e cujo parecer era maior do que o das suas companheiras.</p>
+<p><b>21.</b> Eu olhava, e eis que esta ponta fazia guerra contra os sanctos, e os vencia.</p>
+<p><b>22.</b> Até que veiu o ancião de dias, e se deu o juizo aos sanctos do Altissimo, e chegou o tempo em que os sanctos possuiram o reino.</p>
+<p><b>23.</b> Disse assim: O quarto animal será o quarto reino na terra, o qual será differente de todos os reinos; e devorará toda a terra, e a pizará aos pés, e a fará em pedaços.</p>
+<p><b>24.</b> E, quanto ás dez pontas, d’aquelle mesmo reino se levantarão dez reis; e depois d’elles se levantará outro, o qual será differente dos primeiros, e abaterá a tres reis.</p>
+<p><b>25.</b> E fallará palavras contra o Altissimo, e destruirá os sanctos do Altissimo, e cuidará em mudar os tempos e a lei; e serão entregues na sua mão por um tempo, e tempos, e a metade d’um tempo.</p>
+<p><b>26.</b> E o juizo estará assentado, e tirarão o seu dominio, para o destruir e para o desfazer até ao fim.</p>
+<p><b>27.</b> E o reino, e o dominio, e a magestade dos reinos debaixo de todo o céu se dará ao povo dos sanctos do Altissimo: o seu reino será um reino eterno, e todos os dominios o servirão, e lhe obedecerão:</p>
+<p><b>28.</b> Até aqui foi o fim do negocio. Quanto a mim, Daniel, os meus pensamentos muito me espantavam, e mudou-se em mim o meu semblante; mas guardei o negocio no meu coração.</p>
+<h3>Daniel 8</h3>
 <h4>A visão d’um carneiro e d’um bode.</h4>
 <p><b>1.</b> No anno terceiro do reinado do rei Belshazzar appareceu-me uma visão, a mim, Daniel, depois d’aquella que me appareceu no principio.</p>
 <p><b>2.</b> E vi n’uma visão (e aconteceu, quando vi, que eu estava na cidadella de Susan, que está na provincia de Elam), vi pois, n’uma visão, que eu estava junto ao rio Ulai.</p>
@@ -57,8 +87,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Setenta semanas estão determinadas sobre o teu povo, e sobre a tua sancta cidade, para consumir a transgressão, e para acabar os peccados, e para expiar a iniquidade, e para trazer a justiça eterna, e para sellar a visão e o propheta, e para ungir o Sancto dos sanctos.</p>
 <p><b>25.</b> Sabe e entende: desde a saida da palavra para fazer tornar, e para edificar a Jerusalem, até ao Messias, o Principe, sete semanas, e sessenta e duas semanas: as ruas e as tranqueiras se reedificarão, porém em tempos angustiados.</p>
 <p><b>26.</b> E depois das sessenta e duas semanas será desarreigado o Messias, e não será mais: e o povo do principe, que virá, destruirá a cidade e o sanctuario, e o seu fim será com uma innundação; e até ao fim da guerra estão determinadas as assolações.</p>
-<p><b>27.</b> E confirmará concerto com muitos uma semana: e na metade da semana fará cessar o sacrificio e a offerta de manjares; e sobre a ala das abominações virá assolador, e isso até á consummação; e o que está determinado será derramado sobre o assolado.</p>
-<h3>Daniel 10</h3>
+<p><b>27.</b> E confirmará concerto com muitos uma semana: e na metade da semana fará cessar o sacrificio e a offerta de manjares; e sobre a ala das abominações virá assolador, e isso até á consummação; e o que está determinado será derramado sobre o assolado.</p>`,
+  277: `<h3>Daniel 10</h3>
 <h4>Um anjo annuncia a Daniel os acontecimentos dos ultimos dias.</h4>
 <p><b>1.</b> No anno terceiro de Cyro, rei da Persia, foi revelada uma palavra a Daniel, cujo nome se chama Belteshazzar; e a palavra é verdadeira, porém trata d’uma guerra prolongada, e entendeu esta palavra, e tinha entendimento da visão.</p>
 <p><b>2.</b> N’aquelles dias eu, Daniel, me entristeci tres semanas de dias.</p>
@@ -80,8 +110,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E alguem, que tinha apparencia d’um homem, me tocou outra vez, e me confortou.</p>
 <p><b>19.</b> E disse: Não temas, homem mui desejado, paz seja comtigo; esforça-te, sim, esforça-te. E, fallando elle comigo, esforcei-me, e disse: Falla, meu Senhor, porque me confortaste.</p>
 <p><b>20.</b> E disse: Sabes porque eu vim a ti? agora, pois, tornarei a pelejar contra o principe dos persas; e, saindo eu, eis que virá o principe da Grecia.</p>
-<p><b>21.</b> Porém eu te declararei o que está escripto na escriptura da verdade; e ninguem ha que se esforce comigo contra aquelles, senão Michael, vosso principe.</p>`,
-  277: `<h3>Daniel 11</h3>
+<p><b>21.</b> Porém eu te declararei o que está escripto na escriptura da verdade; e ninguem ha que se esforce comigo contra aquelles, senão Michael, vosso principe.</p>
+<h3>Daniel 11</h3>
 <h4>O imperio medo-persa será destruido pelo rei da Grecia: o reino será dividido em quatro. Guerra entre o rei do sul e o rei do norte.</h4>
 <p><b>1.</b> Eu, pois, no primeiro anno de Dario, medo, estive para o esforçar e fortalecer.</p>
 <p><b>2.</b> E agora te declararei a verdade: Eis que ainda tres reis estarão na Persia, e o quarto será enriquecido de grandes riquezas mais do que todos; e, esforçando-se com as suas riquezas, suscitará a todos contra o reino da Grecia.</p>
@@ -142,8 +172,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>10.</b> Muitos serão purgados, e embranquecidos, e provados; mas os impios obrarão impiamente, e nenhum dos impios entenderá, mas os entendidos entenderão.</p>
 <p><b>11.</b> E desde o tempo em que o continuo sacrificio fôr tirado, e posta a abominação assoladora, serão mil, duzentos e noventa dias.</p>
 <p><b>12.</b> Bemaventurado o que espera e chega até mil, trezentos e trinta e cinco dias.</p>
-<p><b>13.</b> Tu, porém, vae até ao fim; porque repousarás, e te levantarás na tua sorte, no fim dos dias.</p>
-<h3>Oseas 1</h3>
+<p><b>13.</b> Tu, porém, vae até ao fim; porque repousarás, e te levantarás na tua sorte, no fim dos dias.</p>`,
+  278: `<h3>Oseas 1</h3>
 <h4>Casamento symbolico de Oseas; idolatria e corrupção de Israel: ameaças e promessas de perdão.</h4>
 <p><b>1.</b> Palavra do Senhor, que foi dita a Oseas, filho de Beeri, nos dias d’Uzias, Jothão, Achaz, Ezequias, reis de Judah, e nos dias de Jeroboão, filho de Joás, rei de Israel.</p>
 <p><b>2.</b> O principio da palavra do Senhor por Oseas: disse pois o Senhor a Oseas: Vae, toma uma mulher de fornicações, e filhos de fornicações; porque a terra fornicando fornica, desviando-se de após o Senhor.</p>
@@ -155,8 +185,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> E, depois de haver desmamado a Lo-ruhama, concebeu e pariu um filho.</p>
 <p><b>9.</b> E elle disse: Chama o seu nome Lo-ammi; porque vós não sois meu povo, nem eu serei vosso Deus.</p>
 <p><b>10.</b> Todavia o numero dos filhos de Israel será como a areia do mar, que não pode medir-se nem contar-se; e acontecerá que no logar onde se lhes dizia: Vós não sois meu povo, se lhes dirá: Vós sois filhos do Deus vivo.</p>
-<p><b>11.</b> E os filhos de Judah e os filhos de Israel juntos se congregarão, e constituirão sobre si uma unica cabeça, e subirão da terra; porque grande será o dia de Jezreel.</p>`,
-  278: `<h3>Oseas 2</h3>
+<p><b>11.</b> E os filhos de Judah e os filhos de Israel juntos se congregarão, e constituirão sobre si uma unica cabeça, e subirão da terra; porque grande será o dia de Jezreel.</p>
+<h3>Oseas 2</h3>
 <p><b>1.</b> Dizei a vossos irmãos, Ammi, e a vossas irmãs, Ruhama:</p>
 <p><b>2.</b> Contendei com vossa mãe, contendei, porque ella não é minha mulher, e eu não sou seu marido, e tire ella as suas fornicações da sua face e os seus adulterios de entre os seus peitos.</p>
 <p><b>3.</b> Para que eu não a despoje despida, e a ponha como no dia em que nasceu, e a faça como um deserto, e a ponha como uma terra secca, e a mate á sede,</p>
@@ -185,8 +215,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>2.</b> E a comprei para mim por quinze dinheiros de prata, e um homer de cevada, e meio homer de cevada;</p>
 <p><b>3.</b> E lhe disse: Tu ficarás para mim muitos dias (não fornicarás, nem serás de outro homem), e tambem eu ficarei para ti.</p>
 <p><b>4.</b> Porque os filhos de Israel ficarão por muitos dias sem rei, e sem principe, e sem sacrificio, e sem estatua, e sem ephod, e sem teraphim.</p>
-<p><b>5.</b> Depois tornarão os filhos de Israel, e buscarão ao Senhor seu Deus, e a David, seu rei; e temerão ao Senhor, e á sua bondade, no fim dos dias.</p>
-<h3>Oseas 4</h3>
+<p><b>5.</b> Depois tornarão os filhos de Israel, e buscarão ao Senhor seu Deus, e a David, seu rei; e temerão ao Senhor, e á sua bondade, no fim dos dias.</p>`,
+  279: `<h3>Oseas 4</h3>
 <h4>Israel e Judah são ameaçados com castigo por causa da sua impiedade: a ignorancia e malicia do povo.</h4>
 <p><b>1.</b> Ouvi a palavra do Senhor, vós, filhos de Israel, porque o Senhor tem uma contenda com os habitantes da terra, porque não ha verdade, nem benignidade, nem conhecimento de Deus na terra.</p>
 <p><b>2.</b> Mas o perjurar, e o mentir, e o matar, e o furtar, e o adulterar, prevalecem, e os homicidios se tocaram com homicidios.</p>
@@ -206,8 +236,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>16.</b> Porque como uma vacca rebelde se rebellou Israel: agora o Senhor os apascentará como a um cordeiro n’um logar espaçoso.</p>
 <p><b>17.</b> Ephraim é dado a idolos; deixa-o.</p>
 <p><b>18.</b> A sua bebida se foi: fornicando, fornicam; certamente amaram a vergonha os seus principes.</p>
-<p><b>19.</b> Um vento os atou nas suas azas, e envergonhar-se-hão por causa dos seus sacrificios.</p>`,
-  279: `<h3>Oseas 5</h3>
+<p><b>19.</b> Um vento os atou nas suas azas, e envergonhar-se-hão por causa dos seus sacrificios.</p>
+<h3>Oseas 5</h3>
 <h4>Os principes e sacerdotes são reprehendidos e exhortados ao arrependimento.</h4>
 <p><b>1.</b> Ouvi isto, ó sacerdotes, e escutae, ó casa de Israel, e escutae, ó casa do rei, porque a vós toca este juizo, visto que fostes um laço para Mispah, e rede estendida sobre Tabor.</p>
 <p><b>2.</b> E, matando sacrificios errados, abaixaram até ao profundo; mas eu serei a correcção de todos elles.</p>
@@ -235,8 +265,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> Gilead é uma cidade dos que obram iniquidade, calcada de sangue.</p>
 <p><b>9.</b> Como as tropas dos salteadores a alguns esperam, assim é a companhia dos sacerdotes; matam no caminho para Sichem, porque fazem abominações.</p>
 <p><b>10.</b> Vejo uma coisa horrenda na casa de Israel: ali está a fornicação d’Ephraim; Israel é contaminado.</p>
-<p><b>11.</b> Tambem para ti, ó Judah, foi assignada uma sega; quando eu tornar o captiveiro do meu povo.</p>
-<h3>Oseas 7</h3>
+<p><b>11.</b> Tambem para ti, ó Judah, foi assignada uma sega; quando eu tornar o captiveiro do meu povo.</p>`,
+  280: `<h3>Oseas 7</h3>
 <p><b>1.</b> Sarando eu a Israel, se descobriu a iniquidade d’Ephraim, como tambem as maldades de Samaria, porque obraram a falsidade; e o ladrão entra, e a tropa dos salteadores despoja por fóra.</p>
 <p><b>2.</b> E não dizem no seu coração que eu me lembro de toda a sua maldade: agora, pois, os cercam as suas obras; diante da minha face estão.</p>
 <p><b>3.</b> Com a sua malicia alegram ao rei, e com as suas maneiras aos principes.</p>
@@ -252,8 +282,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Ai d’elles, porque fugiram de mim: destruição sobre elles, porque se rebellaram contra mim: eu os remi, porém fallam mentiras contra mim.</p>
 <p><b>14.</b> E não clamaram a mim do seu coração, quando davam uivos nas suas camas; para o trigo e para o vinho se ajuntam, mas contra mim se rebellam.</p>
 <p><b>15.</b> Eu os castiguei, e lhes esforcei os braços, mas pensam mal contra mim.</p>
-<p><b>16.</b> Tornaram-se, mas não ao Altissimo. Fizeram-se como um arco enganoso: caem á espada os seus principes, por causa da colera da sua lingua; este será o seu escarneo na terra do Egypto.</p>`,
-  280: `<h3>Oseas 8</h3>
+<p><b>16.</b> Tornaram-se, mas não ao Altissimo. Fizeram-se como um arco enganoso: caem á espada os seus principes, por causa da colera da sua lingua; este será o seu escarneo na terra do Egypto.</p>
+<h3>Oseas 8</h3>
 <h4>O castigo está proximo.</h4>
 <p><b>1.</b> Põe a trombeta á tua bocca; elle vem como a aguia contra a casa do Senhor, porque traspassaram o meu concerto, e se rebellaram contra a minha lei.</p>
 <p><b>2.</b> Então a mim clamarão: Deus meu! nós, Israel, te conhecemos.</p>
@@ -287,21 +317,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Dá-lhes, ó Senhor; que pois lhes darás? dá-lhes uma madre que aborte e seios seccos.</p>
 <p><b>15.</b> Toda a sua malicia se acha em Gilgal, porque ali os aborreci pela malicia das suas obras: lançal-os-hei para fóra de minha casa; não os amarei mais: todos os seus principes são rebeldes.</p>
 <p><b>16.</b> Ephraim foi ferido, seccou-se a sua raiz; não darão fructo: e, ainda que gerem, todavia matarei os desejaveis do seu ventre.</p>
-<p><b>17.</b> O meu Deus os rejeitará, porque não o ouvem, e vagabundos andarão entre as nações.</p>
-<h3>Oseas 10</h3>
-<p><b>1.</b> Israel é uma vide vasia; dá fructo para si mesmo: segundo a multidão do seu fructo, multiplicou os altares, segundo a bondade da sua terra, fizeram boas as estatuas.</p>
-<p><b>2.</b> Lisonjeia-os o seu coração, agora serão culpados: cortará os seus altares, e destruirá as suas estatuas.</p>
-<p><b>3.</b> Porque agora dirão: Não temos rei, porque não tememos ao Senhor: que, pois, nos faria o rei?</p>
-<p><b>4.</b> Fallaram palavras, jurando falsamente, fazendo um concerto: e florescerá o juizo como herva peçonhenta nos regos dos campos.</p>
-<p><b>5.</b> Os moradores de Samaria serão atemorisados pelo bezerro de Beth-aven; porque o seu povo lamentará por causa d’elle, como tambem os seus sacerdotes (que por causa d’elle se alegravam), por causa da sua gloria, que pois se foi d’ella.</p>
-<p><b>6.</b> Tambem a Assyria será levada como um presente ao rei Jareb: Ephraim ficará confuso, e Israel se envergonhará por causa do seu conselho.</p>
-<p><b>7.</b> O rei de Samaria será cortado como a escuma sobre a face da agua.</p>
-<p><b>8.</b> E os altos de Aven, peccado de Israel, serão destruidos: espinhos e cardos crescerão sobre os seus altares; e dirão aos montes: Cobri-nos! e aos outeiros: Cahi sobre nós!</p>
-<p><b>9.</b> Desde os dias de Gibeah peccaste, ó Israel; ali pararam: a peleja em Gibeah contra os filhos da perversidade não os accommetterá.</p>
-<p><b>10.</b> Eu os castigarei á medida do meu desejo; e congregar-se-hão contra elles os povos, quando os atar nos seus dois regos.</p>
-<p><b>11.</b> Porque Ephraim é uma bezerra acostumada, que gosta de trilhar; passei sobre a formosura do seu pescoço: porventura deixarei andar a cavallo Ephraim? Judah lavrará, Jacob lhe desfará os torrões.</p>
-<p><b>12.</b> Semeae para vós a justiça, segae para beneficencia, e lavrae o campo de lavoura; porque o tempo é de buscar ao Senhor, até que venha e chova a justiça sobre vós.</p>
-<p><b>13.</b> Lavrastes a impiedade, segastes a perversidade, e comestes o fructo da mentira; porque confiaste no teu caminho, na multidão dos teus valentes.</p>
-<p><b>14.</b> Portanto, entre os seus povos se levantará um grande tumulto, e todas as tuas fortalezas serão destruidas, como Shalman destruiu a Beth-arbel no dia da guerra: a mãe ali foi despedaçada com os filhos.</p>
-<p><b>15.</b> Assim vos fará Beth-el, por causa da malicia de vossa malicia: o rei de Israel de madrugada será totalmente destruido.</p>`
+<p><b>17.</b> O meu Deus os rejeitará, porque não o ouvem, e vagabundos andarão entre as nações.</p>`
 });
