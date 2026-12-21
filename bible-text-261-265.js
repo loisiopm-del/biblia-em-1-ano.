@@ -1,6 +1,30 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  261: `<h3>Ezequiel 11</h3>
+  261: `<h3>Ezequiel 10</h3>
+<h4>A segunda visão dos cherubins.</h4>
+<p><b>1.</b> Depois olhei, e eis que no firmamento, que estava por cima da cabeça dos cherubins, appareceu sobre elles como uma pedra de safira, como o aspecto da similhança d’um throno.</p>
+<p><b>2.</b> E fallou ao homem vestido de linho, dizendo: Vae por entre as rodas, até debaixo do cherubim, e enche os punhos de brazas accesas d’entre os cherubins, e espalha-as sobre a cidade. E elle entrou á minha vista.</p>
+<p><b>3.</b> E os cherubins estavam ao lado direito da casa, quando entrou aquelle homem; e uma nuvem encheu o atrio interior.</p>
+<p><b>4.</b> Então se levantou a gloria do Senhor de sobre o cherubim para o umbral da casa; e encheu-se a casa d’uma nuvem, e o atrio se encheu do resplandor da gloria do Senhor.</p>
+<p><b>5.</b> E o estrondo das azas dos cherubins se ouviu até ao atrio exterior, como a voz do Deus Todo-poderoso, quando falla.</p>
+<p><b>6.</b> Succedeu pois que, dando elle ordem ao homem vestido de linho, dizendo: Toma fogo d’entre as rodas, d’entre os cherubins, entrou elle, e se poz junto ás rodas.</p>
+<p><b>7.</b> Então estendeu um cherubim a sua mão de entre os cherubins para o fogo que estava entre os cherubins; e o tomou, e o poz nas mãos do que estava vestido de linho; o qual o tomou, e saiu.</p>
+<p><b>8.</b> E appareceu nos cherubins uma similhança de mão de homem debaixo das suas azas.</p>
+<p><b>9.</b> Então olhei, e eis quatro rodas junto aos cherubins, uma roda junto a um cherubim, e outra roda junto a outro cherubim; e o aspecto das rodas era como côr de pedra de turqueza.</p>
+<p><b>10.</b> E, quanto ao seu aspecto, as quatro tinham uma mesma similhança; como se estivera uma roda no meio d’outra roda.</p>
+<p><b>11.</b> Andando estes, andavam est’ outras pelos quatro lados d’elles; não se viravam quando andavam, mas para o logar para onde olhava a cabeça para esse andavam; não se viravam quando andavam.</p>
+<p><b>12.</b> E todo o seu corpo, e as suas costas, e as suas mãos, e as suas azas, e as rodas, as rodas que os quatro tinham, estavam cheias d’olhos em redor.</p>
+<p><b>13.</b> E, quanto ás rodas, a ellas se lhes chamou a meus ouvidos Galgal.</p>
+<p><b>14.</b> E cada um tinha quatro rostos: o rosto do primeiro era rosto de cherubim, e o rosto do segundo rosto de homem, e do terceiro era rosto de leão, e do quarto rosto de aguia.</p>
+<p><b>15.</b> E os cherubins se elevaram ao alto: estes são os mesmos animaes que vi junto ao rio de Chebar.</p>
+<p><b>16.</b> E, andando os cherubins, andavam as rodas juntamente com elles; e, levantando os cherubins as suas azas, para se elevarem de sobre a terra, tambem as rodas não se separavam d’elles.</p>
+<p><b>17.</b> Parando elles, paravam ellas; e, elevando-se elles, elevavam-se ellas, porque o espirito de vida estava n’ellas.</p>
+<p><b>18.</b> Então saiu a gloria do Senhor de sobre o umbral da casa do Senhor, e parou sobre os cherubins.</p>
+<p><b>19.</b> E os cherubins alçaram as suas azas, e se elevaram da terra aos meus olhos, quando sairam; e as rodas os acompanhavam: e cada um parou á entrada da porta oriental da casa do Senhor; e a gloria do Deus de Israel estava em cima sobre elles.</p>
+<p><b>20.</b> Estes são os animaes que vi debaixo do Deus de Israel, junto ao rio de Chebar, e conheci que eram cherubins.</p>
+<p><b>21.</b> Cada um tinha quatro rostos e cada um quatro azas, e a similhança de mãos de homem debaixo das suas azas.</p>
+<p><b>22.</b> E a similhança dos seus rostos era a dos rostos que eu tinha visto junto ao rio de Chebar, o aspecto d’elles e elles mesmos: cada um andava ao direito do seu rosto.</p>
+<h3>Ezequiel 11</h3>
 <h4>O juizo de Deus contra os chefes do povo.</h4>
 <p><b>1.</b> Então me levantou o Espirito, e me levou á porta oriental da casa do Senhor, que olha para o oriente; e eis que estavam á entrada da porta vinte e cinco homens; e no meio d’elles vi a Jaazanias, filho de Azus, e a Pelatias, filho de Benaias, principes do povo.</p>
 <p><b>2.</b> E disse-me: Filho do homem, estes são os homens que pensam na perversidade, e aconselham conselho mau n’esta cidade.</p>
@@ -57,8 +81,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>25.</b> Porque eu, o Senhor, fallarei, e a palavra que eu fallar se fará; não terá mais tardança; porque em vossos dias, ó casa rebelde, fallarei uma palavra e a cumprirei, diz o Senhor JEHOVAH.</p>
 <p><b>26.</b> Veiu mais a mim a palavra do Senhor, dizendo:</p>
 <p><b>27.</b> Filho do homem, eis que os da casa d’Israel dizem: A visão que este vê é para muitos dias, e elle prophetiza de tempos que estão longe.</p>
-<p><b>28.</b> Portanto dize-lhes: Assim diz o Senhor JEHOVAH: Não será differida mais alguma das minhas palavras: e a palavra que fallei se fará, diz o Senhor JEHOVAH.</p>
-<h3>Ezequiel 13</h3>
+<p><b>28.</b> Portanto dize-lhes: Assim diz o Senhor JEHOVAH: Não será differida mais alguma das minhas palavras: e a palavra que fallei se fará, diz o Senhor JEHOVAH.</p>`,
+  262: `<h3>Ezequiel 13</h3>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, prophetiza contra os prophetas de Israel que prophetizam, e dize aos que prophetizam de seu coração: Ouvi a palavra do Senhor:</p>
 <p><b>3.</b> Assim diz o Senhor JEHOVAH: Ai dos prophetas loucos, que seguem o seu proprio espirito e o que não viram!</p>
@@ -81,8 +105,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> Portanto assim diz o Senhor JEHOVAH: Eis ahi vou eu contra as vossas almofadas, com que vós ali caçaes as almas nos jardins, e as arrancarei de vossos braços, e soltarei as almas que vós caçaes, as almas nos jardins.</p>
 <p><b>21.</b> E rasgarei os vossos toucadores, e livrarei o meu povo das vossas mãos, e nunca mais estarão em vossas mãos para vossa caça; e sabereis que eu sou o Senhor.</p>
 <p><b>22.</b> Porquanto entristecestes o coração do justo com falsidade, não o havendo eu entristecido; e porquanto esforçastes as mãos do impio, para que não se desviasse do seu mau caminho, para guardal-o em vida;</p>
-<p><b>23.</b> Portanto não vereis mais a vaidade, nem adivinhareis adivinhação; mas livrarei o meu povo das vossas mãos, e sabereis que eu sou o Senhor.</p>`,
-  262: `<h3>Ezequiel 14</h3>
+<p><b>23.</b> Portanto não vereis mais a vaidade, nem adivinhareis adivinhação; mas livrarei o meu povo das vossas mãos, e sabereis que eu sou o Senhor.</p>
+<h3>Ezequiel 14</h3>
 <h4>O castigo dos idolatras.</h4>
 <p><b>1.</b> E vieram a mim alguns homens dos anciãos de Israel, e se assentaram diante de mim.</p>
 <p><b>2.</b> Então veiu a mim a palavra do Senhor, dizendo:</p>
@@ -117,8 +141,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>5.</b> Eis que, estando inteiro, não se fazia d’elle obra, quanto menos sendo consumido do fogo? e, sendo queimado, se faria ainda obra d’elle?</p>
 <p><b>6.</b> Portanto, assim diz o Senhor JEHOVAH: Como é o pau da videira entre os paus do bosque, o que entrego ao fogo para que seja consumido, assim entregarei os habitantes de Jerusalem.</p>
 <p><b>7.</b> Porque porei a minha face contra elles; saindo elles de um fogo, outro fogo os consumirá; e sabereis que eu sou o Senhor, quando tiver posto a minha face contra elles.</p>
-<p><b>8.</b> E tornarei a terra em assolação, porquanto grandemente prevaricaram, diz o Senhor JEHOVAH.</p>
-<h3>Ezequiel 16</h3>
+<p><b>8.</b> E tornarei a terra em assolação, porquanto grandemente prevaricaram, diz o Senhor JEHOVAH.</p>`,
+  263: `<h3>Ezequiel 16</h3>
 <h4>A meretriz e as abominações de Jerusalem.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, faze conhecer a Jerusalem as suas abominações.</p>
@@ -182,8 +206,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>60.</b> Comtudo eu me lembrarei do meu concerto comtigo nos dias da tua mocidade; e estabelecerei comtigo um concerto eterno.</p>
 <p><b>61.</b> Então te lembrarás dos teus caminhos, e te confundirás, quando receberes tuas irmãs maiores do que tu, com as menores do que tu, porque t’as darei por filhas, porém não pelo teu concerto.</p>
 <p><b>62.</b> Porque eu estabelecerei o meu concerto comtigo, e saberás que eu sou o Senhor;</p>
-<p><b>63.</b> Para que te lembres d’isso, e te envergonhes, e nunca mais abras a tua bocca por causa da tua vergonha, quando me reconciliar comtigo de tudo quanto fizeste, diz o Senhor JEHOVAH.</p>`,
-  263: `<h3>Ezequiel 17</h3>
+<p><b>63.</b> Para que te lembres d’isso, e te envergonhes, e nunca mais abras a tua bocca por causa da tua vergonha, quando me reconciliar comtigo de tudo quanto fizeste, diz o Senhor JEHOVAH.</p>
+<h3>Ezequiel 17</h3>
 <h4>A parabola das duas aguias e da videira.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, propõe uma parabola, e usa d’uma comparação para com a casa de Israel.</p>
@@ -242,8 +266,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Comtudo, diz a casa d’Israel: O caminho do Senhor não é direito. Porventura os meus caminhos não serão direitos, ó casa de Israel? porventura não são os vossos caminhos indirectos?</p>
 <p><b>30.</b> Portanto, eu vos julgarei, cada um conforme os seus caminhos, ó casa d’Israel, diz o Senhor JEHOVAH: tornae-vos, e convertei-vos de todas as vossas transgressões, e a iniquidade não vos servirá de tropeço.</p>
 <p><b>31.</b> Lançae de vós todas as vossas transgressões com que transgredistes, e fazei-vos um coração novo e um espirito novo; pois por que razão morrerieis, ó casa d’Israel?</p>
-<p><b>32.</b> Porque não tomo prazer na morte do que morre, diz o Senhor JEHOVAH: convertei-vos, pois, e vivei.</p>
-<h3>Ezequiel 19</h3>
+<p><b>32.</b> Porque não tomo prazer na morte do que morre, diz o Senhor JEHOVAH: convertei-vos, pois, e vivei.</p>`,
+  264: `<h3>Ezequiel 19</h3>
 <h4>O lamento da leoa; a parabola da videira.</h4>
 <p><b>1.</b> E tu levanta uma lamentação sobre os principes d’Israel.</p>
 <p><b>2.</b> E dize: Quem foi tua mãe? uma leoa entre leões deitada creou os seus cachorros no meio dos leõesinhos.</p>
@@ -258,8 +282,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> E tinha varas fortes para sceptros de dominadores, e elevou-se a sua estatura entre os espessos ramos; e foi vista na sua altura com a multidão dos seus ramos.</p>
 <p><b>12.</b> Porém foi arrancada com furor, foi abatida até á terra, e o vento oriental seccou o seu fructo; quebraram-se e seccaram-se as suas fortes varas, o fogo as consumiu,</p>
 <p><b>13.</b> E agora está plantada no deserto, n’uma terra secca e sedenta.</p>
-<p><b>14.</b> E d’uma vara dos seus ramos saiu fogo que consumiu o seu fructo de maneira que n’ella não ha mais vara forte, sceptro para dominar. Esta é a lamentação, e servirá de lamentação.</p>`,
-  264: `<h3>Ezequiel 20</h3>
+<p><b>14.</b> E d’uma vara dos seus ramos saiu fogo que consumiu o seu fructo de maneira que n’ella não ha mais vara forte, sceptro para dominar. Esta é a lamentação, e servirá de lamentação.</p>
+<h3>Ezequiel 20</h3>
 <h4>As abominações da casa de Israel depois do exodo.</h4>
 <p><b>1.</b> E aconteceu, no setimo anno, no mez quinto, aos dez do mez, que vieram alguns dos anciãos de Israel, para consultarem o Senhor; e assentaram-se diante de mim.</p>
 <p><b>2.</b> Então veiu a mim a palavra do Senhor, dizendo:</p>
@@ -343,8 +367,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Entretanto que te vêem vaidade, entretanto que te adivinham mentira, para te pôrem aos pescoços dos traspassados pelos impios, cujo dia virá no tempo da extrema maldade.</p>
 <p><b>30.</b> Torna a tua espada á sua bainha: no logar em que foste creado, na terra do teu nascimento, julgarei.</p>
 <p><b>31.</b> E derramarei sobre ti a minha indignação, assoprarei contra ti o fogo do meu furor, entregar-te-hei nas mãos dos homens fogosos, inventores de destruição.</p>
-<p><b>32.</b> Para o fogo servirás de pasto: o teu sangue será no meio da terra: não virás em memoria; porque eu, o Senhor, o fallei.</p>
-<h3>Ezequiel 22</h3>
+<p><b>32.</b> Para o fogo servirás de pasto: o teu sangue será no meio da terra: não virás em memoria; porque eu, o Senhor, o fallei.</p>`,
+  265: `<h3>Ezequiel 22</h3>
 <h4>As abominações de Jerusalem.</h4>
 <p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Tu pois, ó filho do homem, porventura julgarás, julgarás a cidade sanguinolenta? faze-lhe conhecer pois todas as suas abominações.</p>
@@ -376,8 +400,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> E os seus prophetas os rebocam de cal não adubada, vendo vaidade, e predizendo-lhes mentira, dizendo: Assim diz o Senhor JEHOVAH; sem que o Senhor tivesse fallado.</p>
 <p><b>29.</b> Ao povo da terra opprimem gravemente, e andam fazendo roubos, e fazem violencia ao afflicto e necessitado, e ao estrangeiro opprimem sem razão.</p>
 <p><b>30.</b> E busquei d’entre elles um homem que estivesse tapando o muro, e estivesse na brecha perante mim por esta terra, para que eu não a destruisse; porém a ninguem achei.</p>
-<p><b>31.</b> Por isso eu derramei sobre elle a minha indignação, com o fogo do meu furor os consumi; fiz que o seu caminho recaisse sobre as suas cabeças, diz o Senhor JEHOVAH.</p>`,
-  265: `<h3>Ezequiel 23</h3>
+<p><b>31.</b> Por isso eu derramei sobre elle a minha indignação, com o fogo do meu furor os consumi; fiz que o seu caminho recaisse sobre as suas cabeças, diz o Senhor JEHOVAH.</p>
+<h3>Ezequiel 23</h3>
 <h4>Ohola e Oholiba, as duas meretrizes.</h4>
 <p><b>1.</b> Veiu mais a mim a palavra do Senhor, dizendo:</p>
 <p><b>2.</b> Filho do homem, houve duas mulheres, filhas de uma mãe.</p>
@@ -457,27 +481,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Assim vos servirá Ezequiel de signal; conforme tudo quanto fez fareis: vendo isto, então sabereis que eu sou o Senhor JEHOVAH.</p>
 <p><b>25.</b> E tu, filho do homem, porventura não será no dia que eu lhes tirar a sua fortaleza, o gozo do seu ornamento, o desejo dos seus olhos, e a saudade das suas almas, seus filhos e suas filhas,</p>
 <p><b>26.</b> Aquelle dia em que virá ter comtigo algum que escapar, para t’o fazer ouvir com os ouvidos?</p>
-<p><b>27.</b> N’aquelle dia abrir-se-ha a tua bocca para com aquelle que escapar, e fallarás, e mais não ficarás mudo: assim lhes virás a ser um signal maravilhoso, e saberão que eu sou o Senhor.</p>
-<h3>Ezequiel 25</h3>
-<h4>Prophecia contra Ammon.</h4>
-<p><b>1.</b> E veiu a mim a palavra do Senhor, dizendo:</p>
-<p><b>2.</b> Filho do homem, dirige o teu rosto contra os filhos de Ammon, e prophetiza contra elles.</p>
-<p><b>3.</b> E dize aos filhos de Ammon: Ouvi a palavra do Senhor JEHOVAH: Assim diz o Senhor JEHOVAH: Porquanto tu disseste: Ha! ha! ácerca do meu sanctuario, quando foi profanado; e ácerca da terra de Israel, quando foi assolada; e ácerca da casa de Judah, quando foram no captiveiro;</p>
-<p><b>4.</b> Portanto, eis que te entregarei em possessão aos do oriente, e estabelecerão os seus paços em ti, e porão em ti as suas moradas; elles comerão os teus fructos, e elles beberão o teu leite.</p>
-<p><b>5.</b> E farei de Rabba uma estrebaria de camelos, e dos filhos de Ammon um curral de ovelhas: e sabereis que eu sou o Senhor.</p>
-<p><b>6.</b> Porque assim diz o Senhor JEHOVAH: Porquanto bateste com as mãos, e pateaste com os pés, e te alegraste de coração em todo o teu despojo sobre a terra d’Israel,</p>
-<p><b>7.</b> Portanto, eis que eu estenderei a minha mão contra ti, e te darei por despojo ás nações, e te arrancarei d’entre os povos, e te destruirei d’entre as terras, e te acabarei de todo; e saberás que eu sou o Senhor.</p>
-<h4>Prophecia contra Moab.</h4>
-<p><b>8.</b> Assim diz o Senhor JEHOVAH: Porquanto dizem Moab e Seir: Eis que a casa de Judah é como todas as nações;</p>
-<p><b>9.</b> Portanto, eis que eu abrirei o lado de Moab desde as cidades, desde as suas cidades fóra das fronteiras, a gloria da terra, Beth-jesimoth, Baal-meon, e até Kiriathaim,</p>
-<p><b>10.</b> Para os do oriente, com a terra dos filhos de Ammon, a qual entregarei em possessão, para que não haja memoria dos filhos de Ammon entre as nações.</p>
-<p><b>11.</b> Tambem executarei juizos em Moab, e saberão que eu sou o Senhor.</p>
-<h4>Prophecia contra Edom.</h4>
-<p><b>12.</b> Assim diz o Senhor JEHOVAH: Porquanto Edom se houve vingativamente para com a casa de Judah, e se fizeram culpadissimos, quando se vingaram d’elles;</p>
-<p><b>13.</b> Portanto assim diz o Senhor JEHOVAH: Tambem estenderei a minha mão contra Edom, e arrancarei d’ella homens e animaes; e a tornarei em deserto desde Teman, e até Dedan cairão á espada.</p>
-<p><b>14.</b> E exercitarei a minha vingança sobre Edom, pela mão do meu povo de Israel; e farão em Edom segundo a minha ira e segundo o meu furor; e conhecerão a minha vingança, diz o Senhor JEHOVAH.</p>
-<h4>Prophecia contra os philisteos.</h4>
-<p><b>15.</b> Assim diz o Senhor JEHOVAH: Porquanto os philisteos usaram de vingança, e executaram vingança de coração com despojo, para destruirem com perpetua inimizade,</p>
-<p><b>16.</b> Portanto assim diz o Senhor JEHOVAH: Eis que eu estendo a minha mão contra os philisteos, e arrancarei os cheretheos, e destruirei o resto do porto do mar.</p>
-<p><b>17.</b> E executarei n’elles grandes vinganças, com castigos de furor, e saberão que eu sou o Senhor, quando eu tiver exercido a minha vingança sobre elles.</p>`
+<p><b>27.</b> N’aquelle dia abrir-se-ha a tua bocca para com aquelle que escapar, e fallarás, e mais não ficarás mudo: assim lhes virás a ser um signal maravilhoso, e saberão que eu sou o Senhor.</p>`
 });
