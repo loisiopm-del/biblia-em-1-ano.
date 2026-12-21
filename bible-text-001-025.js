@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  1: `
+1: `
   <h3>Gênesis 1 — A criação dos céus e da terra</h3>
   <p><b>1.</b> No princípio criou Deus os céus e a terra.</p>
   <p><b>2.</b> E a terra era sem forma e vazia; e havia trevas sobre a face do abismo: e o Espírito de Deus se movia sobre a face das águas.</p>
@@ -87,7 +87,7 @@ Object.assign(window.BIBLE_READINGS, {
   <p><b>23.</b> O Senhor Deus, pois, o enviou fora do jardim do Éden, para lavrar a terra de que fora tomado.</p>
   <p><b>24.</b> E havendo lançado fora o homem, pôs querubins ao oriente do jardim do Éden, e uma espada inflamada que andava ao redor, para guardar o caminho da árvore da vida.</p>
   `,
-  2: `
+2: `
   <h3>Gênesis 4 — Caim e Abel</h3>
   <p><b>1.</b> E conheceu Adão a Eva, sua mulher, e ela concebeu e pariu a Caim, e disse: Alcancei do Senhor um varão.</p>
   <p><b>2.</b> E pariu mais a seu irmão Abel: e Abel foi pastor de ovelhas, e Caim foi lavrador da terra.</p>
@@ -174,7 +174,7 @@ Object.assign(window.BIBLE_READINGS, {
   <p><b>21.</b> E tu toma para ti de toda a comida que se come, e ajunta-a para ti; e te será para mantimento para ti e para eles.</p>
   <p><b>22.</b> Assim fez Noé: conforme a tudo o que Deus lhe mandou, assim o fez.</p>
   `,
-  3: `
+3: `
   <h3>Gênesis 7 — O dilúvio</h3>
   <p><b>1.</b> Depois disse o Senhor a Noé: Entra tu e toda a tua casa na arca: porque te hei visto justo diante de mim nesta geração.</p>
   <p><b>2.</b> De todo o animal limpo tomarás para ti sete e sete, macho e sua fêmea; mas dos animais que não são limpos, dois, o macho e sua fêmea.</p>
@@ -256,7 +256,7 @@ Object.assign(window.BIBLE_READINGS, {
   <p><b>28.</b> E viveu Noé, depois do dilúvio, trezentos e cinquenta anos.</p>
   <p><b>29.</b> E foram todos os dias de Noé novecentos e cinquenta anos, e morreu.</p>
   `,
-  4: `
+4: `
 <h3>Gênesis 10 — Os descendentes de Noé</h3>
 <p><b>1.</b> Estas pois são as gerações dos filhos de Noé. Sem, Cão, e Jafé; e nasceram-lhe filhos depois do dilúvio.</p>
 <p><b>2.</b> Os filhos de Jafé, são: Gômer e Magog, e Madai, e Javan, e Tubal, e Mesec, e Tiras.</p>
@@ -367,7 +367,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Levanta-te, percorre essa terra, no seu comprimento e na sua largura; porque a ti a darei.</p>
 <p><b>18.</b> E Abrão armou as suas tendas, e veio, e habitou nos carvalhais de Manre, que estão junto a Hebrom; e edificou ali um altar ao Senhor.</p>
   `,
-  5: `
+5: `
 <h3>Gênesis 14 — Abrão resgata Ló</h3>
 <p><b>1.</b> E aconteceu nos dias de Anrafel, rei de Sinar, Arioque, rei de Elasar, Quedorlaomer, rei de Elão, e Tidal, rei de Goim,</p>
 <p><b>2.</b> Que estes fizeram guerra a Bera, rei de Sodoma, a Birsa, rei de Gomorra, a Sinabe, rei de Admá, e a Semeber, rei de Zeboim, e ao rei de Bela (esta é Zoar).</p>
@@ -435,7 +435,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> E Agar deu um filho a Abrão; e Abrão chamou o nome do seu filho que Agar dera à luz, Ismael.</p>
 <p><b>16.</b> E era Abrão da idade de oitenta e seis anos, quando Agar deu Ismael a Abrão.</p>
   `,
-  6: `
+6: `
 <h3>Gênesis 17 — Deus estabelece sua aliança com Abraão</h3>
 <p><b>1.</b> Sendo pois Abrão da idade de noventa e nove anos, apareceu o Senhor a Abrão, e disse-lhe: Eu sou o Deus Todo-poderoso, anda em minha presença e sê perfeito:</p>
 <p><b>2.</b> E porei o meu concerto entre mim e ti, e te multiplicarei grandissimamente.</p>
@@ -540,7 +540,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>37.</b> E pariu a primogênita um filho, e chamou o seu nome Moabe; este é o pai dos moabitas, até ao dia d'hoje.</p>
 <p><b>38.</b> E a menor também pariu um filho, e chamou o seu nome Benammi; este é o pai dos filhos de Amom, até o dia d'hoje.</p>
   `,
-  7: `
+7: `
   <h3>Gênesis 20 — Abraão e Sara em Gerar</h3>
   <p><b>1.</b> E partiu-se Abraão d'ali para a terra do sul, e habitou entre Kades e Sur; e peregrinou em Gerar.</p>
   <p><b>2.</b> E havendo Abraão dito de Sara sua mulher; É minha irmã, enviou Abimeleque, rei de Gerar, e tomou a Sara.</p>
@@ -623,7 +623,7 @@ Object.assign(window.BIBLE_READINGS, {
   <p><b>23.</b> E Bethuel gerou Rebecca: estes oito pariu Milcah a Nahor, irmão de Abraão.</p>
   <p><b>24.</b> E a sua concubina, cujo nome era Reuma, ela pariu também a Tebah, e Gaham, e Tahash e Maacah.</p>
   `,
-  8: `
+8: `
   <h3>Gênesis 23 — A morte de Sara e a compra da sepultura</h3>
   <p><b>1.</b> E foi a vida de Sara cento e vinte e sete anos: estes foram os anos da vida de Sara.</p>
   <p><b>2.</b> E morreu Sara em Quiriate-Arba, que é Hebrom, na terra de Canaã; e veio Abraão lamentar a Sara e chorar por ela.</p>
@@ -786,7 +786,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>35.</b> E estas foram a Isaque e a Rebeca uma amargura de espírito.</p>
 
   `,
-  9: `
+9: `
 <h3>Gênesis 27 — Isaac manda Esaú fazer-lhe um guisado</h3>
 <p><b>1.</b> E aconteceu que, como Isaque envelheceu, e os seus olhos se escureceram, de maneira que não podia ver, chamou a Esaú, seu filho mais velho, e disse-lhe: Meu filho. E ele lhe disse: Eis-me aqui.</p>
 <p><b>2.</b> E ele disse: Eis que jà agora estou velho, e não sei o dia da minha morte;</p>
@@ -894,7 +894,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>34.</b> E concebeu outra vez, e pariu um filho, dizendo: Agora esta vez se ajuntarà meu marido comigo, porque três filhos lhe tenho parido: por isso chamou o seu nome Levi.</p>
 <p><b>35.</b> E concebeu outra vez, e pariu um filho, dizendo: Esta vez louvarei ao Senhor. Por isso chamou o seu nome Judá: e cessou de parir.</p>
   `,
-  10: `
+10: `
 <h3>Gênesis 30</h3>
 <p><b>1.</b> Vendo pois Raquel que não dava à luz filhos a Jacó, teve Raquel inveja de sua irmã, e disse a Jacó: Dá-me filhos, ou se não morro.</p>
 <p><b>2.</b> Então se acendeu a ira de Jacó contra Raquel, e disse: Estou eu no lugar de Deus, que te impediu o fruto de teu ventre?</p>
@@ -1029,7 +1029,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> E saiu-lhe o sol, quando passou a Penuel; e manquejava da sua côxa.</p>
 <p><b>32.</b> Por isso os filhos de Israel não comem o nervo encolhido, que está sobre a juntura da côxa, até o dia de hoje; porquanto tocara a juntura da côxa de Jacó no nervo encolhido.</p>
   `,
-  11: `
+11: `
 <h3>Gênesis 33</h3>
 <p><b>1.</b> E levantou Jacó os seus olhos, e olhou, e eis que vinha Esaú, e quatrocentos homens com ele. Então repartiu os filhos entre Lia e Raquel, e as duas servas.</p>
 <p><b>2.</b> E pôs as servas e seus filhos na frente, e a Lia e seus filhos atraz: porém a Raquel e José os derradeiros.</p>
@@ -1114,7 +1114,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> E foram os dias de Isaac cento e oitenta anos.</p>
 <p><b>29.</b> E Isaac expirou, e morreu, e foi recolhido aos seus povos, velho e farto de dias; e Esaú e Jacó, seus filhos, o sepultaram.</p>
   `,
-  12: `
+12: `
 <h3>Gênesis 36</h3>
 <p><b>1.</b> E estas são as gerações de Esaú ( que é Edom).</p>
 <p><b>2.</b> Esaú tomou suas mulheres das filhas de Canaan: a Adah, filha de Elon hetheo, e a Aholibamah, filha de Anah, filha de Zibeon heveo.</p>
@@ -1252,7 +1252,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> E o carcereiro-mor entregou na mão de José todos os presos que estavam na casa do carcere, e ele fazia tudo o que se fazia ali.</p>
 <p><b>23.</b> E o carcereiro-mor não teve cuidado de nenhuma coisa que estava na mão d'ele; porquanto o Senhor estava com ele, e tudo o que fazia o Senhor prosperava.</p>
   `,
-  13: `
+13: `
 <h3>Gênesis 40</h3>
 <p><b>1.</b> E aconteceu depois d'estas coisas que pecaram o copeiro do rei do Egito, e o padeiro, contra o seu senhor, o rei do Egito.</p>
 <p><b>2.</b> E indignou-se Faraó muito contra os seus dois eunuchos, contra o copeiro-mor e contra o padeiro-mor,</p>
@@ -1375,7 +1375,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>37.</b> Mas Ruben falou a seu pai, dizendo: Mata os meus dois filhos, se t'o não tornar a trazer; dá-m'o em minha mão, e t'o tornarei a trazer.</p>
 <p><b>38.</b> Ele porém disse: Não descerá meu filho convosco; porquanto o seu irmão é morto, e ele só ficou. Se lhe succedesse algum desastre no caminho que fordes, fareis descer minhas cãs com tristeza á sepultura.</p>
   `,
-  14: `
+14: `
 <h3>Gênesis 43</h3>
 <p><b>1.</b> E a fome era gravissima na terra.</p>
 <p><b>2.</b> E aconteceu que, como acabaram de comer o mantimento que trouxeram do Egito, disse-lhes seu pai: Tornae, comprae-nos um pouco de alimento.</p>
@@ -1476,7 +1476,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>27.</b> Porém, havendo-lhe eles contado todas as palavras de José, que ele lhes fallára, e vendo ele os carros que José enviara para leval-o, reviveu o espírito de Jacó seu pai.</p>
 <p><b>28.</b> E disse Israel: Basta; ainda vive meu filho José; eu irei, e o verei antes que morra.</p>
   `,
-  15: `
+15: `
 <h3>Gênesis 46</h3>
 <p><b>1.</b> E partiu Israel com tudo quanto tinha, e veio a Berseba, e sacrificou sacrifícios ao Deus de seu pai Isaac.</p>
 <p><b>2.</b> E falou Deus a Israel em visões da noite, e disse: Jacó, Jacó! E ele disse: Eis-me aqui.</p>
@@ -1568,7 +1568,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Depois disse Israel a José: Eis que eu morro, mas Deus será convosco, e vos fará tornar á terra de vossos pais.</p>
 <p><b>22.</b> E eu te tenho dado a ti um pedaço da terra sobre teus irmãos, que tomei com a minha espada e com o meu arco da mão dos amorreus.</p>
   `,
-  16: `
+16: `
 <h3>Gênesis 49</h3>
 <p><b>1.</b> Depois chamou Jacó a seus filhos, e disse: Ajuntae-vos, e anunciar-vos-hei o que vos ha de acontecer nos derradeiros dias:</p>
 <p><b>2.</b> Ajuntae-vos, e ouvi, filhos de Jacó; e ouvi a Israel vosso pai:</p>
@@ -1680,7 +1680,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E ouviu Deus o seu gemido, e lembrou-se Deus do seu concerto com Abrahão, com Isaac, e com Jacó;</p>
 <p><b>25.</b> E attentou Deus para os filhos d'Israel, e conheceu-os Deus.</p>
   `,
-  17: `
+17: `
 <h3>Êxodo 3</h3>
 <p><b>1.</b> E apascentava Moysés o rebanho de Jethro, seu sogro, sacerdote em Midian: e levou o rebanho atrás do deserto, e veio ao monte de Deus, a Horeb.</p>
 <p><b>2.</b> E apareceu-lhe o anjo do Senhor em uma chama de fogo do meio d'uma sarça: e olhou, e eis que a sarça ardia no fogo, e a sarça não se consumia.</p>
@@ -1761,7 +1761,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Então se tornou Moysés ao Senhor, e disse: Senhor! porque fizeste mal a este povo? porque me enviaste?</p>
 <p><b>23.</b> Porque desde que entrei a Faraó, para falar em teu nome, ele maltratou a este povo; e de nenhuma sorte livraste o teu povo.</p>
   `,
-  18: `
+18: `
 <h3>Êxodo 6</h3>
 <p><b>1.</b> Então disse o Senhor a Moysés: Agora verás o que hei de fazer a Faraó: porque por uma mão poderosa os deixará ir, sim, por uma mão poderosa os lançará de sua terra.</p>
 <p><b>2.</b> Falou mais Deus a Moysés, e disse: Eu sou o Senhor,</p>
@@ -1853,7 +1853,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> E fez o Senhor conforme á palavra de Moysés, e os enxames de moscas se retiraram de Faraó, dos seus servos, e do seu povo: não ficou uma só.</p>
 <p><b>32.</b> Mas aggravou Faraó ainda esta vez seu coração, e não deixou ir o povo.</p>
   `,
-  19: `
+19: `
 <h3>Êxodo 9</h3>
 <p><b>1.</b> Depois o Senhor disse a Moysés: Entra a Faraó, e dize-lhe: Assim diz o Senhor, o Deus dos hebreos: Deixa ir o meu povo, para que me sirva.</p>
 <p><b>2.</b> Porque se recusares de os deixar ir, e ainda por força os detiveres,</p>
@@ -1932,7 +1932,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>9.</b> O Senhor dissera a Moysés: Faraó vos não ouvirá, para que as minhas maravilhas se multipliquem na terra do Egito.</p>
 <p><b>10.</b> E Moysés e Aarão fizeram todas estas maravilhas diante de Faraó; mas o Senhor endureceu o coração de Faraó, que não deixou ir os filhos de Israel da sua terra.</p>
   `,
-  20: `
+20: `
 <h3>Êxodo 12</h3>
 <p><b>1.</b> E falou o Senhor a Moysés e a Aarão na terra do Egito, dizendo:</p>
 <p><b>2.</b> Este mesmo mês vos será o princípio dos mezes: este vos será o primeiro dos mezes do ano.</p>
@@ -2069,7 +2069,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> E disse: Se ouvires attento a voz do Senhor teu Deus, e obrares o que é reto diante de seus olhos, e inclinares os teus ouvidos aos seus mandamentos, e guardares todos os seus estatutos, nenhuma das enfermidades porei sobre ti, que puz sobre o Egito; porque eu sou o Senhor que te sara.</p>
 <p><b>27.</b> Então vieram a Elim, e havia ali doze fontes d'agua e setenta palmeiras: e ali se acamparam junto das aguas.</p>
   `,
-  21: `
+21: `
 <h3>Êxodo 16</h3>
 <p><b>1.</b> E partidos de Elim, toda a congregação dos filhos d'Israel veio ao deserto de Sin, que está entre Elim e Sinai, aos quinze dias do mês segundo, depois que sairam da terra do Egito.</p>
 <p><b>2.</b> E toda a congregação dos filhos d'Israel murmurou contra Moysés e contra Aarão no deserto.</p>
@@ -2153,7 +2153,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> E eles julgaram o povo em todo o tempo; o negocio arduo trouxeram a Moysés, e todo o negocio pequeno julgaram eles.</p>
 <p><b>27.</b> Então despediu Moysés o seu sogro, o qual se foi á sua terra.</p>
   `,
-  22: `
+22: `
 <h3>Êxodo 19</h3>
 <p><b>1.</b> Ao terceiro mês da saida dos filhos de Israel da terra do Egito, no mesmo dia vieram ao deserto de Sinai,</p>
 <p><b>2.</b> Porque partiram de Rephidim e vieram ao deserto de Sinai, e acamparam-se no deserto: Israel pois ali acampou-se defronte do monte.</p>
@@ -2245,7 +2245,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>35.</b> Se o boi de alguém ferir o boi do seu proximo, e morrer, então se venderá o boi vivo, e o dinheiro d'ele se repartirá egualmente, e também o morto se repartirá egualmente.</p>
 <p><b>36.</b> Mas se foi notorio que aquele boi d'antes era escorneador, e seu dono não o guardou, certamente pagará boi por boi; porém o morto será seu.</p>
   `,
-  23: `
+23: `
 <h3>Êxodo 22</h3>
 <p><b>1.</b> Se alguém furtar boi ou ovelha, e o degolar ou vender, por um boi pagará cinco bois, e pela ovelha quatro ovelhas.</p>
 <p><b>2.</b> Se o ladrão fôr achado na mina, e fôr ferido, e morrer, o que o feriu não será culpado do sangue.</p>
@@ -2332,7 +2332,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> E o parecer da glória do Senhor era como um fogo consumidor no cume do monte, aos olhos dos filhos d'Israel.</p>
 <p><b>18.</b> E Moysés entrou no meio da nuvem, depois que subiu ao monte: e Moysés esteve no monte quarenta dias e quarenta noites.</p>
   `,
-  24: `
+24: `
 <h3>Êxodo 25</h3>
 <p><b>1.</b> Então falou o Senhor a Moysés, dizendo:</p>
 <p><b>2.</b> Falla aos filhos d'Israel, que me tragam uma offerta alçada: de todo o homem cujo coração se mover voluntariamente, d'ele tomareis a minha offerta alçada.</p>
@@ -2479,7 +2479,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>42.</b> Faze-lhes também calções de linho, para cobrirem a carne nua: serão dos lombos até ás pernas.</p>
 <p><b>43.</b> E estarão sobre Aarão e sobre seus filhos, quando entrarem na tenda da congregação, ou quando chegarem ao altar para ministrar no sanctuario, para que não levem iniquidade, e morram; isto será estatuto perpetuo para ele e para a sua semente depois d'ele.</p>
   `,
-  25: `
+25: `
 <h3>Êxodo 29</h3>
 <p><b>1.</b> Isto é o que lhes has de fazer, para os sanctificar, para que me administrem o sacerdocio: Toma um novilho, e dois carneiros sem macula,</p>
 <p><b>2.</b> E pão asmo, e bolos asmos, amassados com azeite, e coscorões asmos, untados com azeite: com flor de farinha de trigo os farás,</p>
