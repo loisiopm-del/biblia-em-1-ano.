@@ -12828,7 +12828,7 @@ window.BIBLE_READINGS = {
 <p><b>11.</b> E cantavam  a revezes, louvando e celebrando ao Senhor; porque é bom; porque a sua benignidade dura para sempre sobre Israel. E todo o povo jubilou com grande jubilo, quando louvaram ao Senhor, pela fundação da casa do Senhor.</p>
 <p><b>12.</b> Porém muitos dos sacerdotes, e levitas e chefes dos paes, já velhos, que viram a primeira casa, sobre o seu fundamento, vendo perante os seus olhos esta casa, choraram em altas vozes; mas muitos levantaram as vozes com jubilo e com alegria.</p>
 <p><b>13.</b> De maneira que não discernia o povo as vozes do jubilo d’alegria, das vozes do choro do povo; porque o povo jubilava com tão grande jubilo, que as vozes se ouviam de mui longe.</p>
-  `
+  `,
   126: `<h3>Esdras 4</h3>
 <h4>Os samaritanos accusam os judeos ao rei Artaxerxes, e a construcção do templo é prohibida.</h4>
 <p><b>1.</b> Ouvindo pois os adversarios de Judah e Benjamin que os que tornaram do captiveiro, edificavam o templo ao Senhor Deus d’Israel,</p>
