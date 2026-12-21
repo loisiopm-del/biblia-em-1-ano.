@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  26: `
+26: `
 <h3>Êxodo 32</h3>
 <p><b>1.</b> Mas vendo o povo que Moysés tardava em descer do monte, ajuntou-se o povo a Aarão, e disseram-lhe; Levanta-te, faze-nos deuses, que vão adiante de nós: porque emquanto a este Moysés, a este homem que nos tirou da terra do Egito, não sabemos o que lhe sucedeu.</p>
 <p><b>2.</b> E Aarão lhes disse: Arrancae os pendentes de oiro, que estão nas orelhas de vossas mulheres, e de vossos filhos, e de vossas filhas, e trazeim'os.</p>
@@ -98,7 +98,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>34.</b> Porém, entrando Moysés perante o Senhor, para falar com ele, tirava o véu até que sahia: e, saido, falava com os filhos de Israel o que lhe era ordenado.</p>
 <p><b>35.</b> Assim pois viam os filhos d'Israel o rosto de Moysés, que resplandecia a pele do rosto de Moysés: e tornou Moysés a pôr o véu sobre o seu rosto, até que entrava para falar com ele.</p>
   `,
-  27: `
+27: `
 <h3>Êxodo 35</h3>
 <p><b>1.</b> Então fez Moysés ajuntar toda a congregação dos filhos d'Israel, e disse-lhes: Estas são as palavras que o Senhor ordenou que se fizessem.</p>
 <p><b>2.</b> Seis dias se trabalhará, mas o setimo dia vos será sancto, o sabbado do repouso ao Senhor: todo aquele que fizer obra n'ele morrerá.</p>
@@ -205,7 +205,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> E os varaes fez de madeira de sittim, e os cobriu de oiro.</p>
 <p><b>29.</b> Também fez o azeite sancto da uncção, e o incenso aromatico, puro, de obra do perfumista.</p>
   `,
-  28: `
+28: `
 <h3>Êxodo 38</h3>
 <p><b>1.</b> Fez também o altar do holocausto de madeira de sittim: de cinco covados era o seu comprimento, e de cinco covados a sua largura, quadrado; e de três covados a sua altura.</p>
 <p><b>2.</b> E fez-lhe os seus cornos aos seus quatro cantos; do mesmo eram os seus cornos; e cobriu-o de cobre.</p>
@@ -257,7 +257,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>16.</b> E o seu papo com as suas pennas tirará e o lançará junto ao altar, para a banda do oriente, no lugar da cinza;</p>
 <p><b>17.</b> E fendel-a-ha com as suas azas, porém não a partirá; e o sacerdote a queimará em cima do altar sobre a lenha que está no fogo: holocausto é, offerta queimada de cheiro suave ao Senhor.</p>
   `,
-  29: `
+29: `
 <h3>Levítico 2</h3>
 <p><b>1.</b> E quando alguma pessoa offerecer offerta de manjares ao Senhor, a sua offerta será de flor de farinha, e n'ela deitará azeite, e porá o incenso sobre ela;</p>
 <p><b>2.</b> E a trará aos filhos de Aarão, os sacerdotes, um dos quaes tomará d'ela um punhado da flor de farinha, e do seu azeite com todo o seu incenso: e o sacerdote queimará o seu memorial sobre o altar: offerta queimada é de cheiro suave ao Senhor.</p>
@@ -330,7 +330,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>34.</b> Depois o sacerdote com o seu dedo tomará do sangue da expiação do pecado, e o porá sobre os cornos do altar do holocausto: então todo o resto do seu sangue derramará na base do altar,</p>
 <p><b>35.</b> E tirará toda a sua gordura, como se tira a gordura do cordeiro do sacrificio pacífico; e o sacerdote a queimará sobre o altar, em cima das offertas queimadas do Senhor: assim o sacerdote por ela fará expiação dos seus pecados que pecou, e lhe será perdoado o pecado.</p>
   `,
-  30: `
+30: `
 <h3>Levítico 5</h3>
 <p><b>1.</b> E quando alguma pessoa pecar, ouvindo uma voz de blasfêmia, de que fôr testemunha, seja que o viu, ou que o soube, se o não denunciar, então levará a sua iniquidade.</p>
 <p><b>2.</b> Ou, quando alguma pessoa tocar em alguma coisa imunda, seja corpo morto de besta fera imunda, seja corpo morto d'animal imundo, seja corpo morto de reptil imundo, ainda que lhe fosse oculto, contudo será ele imundo e culpado.</p>
@@ -422,7 +422,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>37.</b> Esta é a lei do holocausto, da offerta de manjares, e da expiação do pecado, e da expiação da culpa, e da offerta das consagrações, e do sacrificio pacífico.</p>
 <p><b>38.</b> Que o Senhor ordenou a Moysés no monte Sinai, no dia em que ordenou aos filhos de Israel que offerecessem as suas offertas ao Senhor no deserto de Sinai.</p>
   `,
-  31: `
+31: `
 <h3>Levítico 8</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Toma a Aarão e a seus filhos com ele, e os vestidos, e o azeite da unção, como também o novilho da expiação do pecado, e os dois carneiros, e o cesto dos pães asmos,</p>
@@ -507,7 +507,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>19.</b> Então disse Aarão a Moisés: Eis-que hoje ofereceram a sua expiação de pecado e o seu holocausto perante o Senhor, e tais coisas me sucederam: se eu hoje comera a expiação do pecado, seria pois aceito aos olhos do Senhor?</p>
 <p><b>20.</b> E Moisés ouvindo isto, foi aceito aos seus olhos.</p>
   `,
-  32: `
+32: `
 <h3>Levítico 11</h3>
 <p><b>1.</b> E falou o Senhor a Moisés e a Aarão, dizendo-lhes:</p>
 <p><b>2.</b> Fala aos filhos d'Israel, dizendo: Estes são os animais, que comereis de todas as bestas que ha sobre a terra:</p>
@@ -684,7 +684,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>56.</b> E da inchação, e da apostema, e das empolas;</p>
 <p><b>57.</b> Para ensinar em que dia alguma coisa será imunda, e em que dia será limpa. Esta é a lei da lepra.</p>
   `,
-  33: `
+33: `
 <h3>Levítico 15</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>2.</b> Falai aos filhos de Israel, e dizei-lhes; Qualquer homem que tiver fluxo da sua carne, será imundo por causa do seu fluxo.</p>
@@ -772,7 +772,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> E toda a alma entre os naturais, ou entre os estrangeiros, que comer corpo morto ou dilacerado, lavará os seus vestidos, e se banhará com água, e será imunda até á tarde; depois será limpa.</p>
 <p><b>16.</b> Mas, se os não lavar, nem banhar a sua carne, levará sobre si a sua iniquidade.</p>
   `,
-  34: `
+34: `
 <h3>Levítico 18</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Eu sou o Senhor vosso Deus.</p>
@@ -871,7 +871,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> E ser-me-heis santos, porque Eu, o Senhor, sou santo, e separei-vos dos povos, para serdes meus.</p>
 <p><b>27.</b> Quando pois algum homem ou mulher em si tiver um espírito adivinho, ou fôr encantador, certamente morrerão: com pedras se apedrejarão; o seu sangue é sobre eles.</p>
   `,
-  35: `
+35: `
 <h3>Levítico 21</h3>
 <p><b>1.</b> Depois disse o Senhor a Moisés: Fala aos sacerdotes, filhos d'Aarão, e dize-lhes: O sacerdote não se contaminará por causa d'um morto entre os seus povos,</p>
 <p><b>2.</b> Salvo por seu parente mais chegado a ele: por sua mãe, e por seu pai, e por seu filho, e sua filha, e por seu irmão,</p>
@@ -1001,7 +1001,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Uma mesma lei tereis; assim será o estrangeiro como o natural; pois eu sou o Senhor vosso Deus.</p>
 <p><b>23.</b> E disse Moisés aos filhos de Israel que levassem o que tinha blasphemado para fora do arraial, e o apedrejassem com pedras: e fizeram os filhos de Israel como o Senhor ordenara a Moisés.</p>
   `,
-  36: `
+36: `
 <h3>Levítico 25</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés no monte de Sinai, dizendo:</p>
 <p><b>2.</b> Fala aos filhos de Israel, e dize-lhes: Quando tiverdes entrado na terra, que eu vos dou, então a terra descançará um sábado ao Senhor.</p>
@@ -1141,7 +1141,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>33.</b> Não esquadrinhará entre o bom e o mau, nem o trocará: mas, se em alguma maneira o trocar, o tal e o trocado será santo; não será resgatado.</p>
 <p><b>34.</b> Estes são os mandamentos que o Senhor ordenou a Moisés, para os filhos de Israel, no monte de Sinai.</p>
   `,
-  37: `
+37: `
 <h3>Números 1</h3>
 <p><b>1.</b> Falou mais o Senhor a Moisés no deserto de Sinai, na tenda da congregação, no primeiro dia do mês segundo no segundo ano da sua saida da terra do Egito, dizendo:</p>
 <p><b>2.</b> Tomae a soma de toda a congregação dos filhos d'Israel, segundo as suas gerações, segundo a casa de seus pães, no número dos nomes de todo o macho, cabeça por cabeça;</p>
@@ -1285,7 +1285,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>50.</b> Dos primogênitos dos filhos d'Israel tomou o dinheiro, mil e trezentos e sessenta e cinco siclos, segundo o siclo do santuário.</p>
 <p><b>51.</b> E Moisés deu o dinheiro dos resgatados a Aarão e a seus filhos, segundo o mandado do Senhor, como o Senhor ordenara a Moisés.</p>
   `,
-  38: `
+38: `
 <h3>Números 4</h3>
 <p><b>1.</b> E falou o Senhor a Moisés e a Aarão, dizendo:</p>
 <p><b>2.</b> Toma a soma dos filhos de Kohath, do meio dos filhos de Levi, pelas suas gerações, segundo a casa de seus pães;</p>
@@ -1397,7 +1397,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> O Senhor sobre ti levante o seu rosto, e te dê a paz.</p>
 <p><b>27.</b> Assim porão o meu nome sobre os filhos d'Israel, e eu os abençoarei.</p>
   `,
-  39: `
+39: `
 <h3>Números 7</h3>
 <p><b>1.</b> E aconteceu, no dia em que Moisés acabou de levantar o tabernáculo, e o ungiu, e o santificou, e todos os seus vasos; também o altar, e todos os seus vasos, e os ungiu, e os santificou,</p>
 <p><b>2.</b> Que os príncipes d'Israel, os Cabeças da casa de seus pães, os que foram príncipes das tribos, que estavam sobre os que foram contados, ofereceram,</p>
@@ -1577,7 +1577,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>35.</b> Era pois que, partindo a arca, Moisés dizia: Levanta-te, Senhor, e dissipados sejam os teus inimigos, e fujam diante de ti os aborrecedores.</p>
 <p><b>36.</b> E, pousando ela, dizia: Torna-te, ó Senhor, para os muitos milhares d'Israel.</p>
   `,
-  40: `
+40: `
 <h3>Números 11</h3>
 <p><b>1.</b> E aconteceu que, queixando-se o povo, era mal aos ouvidos do Senhor; porque o Senhor ouviu-o, e a sua ira se acendeu, e o fogo do Senhor ardeu entre eles, e consumiu os que estavam na ultima parte do arraial.</p>
 <p><b>2.</b> Então o povo clamou a Moisés, e Moisés orou ao Senhor, e o fogo se apagou.</p>
@@ -1666,7 +1666,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>32.</b> E infamaram a terra que tinham espiado para com os filhos d'Israel, dizendo: A terra, pelo meio da qual passamos a espiar, é terra que consome os seus moradores; e todo o povo que vimos no meio d'ela são homens de grande estatura.</p>
 <p><b>33.</b> Também vimos ali gigantes, filhos d'Enac, descendentes dos gigantes: e eramos aos nossos olhos como gafanhotos, e assim também eramos aos seus olhos.</p>
   `,
-  41: `
+41: `
 <h3>Números 14</h3>
 <p><b>1.</b> Então levantou-se toda a congregação, e alçaram a sua voz: e o povo chorou n’aquela mesma noite.</p>
 <p><b>2.</b> E todos os filhos d’Israel murmuraram contra Moisés e contra Aarão; e toda a congregação lhe disse: Ah se morrêramos na terra do Egito! ou, ah se morrêramos n’este deserto!</p>
@@ -1807,7 +1807,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>49.</b> E os que morreram d’aquela praga foram quatorze mil e setecentos, fora os que morreram pela causa de Coré.</p>
 <p><b>50.</b> E voltou Aarão a Moisés à porta da tenda da congregação: e cessou a praga.</p>
   `,
-  42: `
+42: `
 <h3>Números 17</h3>
 <p><b>1.</b> Então falou o Senhor a Moisés, dizendo:</p>
 <p><b>2.</b> Fala aos filhos d’Israel, e toma deles uma vara por cada casa paterna de todos os seus príncipes, segundo as casas de seus pães doze varas; e escreverás o nome de cada um sobre a sua vara.</p>
@@ -1879,7 +1879,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Isto lhes será por estatuto perpetuo: e o que espargir a água da separação lavará os seus vestidos; e o que tocar a água da separação será imundo até á tarde.</p>
 <p><b>22.</b> E tudo o que tocar ao imundo também será imundo; e a alma que o tocar será imunda até á tarde.</p>
   `,
-  43: `
+43: `
 <h3>Números 20</h3>
 <p><b>1.</b> Chegando os filhos d’Israel, toda a congregação, ao deserto de Zin, no mês primeiro, o povo ficou em Cades: e Miriam morreu ali, e ali foi sepultada.</p>
 <p><b>2.</b> E não havia água para a congregação: então se congregaram contra Moisés e contra Aarão.</p>
@@ -2020,7 +2020,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Balaão disse a Balac: Edifica-me aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros.</p>
 <p><b>30.</b> Balac pois fez como dissera Balaão; e ofereceu um bezerro e um carneiro sobre cada altar.</p>
   `,
-  44: `
+44: `
 <h3>Números 24</h3>
 <p><b>1.</b> Vendo Balaão que bem parecia aos olhos do Senhor que abençoasse a Israel, não se foi esta vez como d’antes ao encontro dos encantamentos: mas pôs o seu rosto para o deserto.</p>
 <p><b>2.</b> E, levantando Balaão os seus olhos, e vendo a Israel, que habitava segundo as suas tribos, veio sobre ele o Espírito de Deus.</p>
@@ -2133,7 +2133,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>64.</b> E entre estes nenhum houve dos que foram contados por Moisés e Aarão, o sacerdote; quando contaram aos filhos de Israel no deserto de Sinai.</p>
 <p><b>65.</b> Porque o Senhor dissera deles que certamente morreriam no deserto: e nenhum deles ficou, senão Caleb, filho de Jefoné, e Josué, filho de Nun.</p>
   `,
-  45: `
+45: `
 <h3>Números 27</h3>
 <p><b>1.</b> E chegaram as filhas de Selofad, filho de Hepher, filho de Gilead, filho de Machir, filho de Manassés, entre as famílias de Manassés, filho de José: (e estes são os nomes de suas filhas: Machla, Noa, Hogla, Milca, e Tirza);</p>
 <p><b>2.</b> E puseram-se diante de Moisés, e diante de Eleazar, o sacerdote, e diante dos príncipes e de toda a congregação, à porta da tenda da congregação, dizendo:</p>
@@ -2232,7 +2232,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>39.</b> Estas coisas fareis ao Senhor nas vossas solemnidades, de mais dos vossos votos, e das vossas ofertas voluntarias, com os vossos holocaustos, e com as vossas ofertas de manjares, e com as vossas libações, e com as vossas ofertas pacificas.</p>
 <p><b>40.</b> E falou Moisés aos filhos d’Israel, conforme a tudo o que o Senhor ordenara a Moisés.</p>
   `,
-  46: `
+46: `
 <h3>Números 30</h3>
 <p><b>1.</b> E falou Moisés aos Cabeças das tribos dos filhos d’Israel, dizendo: Esta é a palavra que o Senhor tem ordenado:</p>
 <p><b>2.</b> Quando um homem fizer voto ao Senhor, ou jurar juramento, ligando a sua alma com obrigação, não violará a sua palavra: segundo tudo o que saiu da sua boca, fará.</p>
@@ -2349,7 +2349,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>41.</b> E foi-se Jair, filho de Manassés, e tomou as suas aldeias; e chamou-as Havot-jair.</p>
 <p><b>42.</b> E foi-se Nobah, e tomou a Quenath com as suas aldeias; e chamou-a Nobah, segundo o seu nome.</p>
   `,
-  47: `
+47: `
 <h3>Números 33</h3>
 <p><b>1.</b> Estas são as jornadas dos filhos d’Israel, que sairam da terra do Egito, segundo os seus exércitos, pela mão de Moisés e Aarão.</p>
 <p><b>2.</b> E escreveu Moisés as suas saidas, segundo as suas partidas, conforme ao mandado do Senhor: e estas são as suas jornadas segundo as suas saidas.</p>
@@ -2487,7 +2487,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Das famílias dos de Manassés, filho de José, elas foram mulheres: assim a sua herança ficou á tribu da familia de seu pai.</p>
 <p><b>13.</b> Estes são os mandamentos e os juízos que mandou o Senhor pela mão de Moisés aos filhos de Israel nas campinas dos moabitas, junto ao Jordão de Jericó.</p>
   `,
-  48: `
+48: `
 <h3>Deuteronômio 1</h3>
 <p><b>1.</b> Estas são as palavras que Moisés falou a todo o Israel d’áquem do Jordão, no deserto, na planicie defronte do Mar de Suph, entre Paran e Tophel, e Laban, e Hazeroth, e Dizahab.</p>
 <p><b>2.</b> Onze jornadas ha, desde Horeb, caminho da montanha de Seir, até Cades-barnea.</p>
@@ -2604,7 +2604,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> Manda pois a Josué, e esforça-o, e conforta-o; porque ele passará diante d’este povo, e o fará possuir a terra que vires.</p>
 <p><b>29.</b> Assim ficámos n’este vale, defronte de Beth-peor.</p>
   `,
-  49: `
+49: `
 <h3>Deuteronômio 4</h3>
 <p><b>1.</b> Agora, pois, ó Israel, ouve os estatutos e os juízos que eu vos ensino, para os fazerdes: para que vivais, e entreis, e possuais a terra que o Senhor Deus de vossos pães vos dá.</p>
 <p><b>2.</b> Não acrescentareis á palavra que vos mando, nem diminuireis d’ela, para que guardeis os mandamentos do Senhor vosso Deus, que eu vos mando.</p>
@@ -2716,7 +2716,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E o Senhor nos ordenou que fizessemos todos estes estatutos, para temer ao Senhor nosso Deus, para o nosso perpetuo bem, para nos guardar em vida, como no dia d’hoje.</p>
 <p><b>25.</b> E será para nós justiça, quando tivermos cuidado de fazer todos estes mandamentos perante o Senhor nosso Deus, como nos tem ordenado.</p>
   `,
-  50: `
+50: `
 <h3>Deuteronômio 7</h3>
 <p><b>1.</b> Quando o Senhor teu Deus te tiver introduzido na terra, a qual vais a possuir, e tiver lançado fora muitas gentes de diante de ti, os heteus, e os girgaseos, e os amorreus, e os cananeus, e os phereseos, e os heveus, e os jebuseus, sete gentes mais numerosas e mais poderosas do que tu;</p>
 <p><b>2.</b> E o Senhor teu Deus as tiver dado diante de ti, para as ferir, totalmente as destruirás; não farás com elas concerto, nem terás piedade d’elas;</p>
