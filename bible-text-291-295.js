@@ -1,6 +1,21 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  291: `<h3>Nahum 3</h3>
+  291: `<h3>Nahum 2</h3>
+<h4>O cerco e tomada de Ninive.</h4>
+<p><b>1.</b> O destruidor subiu diante de ti, guarda tu a fortaleza, observa o caminho, esforça os lombos, fortalece muito a força.</p>
+<p><b>2.</b> Porque o Senhor tornará a excellencia de Jacob como a excellencia de Israel; porque os que despejam os vazaram, e corromperam os seus sarmentos.</p>
+<p><b>3.</b> Os escudos dos seus valentes serão tintos de vermelho, os homens valorosos andam vestidos de escarlate, os carros correrão como fogo de tochas no dia do seu apercebimento, e os pinheiros se abalarão.</p>
+<p><b>4.</b> Os carros se enfurecerão nas praças, discorrerão pelas ruas: o seu parecer é como o de tochas, correrão como relampagos.</p>
+<p><b>5.</b> Este se lembrará dos seus valentes, elles porém tropeçarão na sua marcha: apresentar-se-hão ao seu muro, quando o amparo fôr apparelhado.</p>
+<p><b>6.</b> As portas do rio se abrirão, e o palacio se derreterá.</p>
+<p><b>7.</b> Pois determinado está; será levada captiva, será feita subir, e as suas servas a acompanharão, gemendo como pombas, batendo em seus peitos.</p>
+<p><b>8.</b> Ninive desde que existiu tem sido como um tanque de aguas, porém ellas agora fogem. Parae, parae, clamar-se-ha; mas ninguem olhará para traz.</p>
+<p><b>9.</b> Saqueae a prata, saqueae o oiro, porque não tem termo o provimento, abastança ha de todo o genero de moveis appeteciveis.</p>
+<p><b>10.</b> Vazia, e vazada e esgotada ficará, e derreteu-se o seu coração, e tremem os joelhos, e em todos os lombos ha dôr, e os rostos de todos elles ennegrecem.</p>
+<p><b>11.</b> Onde está agora o covil dos leões, e as pastagens dos leõesinhos? onde passeava o leão velho, e o cachorro do leão, sem haver ninguem que os espantasse?</p>
+<p><b>12.</b> O leão arrebatava o que bastava para os seus cachorros, e afogava a preza para as suas leôas, e enchia de prezas as suas cavernas, e os seus covis de rapina.</p>
+<p><b>13.</b> Eis que eu estou contra ti, diz o Senhor dos exercitos, e queimarei no fumo os seus carros, e a espada devorará os teus leõesinhos, e arrancarei da terra a tua preza, e não se ouvirá mais a voz dos teus embaixadores.</p>
+<h3>Nahum 3</h3>
 <h4>Os delictos de Ninive: a sua ruina inevitavel.</h4>
 <p><b>1.</b> Ai da cidade ensanguentada, que está toda cheia de mentiras e de rapina! não se aparta d’ella o roubo.</p>
 <p><b>2.</b> Estrepito de açoite ha, e o estrondo do ruido das rodas; e os cavallos atropellam, e carros vão saltando.</p>
@@ -39,8 +54,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> E porque farias os homens como os peixes do mar, como os reptis, que não teem quem os governe?</p>
 <p><b>15.</b> Elle a todos tira com o anzol, apanhal-os-ha com a sua rede, e os ajunta na sua varredoura: por isso elle se alegra e se regozija.</p>
 <p><b>16.</b> Por isso sacrifica á sua rede, e queima incenso á sua varredoura; porque com ellas se engordou a sua porção, e se engrossou a sua comida.</p>
-<p><b>17.</b> Porventura por isso vazará a sua rede, e não poupará de matar os povos continuamente?</p>
-<h3>Habacuc 2</h3>
+<p><b>17.</b> Porventura por isso vazará a sua rede, e não poupará de matar os povos continuamente?</p>`,
+  292: `<h3>Habacuc 2</h3>
 <h4>Os chaldeos serão castigados a seu turno.</h4>
 <p><b>1.</b> Sobre a minha guarda estarei, e sobre a fortaleza me apresentarei e vigiarei, para vêr o que fallaria em mim, e o que eu responderei, quando eu fôr arguido.</p>
 <p><b>2.</b> Então o Senhor me respondeu, e disse: Escreve a visão, e declara-a em taboas, para que n’ellas leia o que correndo passa.</p>
@@ -61,8 +76,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Porque a violencia commettida contra o Libano te cobrirá, e a destruição das bestas os assombrará, por causa do sangue dos homens, e da violencia feita á terra, á cidade, e a todos os moradores.</p>
 <p><b>18.</b> Que aproveitará a imagem de esculptura, depois de que a esculpiu o seu artifice? ou a imagem de fundição, que ensina a mentira, para que o artifice confie na obra, fazendo idolos mudos?</p>
 <p><b>19.</b> Ai d’aquelle que diz ao pau: Acorda; e á pedra muda: Desperta; porventura ensinará? eis que está coberto de oiro e de prata, mas no meio d’elle não ha espirito algum.</p>
-<p><b>20.</b> Porém o Senhor está no seu sancto templo: cale-se diante d’elle toda a terra.</p>`,
-  292: `<h3>Habacuc 3</h3>
+<p><b>20.</b> Porém o Senhor está no seu sancto templo: cale-se diante d’elle toda a terra.</p>
+<h3>Habacuc 3</h3>
 <h4>A oração de Habacuc.</h4>
 <p><b>1.</b> Oração do propheta Habacuc sobre Shigionoth.</p>
 <p><b>2.</b> Ouvi, Senhor, a tua palavra, e temi: aviva, ó Senhor, a tua obra no meio dos annos, no meio dos annos a notifica: na tua ira lembra-te de misericordia.</p>
@@ -102,8 +117,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> Aquelle dia será um dia de indignação, dia de angustia e de ancia, dia de alvoroço e de assolação, dia de trevas e de escuridão, dia de nuvens e de densas trevas,</p>
 <p><b>16.</b> Dia de buzina e de alarido contra as cidades fortes e contra as torres altas.</p>
 <p><b>17.</b> E angustiarei os homens, que andarão como cegos, porque peccaram contra o Senhor; e o seu sangue se derramará como pó, e a sua carne será como esterco.</p>
-<p><b>18.</b> Nem a sua prata nem o seu oiro os poderá livrar no dia do furor do Senhor, mas pelo fogo do seu zelo toda esta terra será consumida, porque certamente fará de todos os moradores d’esta terra uma destruição total e apressada.</p>
-<h3>Sofonias 2</h3>
+<p><b>18.</b> Nem a sua prata nem o seu oiro os poderá livrar no dia do furor do Senhor, mas pelo fogo do seu zelo toda esta terra será consumida, porque certamente fará de todos os moradores d’esta terra uma destruição total e apressada.</p>`,
+  293: `<h3>Sofonias 2</h3>
 <h4>Ameaças contra diversas nações.</h4>
 <p><b>1.</b> Congregae-vos, sim, congregae-vos, ó nação que não tem desejo,</p>
 <p><b>2.</b> Antes que o decreto produza o seu effeito, antes que o dia passe como a pragana, antes que venha sobre vós a ira do Senhor, antes que venha sobre vós o dia da ira do Senhor.</p>
@@ -119,8 +134,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Tambem vós, ó ethiopes, sereis mortos com a minha espada.</p>
 <p><b>13.</b> Estenderá tambem a sua mão contra o norte, e destruirá a Assyria; e fará de Ninive uma assolação, terra secca como o deserto.</p>
 <p><b>14.</b> E no meio d’ella repousarão os rebanhos, todos os animaes dos povos; e alojar-se-hão nos seus capiteis assim o pelicano como o ouriço: a voz do seu canto retinirá nas janellas, a assolação estará no umbral, quando tiver descoberto a sua obra de cedro.</p>
-<p><b>15.</b> Esta é a cidade que salta de alegria, que habita segura, que diz no seu coração: Eu sou, e não ha mais do que eu: como se tornou em assolação em pousada de animaes! qualquer que passar por ella assobiará, e meneará a sua mão.</p>`,
-  293: `<h3>Sofonias 3</h3>
+<p><b>15.</b> Esta é a cidade que salta de alegria, que habita segura, que diz no seu coração: Eu sou, e não ha mais do que eu: como se tornou em assolação em pousada de animaes! qualquer que passar por ella assobiará, e meneará a sua mão.</p>
+<h3>Sofonias 3</h3>
 <h4>O castigo de Jerusalem: a promessa feita aos fieis.</h4>
 <p><b>1.</b> Ai da suja e da contaminada, da cidade oppressora.</p>
 <p><b>2.</b> Não ouve a voz, não acceita o castigo: não confia no Senhor; nem se approximou do seu Deus.</p>
@@ -158,8 +173,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Então ouviu Zorobabel, filho de Sealtiel, e Josué, filho de Josadac, summo sacerdote, e todo o resto do povo a voz do Senhor seu Deus; e as palavras do propheta Aggeo, assim como o Senhor seu Deus o enviou; e temeu o povo diante do Senhor.</p>
 <p><b>13.</b> Então Aggeo, o embaixador do Senhor, na embaixada do Senhor, fallou ao povo, dizendo: Eu sou comvosco, diz o Senhor.</p>
 <p><b>14.</b> E o Senhor suscitou o espirito de Zorobabel, filho de Sealtiel, principe de Judah, e o espirito de Josué, filho de Josadac, summo sacerdote, e o espirito do resto de todo o povo, e vieram, e fizeram a obra na casa do Senhor dos Exercitos, seu Deus,</p>
-<p><b>15.</b> Ao vigesimo quarto dia do sexto mez, no segundo anno do rei Dario.</p>
-<h3>Aggeo 2</h3>
+<p><b>15.</b> Ao vigesimo quarto dia do sexto mez, no segundo anno do rei Dario.</p>`,
+  294: `<h3>Aggeo 2</h3>
 <h4>A gloria do segundo templo.</h4>
 <p><b>1.</b> No setimo mez, ao vigesimo primeiro do mez, foi a palavra do Senhor pelo ministerio do propheta Aggeo, dizendo:</p>
 <p><b>2.</b> Falla agora a Zorobabel, filho de Sealtiel, principe de Judah, e a Josué, filho de Josadac, summo sacerdote, e ao resto do povo, dizendo:</p>
@@ -185,8 +200,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> E veiu a palavra do Senhor segunda vez a Aggeo, aos vinte e quatro do mez, dizendo:</p>
 <p><b>21.</b> Falla a Zorobabel, principe de Judah, dizendo: Farei tremer os céus e a terra:</p>
 <p><b>22.</b> E transtornarei o throno dos reinos, e destruirei a força dos reinos das nações; e transtornarei o carro e os que n’elle se assentam; e os cavallos e os que andam montados n’elles cairão, cada um pela espada do seu irmão.</p>
-<p><b>23.</b> N’aquelle dia, diz o Senhor dos Exercitos, te tomarei, ó Zorobabel, filho de Sealtiel, servo meu, diz o Senhor, e te farei como um annel de sellar; porque te escolhi, diz o Senhor dos Exercitos.</p>`,
-  294: `<h3>Zacharias 1</h3>
+<p><b>23.</b> N’aquelle dia, diz o Senhor dos Exercitos, te tomarei, ó Zorobabel, filho de Sealtiel, servo meu, diz o Senhor, e te farei como um annel de sellar; porque te escolhi, diz o Senhor dos Exercitos.</p>
+<h3>Zacharias 1</h3>
 <h4>Exhortação ao arrependimento.</h4>
 <p><b>1.</b> No oitavo mez do segundo anno de Dario veiu a palavra do Senhor ao propheta Zacharias, filho de Barachias, filho de Iddo, dizendo:</p>
 <p><b>2.</b> O Senhor se irou por extremo contra vossos paes.</p>
@@ -225,8 +240,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>10.</b> Exulta, e alegra-te ó filha de Sião, porque eis que venho, e habitarei no meio de ti, diz o Senhor.</p>
 <p><b>11.</b> E n’aquelle dia muitas nações se ajuntarão ao Senhor, e me serão por povo, e habitarei no meio de ti, e saberás que o Senhor dos Exercitos me enviou a ti.</p>
 <p><b>12.</b> Então o Senhor herdará a Judah por sua porção na terra sancta, e ainda escolherá a Jerusalem.</p>
-<p><b>13.</b> Cala-te, toda a carne, diante do Senhor, porque elle se despertou da sua sancta morada.</p>
-<h3>Zacharias 3</h3>
+<p><b>13.</b> Cala-te, toda a carne, diante do Senhor, porque elle se despertou da sua sancta morada.</p>`,
+  295: `<h3>Zacharias 3</h3>
 <h4>Quarta visão: o summo sacerdote é accusado por Satanaz e justificado por Deus.</h4>
 <p><b>1.</b> E me mostrou o summo sacerdote Josué, o qual estava diante do Senhor, e Satanaz estava á sua mão direita, para se lhe oppôr.</p>
 <p><b>2.</b> Porém o Senhor disse a Satanaz: O Senhor te reprehenda, ó Satanaz, sim, o Senhor, que escolheu Jerusalem, te reprehenda: não é este um tição tirado do fogo?</p>
@@ -237,8 +252,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>7.</b> Assim diz o Senhor dos Exercitos: Se andares nos meus caminhos, e se observares a minha carga, tambem tu julgarás a minha casa, e tambem guardarás os meus atrios, e te darei andaduras entre os que estão aqui.</p>
 <p><b>8.</b> Ouve pois, Josué, summo sacerdote, tu e os teus companheiros que se assentam diante de ti, porque são homens portentosos, porque eis que eu farei vir o meu servo, o Renovo.</p>
 <p><b>9.</b> Porque eis aqui a pedra que puz diante de Josué: sobre esta pedra unica estarão sete olhos: eis que eu esculpirei a sua esculptura, diz o Senhor dos Exercitos, e tirarei a iniquidade d’esta terra n’um dia.</p>
-<p><b>10.</b> N’aquelle dia, diz o Senhor dos Exercitos, cada um de vós convidará o seu companheiro para debaixo da videira e para debaixo da figueira.</p>`,
-  295: `<h3>Zacharias 4</h3>
+<p><b>10.</b> N’aquelle dia, diz o Senhor dos Exercitos, cada um de vós convidará o seu companheiro para debaixo da videira e para debaixo da figueira.</p>
+<h3>Zacharias 4</h3>
 <h4>A quinta visão: o castiçal de oiro e as sete lampadas.</h4>
 <p><b>1.</b> E tornou o anjo que fallava comigo, e me despertou, como a um homem que se desperta do seu somno,</p>
 <p><b>2.</b> E me disse: Que vês? E eu disse: Olho, e eis que vejo um castiçal todo de oiro, e um vaso de azeite sobre a sua cabeça, e as suas sete lampadas n’ella; e cada lampada que estava na sua cabeça tinha sete canudos.</p>
@@ -267,23 +282,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> E elle disse: Esta é a impiedade. E a lançou dentro do epha; e lançou na bocca d’elle o peso de chumbo.</p>
 <p><b>9.</b> E levantei os meus olhos, e olhei, e eis que duas mulheres sairam, e havia vento nas suas azas, e tinham azas como as azas da cegonha; e levantaram o epha entre a terra e o céu.</p>
 <p><b>10.</b> Então eu disse ao anjo que fallava comigo: Para onde levam estas o epha?</p>
-<p><b>11.</b> E elle me disse: Para lhe edificarem uma casa na terra de Sinear, e, sendo esta assentada, elle será posto ali sobre a sua base.</p>
-<h3>Zacharias 6</h3>
-<h4>A oitava visão: os quatro carros.</h4>
-<p><b>1.</b> E outra vez levantei os meus olhos, e olhei, e eis que vi quatro carros que sairam d’entre dois montes, e estes montes eram montes de metal.</p>
-<p><b>2.</b> No primeiro carro eram cavallos vermelhos, e no segundo carro cavallos pretos,</p>
-<p><b>3.</b> E no terceiro carro cavallos brancos, e no quarto carro cavallos saraivados, que eram fortes.</p>
-<p><b>4.</b> E respondi, e disse ao anjo que fallava comigo: Que é isto, Senhor meu?</p>
-<p><b>5.</b> E o anjo respondeu, e me disse: Estes são os quatro ventos do céu, saindo d’onde estavam perante o Senhor de toda a terra.</p>
-<p><b>6.</b> O carro em que estão os cavallos pretos, sae para a terra do norte, e os brancos saem atraz d’elles, e os saraivados saem para a terra do sul.</p>
-<p><b>7.</b> E os cavallos fortes sahiam, e procuravam ir por diante, para andarem pela terra. E elle disse: Ide, andae pela terra. E andavam pela terra.</p>
-<p><b>8.</b> E me chamou, e me fallou, dizendo: Eis que aquelles que sairam para a terra do norte fizeram repousar o meu Espirito na terra do norte.</p>
-<h4>As corôas na cabeça de Josué: o Renovo.</h4>
-<p><b>9.</b> E a palavra do Senhor veiu a mim, dizendo:</p>
-<p><b>10.</b> Toma dos que foram levados captivos: de Heldai, de Tobias, e de Jedaia (e vem n’aquelle dia, e entra na casa de Josias, filho de Sofonias), os quaes vieram de Babylonia.</p>
-<p><b>11.</b> Toma, digo, prata e oiro, e faze corôas, e põe-as na cabeça de Josué, filho de Josadac, summo sacerdote.</p>
-<p><b>12.</b> E falla-lhe, dizendo: Assim falla o Senhor dos Exercitos, dizendo: Eis aqui o homem cujo nome é o Renovo que brotará do seu logar, e edificará o templo do Senhor.</p>
-<p><b>13.</b> Elle mesmo edificará o templo do Senhor, e levará elle a gloria, e assentar-se-ha, e dominará no seu throno, e será sacerdote no seu throno, e conselho de paz haverá entre elles ambos.</p>
-<p><b>14.</b> E estas corôas serão de Helem, e de Tobias, e de Jedaia, e de Chen, filho de Sofonias, por memorial no templo do Senhor.</p>
-<p><b>15.</b> E aquelles que estão longe virão, e edificarão no templo do Senhor, e vós sabereis que o Senhor dos Exercitos me tem enviado a vós; e isto acontecerá assim, se ouvirdes mui attentos a voz do Senhor vosso Deus.</p>`
+<p><b>11.</b> E elle me disse: Para lhe edificarem uma casa na terra de Sinear, e, sendo esta assentada, elle será posto ali sobre a sua base.</p>`
 });
