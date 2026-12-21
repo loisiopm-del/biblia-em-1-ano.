@@ -9882,5 +9882,113 @@ window.BIBLE_READINGS = {
 <p><b>27.</b> Succedeu pois que Achab, ouvindo estas palavras, rasgou os seus vestidos, e cobriu a sua carne de sacco, e jejuou: e jazia em sacco, e andava mansamente.</p>
 <p><b>28.</b> Então veiu a palavra do Senhor a Elias tesbita, dizendo:</p>
 <p><b>29.</b> Não viste que Achab se humilha perante mim? porquanto pois se humilha perante mim, não trarei este mal nos seus dias, mas nos dias de seu filho trarei este mal sobre a sua casa.</p>
+  `,
+  97: `
+<h3>1 Reis 22</h3>
+<h4>Achab faz alliança com Josaphat.</h4>
+<p><b>1.</b> E estiveram quietos tres annos, não havendo guerra entre Syria e Israel.</p>
+<p><b>2.</b> Porém no terceiro anno succedeu que Josaphat, rei de Judah, desceu para o rei de Israel.</p>
+<p><b>3.</b> E o rei de Israel disse aos seus servos: Não sabeis vós que Ramoth de Gilead é nossa? e nós estamos quietos, sem a tomar da mão do rei da Syria?</p>
+<p><b>4.</b> Então disse a Josaphat: Irás tu comigo á peleja a Ramoth de Gilead? E disse Josaphat ao rei de Israel: Serei como tu, e o meu povo como o teu povo, e os meus cavallos como os teus cavallos.</p>
+<p><b>5.</b> Disse mais Josaphat ao rei d’Israel: Consulta porém primeiro hoje a palavra do Senhor.</p>
+<p><b>6.</b> Então o rei de Israel ajuntou os prophetas até quasi quatrocentos homens, e disse-lhes: Irei á peleja contra Ramoth de Gilead, ou deixarei de ir? E elles disseram: Sobe, porque o Senhor a entregará na mão do rei.</p>
+<p><b>7.</b> Disse porém Josaphat: Não ha aqui ainda algum propheta do Senhor, ao qual possamos consultar?</p>
+<p><b>8.</b> Então disse o rei de Israel a Josaphat: Ainda ha um homem por quem podemos consultar ao Senhor; porém eu o aborreço, porque nunca prophetiza de mim bem, mas só mal; este é Micha, filho de Imla. E disse Josaphat: Não falle o rei assim.</p>
+<p><b>9.</b> Então o rei de Israel chamou um eunucho, e disse: Traze-me depressa a Micha, filho de Imla,</p>
+<p><b>10.</b> E o rei de Israel e Josaphat, rei de Judah, estavam assentados cada um no seu throno, vestidos de vestiduras reaes, na praça, á entrada da porta de Samaria: e todos os prophetas prophetizavam na sua presença.</p>
+<p><b>11.</b> E Zedekias, filho de Chanaana, fez para si uns cornos de ferro, e disse: Assim diz o Senhor: Com estes escornearás aos syros, até de todo os consumir.</p>
+<p><b>12.</b> E todos os prophetas prophetizaram assim, dizendo: Sobe a Ramoth de Gilead, e prosperarás, porque o Senhor a entregará na mão do rei.</p>
+<p><b>13.</b> E o mensageiro que foi chamar a Micha fallou-lhe, dizendo: Vês aqui que as palavras dos prophetas a uma voz predizem coisas boas para o rei: seja pois a tua palavra como a palavra d’um d’elles, e falla bem.</p>
+<p><b>14.</b> Porém Micha disse: Vive o Senhor, que o que o Senhor me disser isso fallarei.</p>
+<p><b>15.</b> E, vindo elle ao rei, o rei lhe disse: Micha, iremos a Ramoth de Gilead á peleja, ou deixaremos de ir? E elle lhe disse: Sobe, e serás prospero; porque o Senhor a entregará na mão do rei.</p>
+<p><b>16.</b> E o rei lhe disse: Até quantas vezes te conjurarei, que me não falles senão a verdade em nome do Senhor?</p>
+<p><b>17.</b> Então disse elle: Vi a todo o Israel disperso pelos montes, como ovelhas que não teem pastor; e disse o Senhor: Estes não teem senhor; torne cada um em paz para sua casa.</p>
+<p><b>18.</b> Então o rei de Israel disse a Josaphat: Não te disse eu, que nunca prophetizará de mim bem, senão só mal?</p>
+<p><b>19.</b> Então disse elle: Ouve pois a palavra do Senhor: Vi ao Senhor assentado sobre o seu throno, e todo o exercito do céu estava junto a elle, á sua mão direita e á sua esquerda.</p>
+<p><b>20.</b> E disse o Senhor: Quem induzirá Achab, a que suba, e caia em Ramoth de Gilead? E um dizia d’esta maneira e outro d’outra.</p>
+<p><b>21.</b> Então saiu um espirito, e se apresentou diante do Senhor, e disse: Eu induzirei. E o Senhor lhe disse: Com que?</p>
+<p><b>22.</b> E disse elle: Eu sairei, e serei um espirito de mentira na bocca de todos os seus prophetas. E elle disse: Tu o induzirás, e ainda prevalecerás; sae, e faze assim.</p>
+<p><b>23.</b> Agora pois, eis que o Senhor poz o espirito de mentira na bocca de todos estes teus prophetas, e o Senhor fallou mal contra ti.</p>
+<p><b>24.</b> Então Zedekias, filho de Chanaana, chegou, e feriu a Micha no queixo: e disse: Por onde passou de mim o espirito do Senhor para fallar a ti?</p>
+<p><b>25.</b> E disse Micha: Eis que o verás n’aquelle mesmo dia, quando entrares de camara em camara, para te esconderes.</p>
+<p><b>26.</b> Então disse o rei de Israel: Tomae a Micha, e tornae a trazel-o a Amon, o chefe da cidade, e a Joás filho do rei,</p>
+<p><b>27.</b> E direis: Assim diz o rei: Mettei este homem na casa do carcere, e sustentae-o com o pão de angustia, e com agua de amargura, até que eu venha em paz.</p>
+<p><b>28.</b> E disse Micha: Se tu voltares em paz, o Senhor não tem fallado por mim. Disse mais: Ouvi todos os povos!</p>
+<h4>A guerra contra os syros, e a morte de Achab.</h4>
+<p><b>29.</b> Assim o rei de Israel e Josaphat, rei de Judah, subiram a Ramoth de Gilead.</p>
+<p><b>30.</b> E disse o rei de Israel a Josaphat: Eu me disfarçarei, e entrarei na peleja; tu porém veste os teus vestidos. Disfarçou-se pois o rei de Israel, e entrou na peleja.</p>
+<p><b>31.</b> E o rei da Syria deu ordem aos chefes dos carros, de que tinha trinta e dois, dizendo: Não pelejareis nem contra pequeno nem contra grande, mas só contra o rei de Israel.</p>
+<p><b>32.</b> Succedeu pois que, vendo os chefes dos carros a Josaphat, disseram elles: Certamente este é o rei de Israel. E chegaram-se a elle, para pelejar com elle: porém Josaphat exclamou.</p>
+<p><b>33.</b> E succedeu que, vendo os chefes dos carros que não era o rei d’Israel deixaram de seguil-o.</p>
+<p><b>34.</b> Então um homem entesou o arco, na sua simplicidade, e feriu o rei d’Israel por entre as fivelas e as couraças; então elle disse ao seu carreteiro: Vira a tua mão, e tira-me do exercito, porque estou gravemente ferido.</p>
+<p><b>35.</b> E a peleja foi crescendo n’aquelle dia, e o rei parou no carro defronte dos syros: porém elle morreu á tarde; e o sangue da ferida corria no fundo do carro.</p>
+<p><b>36.</b> E depois do sol posto passou um pregão pelo exercito, dizendo: Cada um para a sua cidade, e cada um para a sua terra!</p>
+<p><b>37.</b> E morreu o rei, e o levaram a Samaria: e sepultaram o rei em Samaria.</p>
+<p><b>38.</b> E, lavando-se o carro no tanque de Samaria, os cães lamberam o seu sangue (ora as prostitutas se lavavam ali), conforme á palavra do Senhor, que tinha dito.</p>
+<p><b>39.</b> Quanto ao mais dos successos d’Achab, e a tudo quanto fez, e á casa de marfim que edificou, e a todas as cidades que edificou, porventura não está escripto no livro das chronicas dos reis de Israel?</p>
+<p><b>40.</b> Assim dormiu Achab com seus paes; e Achazias, seu filho, reinou em seu logar.</p>
+<h4>O reinado de Josaphat e a sua morte.</h4>
+<p><b>41.</b> E Josaphat, filho de Asa, começou a reinar sobre Judah no quarto anno d’Achab, rei d’Israel.</p>
+<p><b>42.</b> E era Josaphat da edade de trinta e cinco annos quando começou a reinar; e vinte e cinco annos reinou em Jerusalem: e era o nome de sua mãe Azuba, filha de Silchi.</p>
+<p><b>43.</b> E andou em todos os caminhos de seu pae Asa, não se desviou d’elles, fazendo o que era recto aos olhos do Senhor.</p>
+<p><b>44.</b> Todavia os altos não se tiraram; ainda o povo sacrificava e queimava incenso nos altos.</p>
+<p><b>45.</b> E Josaphat esteve em paz com o rei de Israel.</p>
+<p><b>46.</b> Quanto ao mais dos successos de Josaphat, e ao poder que mostrou, e como guerreou, porventura não está escripto no livro das chronicas dos reis de Judah?</p>
+<p><b>47.</b> Tambem desterrou da terra o resto dos rapazes escandalosos, que ficaram nos dias de seu pae Asa.</p>
+<p><b>48.</b> Então não havia rei em Edom, porém um vice-rei.</p>
+<p><b>49.</b> E fez Josaphat navios de Tarsis, para irem a Ophir por causa do oiro; porém não foram, porque os navios se quebraram em Ezion-geber.</p>
+<p><b>50.</b> Então Achazias, filho de Achab, disse a Josaphat: Vão os meus servos com os teus servos nos navios. Porém Josaphat não quiz.</p>
+<p><b>51.</b> E Josaphat dormiu com seus paes, e foi sepultado junto a seus paes, na cidade de David, seu pae: e Jorão, seu filho, reinou em seu logar.</p>
+<p><b>52.</b> E Achazias, filho d’Achab, começou a reinar em Samaria, no anno, dezesete de Josaphat, rei de Judah: e reinou dois annos sobre Israel.</p>
+<p><b>53.</b> E fez o que era mau aos olhos do Senhor; porque andou no caminho de seu pae, como tambem no caminho de sua mãe, e no caminho de Jeroboão, filho de Nebat, que fez peccar a Israel. E serviu a Baal, e se inclinou diante d’elle: e indignou ao Senhor Deus de Israel, conforme a tudo quanto fizera seu pae.</p>
+<h3>2 Reis 1</h3>
+<h4>Moab rebella-se contra Israel e Achazias adoece.</h4>
+<p><b>1.</b> E depois da morte de Achab, Moab se rebellou contra Israel.</p>
+<p><b>2.</b> E caiu Achazias pelas grades d’um quarto alto, que tinha em Samaria, e adoeceu: e enviou mensageiros, e disse-lhes: Ide, e perguntae a Baal-zebub, deus de Ekron, se sararei d’esta doença.</p>
+<p><b>3.</b> Mas o anjo do Senhor disse a Elias tesbita: Levanta-te, sobe para encontrar-te com os mensageiros do rei de Samaria: e dize-lhes: Porventura não ha Deus em Israel, que vades consultar a Baal-zebub, deus de Ekron?</p>
+<p><b>4.</b> E por isso assim diz o Senhor: Da cama, a que subiste, não descerás, mas sem falta morrerás. Então Elias partiu.</p>
+<p><b>5.</b> E os mensageiros voltaram para elle; e elle lhes disse: Que ha, que voltastes?</p>
+<p><b>6.</b> E elles lhe disseram: Um homem nos saiu ao encontro, e nos disse: Ide, voltae para o rei que vos mandou, e dizei-lhe: Assim diz o Senhor: Porventura não ha Deus em Israel, para que mandes consultar a Baal-zebub, deus de Ekron? Portanto da cama, a que subiste, não descerás, mas sem falta morrerás.</p>
+<p><b>7.</b> E elle lhes disse: Qual era o trajo do homem que vos veiu ao encontro e vos fallou estas palavras?</p>
+<p><b>8.</b> E elles lhe disseram: Um homem era vestido de pellos, e com os lombos cingidos d’um cinto de coiro. Então disse elle: É Elias, o tesbita.</p>
+<h4>O fogo do céu consome cem homens.</h4>
+<p><b>9.</b> Então lhe enviou um capitão de cincoenta: e, subindo a elle, (porque eis que estava assentado no cume do monte), disse-lhe: Homem de Deus, o rei diz: Desce.</p>
+<p><b>10.</b> Mas Elias respondeu, e disse ao capitão de cincoenta: Se eu pois sou homem de Deus, desça fogo do céu, e te consuma a ti e aos teus cincoenta. Então fogo desceu do céu, e o consumiu a elle e aos seus cincoenta.</p>
+<p><b>11.</b> E tornou a enviar-lhe outro capitão de cincoenta, com os seus cincoenta; este lhe fallou, e disse: Homem de Deus, assim diz o rei: Desce depressa.</p>
+<p><b>12.</b> E respondeu Elias, e disse-lhe: Se eu sou homem de Deus, desça fogo do céu, e te consuma a ti e aos teus cincoenta. Então fogo de Deus desceu do céu, e o consumiu a elle e aos seus cincoenta.</p>
+<p><b>13.</b> E tornou a enviar outro capitão dos terceiros cincoenta, com os seus cincoenta: então subiu o capitão de cincoenta, e veiu, e poz-se de joelhos diante de Elias, e supplicou-lhe, e disse-lhe: Homem de Deus, seja, peço-te, preciosa aos teus olhos a minha vida, e a vida d’estes cincoenta teus servos.</p>
+<p><b>14.</b> Eis que fogo desceu do céu, e consumiu aquelles dois primeiros capitães de cincoenta, com os seus cincoenta: porém agora seja preciosa aos teus olhos a minha vida.</p>
+<p><b>15.</b> Então o anjo do Senhor disse a Elias: Desce com este, não temas. E levantou-se, e desceu com elle ao rei.</p>
+<p><b>16.</b> E disse-lhe: Assim diz o Senhor: Porque enviaste mensageiros a consultar a Baal-zebub, deus d’Ekron? Porventura é porque não ha Deus em Israel, para consultar a sua palavra? portanto d’esta cama, a que subiste, não descerás, mas certamente morrerás.</p>
+<p><b>17.</b> Assim pois morreu, conforme á palavra do Senhor, que Elias fallara; e Jorão começou a reinar no seu logar no anno segundo de Jehorão, filho de Josaphat rei de Judah: porquanto não tinha filho.</p>
+<p><b>18.</b> O mais dos feitos de Achazias, que tinha feito, porventura não está escripto no livro das chronicas dos reis de Israel?</p>
+<h3>2 Reis 2</h3>
+<h4>Elias é elevado ao céu n’um carro de fogo.</h4>
+<p><b>1.</b> Succedeu pois que, havendo o Senhor de elevar a Elias n’um redemoinho ao céu, Elias partiu com Eliseo de Gilgal.</p>
+<p><b>2.</b> E disse Elias a Eliseo: Fica-te aqui, porque o Senhor me enviou a Bethel. Porém Eliseo disse: Vive o Senhor, e vive a tua alma, que te não deixarei. E assim foram a Bethel.</p>
+<p><b>3.</b> Então os filhos dos prophetas que estavam em Bethel sairam a Eliseo, e lhe disseram: Sabes que o Senhor hoje tomará o teu senhor por de cima da tua cabeça? E elle disse: Tambem eu bem o sei; calae-vos.</p>
+<p><b>4.</b> E Elias lhe disse: Eliseo, fica-te aqui, porque o Senhor me enviou a Jericó. Porém elle disse: Vive o Senhor, e vive a tua alma, que te não deixarei. E assim vieram a Jericó.</p>
+<p><b>5.</b> Então os filhos dos prophetas que estavam em Jericó se chegaram a Eliseo, e lhe disseram: Sabes que o Senhor hoje tomará o teu senhor por de cima da tua cabeça? E elle disse: Tambem eu bem o sei; calae-vos.</p>
+<p><b>6.</b> E Elias disse: Fica-te aqui, porque o Senhor me enviou ao Jordão. Mas elle disse: Vive o Senhor, e vive a tua alma, que te não deixarei. E assim ambos foram juntos.</p>
+<p><b>7.</b> E foram cincoenta homens dos filhos dos prophetas, e de longe pararam defronte: e elles ambos pararam junto ao Jordão.</p>
+<p><b>8.</b> Então Elias tomou a sua capa, e a dobrou, e feriu as aguas, as quaes se dividiram para as duas bandas: e passaram ambos em secco.</p>
+<p><b>9.</b> Succedeu pois que, havendo elles passado, Elias disse a Eliseo: Pede-me o que queres que te faça, antes que seja tomado de ti. E disse Eliseo: Peço-te que haja porção dobrada de teu espirito sobre mim.</p>
+<p><b>10.</b> E disse: Coisa dura pediste; se me vires quando fôr tomado de ti, assim se te fará, porém, se não, não se fará.</p>
+<p><b>11.</b> E succedeu que, indo elles andando e fallando, eis que um carro de fogo, com cavallos de fogo, os separou um do outro: e Elias subiu ao céu n’um redemoinho.</p>
+<h4>Eliseo, o successor de Elias.</h4>
+<p><b>12.</b> O que vendo Eliseo, clamou: Meu pae, meu pae, carros de Israel, e seus cavalleiros! E nunca mais o viu: e, travando dos seus vestidos, os rasgou em duas partes.</p>
+<p><b>13.</b> Tambem levantou a capa de Elias, que lhe caira: e tornou-se, e parou á borda do Jordão.</p>
+<p><b>14.</b> E tomou a capa de Elias, que lhe caira, e feriu as aguas, e disse: Onde está o Senhor, Deus de Elias? Então feriu as aguas, e se dividiram ellas d’uma e outra banda; e Eliseo passou.</p>
+<p><b>15.</b> Vendo-o pois os filhos dos prophetas que estavam defronte em Jericó, disseram: O espirito de Elias repousa sobre Eliseo. E vieram-lhe ao encontro, e se prostraram diante d’elle em terra.</p>
+<p><b>16.</b> E disseram-lhe: Eis que com teus servos ha cincoenta homens valentes; ora deixa-os ir para buscar a teu senhor; pode ser que o elevasse o Espirito do Senhor, e o lançasse n’algum dos montes, ou n’algum dos valles. Porém elle disse: Não os envieis.</p>
+<p><b>17.</b> Mas elles apertaram com elle, até se enfastiar; e disse-lhes: Enviae. E enviaram cincoenta homens, que o buscaram tres dias, porém não o acharam.</p>
+<p><b>18.</b> Então voltaram para elle, tendo elle ficado em Jericó: e disse-lhes: Eu não vos disse que não fosseis?</p>
+<p><b>19.</b> E os homens da cidade disseram a Eliseo: Eis que boa é a habitação d’esta cidade, como o meu senhor vê; porém as aguas são más, e a terra é esteril.</p>
+<p><b>20.</b> E elle disse: Trazei-me uma salva nova, e ponde n’ella sal. E lh’a trouxeram.</p>
+<p><b>21.</b> Então saiu elle ao manancial das aguas, e deitou sal n’elle; e disse: Assim diz o Senhor: Sararei a estas aguas; não haverá mais n’ellas morte nem esterilidade.</p>
+<p><b>22.</b> Ficaram pois sãs aquellas aguas até ao dia d’hoje, conforme á palavra que Eliseo tinha dito.</p>
+<p><b>23.</b> Então subiu d’ali a Bethel: e, subindo elle pelo caminho, uns moços pequenos sairam da cidade, e zombavam d’elle, e diziam-lhe: Sobe, calvo, sobe, calvo!</p>
+<p><b>24.</b> E, virando-se elle para traz, os viu, e os amaldiçoou no nome do Senhor: então duas ursas sairam do bosque, e despedaçaram d’elles quarenta e dois meninos.</p>
+<p><b>25.</b> E foi-se d’ali para o monte Carmelo: e d’ali voltou para Samaria.</p>
   `
 };
