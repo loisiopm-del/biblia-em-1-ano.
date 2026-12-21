@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  101: `
+101: `
 <h3>2 Reis 13</h3>
 <h4>Joachaz e Jehoás, reis de Israel.</h4>
 <p><b>1.</b> No anno vinte e tres de Joás, filho d’Achazias, rei de Judah, começou a reinar Joachaz, filho de Jehu, sobre Israel, em Samaria, e reinou dezesete annos.</p>
@@ -108,7 +108,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>37.</b> N’aquelles dias começou o Senhor a enviar contra Judah,  a Resin, rei da Syria, e a Peka, filho de Remalias.</p>
 <p><b>38.</b> E Jothão dormiu com seus paes, e foi sepultado junto a seus paes, na cidade de David, seu pae: e Achaz, seu filho, reinou em seu logar.</p>
   `,
-  102: `
+102: `
 <h3>2 Reis 16</h3>
 <h4>Achaz, rei de Judah.</h4>
 <p><b>1.</b> No anno dezesete de Peka, filho de Remalias, começou a reinar Achaz,  filho de Jothão, rei de Judah.</p>
@@ -217,7 +217,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>36.</b> Porém calou-se o povo, e não lhe respondeu uma só palavra; porque mandado do rei havia, dizendo: Não lhe respondereis.</p>
 <p><b>37.</b> Então Eliakim, filho d’Hilkias, o mordomo, e Sebna, o escrivão, e Joah, filho de Asaph, o chanceler,  vieram a Ezequias com os vestidos rasgados, e lhe fizeram saber as palavras de Rabsaké.</p>
   `,
-  103: `
+103: `
 <h3>2 Reis 19</h3>
 <h4>Ezequias ora na casa do Senhor.</h4>
 <p><b>1.</b> E aconteceu que Ezequias,  tendo-o ouvido, rasgou os seus vestidos, e se cubriu de sacco, e entrou na casa do Senhor.</p>
@@ -337,7 +337,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>19.</b> Porquanto o teu  coração se enterneceu, e te humilhaste perante o Senhor, quando ouviste o que fallei contra este logar, e contra os seus moradores, que seria para assolação e para maldição,  e que rasgaste os teus vestidos, e choraste perante mim, tambem eu te ouvi, diz o Senhor.</p>
 <p><b>20.</b> Pelo que eis que eu te ajuntarei a teus paes,  e tu serás ajuntado em paz á tua sepultura, e os teus olhos não verão todo o mal que hei de trazer sobre este logar. Então tornaram a trazer ao rei a resposta.</p>
   `,
-  104: `
+104: `
 <h3>2 Reis 23</h3>
 <h4>Josias ajunta todo o povo e renova o pacto do Senhor.</h4>
 <p><b>1.</b> Então o rei enviou,  e todos os anciãos de Judah e de Jerusalem se ajuntaram a elle.</p>
@@ -436,7 +436,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> E lhe mudou os vestidos da prisão,  e de continuo comeu pão na sua presença todos os dias da sua vida.</p>
 <p><b>30.</b> E, quanto á sua subsistencia, pelo rei lhe foi dada subsistencia continua, a porção de cada dia no seu dia, todos os dias da sua vida.</p>
   `,
-  105: `
+105: `
 <h3>1 Crônicas 1</h3>
 <h4>Genealogia desde Adão até Noé. Os filhos de Noé, e seus descendentes.</h4>
 <p><b>1.</b> Adão, Seth,  Enos,</p>
@@ -577,7 +577,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> E os filhos de Nearias: Elioenai, e Ezequias, e Azrikam, tres.</p>
 <p><b>24.</b> E os filhos de Elioenai: Hodavias, e Eliasib, e Pelaias, e Akkub, e Johanan, e Delaias, e Anani, sete.</p>
   `,
-  106: `
+106: `
 <h3>1 Crônicas 4</h3>
 <h4>Os descendentes de Judah.</h4>
 <p><b>1.</b> Os filhos de Judah foram:  Perez, e Hezron, e Carmi, e Hur, e Sobal.</p>
@@ -779,7 +779,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>39.</b> E os filhos de Ulla: Arah, e Hanniel e Risia.</p>
 <p><b>40.</b> Todos estes foram filhos de Aser, chefes das casas paternas, escolhidos varões de valor, chefes dos principes, e contados nas suas genealogias, no exercito para a guerra; foi seu numero de vinte e seis mil homens.</p>
   `,
-  107: `
+107: `
 <h3>1 Crônicas 8</h3>
 <h4>Descendentes de Benjamin e de Saul.</h4>
 <p><b>1.</b> E Benjamin gerou a Bela,  seu primogenito, a Asbel o segundo, e a Ahrah o terceiro,</p>
@@ -885,7 +885,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Assim morreu Saul por causa da sua transgressão com que transgrediu contra  o Senhor, por causa da palavra do Senhor, a qual não havia guardado; e tambem porque buscou a adivinhadora para a consultar.</p>
 <p><b>14.</b> E não buscou ao Senhor, pelo que o matou, e transferiu  o reino a David, filho de Jessé.</p>
   `,
-  108: `
+108: `
 <h3>1 Crônicas 11</h3>
 <h4>David é ungido rei.</h4>
 <p><b>1.</b> Então  todo o Israel se ajuntou a David em Hebron, dizendo: Eis que somos teus ossos e tua carne.</p>
@@ -996,7 +996,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Pelo que David não trouxe a arca a si, á cidade de David; porém a fez retirar á casa de Obed-edom, o getheo.</p>
 <p><b>14.</b> Assim ficou a arca  de Deus com a familia de Obed-edom, tres mezes em sua casa: e o Senhor abençoou a casa de Obed-edom, e tudo quanto tinha.</p>
   `,
-  109: `
+109: `
 <h3>1 Crônicas 14</h3>
 <h4>David faz alliança com Hirão.</h4>
 <p><b>1.</b> Então Hirão,  rei de Tyro, mandou mensageiros a David, e madeira de cedro, e pedreiros, e carpinteiros, para lhe edificar uma casa.</p>
@@ -1093,7 +1093,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>42.</b> Com elles pois estavam Heman e Jeduthun, com trombetas e cymbalos, para os que se faziam ouvir, e com instrumentos de musica de Deus: porém os filhos de Jeduthun estavam á porta.</p>
 <p><b>43.</b> Então se foi todo  o povo, cada um para a sua casa: e tornou David, para abençoar a sua casa.</p>
   `,
-  110: `
+110: `
 <h3>1 Crônicas 17</h3>
 <h4>David deseja edificar o templo, mas Deus não permitte.</h4>
 <p><b>1.</b> Succedeu pois que,  morando David já em sua casa, disse David ao propheta Nathan: Eis que moro em casa de cedros, mas a arca do concerto do Senhor está debaixo de cortinas.</p>
@@ -1174,7 +1174,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>7.</b> E injuriou a Israel: porém Jonathan, filho de Simea, irmão de David, o feriu.</p>
 <p><b>8.</b> Estes nasceram  a Rapha em Gath: e cairam pela mão de David e pela mão dos seus servos.</p>
   `,
-  111: `
+111: `
 <h3>1 Crônicas 21</h3>
 <h4>David numera o povo, e Deus castiga-o.</h4>
 <p><b>1.</b> Então  Satanaz se levantou  contra Israel, e incitou David a numerar a Israel.</p>
@@ -1263,7 +1263,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> E para cada offerecimento dos holocaustos do Senhor,  nos sabbados, nas luas novas, e nas solemnidades, por conta, segundo o seu costume, continuamente perante o Senhor:</p>
 <p><b>32.</b> E para que tivessem  cuidado da guarda da tenda da congregação, e da guarda do sanctuario, e da guarda dos filhos de Aarão, seus irmãos, no ministerio da casa do Senhor.</p>
   `,
-  112: `
+112: `
 <h3>1 Crônicas 24</h3>
 <h4>David divide os sacerdotes em vinte e quatro turnos.</h4>
 <p><b>1.</b> E quanto aos filhos de Aarão, estes foram as suas divisões:  os filhos de Aarão foram Nadab, e Abihu, e Eleazar e Ithamar.</p>
@@ -1367,7 +1367,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> Dos hebronitas era  Jerias o chefe dos hebronitas, de suas gerações entre os paes: no anno quarenta do reino de David se buscaram e acharam entre elles varões valentes em  Jaezer de Gilead.</p>
 <p><b>32.</b> E seus irmãos, homens valentes, dois mil e setecentos, chefes dos paes: e o rei David os constituiu sobre os rubenitas e os gaditas, e a meia tribu dos manassitas, para todos os negocios de Deus,  e para todos os negocios do rei.</p>
   `,
-  113: `
+113: `
 <h3>1 Crônicas 27</h3>
 <h4>O numero do povo, e as turmas de serviço para cada mez.</h4>
 <p><b>1.</b> Estes são os filhos de Israel segundo o seu numero, os chefes dos paes, e os capitães dos milhares e das centenas, com os seus officiaes, que serviam ao rei em todos os negocios das turmas entrando e saindo de mez em mez, em todos os mezes do anno: cada turma de vinte e quatro mil.</p>
@@ -1461,7 +1461,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Os successos pois do rei David, assim os primeiros como os ultimos, eis que estão escriptos nas chronicas de Samuel, o vidente, e nas chronicas do propheta Nathan, e nas chronicas de Gad, o vidente;</p>
 <p><b>30.</b> Juntamente com todo o seu reino e o seu poder;  e os tempos que passaram sobre elle, e sobre Israel, e sobre todos os reinos d’aquellas terras.</p>
   `,
-  114: `
+114: `
 <h3>2 Crônicas 1</h3>
 <h4>Salomão offerece sacrificios.</h4>
 <p><b>1.</b> E Salomão,  filho de David, se esforçou no seu reino; e o Senhor seu Deus era com elle, e o magnificou grandemente.</p>
@@ -1548,7 +1548,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> E as flores,  e as alampadas, e os  espivitadores d’oiro, do mais perfeito oiro.</p>
 <p><b>22.</b> Como tambem os  garfos, e as bacias, e as  taças, e os incensarios d’oiro finissimo: e quanto á entrada da casa, as suas portas de dentro da sanctidade das sanctidades, e as portas da casa do templo, eram d’oiro.</p>
   `,
-  115: `
+115: `
 <h3>2 Crônicas 5</h3>
 <p><b>1.</b> Assim se acabou toda a obra, que Salomão fez para a casa do Senhor, então trouxe  Salomão as coisas consagradas de seu pae David, e a prata, e o oiro, e todos os vasos, e pôl-os entre os thesouros da casa de Deus.</p>
 <h4>A arca é levada para o sanctuario do templo.</h4>
@@ -1636,7 +1636,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> E d’esta casa, que fôra tão exaltada, qualquer que passar por ella se espantará e dirá:  Porque fez o Senhor assim com esta terra e com esta casa?</p>
 <p><b>22.</b> E dirão: Porquanto deixaram ao Senhor Deus de seus paes, que os tirou da terra do Egypto, e se deram a outros deuses, e se prostraram a elles, e os serviram: por isso elle trouxe sobre elles todo este mal.</p>
   `,
-  116: `
+116: `
 <h3>2 Crônicas 8</h3>
 <h4>Salomão edifica cidades.</h4>
 <p><b>1.</b> E succedeu,  ao cabo de vinte annos, nos quaes Salomão edificou a casa do Senhor, e a sua propria casa,</p>
@@ -1715,7 +1715,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> Então o rei Roboão enviou a Hadoram, que tinha cargo dos tributos; porém os filhos d’Israel o apedrejaram com pedras, de que morreu: então o rei Roboão se esforçou a subir para o seu carro, e fugiu para Jerusalem.</p>
 <p><b>19.</b> Assim se rebellaram  os israelitas contra a casa de David, até ao dia d’hoje.</p>
   `,
-  117: `
+117: `
 <h3>2 Crônicas 11</h3>
 <h4>Deus prohibe fazer guerra contra as dez tribus.</h4>
 <p><b>1.</b> Vindo pois Roboão  a Jerusalem, ajuntou da casa de Judah e Benjamin cento e oitenta mil escolhidos, dextros na guerra para pelejarem contra Israel, e para restituirem o reino a Roboão.</p>
@@ -1785,7 +1785,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> Abias pois se fortificou, e tomou para si quatorze mulheres, e gerou vinte e dois filhos e dezeseis filhas.</p>
 <p><b>22.</b> Os mais successos pois d’Abias, tanto os seus caminhos como as suas palavras, estão escriptos na  historia do propheta Iddo.</p>
   `,
-  118: `
+118: `
 <h3>2 Crônicas 14</h3>
 <h4>Asa reina, e vence a Zera o ethiope.</h4>
 <p><b>1.</b> E Abias dormiu com seus paes e o sepultaram na cidade de David; e  Asa, seu filho, reinou em seu logar: nos seus dias esteve a terra em paz dez annos.</p>
@@ -1862,7 +1862,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E após elle Jozabad: e com elle cento e oitenta mil armados para a guerra.</p>
 <p><b>19.</b> Estes estavam no serviço do rei; afóra os que  o rei tinha posto nas cidades fortes por todo o Judah.</p>
   `,
-  119: `
+119: `
 <h3>2 Crônicas 18</h3>
 <h4>Alliança entre Josaphat e Achab.</h4>
 <p><b>1.</b> Tinha pois Josaphat riquezas  e gloria em abundancia: e aparentou-se com Achab.</p>
@@ -1953,7 +1953,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>36.</b> E alliou-se com elle, para fazerem navios que fossem a Tharsis: e fizeram os navios em Esion-geber.</p>
 <p><b>37.</b> Porém Eliezer, filho de Dodava, de Maresa, prophetizou contra Josaphat, dizendo: Porquanto te alliaste com Achazias, o Senhor despedaçou as tuas obras. E os navios  se quebraram, e não poderam ir a Tharsis.</p>
   `,
-  120: `
+120: `
 <h3>2 Crônicas 21</h3>
 <h4>A morte de Josaphat e a impiedade de Jorão.</h4>
 <p><b>1.</b> Depois Josaphat dormiu  com seus paes, e o sepultaram com seus paes na cidade de David: e Jorão, seu filho, reinou em seu logar.</p>
@@ -2016,7 +2016,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> E tomou  os centuriões, e os poderosos, e os que tinham dominio entre o povo e todo o povo da terra, e conduziu o rei da casa do Senhor, e entraram na casa do rei pelo meio da porta maior, e assentaram o rei no throno do reino.</p>
 <p><b>21.</b> E todo o povo da terra se alegrou, e a cidade ficou em paz, depois que mataram a Athalia á espada.</p>
   `,
-  121: `
+121: `
 <h3>2 Crônicas 24</h3>
 <h4>Joás dá ordens para concertar o templo.</h4>
 <p><b>1.</b> Tinha Joás  sete annos d’edade quando começou a reinar, e quarenta annos reinou em Jerusalem: e era o nome de sua mãe Zibia, de Berseba.</p>
@@ -2106,7 +2106,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Quanto ao mais dos successos d’Uzias,  tanto os primeiros como os derradeiros, o propheta Isaias, filho d’Amós, o escreveu.</p>
 <p><b>23.</b> E dormiu  Uzias com seus paes, e o sepultaram com seus paes no campo do sepulchro que era dos reis; porque disseram: Leproso é. E Jothão, seu filho, reinou em seu logar.</p>
   `,
-  122: `
+122: `
 <h3>2 Crônicas 27</h3>
 <h4>Jothão reina bem e vence os ammonitas.</h4>
 <p><b>1.</b> Tinha Jothão  vinte e cinco annos d’edade, quando começou a reinar, e dezeseis annos reinou em Jerusalem: e era o nome de sua mãe Jerusa, filha de Zadok.</p>
@@ -2218,7 +2218,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>26.</b> E houve grande alegria em Jerusalem; porque desde os dias de Salomão, filho de David, rei de Israel, tal não houve em Jerusalem.</p>
 <p><b>27.</b> Então os sacerdotes, os levitas, se levantaram  e abençoaram o povo; e a sua voz foi ouvida: porque a sua oração chegou até á sua sancta habitação, aos céus.</p>
   `,
-  123: `
+123: `
 <h3>2 Crônicas 31</h3>
 <p><b>1.</b> E acabando tudo isto, todos os israelitas que ali se acharam sairam ás cidades de Judah e quebraram  as estatuas  cortaram os bosques, e derribaram os altos e altares por toda Judah e Benjamin, como tambem em Ephraim e Manasseh, até que tudo destruiram: então tornaram todos os filhos de Israel, cada um para sua possessão, para as cidades d’elles.</p>
 <h4>Ezequias regula as turmas dos sacerdotes e levitas.</h4>
@@ -2308,7 +2308,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> E conspiraram  contra elle os seus servos, e o mataram em sua casa.</p>
 <p><b>25.</b> Porém o povo da terra feriu a todos quantos conspiraram contra o rei Amon: e o povo da terra fez reinar em seu logar a Josias, seu filho.</p>
   `,
-  124: `
+124: `
 <h3>2 Crônicas 34</h3>
 <h4>Josias abole a idolatria.</h4>
 <p><b>1.</b> Tinha Josias  oito annos quando começou a reinar, e trinta e um annos reinou em Jerusalem.</p>
@@ -2404,7 +2404,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>22.</b> Porém,  no primeiro anno de Cyro, rei da Persia (para que se cumprisse a palavra do Senhor pela bocca de Jeremias), despertou o Senhor o espirito de Cyro,  rei da Persia, o qual fez passar pregão por todo o seu reino, como tambem por escripto, dizendo:</p>
 <p><b>23.</b> Assim diz Cyro,  rei da Persia: O Senhor, Deus dos céus, me deu todos os reinos da terra, e me encarregou de lhe edificar uma casa em Jerusalem, que está em Judah; quem de vós ha entre todo o seu povo, o Senhor seu Deus seja com elle, e suba.</p>
   `,
-  125: `
+125: `
 <h3>Esdras 1</h3>
 <h4>Cyro convida os judeos a voltarem para Jerusalem e edificarem o templo.</h4>
 <p><b>1.</b> No primeiro anno de Cyro, rei da Persia (para que se cumprisse a palavra  do Senhor, por bocca de Jeremias) despertou o Senhor o espirito de Cyro, rei da Persia o qual fez passar pregão por todo o seu reino, como tambem por escripto, dizendo:</p>
