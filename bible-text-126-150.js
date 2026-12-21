@@ -1,6 +1,6 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  126: `<h3>Esdras 4</h3>
+126: `<h3>Esdras 4</h3>
 <h4>Os samaritanos accusam os judeos ao rei Artaxerxes, e a construcção do templo é prohibida.</h4>
 <p><b>1.</b> Ouvindo pois os adversarios de Judah e Benjamin que os que tornaram do captiveiro, edificavam o templo ao Senhor Deus d’Israel,</p>
 <p><b>2.</b> Chegaram-se a Zorobabel e aos chefes dos paes, e disseram-lhes: Deixae-nos edificar comvosco, porque, como vós, buscaremos a vosso Deus; como tambem já lhe sacrificamos desde os dias d’Asar-haddon, rei d’Assur, que nos fez subir aqui.</p>
@@ -70,7 +70,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> Porque os sacerdotes e levitas se purificaram como se fossem um só homem, todos estavam limpos: e mataram o cordeiro da paschoa para todos os filhos do captiveiro, e para seus irmãos, os sacerdotes, e para si mesmos.</p>
 <p><b>21.</b> Assim comeram os filhos d’Israel que tinham voltado do captiveiro, com todos os que a elles se apartaram da immundicia das gentes da terra, para buscarem o Senhor, Deus d’Israel:</p>
 <p><b>22.</b> E celebraram a festa dos pães asmos os sete dias com alegria, porque o Senhor os tinha alegrado, e tinha mudado o coração do rei de Assyria a favor d’elles; para lhes esforçar as mãos na obra da casa de Deus, o Deus d’Israel.</p>`,
-  127: `<h3>Esdras 7</h3>
+127: `<h3>Esdras 7</h3>
 <h4>Artaxerxes envia Esdras a Jerusalem para proclamar o edicto em favor dos judeos.</h4>
 <p><b>1.</b> E passadas estas coisas do reinado d’Artaxerxes, rei da Persia, Esdras, filho de Seraias, filho d’Azarias, filho d’Hilkias,</p>
 <p><b>2.</b> filho de Sallum, filho de Zadok, filho d’Ahitub,</p>
@@ -155,7 +155,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> E depois de tudo o que nos tem succedido por causa das nossas más obras, e da nossa grande culpa: porquanto tu, ó nosso Deus, estorvaste que fossemos destruidos, por causa da nossa iniquidade, e ainda nos deste livramento como este;</p>
 <p><b>14.</b> Tornaremos pois agora a violar os teus mandamentos, e a aparentar-nos com os povos d’estas abominações? não te indignarias tu assim contra nós até de todo nos consumir, até que não ficasse resto nem quem escapasse?</p>
 <p><b>15.</b> Ah! Senhor Deus d’Israel, justo és: pois ficamos escapos, como hoje se vê: eis que estamos diante de ti no nosso delicto; porque depois d’isto ninguem ha que possa estar na tua presença.</p>`,
-  128: `<h3>Esdras 10</h3>
+128: `<h3>Esdras 10</h3>
 <h4>Os israelitas arrependem-se e despedem suas mulheres hetheas.</h4>
 <p><b>1.</b> E orando Esdras assim, e fazendo esta confissão, chorando, e prostrando-se diante da casa de Deus, ajuntou-se a elle d’Israel uma mui grande congregação, de homens e de mulheres, e de crianças; porque o povo chorava com grande choro.</p>
 <p><b>2.</b> Então respondeu Sechanias, filho de Jehiel, um dos filhos de Elam, e disse a Esdras: Nós temos transgredido contra o nosso Deus, e casámos com mulheres estranhas do povo da terra, mas, no tocante a isto, ainda ha esperança para Israel.</p>
@@ -236,7 +236,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> Então lhes declarei como a mão do meu Deus me fôra favoravel, como tambem as palavras do rei, que elle me tinha dito: então disseram: Levantemo-nos, e edifiquemos. E esforçaram as suas mãos para o bem.</p>
 <p><b>19.</b> O que ouvindo Sanballat, o horonita, e Tobias, o servo ammonita, e Gesem, o arabio, zombaram de nós, e desprezaram-n’os, e disseram: Que é isto que fazeis? quereis rebellar-vos contra o rei?</p>
 <p><b>20.</b> Então lhes respondi, e disse: O Deus dos céus é o que nos fará prosperar; e nós, seus servos, nos levantaremos e edificaremos: que vós não tendes parte, nem justiça, nem memoria em Jerusalem.</p>`,
-  129: `<h3>Neemias 3</h3>
+129: `<h3>Neemias 3</h3>
 <h4>Dos que trabalharam na edificação dos muros.</h4>
 <p><b>1.</b> E levantou-se Eliasib, o summo sacerdote, com os seus irmãos, os sacerdotes, e edificaram a porta do gado, a qual consagraram; e levantaram as suas portas: e até a torre de Meah consagraram, e até a torre d’Hananel.</p>
 <p><b>2.</b> E junto a elle edificaram os homens de Jericó: tambem ao seu lado edificou Zaccur, filho d’Imri.</p>
@@ -316,7 +316,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>17.</b> Tambem dos judeos e dos magistrados, cento e cincoenta homens, e os que vinham a nós, d’entre as gentes, que estão á roda de nós, se punham á minha mesa.</p>
 <p><b>18.</b> E o que se preparava para cada dia era um boi e seis ovelhas escolhidas; tambem aves se me preparavam, e de dez em dez dias de todo o vinho muitissimo: e nem por isso exigi o pão do governador, porquanto a servidão d’este povo era grande.</p>
 <p><b>19.</b> Lembra-te de mim para bem, ó meu Deus, e de tudo quanto fiz a este povo.</p>`,
-  130: `<h3>Neemias 6</h3>
+130: `<h3>Neemias 6</h3>
 <h4>Os inimigos conspiram para surprehender e intimidar Nehemias.</h4>
 <p><b>1.</b> Succedeu mais que, ouvindo Sanballat, Tobias, Gesem, o arabio, e o resto dos nossos inimigos que eu tinha edificado o muro, e que n’elle já não havia brecha alguma; ainda que até este tempo não tinha posto as portas nos portaes;</p>
 <p><b>2.</b> Sanballat e Gesem enviaram a dizer: Vem, e congreguemo-nos juntamente nas aldeias, no valle d’Ono. Porém intentavam fazer-me mal.</p>
@@ -433,7 +433,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>16.</b> Saiu pois o povo, e os trouxeram, e fizeram para si cabanas, cada um no seu terrado, e nos seus pateos, e nos atrios da casa de Deus, e na praça da porta das aguas, e na praça da porta d’Ephraim.</p>
 <p><b>17.</b> E toda a congregação dos que voltaram do captiveiro fizeram cabanas e habitaram nas cabanas, porque nunca fizeram assim os filhos d’Israel, desde os dias de Josué, filho de Nun, até áquelle dia: e houve mui grande alegria.</p>
 <p><b>18.</b> E de dia em dia se leu no livro da lei de Deus, desde o primeiro dia até ao derradeiro; e celebraram a solemnidade da festa sete dias, e no oitavo dia, o dia da prohibição, segundo o rito.</p>`,
-  131: `<h3>Neemias 9</h3>
+131: `<h3>Neemias 9</h3>
 <h4>Arrependimento e confissão do peccado.</h4>
 <p><b>1.</b> E no dia vinte e quatro d’este mez se ajuntaram os filhos d’Israel com jejum e com saccos, e traziam terra sobre si.</p>
 <p><b>2.</b> E a geração d’Israel se apartou de todos os estranhos, e pozeram-se em pé, e fizeram confissão pelos seus peccados e pelas iniquidades de seus paes.</p>
@@ -553,7 +553,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>34.</b> Em Hadid, em Zeboim, em Neballat,</p>
 <p><b>35.</b> Em Lod, e em Ono, no valle dos artifices.</p>
 <p><b>36.</b> E alguns dos levitas nos repartimentos de Judah e de Benjamin.</p>`,
-  132: `<h3>Neemias 12</h3>
+132: `<h3>Neemias 12</h3>
 <h4>Os sacerdotes que vieram para Jerusalem com Zorobabel.</h4>
 <p><b>1.</b> Estes são sacerdotes e levitas que subiram com Zorobabel, filho de Sealthiel, e com Jesué: Seraias, Jeremias, Esdras,</p>
 <p><b>2.</b> Amarias, Malluch, Hattus,</p>
@@ -662,7 +662,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> E, ouvindo-se o mandado, que o rei mandar em todo o seu reino (ainda que é grande), todas as mulheres darão honra a seus maridos, desde a maior até á menor.</p>
 <p><b>21.</b> E pareceram bem estas palavras aos olhos do rei e dos principes: e fez o rei conforme á palavra de Memuchan.</p>
 <p><b>22.</b> Então enviou cartas a todas as provincias do rei, a cada provincia segundo a sua escriptura, e a cada povo segundo a sua lingua: que cada homem fosse senhor em sua casa, e que se publicasse conforme á lingua do seu povo.</p>`,
-  133: `<h3>Esther 2</h3>
+133: `<h3>Esther 2</h3>
 <h4>Assuero casa com Esther.</h4>
 <p><b>1.</b> Passadas estas coisas, e apaziguado já o furor do rei Assuero, lembrou-se de Vasthi, e do que fizera, e do que se tinha decretado a seu respeito.</p>
 <p><b>2.</b> Então disseram os mancebos do rei, que lhe serviam: Busquem-se para o rei moças virgens, formosas á vista.</p>
@@ -725,7 +725,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> Então disse Esther que tornassem a dizer a Mardoqueo:</p>
 <p><b>16.</b> Vae, ajunta a todos os judeos que se acharem em Susan, e jejuae por mim, e não comaes nem bebaes por tres dias, nem de dia nem de noite, e eu e as minhas moças tambem assim jejuaremos: e assim entrarei a ter com o rei, ainda que não é segundo a lei; e, perecendo, pereça.</p>
 <p><b>17.</b> Então Mardoqueo foi, e fez conforme a tudo quanto Esther lhe ordenou.</p>`,
-  134: `<h3>Esther 5</h3>
+134: `<h3>Esther 5</h3>
 <h4>Esther entra á presença do rei, e convida-o, e a Haman, para dois banquetes.</h4>
 <p><b>1.</b> Succedeu pois que ao terceiro dia Esther se vestiu de seus vestidos reaes, e se poz no pateo interior da casa do rei, defronte do aposento do rei: e o rei estava assentado sobre o seu throno real, na casa real defronte da porta do aposento.</p>
 <p><b>2.</b> E succedeu que, vendo o rei a rainha Esther, que estava no pateo, alcançou graça aos seus olhos, que o rei apontou para Esther com o sceptro d’oiro, que tinha na sua mão, e Esther chegou, e tocou a ponta do sceptro.</p>
@@ -769,7 +769,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> Tornando pois o rei do jardim do palacio á casa do banquete do vinho, Haman tinha caido prostrado sobre o leito em que estava Esther. Então disse o rei: Porventura quereria elle tambem forçar a rainha perante mim n’esta casa? Saindo esta palavra da bocca do rei, cobriram a Haman o rosto.</p>
 <p><b>9.</b> Então disse Harbona, um dos eunuchos que serviam diante do rei: Eis aqui tambem a forca de cincoenta covados de altura que Haman fizera para Mardoqueo, que fallara para bem do rei, está junto á casa de Haman. Então disse o rei: Enforcae-o n’ella.</p>
 <p><b>10.</b> Enforcaram pois a Haman na forca, que elle tinha preparado para Mardoqueo. Então o furor do rei se aplacou.</p>`,
-  135: `<h3>Esther 8</h3>
+135: `<h3>Esther 8</h3>
 <h4>O rei concede a Mardoqueo um edicto em favor dos judeos.</h4>
 <p><b>1.</b> N’aquelle mesmo dia deu o rei Assuero á rainha Esther a casa d’Haman, inimigo dos judeos: e Mardoqueo veiu perante o rei; porque Esther tinha declarado o que lhe era.</p>
 <p><b>2.</b> E tirou o rei o seu annel, que tinha tomado a Haman, e o deu a Mardoqueo. E Esther ordenou a Mardoqueo sobre a casa d’Haman.</p>
@@ -828,7 +828,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>1.</b> Depois d’isto poz o rei Assuero tributo sobre a terra, e sobre as ilhas do mar,</p>
 <p><b>2.</b> E todas as obras do seu poder e do seu valor, e a declaração da grandeza de Mardoqueo, a quem o rei engrandeceu, porventura não estão escriptas no livro das chronicas dos reis da Media e da Persia?</p>
 <p><b>3.</b> Porque o judeo Mardoqueo foi o segundo depois do rei Assuero, e grande para com os judeos, e agradavel para com a multidão de seus irmãos, que procurava o bem do seu povo, e fallava pela prosperidade de toda a sua nação.</p>`,
-  136: `<h3>Jó 1</h3>
+136: `<h3>Jó 1</h3>
 <h4>A virtude, tentação e perdas de Job.</h4>
 <p><b>1.</b> Havia um homem na terra d’Uz, cujo nome era Job: e era este homem sincero, recto e temente a Deus e desviando-se do mal.</p>
 <p><b>2.</b> E nasceram-lhe sete filhos e tres filhas.</p>
@@ -895,7 +895,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>24.</b> Porque antes do meu pão vem o meu suspiro: e os meus gemidos se derramam como agua.</p>
 <p><b>25.</b> Porque o temor que temo me veiu: e o que receiava me aconteceu.</p>
 <p><b>26.</b> Nunca estive descançado, nem soceguei, nem repousei, mas veiu sobre mim a perturbação.</p>`,
-  137: `<h3>Jó 4</h3>
+137: `<h3>Jó 4</h3>
 <h4>Eliphaz reprehende Job.</h4>
 <p><b>1.</b> Então respondeu Eliphaz o temanita, e disse:</p>
 <p><b>2.</b> Se intentarmos fallar-te, enfadar-te-has? mas quem poderia conter as palavras?</p>
@@ -979,7 +979,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> Agora pois, se sois servidos, virae-vos para mim; e vede se minto em vossa presença.</p>
 <p><b>29.</b> Voltae pois, não haja iniquidade: tornae-vos, digo, que ainda a minha justiça apparecerá n’isso.</p>
 <p><b>30.</b> Ha porventura iniquidade na minha lingua? Ou não poderia o meu paladar dar a entender as minhas miserias?</p>`,
-  138: `<h3>Jó 7</h3>
+138: `<h3>Jó 7</h3>
 <p><b>1.</b> Porventura não tem o homem guerra sobre a terra? e não são os seus dias como os dias do jornaleiro?</p>
 <p><b>2.</b> Como o cervo que suspira pela sombra, e como o jornaleiro que espera pela sua paga,</p>
 <p><b>3.</b> Assim me deram por herança mezes de vaidade: e noites de trabalho me prepararam.</p>
@@ -1062,7 +1062,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>33.</b> Não ha entre nós arbitro que ponha a mão sobre nós ambos.</p>
 <p><b>34.</b> Tire elle a sua vara de cima de mim, e não me amedronte o seu terror.</p>
 <p><b>35.</b> Então fallarei, e não o temerei; porque assim não estou comigo.</p>`,
-  139: `<h3>Jó 10</h3>
+139: `<h3>Jó 10</h3>
 <p><b>1.</b> A minha alma tem tedio á minha vida: darei livre curso á minha queixa, fallarei na amargura da minha alma.</p>
 <p><b>2.</b> Direi a Deus: Não me condemnes: faze-me saber porque contendes comigo.</p>
 <p><b>3.</b> Parece-te bem que me opprimas? que rejeites o trabalho das tuas mãos? e resplandeças sobre o conselho dos impios?</p>
@@ -1134,7 +1134,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> Multiplica as gentes e as faz perecer; espalha as gentes, e as guia.</p>
 <p><b>24.</b> Tira o coração aos chefes das gentes da terra, e os faz vaguear pelos desertos, sem caminho.</p>
 <p><b>25.</b> Nas trevas andam ás apalpadelas, sem terem luz, e os faz desatinar como ebrios.</p>`,
-  140: `<h3>Jó 13</h3>
+140: `<h3>Jó 13</h3>
 <p><b>1.</b> Eis que tudo isto viram os meus olhos, e os meus ouvidos o ouviram e entenderam.</p>
 <p><b>2.</b> Como vós o sabeis, o sei eu tambem; não vos sou inferior.</p>
 <p><b>3.</b> Mas eu fallarei ao Todo-poderoso, e quero defender-me para com Deus.</p>
@@ -1226,7 +1226,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>33.</b> Sacudirá as suas uvas verdes, como as da vide, e deixará cair a sua flor como a da oliveira.</p>
 <p><b>34.</b> Porque o ajuntamento dos hypocritas se fará esteril, e o fogo consumirá as tendas do soborno.</p>
 <p><b>35.</b> Concebem o trabalho, e parem a iniquidade, e o seu ventre prepara enganos.</p>`,
-  141: `<h3>Jó 16</h3>
+141: `<h3>Jó 16</h3>
 <h4>Job accusa a seus amigos de falta de compaixão e misericordia.</h4>
 <p><b>1.</b> Então respondeu Job, e disse:</p>
 <p><b>2.</b> Tenho ouvido muitas coisas como estas: todos vós sois consoladores molestos.</p>
@@ -1290,7 +1290,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>19.</b> Não terá filho nem neto entre o seu povo, e resto nenhum d’elle ficará nas suas moradas.</p>
 <p><b>20.</b> Do seu dia se espantarão os vindouros, e os antigos serão sobresaltados de horror.</p>
 <p><b>21.</b> Taes são, na verdade, as moradas do perverso, e este é o logar do que não conhece a Deus.</p>`,
-  142: `<h3>Jó 19</h3>
+142: `<h3>Jó 19</h3>
 <h4>Job queixa-se da obstinação e dureza dos seus amigos.</h4>
 <p><b>1.</b> Respondeu porém Job, e disse:</p>
 <p><b>2.</b> Até quando entristecereis a minha alma, e me quebrantareis com palavras?</p>
@@ -1388,7 +1388,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>32.</b> Finalmente é levado ás sepulturas, e vigia no montão.</p>
 <p><b>33.</b> Os torrões do valle lhe são doces, e attrahe a si a todo o homem; e diante de si ha innumeraveis.</p>
 <p><b>34.</b> Como pois me consolaes com vaidade? pois nas vossas respostas ainda resta a transgressão.</p>`,
-  143: `<h3>Jó 22</h3>
+143: `<h3>Jó 22</h3>
 <h4>Eliphaz accusa Job de diversos peccados e o exhorta ao arrependimento.</h4>
 <p><b>1.</b> Então respondeu Eliphaz o temanita, e disse:</p>
 <p><b>2.</b> Porventura o homem será d’algum proveito a Deus? antes a si mesmo o prudente será proveitoso.</p>
@@ -1466,7 +1466,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>23.</b> Se Deus lhes dá descanço, estribam-se n’isso: seus olhos porém estão nos caminhos d’elles.</p>
 <p><b>24.</b> Por um pouco se alçam, e logo desapparecem: são abatidos, encerrados como todos, e cortados como as cabeças das espigas.</p>
 <p><b>25.</b> Se agora não é assim, quem me desmentirá e desfará as minhas razões?</p>`,
-  144: `<h3>Jó 25</h3>
+144: `<h3>Jó 25</h3>
 <h4>Bildad sustenta que o homem não pode, sem presumção, justificar-se diante de Deus.</h4>
 <p><b>1.</b> Então respondeu Bildad o suhita, e disse:</p>
 <p><b>2.</b> Com elle estão dominio e temor; elle faz paz nas suas alturas.</p>
@@ -1515,7 +1515,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>21.</b> O vento oriental o levará, e ir-se-ha, e o tempestuoso o arrebatará do seu logar.</p>
 <p><b>22.</b> E Deus lançará isto sobre elle, e não lhe poupará; irá fugindo da sua mão.</p>
 <p><b>23.</b> Cada um baterá contra elle as palmas das mãos, e do seu logar o assobiará.</p>`,
-  145: `<h3>Jó 28</h3>
+145: `<h3>Jó 28</h3>
 <h4>O homem tem sciencia das coisas da terra, mas a sabedoria é dom de Deus.</h4>
 <p><b>1.</b> Na verdade, ha veia d’onde se tira a prata, e para o oiro logar em que o derretem.</p>
 <p><b>2.</b> O ferro se toma do pó, e da pedra se funde o metal.</p>
@@ -1605,7 +1605,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>29.</b> Irmão me fiz dos dragões, e companheiro dos abestruzes.</p>
 <p><b>30.</b> Ennegreceu-se a minha pelle sobre mim, e os meus ossos estão queimados do calor.</p>
 <p><b>31.</b> Pelo que se trocou a minha harmonia em lamentação, e o meu orgão em voz dos que choram.</p>`,
-  146: `<h3>Jó 31</h3>
+146: `<h3>Jó 31</h3>
 <h4>Job declara sua integridade nos seus deveres.</h4>
 <p><b>1.</b> Fiz concerto com os meus olhos: como pois attentaria n’uma virgem?</p>
 <p><b>2.</b> Porque qual seria a parte de Deus de cima? ou a herança do Todo-poderoso para mim desde as alturas?</p>
@@ -1706,7 +1706,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> Escuta pois, ó Job, ouve-me: cala-te, e eu fallarei.</p>
 <p><b>32.</b> Se tens alguma coisa que dizer, responde-me: falla, porque desejo justificar-te.</p>
 <p><b>33.</b> Se não, escuta-me tu: cala-te, e ensinar-te-hei a sabedoria.</p>`,
-  147: `<h3>Jó 34</h3>
+147: `<h3>Jó 34</h3>
 <h4>Elihu accusa Job de fallar injustamente de Deus.</h4>
 <p><b>1.</b> Respondeu mais Elihu, e disse:</p>
 <p><b>2.</b> Ouvi, vós, sabios, as minhas razões: e vós, entendidos, inclinae, os ouvidos para mim.</p>
@@ -1798,7 +1798,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>31.</b> Porque por estas coisas julga os povos e lhes dá mantimento em abundancia.</p>
 <p><b>32.</b> Com as mãos encobre a luz, e faz-lhe prohibição pela que passa por entre ellas.</p>
 <p><b>33.</b> O que dá a entender o seu pensamento, como tambem aos gados, ácerca do temporal que sobe.</p>`,
-  148: `<h3>Jó 37</h3>
+148: `<h3>Jó 37</h3>
 <h4>O homem, por conhecer as obras de Deus e a sua sabedoria, deve temel-o.</h4>
 <p><b>1.</b> Sobre isto tambem treme o meu coração, e salta do seu logar.</p>
 <p><b>2.</b> Attentamente ouvi o movimento da sua voz, e o sonido que sae da sua bocca.</p>
@@ -1898,7 +1898,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>28.</b> Nas penhas mora e habita: no cume das penhas, e nos logares seguros.</p>
 <p><b>29.</b> Desde ali descobre a preza: seus olhos a avistam desde longe.</p>
 <p><b>30.</b> E seus filhos chupam o sangue, e onde ha mortos ahi está.</p>`,
-  149: `<h3>Jó 40</h3>
+149: `<h3>Jó 40</h3>
 <p><b>1.</b> Respondeu mais o Senhor a Job e disse:</p>
 <p><b>2.</b> Porventura o contender contra o Todo-poderoso é ensinar? quem quer reprehender a Deus, responda a estas coisas.</p>
 <p><b>3.</b> Então Job respondeu ao Senhor, e disse:</p>
@@ -1979,7 +1979,7 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> E em toda a terra não se acharam mulheres tão formosas como as filhas de Job; e seu pae lhes deu herança entre seus irmãos.</p>
 <p><b>16.</b> E depois d’isto viveu Job cento e quarenta annos: e viu a seus filhos, e aos filhos de seus filhos, até á quarta geração.</p>
 <p><b>17.</b> Então morreu Job, velho e farto de dias.</p>`,
-  150: `<h3>Psalmo 1</h3>
+150: `<h3>Psalmo 1</h3>
 <h4>A felicidade dos justos e o castigo dos impios.</h4>
 <p><b>1.</b> Bemaventurado o varão que não anda no conselho dos impios, nem está no caminho dos peccadores, nem se assenta no assento dos escarnecedores.</p>
 <p><b>2.</b> Antes tem o seu prazer na lei do Senhor, e na sua lei medita de dia e de noite.</p>
