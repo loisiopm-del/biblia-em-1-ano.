@@ -1,6 +1,24 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  296: `<h3>Zacharias 7</h3>
+  296: `<h3>Zacharias 6</h3>
+<h4>A oitava visão: os quatro carros.</h4>
+<p><b>1.</b> E outra vez levantei os meus olhos, e olhei, e eis que vi quatro carros que sairam d’entre dois montes, e estes montes eram montes de metal.</p>
+<p><b>2.</b> No primeiro carro eram cavallos vermelhos, e no segundo carro cavallos pretos,</p>
+<p><b>3.</b> E no terceiro carro cavallos brancos, e no quarto carro cavallos saraivados, que eram fortes.</p>
+<p><b>4.</b> E respondi, e disse ao anjo que fallava comigo: Que é isto, Senhor meu?</p>
+<p><b>5.</b> E o anjo respondeu, e me disse: Estes são os quatro ventos do céu, saindo d’onde estavam perante o Senhor de toda a terra.</p>
+<p><b>6.</b> O carro em que estão os cavallos pretos, sae para a terra do norte, e os brancos saem atraz d’elles, e os saraivados saem para a terra do sul.</p>
+<p><b>7.</b> E os cavallos fortes sahiam, e procuravam ir por diante, para andarem pela terra. E elle disse: Ide, andae pela terra. E andavam pela terra.</p>
+<p><b>8.</b> E me chamou, e me fallou, dizendo: Eis que aquelles que sairam para a terra do norte fizeram repousar o meu Espirito na terra do norte.</p>
+<h4>As corôas na cabeça de Josué: o Renovo.</h4>
+<p><b>9.</b> E a palavra do Senhor veiu a mim, dizendo:</p>
+<p><b>10.</b> Toma dos que foram levados captivos: de Heldai, de Tobias, e de Jedaia (e vem n’aquelle dia, e entra na casa de Josias, filho de Sofonias), os quaes vieram de Babylonia.</p>
+<p><b>11.</b> Toma, digo, prata e oiro, e faze corôas, e põe-as na cabeça de Josué, filho de Josadac, summo sacerdote.</p>
+<p><b>12.</b> E falla-lhe, dizendo: Assim falla o Senhor dos Exercitos, dizendo: Eis aqui o homem cujo nome é o Renovo que brotará do seu logar, e edificará o templo do Senhor.</p>
+<p><b>13.</b> Elle mesmo edificará o templo do Senhor, e levará elle a gloria, e assentar-se-ha, e dominará no seu throno, e será sacerdote no seu throno, e conselho de paz haverá entre elles ambos.</p>
+<p><b>14.</b> E estas corôas serão de Helem, e de Tobias, e de Jedaia, e de Chen, filho de Sofonias, por memorial no templo do Senhor.</p>
+<p><b>15.</b> E aquelles que estão longe virão, e edificarão no templo do Senhor, e vós sabereis que o Senhor dos Exercitos me tem enviado a vós; e isto acontecerá assim, se ouvirdes mui attentos a voz do Senhor vosso Deus.</p>
+<h3>Zacharias 7</h3>
 <h4>O jejum que não agrada a Deus.</h4>
 <p><b>1.</b> Aconteceu pois, no anno quarto do rei Dario, que a palavra do Senhor veiu a Zacharias, no dia quarto do nono mez, que é chisleu.</p>
 <p><b>2.</b> Quando foram enviados á casa de Deus, Saresar, e Regemmelech, e os homens d’elle, para supplicarem o rosto do Senhor,</p>
@@ -40,8 +58,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> Assim diz o Senhor dos Exercitos: Ainda succederá que virão os povos e os habitantes de muitas cidades.</p>
 <p><b>21.</b> E os habitantes de uma irão á outra, dizendo: Vamos andando para supplicar a face do Senhor, e para buscar ao Senhor dos Exercitos; eu tambem irei.</p>
 <p><b>22.</b> Assim virão muitos povos e poderosas nações, a buscar em Jerusalem ao Senhor dos Exercitos, e a supplicar a face do Senhor.</p>
-<p><b>23.</b> Assim diz o Senhor dos Exercitos: N’aquelle dia succederá que pegarão dez homens de entre todas as linguas das nações, pegarão, digo, da aba de um homem judaico, dizendo: Iremos comvosco, porque temos ouvido que Deus está comvosco.</p>
-<h3>Zacharias 9</h3>
+<p><b>23.</b> Assim diz o Senhor dos Exercitos: N’aquelle dia succederá que pegarão dez homens de entre todas as linguas das nações, pegarão, digo, da aba de um homem judaico, dizendo: Iremos comvosco, porque temos ouvido que Deus está comvosco.</p>`,
+  297: `<h3>Zacharias 9</h3>
 <h4>O castigo de diversos povos.</h4>
 <p><b>1.</b> Carga da palavra do Senhor contra a terra de Haldrach, e Damasco será o seu repouso; porque o Senhor tem o olho sobre o homem, como sobre todas as tribus de Israel.</p>
 <p><b>2.</b> E tambem Hamath n’ella terá termo: Tyro e Sidon, ainda que seja mui sabia.</p>
@@ -59,8 +77,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> E o Senhor será visto sobre elles, e as suas frechas sairão como o relampago; e o Senhor JEHOVAH tocará buzina, e irá com os redemoinhos do sul.</p>
 <p><b>15.</b> O Senhor dos Exercitos os amparará, e comerão, depois que os tiverem sujeitado as pedras da funda: tambem beberão e farão alvoroço como de vinho; e encher-se-hão como a bacia, como os cantos do altar.</p>
 <p><b>16.</b> E o Senhor seu Deus n’aquelle dia os salvará, como ao rebanho do seu povo; porque como as pedras da corôa serão levantados na sua terra, como bandeira.</p>
-<p><b>17.</b> Porque, quão grande é a sua bondade! e quão grande é a sua formosura! o trigo fará fallar os mancebos e o mosto as donzellas.</p>`,
-  297: `<h3>Zacharias 10</h3>
+<p><b>17.</b> Porque, quão grande é a sua bondade! e quão grande é a sua formosura! o trigo fará fallar os mancebos e o mosto as donzellas.</p>
+<h3>Zacharias 10</h3>
 <h4>Promessas feitas a Israel.</h4>
 <p><b>1.</b> Pedi ao Senhor chuva no tempo da serodia: o Senhor faz relampagos, e lhes dará chuveiro de agua, e herva no campo a cada um.</p>
 <p><b>2.</b> Porque os teraphins teem fallado vaidade, e os adivinhos teem visto mentira, e fallam sonhos vãos; com vaidade consolam, por isso se foram como ovelhas, foram afflictos, porque não havia pastor.</p>
@@ -92,8 +110,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Então quebrei a minha segunda vara Conjuntadores, para romper a irmandade entre Judah e Israel.</p>
 <p><b>15.</b> E o Senhor me disse: Toma ainda para ti o instrumento de um pastor insensato.</p>
 <p><b>16.</b> Porque, eis que levantarei um pastor na terra, que não visitará as perdidas, não buscará a desgarrada, e não sarará a quebrada, nem apascentará a sã; mas comerá a carne da gorda, e lhe despedaçará as unhas.</p>
-<p><b>17.</b> Ai do pastor de nada, que abandona o rebanho; a espada cairá sobre o seu braço e sobre o seu olho direito; o seu braço sem falta se seccará, e o seu olho direito sem falta se escurecerá.</p>
-<h3>Zacharias 12</h3>
+<p><b>17.</b> Ai do pastor de nada, que abandona o rebanho; a espada cairá sobre o seu braço e sobre o seu olho direito; o seu braço sem falta se seccará, e o seu olho direito sem falta se escurecerá.</p>`,
+  298: `<h3>Zacharias 12</h3>
 <h4>A destruição dos inimigos do povo de Deus. O arrependimento e a purificação de Israel.</h4>
 <p><b>1.</b> Carga da palavra do Senhor sobre Israel: Falla o Senhor, o que estende o céu, e que funda a terra, e que forma o espirito do homem dentro n’elle.</p>
 <p><b>2.</b> Eis que eu porei a Jerusalem como um copo de tremor para todos os povos em redor, e tambem para Judah, o qual será no cerco contra Jerusalem.</p>
@@ -108,8 +126,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> N’aquelle dia será grande o pranto em Jerusalem, como o pranto de Hadadrimmon no valle de Meggiddon.</p>
 <p><b>12.</b> E a terra pranteará, cada linhagem á parte: a linhagem da casa de David, á parte, e suas mulheres, á parte, e a linhagem da casa de Nathan, á parte, e suas mulheres, á parte;</p>
 <p><b>13.</b> A linhagem da casa de Levi, á parte, e suas mulheres, á parte; a linhagem de Simei, á parte, e suas mulheres á parte.</p>
-<p><b>14.</b> Todas as mais linhagens, cada linhagem á parte, e suas mulheres á parte.</p>`,
-  298: `<h3>Zacharias 13</h3>
+<p><b>14.</b> Todas as mais linhagens, cada linhagem á parte, e suas mulheres á parte.</p>
+<h3>Zacharias 13</h3>
 <p><b>1.</b> N’aquelle dia haverá uma fonte aberta para a casa de David, e para os habitantes de Jerusalem, contra o peccado, e contra a immundicia.</p>
 <p><b>2.</b> E será n’aquelle dia, diz o Senhor dos Exercitos, que desfarei da terra os nomes dos idolos, e d’elles não se fará mais memoria; e tambem farei sair da terra os prophetas e o espirito da immundicia.</p>
 <p><b>3.</b> E será que, quando alguem prophetizar mais, seu pae e sua mãe, que o geraram, lhe dirão: Não viverás, porque fallaste mentira em nome do Senhor; e seu pae e sua mãe, que o geraram, o traspassarão quando prophetizar.</p>
@@ -141,8 +159,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E, se a familia dos egypcios, sobre os quaes não vem a chuva, não subir, nem vier, virá sobre elles a praga com que o Senhor ferirá as nações que não subirem a celebrar a festa das cabanas.</p>
 <p><b>19.</b> Este será o peccado dos egypcios e o peccado de todas as nações que não subirem a celebrar a festa das cabanas.</p>
 <p><b>20.</b> N’aquelle dia será inscripto sobre as campainhas dos cavallos: SANCTIDADE AO SENHOR; e as panellas na casa do Senhor serão como as bacias diante do altar.</p>
-<p><b>21.</b> E todas as panellas em Jerusalem e Judah serão sanctas ao Senhor dos Exercitos, e todos os que sacrificarem virão, e d’ellas tomarão, e n’ellas cozerão: e não haverá mais cananita na casa do Senhor dos Exercitos n’aquelle dia.</p>
-<h3>Malachias 1</h3>
+<p><b>21.</b> E todas as panellas em Jerusalem e Judah serão sanctas ao Senhor dos Exercitos, e todos os que sacrificarem virão, e d’ellas tomarão, e n’ellas cozerão: e não haverá mais cananita na casa do Senhor dos Exercitos n’aquelle dia.</p>`,
+  299: `<h3>Malachias 1</h3>
 <h4>A ingratidão do povo; o formalismo dos sacerdotes.</h4>
 <p><b>1.</b> Carga da palavra do Senhor contra Israel, pelo ministerio de Malachias.</p>
 <p><b>2.</b> Eu vos amei, diz o Senhor; mas vós dizeis: Em que nos amastes? Não foi Esaú irmão de Jacob? disse o Senhor; todavia amei a Jacob,</p>
@@ -157,8 +175,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>11.</b> Mas desde o nascente do sol até ao poente será grande entre as nações o meu nome; e em todo o logar se offerecerá ao meu nome incenso e uma oblação pura; porque o meu nome será grande entre as nações, diz o Senhor dos Exercitos.</p>
 <p><b>12.</b> Mas vós o profanaes, quando dizeis: A mesa do Senhor é immunda, e, quanto ao seu rendimento, sua comida é desprezivel.</p>
 <p><b>13.</b> E dizeis: Eis aqui, que canceira! e o lançastes com desprezo, diz o Senhor dos Exercitos: vós tambem offereceis o roubado, e o côxo e o enfermo, e offereceis a offerta: ser-me-ha acceito isto de vossa mão? diz o Senhor.</p>
-<p><b>14.</b> Pois maldito seja o enganoso que, tendo no seu rebanho um animal, promette e offerece ao Senhor o que é corrompido, porque eu sou grande Rei, diz o Senhor dos Exercitos, o meu nome será tremendo entre as nações.</p>`,
-  299: `<h3>Malachias 2</h3>
+<p><b>14.</b> Pois maldito seja o enganoso que, tendo no seu rebanho um animal, promette e offerece ao Senhor o que é corrompido, porque eu sou grande Rei, diz o Senhor dos Exercitos, o meu nome será tremendo entre as nações.</p>
+<h3>Malachias 2</h3>
 <p><b>1.</b> Agora pois, ó sacerdotes, este mandamento vos toca a vós.</p>
 <p><b>2.</b> Se o não ouvirdes, e se não propozerdes no coração, dar honra ao meu nome, diz o Senhor dos Exercitos, enviarei a maldição contra vós, e amaldiçoarei as vossas bençãos; e tambem já tenho maldito a cada qual d’ellas, porque vós não pondes isso no coração.</p>
 <p><b>3.</b> Eis que vos corromperei a semente, e espalharei esterco sobre os vossos rostos, o esterco das vossas festas; e com elles sereis tirados.</p>
@@ -197,15 +215,15 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>15.</b> Ora pois, nós reputamos por bemaventurados os soberbos: tambem os que obram impiedade se edificam; tambem tentam ao Senhor, e escapam.</p>
 <p><b>16.</b> Então aquelles que temem ao Senhor fallam cada um com o seu companheiro; e o Senhor attenta e ouve; e ha um memorial escripto diante d’elle, para os que temem o Senhor, e para os que se lembram do seu nome.</p>
 <p><b>17.</b> E elles serão meus, diz o Senhor dos Exercitos, n’aquelle dia que farei me serão propriedade; poupal-os-hei, como um homem poupa a seu filho, que o serve.</p>
-<p><b>18.</b> Então tornareis e vereis a differença entre o justo e o impio; entre o que serve a Deus, e o que não o serve.</p>
-<h3>Malachias 4</h3>
+<p><b>18.</b> Então tornareis e vereis a differença entre o justo e o impio; entre o que serve a Deus, e o que não o serve.</p>`,
+  300: `<h3>Malachias 4</h3>
 <p><b>1.</b> Porque eis que aquelle dia vem ardendo como o forno: todos os soberbos, e todos os que obram a impiedade, serão como a palha; e o dia que está para vir os abrazará, diz o Senhor dos Exercitos, de sorte que lhes não deixará nem raiz nem ramo.</p>
 <p><b>2.</b> Mas a vós, que temeis o meu nome, nascerá o sol da justiça, e saude trará debaixo das suas azas; e saireis, e crescereis como os bezerros do cevadouro.</p>
 <p><b>3.</b> E pizareis os impios, porque se farão cinza debaixo das plantas de vossos pés, no dia em que fizer isto, diz o Senhor dos Exercitos.</p>
 <p><b>4.</b> Lembrae-vos da lei de Moysés, meu servo, que lhe mandei em Horeb para todo o Israel, dos estatutos e juizos.</p>
 <p><b>5.</b> Eis que eu vos envio o propheta Elias, antes que venha o dia grande e terrivel do Senhor;</p>
-<p><b>6.</b> E converterá o coração dos paes aos filhos, e o coração dos filhos a seus paes; para que eu não venha, e fira a terra com maldição.</p>`,
-  300: `<h3>S. Mattheus 1</h3>
+<p><b>6.</b> E converterá o coração dos paes aos filhos, e o coração dos filhos a seus paes; para que eu não venha, e fira a terra com maldição.</p>
+<h3>S. Mattheus 1</h3>
 <h4>A genealogia de Jesus Christo.</h4>
 <p>#### (Luc. 3.23-38.)</p>
 <p><b>1.</b> Livro da geração de Jesus Christo, filho de David, filho d’Abrahão.</p>
@@ -261,28 +279,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>20.</b> Dizendo: Levanta-te, e toma o menino e sua mãe, e vae para a terra d’Israel; porque já estão mortos os que procuravam a morte do menino.</p>
 <p><b>21.</b> Então elle se levantou, e tomou o menino e sua mãe, e foi para a terra d’Israel.</p>
 <p><b>22.</b> E, ouvindo que Archelau reinava na Judea em logar de Herodes, seu pae, receiou ir para lá: mas avisado em sonho por divina revelação, foi para as partes da Galilea.</p>
-<p><b>23.</b> E chegou, e habitou n’uma cidade chamada Nazareth, para que se cumprisse o que fôra dito pelos prophetas: Que se chamará Nazareno.</p>
-<h3>S. Mattheus 3</h3>
-<h4>João Baptista.</h4>
-<p>#### (Mar. 1.1-8. Luc. 3.1-18. João 1.6-8, 19-36.)</p>
-<p>[Anno Domini 26]</p>
-<p><b>1.</b> E, n’aquelles dias, appareceu João Baptista prégando no deserto da Judea,</p>
-<p><b>2.</b> E dizendo: Arrependei-vos, porque é chegado o reino dos céus;</p>
-<p><b>3.</b> Porque é este o annunciado pelo propheta Isaias, que disse: Voz do que clama no deserto: preparae o caminho do Senhor, endireitae as suas veredas.</p>
-<p><b>4.</b> E este João tinha o seu vestido de pellos de camelo, e um cinto de coiro em torno de seus lombos; e alimentava-se de gafanhotos e mel silvestre.</p>
-<p><b>5.</b> Então ia ter com elle Jerusalem, e toda a Judea, e toda a provincia adjacente ao Jordão,</p>
-<p><b>6.</b> E eram por elle baptizados no rio Jordão, confessando os seus peccados.</p>
-<p><b>7.</b> E, vendo elle muitos dos phariseos e dos sadduceos, que vinham ao seu baptismo, dizia-lhes: Raça de viboras, quem vos ensinou a fugir da ira futura?</p>
-<p><b>8.</b> Produzi pois fructos dignos de arrependimento;</p>
-<p><b>9.</b> E não presumaes de vós mesuros, dizendo: Temos por pae a Abrahão; porque eu vos digo que mesmo d’estas pedras Deus pode suscitar filhos a Abrahão.</p>
-<p><b>10.</b> E tambem agora está posto o machado á raiz das arvores; toda a arvore, pois, que não produz bom fructo, é cortada e lançada no fogo.</p>
-<p><b>11.</b> E eu, em verdade, vos baptizo com agua, para o arrependimento; mas aquelle que vem após mim, é mais poderoso do que eu; cujas alparcas não sou digno de levar; elle vos baptizará com o Espirito Sancto, e com fogo.</p>
-<p><b>12.</b> Em sua mão tem a pá, e limpará a sua eira, e recolherá no celleiro o seu trigo, e queimará a palha com fogo que nunca se apagará.</p>
-<h4>O baptismo de Jesus.</h4>
-<p>#### (Mar. 1.9-11. Luc. 3.21, 22. João 1.32-34.)</p>
-<p><b>13.</b> Então veiu Jesus da Galilea a João, junto do Jordão, para ser baptizado por elle,</p>
-<p><b>14.</b> João oppunha-se-lhe, porém, dizendo: Eu careço de ser baptizado por ti, e vens tu a mim?</p>
-<p><b>15.</b> Jesus, porém, respondendo, disse-lhe: Deixa por agora, porque assim nos convem cumprir toda a justiça. Então elle o deixou.</p>
-<p><b>16.</b> E, sendo Jesus baptizado, saiu logo da agua, e eis-que se lhe abriram os céus, e viu o Espirito de Deus descendo como pomba e vindo sobre elle.</p>
-<p><b>17.</b> E eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me comprazo.</p>`
+<p><b>23.</b> E chegou, e habitou n’uma cidade chamada Nazareth, para que se cumprisse o que fôra dito pelos prophetas: Que se chamará Nazareno.</p>`
 });
