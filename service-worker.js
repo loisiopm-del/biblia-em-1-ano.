@@ -1,4 +1,4 @@
-const CACHE="biblia-em-1-ano-shell-v47";
+const CACHE="biblia-em-1-ano-shell-v48";
 const FILES=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./bible-text-001-025.js","./bible-text-026-050.js","./bible-text-051-075.js","./bible-text-076-100.js","./bible-text-101-125.js","./bible-text-126-150.js","./bible-text-151-155.js","./icon.svg"];
 self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener("activate",event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
