@@ -12539,5 +12539,294 @@ window.BIBLE_READINGS = {
 <p><b>25.</b> E alegraram-se, toda a congregação de Judah, e os sacerdotes, e os levitas,  toda a congregação de todos os que vieram de Israel; como tambem os estrangeiros que vieram da terra de Israel e os que habitavam em Judah.</p>
 <p><b>26.</b> E houve grande alegria em Jerusalem; porque desde os dias de Salomão, filho de David, rei de Israel, tal não houve em Jerusalem.</p>
 <p><b>27.</b> Então os sacerdotes, os levitas, se levantaram  e abençoaram o povo; e a sua voz foi ouvida: porque a sua oração chegou até á sua sancta habitação, aos céus.</p>
+  `,
+  123: `
+<h3>2 Crônicas 31</h3>
+<p><b>1.</b> E acabando tudo isto, todos os israelitas que ali se acharam sairam ás cidades de Judah e quebraram  as estatuas  cortaram os bosques, e derribaram os altos e altares por toda Judah e Benjamin, como tambem em Ephraim e Manasseh, até que tudo destruiram: então tornaram todos os filhos de Israel, cada um para sua possessão, para as cidades d’elles.</p>
+<h4>Ezequias regula as turmas dos sacerdotes e levitas.</h4>
+<p><b>2.</b> E estabeleceu  Ezequias as turmas dos sacerdotes e levitas, segundo as suas turmas, a cada um segundo o seu ministerio; aos sacerdotes e levitas  para o holocausto e para as offertas pacificas; para ministrarem, e louvarem, e cantarem, ás portas dos arraiaes do Senhor.</p>
+<p><b>3.</b> Tambem estabeleceu a parte da fazenda do rei para os holocaustos; para os holocaustos da manhã e da tarde, e para os holocaustos dos sabbados, e das luas novas, e das solemnidades: como está escripto na  lei do Senhor.</p>
+<p><b>4.</b> E ordenou ao povo, aos moradores de  Jerusalem, que dessem a parte dos sacerdotes e levitas; para que se podessem esforçar na lei do Senhor.</p>
+<p><b>5.</b> E, depois que este dito se divulgou,  os filhos de Israel trouxeram muitas primicias de trigo, mosto, e azeite, e mel, e de toda a novidade do campo: tambem os dizimos de tudo trouxeram em abundancia.</p>
+<p><b>6.</b> E aos filhos de Israel e de Judah, que habitavam na cidade de Judah tambem trouxeram dizimos das vaccas e das ovelhas, e dizimos das coisas sagradas que foram  consagradas ao Senhor seu Deus: e fizeram muitos montões.</p>
+<p><b>7.</b> No terceiro mez começaram a fazer os primeiros montões: e no setimo mez acabaram.</p>
+<p><b>8.</b> Vindo pois Ezequias e os principes, e vendo aquelles montões, bemdisseram ao Senhor e ao seu povo Israel.</p>
+<p><b>9.</b> E perguntou Ezequias aos sacerdotes e aos levitas ácerca d’aquelles montões.</p>
+<p><b>10.</b> E Azarias, o summo sacerdote da casa de Zadok, lhe fallou, dizendo: Desde  que esta offerta se começou a trazer á casa do Senhor, houve que comer e de que se fartar, e ainda sobejo em abundancia; porque o Senhor bemdisse ao seu povo, e sobejou esta abastança.</p>
+<p><b>11.</b> Então disse Ezequias que se preparassem camaras na casa do Senhor, e as prepararam.</p>
+<p><b>12.</b> Ali metteram fielmente as offertas, e os dizimos, e as coisas consagradas: e tinha cargo d’isto Conanias,  o levita maioral, e Simei, seu irmão, o segundo.</p>
+<p><b>13.</b> E Jehiel, e Azarias, e Nahath, e Asahel, e Jerimoth, e Jozabad, e Eliel, e Ismachias, e Mahath, e Benaias, eram superintendentes debaixo da mão de Conanias e Simei seu irmão, por mandado do rei Ezequias, e de Azarias, maioral da casa de Deus.</p>
+<p><b>14.</b> E Kore filho de Jimna, o levita, porteiro da banda do oriente, tinha cargo das offertas voluntarias de Deus, para distribuir as offertas alçadas do Senhor e as coisas sanctissimas.</p>
+<p><b>15.</b> E  debaixo das suas ordens estavam Eden, e Miniamin, e Jesua, e Semaias, Amorias, e Sechanias, nas cidades  dos sacerdotes, para distribuirem com fidelidade a seus irmãos, segundo as suas turmas, tanto aos pequenos como aos grandes;</p>
+<p><b>16.</b> Além dos que estavam contados pelas genealogias dos machos, da edade de tres annos e d’ahi para cima; a todos os que entravam na casa do Senhor, para a obra de cada dia no seu dia, pelo seu ministerio  nas suas guardas, segundo as suas turmas.</p>
+<p><b>17.</b> E os que estavam contados pelas genealogias dos sacerdotes, segundo a casa de seus paes; como tambem os levitas, da edade de vinte annos  e d’ahi para cima, nas suas guardas, segundo as suas turmas:</p>
+<p><b>18.</b> Como tambem conforme ás genealogias, com todas as suas creanças, suas mulheres, e seus filhos, e suas filhas, por toda a congregação: porque com fidelidade estes se sanctificavam nas coisas consagradas.</p>
+<p><b>19.</b> Tambem d’entre os filhos d’Aarão havia  sacerdotes nos campos dos arrabaldes das suas cidades, em cada cidade, homens que foram contados pelos seus nomes para distribuirem as porções a todo o macho entre os sacerdotes e a todos os que estavam contados pelas genealogias entre os levitas.</p>
+<p><b>20.</b> E assim fez Ezequias em todo o Judah: e fez  o que era bom, e recto, e verdadeiro, perante o Senhor seu Deus.</p>
+<p><b>21.</b> E em toda a obra que começou no serviço da casa de Deus, e na lei, e nos mandamentos, para buscar a seu Deus, com todo o seu coração o fez, e prosperou.</p>
+<h3>2 Crônicas 32</h3>
+<h4>Sennaquerib invade Judah, e Deus destroe o seu exercito.</h4>
+<p><b>1.</b> Depois  d’estas coisas e d’esta fidelidade, veiu Sennaquerib, rei d’Assyria, e entrou em Judah, e acampou-se contra as cidades fortes, e intentou separal-as para si.</p>
+<p><b>2.</b> Vendo pois Ezequias que Sennaquerib vinha, e que o seu rosto se dirigia á guerra contra Jerusalem,</p>
+<p><b>3.</b> Teve conselho com os seus principes e os seus varões, para que se tapassem as fontes das aguas que havia fóra da cidade: e elles o ajudaram.</p>
+<p><b>4.</b> Porque muito povo se ajuntou, que tapou todas as fontes, como tambem o ribeiro que se estendia pelo meio da terra, dizendo: Porque viriam os reis d’Assyria, e achariam tantas aguas?</p>
+<p><b>5.</b> E elle  se fortificou, e edificou todo o muro quebrado até ás torres, e levantou o outro muro para fóra; e fortificou a  Millo na cidade de David, e fez armas e escudos em abundancia.</p>
+<p><b>6.</b> E poz officiaes de guerra sobre o povo, e ajuntou-os a si na praça da porta da cidade, e fallou-lhes ao coração, dizendo:</p>
+<p><b>7.</b> Esforçae-vos,  e tende bom animo; não temaes, nem vos espanteis, por causa do rei d’Assyria, nem por causa de toda a multidão que está com elle,  porque ha um maior comnosco do que com elle.</p>
+<p><b>8.</b> Com elle está  o braço de carne, mas comnosco o Senhor nosso Deus, para nos ajudar, e para guerrear nossas guerras. E o povo descançou nas palavras d’Ezequias, rei de Judah.</p>
+<p><b>9.</b> Depois  d’isto Sennaquerib, rei d’Assyria, enviou os seus servos a Jerusalem (elle porém estava diante de Lachis, com todo o seu dominio), a Ezequias, rei de Judah, e a todo o Judah que estava em Jerusalem, dizendo:</p>
+<p><b>10.</b> Assim  diz Sennaquerib, rei d’Assyria: Em que confiaes vós, que vos ficaes na fortaleza em Jerusalem?</p>
+<p><b>11.</b> Porventura não vos incita Ezequias, para morrerdes á fome e á sede, dizendo: O Senhor nosso  Deus nos livrará das mãos do rei d’Assyria?</p>
+<p><b>12.</b> Não  é Ezequias o mesmo que tirou os seus altos e os seus altares, e fallou a Judah e a Jerusalem, dizendo: Diante do unico altar vos prostrareis, e sobre elle queimareis incenso?</p>
+<p><b>13.</b> Não sabeis vós o que eu e meus paes fizemos a todos os povos das terras?  porventura poderam de qualquer maneira os deuses das nações d’aquellas terras livrar a sua terra da minha mão?</p>
+<p><b>14.</b> Qual é, de todos os deuses d’aquellas nações que meus paes destruiram, que podesse livrar o seu povo da minha mão, para que vosso Deus vos possa livrar da minha mão?</p>
+<p><b>15.</b> Agora, pois, não vos engane  Ezequias, nem vos incite assim, nem lhe deis credito; porque nenhum deus de nação alguma, nem de reino algum, pode livrar o seu povo da minha mão, nem da mão de meus paes: quanto menos vos poderá livrar o vosso Deus da minha mão?</p>
+<p><b>16.</b> Tambem seus servos fallaram ainda mais contra o Senhor Deus, e contra Ezequias, o seu servo.</p>
+<p><b>17.</b> Escreveu  tambem cartas, para blasphemar do Senhor Deus d’Israel, e para fallar contra elle, dizendo: Assim como os deuses das nações das terras não livraram o seu povo da minha mão, assim tambem o Deus d’Ezequias não livrará o seu povo da minha mão.</p>
+<p><b>18.</b> E  clamaram em alta voz em judaico contra o povo de Jerusalem, que estava em cima do muro, para os atemorisarem e os perturbarem, para que tomassem a cidade.</p>
+<p><b>19.</b> E fallaram do Deus de Jerusalem, como dos deuses dos povos da  terra, obras das mãos dos homens.</p>
+<p><b>20.</b> Porém o rei Ezequias e o propheta Isaias, filho d’Amós,  oraram contra isso, e clamaram ao céu.</p>
+<p><b>21.</b> Então o Senhor  enviou um anjo que destruiu a todos os varões valentes, e os principes, e os chefes no arraial do rei d’Assyria: e tornou com vergonha de rosto á sua terra: e, entrando na casa de seu deus, os mesmos que sairam das suas entranhas, o mataram ali á espada.</p>
+<p><b>22.</b> Assim livrou o Senhor a Ezequias, e aos moradores de Jerusalem, da mão de Sennaquerib, rei d’Assyria, e da mão de todos: e de todos os lados os guiou.</p>
+<p><b>23.</b> E muitos traziam presentes a Jerusalem ao Senhor, e coisas preciosissimas a  Ezequias, rei de Judah, de modo que depois d’isto foi exaltado perante os olhos de todas as nações.</p>
+<h4>Doença e morte de Ezequias.</h4>
+<p><b>24.</b> N’aquelles dias Ezequias adoeceu  de morte; e orou ao Senhor, o qual lhe fallou, e lhe deu um  signal.</p>
+<p><b>25.</b> Mas não  correspondeu Ezequias ao beneficio que se lhe fez; porque o seu coração se exaltou; pelo que veiu grande indignação sobre elle, e sobre Judah e Jerusalem.</p>
+<p><b>26.</b> Ezequias, porém, se humilhou pela exaltação do seu coração, elle e os habitantes de Jerusalem: e a grande indignação do Senhor não veiu sobre elles, nos dias de Ezequias.</p>
+<p><b>27.</b> E teve Ezequias riquezas e gloria em grande abundancia: e fez-se thesouros de prata, e de oiro, e de pedras preciosas, e de especiarias, e d’escudos, e de todo o aviamento que se podia desejar.</p>
+<p><b>28.</b> Tambem armazens para a colheita do trigo, e do mosto, e do azeite; e estrebarias para toda a casta d’animaes, e curraes para os rebanhos.</p>
+<p><b>29.</b> Fez-se tambem cidades, e possessões d’ovelhas e vaccas em abundancia: porque Deus lhe tinha  dado muitissima fazenda.</p>
+<p><b>30.</b> Tambem  o mesmo Ezequias tapou o manancial superior das aguas de Gihon, e as fez correr por baixo para o occidente da cidade de David: porque Ezequias prosperou em toda a sua obra.</p>
+<p><b>31.</b> Comtudo, no negocio dos embaixadores dos principes de Babylonia, que foram enviados a  elle, a perguntarem ácerca do prodigio que se fez n’aquella terra, Deus o desamparou, para tental-o, para saber tudo o que havia no seu coração.</p>
+<p><b>32.</b> Quanto ao resto dos successos d’Ezequias, e as suas beneficencias, eis que estão escriptos na visão  do propheta Isaias, filho d’Amós, e no livro dos reis de Judah e d’Israel.</p>
+<p><b>33.</b> E dormiu  Ezequias com seus paes, e o sepultaram no mais alto dos sepulchros dos filhos de David; e todo o Judah e os habitantes de Jerusalem lhe fizeram honras  na sua morte: e Manasses, seu filho, reinou em seu logar.</p>
+<h3>2 Crônicas 33</h3>
+<h4>A idolatria de Manassés.</h4>
+<p><b>1.</b> Tinha Manasses  doze annos d’edade, quando começou a reinar, e cincoenta e cinco annos reinou em Jerusalem.</p>
+<p><b>2.</b> E fez o que era mal aos olhos do Senhor, conforme ás abominações dos gentios que o Senhor lançara fóra de diante dos filhos d’Israel.</p>
+<p><b>3.</b> Porque tornou a edificar os altos que Ezequias, seu pae, tinha derribado; e levantou altares a Baalim, e fez bosques, e prostrou-se diante de todo o exercito dos céus, e o serviu.</p>
+<p><b>4.</b> E edificou altares na casa do Senhor, da qual o Senhor tinha dito:  Em Jerusalem estará o meu nome eternamente.</p>
+<p><b>5.</b> Edificou altares a todo o exercito dos céus, em ambos os pateos da casa do Senhor.</p>
+<p><b>6.</b> Fez elle  tambem passar seus filhos pelo fogo no valle do filho de Hinnom, e usou d’adivinhações e d’agoiros, e de feitiçarias, e ordenou adivinhos e encantadores: e fez muitissimo mal aos olhos do Senhor, para o provocar á ira.</p>
+<p><b>7.</b> Tambem poz  uma imagem esculpida, o idolo que tinha feito, na casa de Deus, da qual Deus tinha dito a David e a Salomão seu filho: N’esta casa, em Jerusalem, que escolhi de todas as tribus d’Israel, porei eu o meu nome para sempre;</p>
+<p><b>8.</b> E nunca mais  removerei o pé d’Israel da terra que ordenei a vossos paes; comtanto que tenham cuidado de fazer tudo o que eu lhes ordenei, conforme a toda a lei, e estatutos, e juizos, dados pela mão de Moysés.</p>
+<p><b>9.</b> E Manasses tanto fez errar a Judah e aos moradores de Jerusalem, que fizeram peior do que as nações que o Senhor tinha destruido de diante dos filhos d’Israel.</p>
+<p><b>10.</b> E fallou o Senhor a Manasses e ao seu povo, porém não deram ouvidos.</p>
+<h4>O captiveiro de Manasses, sua oração e morte.</h4>
+<p><b>11.</b> Pelo  que o Senhor trouxe sobre elles os principes do exercito do rei d’Assyria, os quaes prenderam a Manasses entre os espinhaes; e o amarraram com cadeias, e o levaram a Babylonia.</p>
+<p><b>12.</b> E elle, angustiado, orou devéras ao Senhor seu Deus, e humilhou-se muito perante o Deus de seus paes;</p>
+<p><b>13.</b> E lhe fez oração, e Deus se aplacou para com elle, e ouviu a sua supplica, e o tornou a trazer a Jerusalem, ao seu reino: então conheceu Manasses que o Senhor era Deus.</p>
+<p><b>14.</b> E depois d’isto edificou o muro de fóra da cidade de David, ao occidente de Gihon, no valle, e á entrada da porta do peixe, e á roda, até Ophel, e o levantou mui alto: tambem poz officiaes valentes em todas as cidades fortes de Judah.</p>
+<p><b>15.</b> E tirou da casa do Senhor os deuses estranhos e o idolo, como tambem todos os altares que tinha edificado no monte da casa do Senhor, e em Jerusalem, e os lançou fóra da cidade.</p>
+<p><b>16.</b> E reparou o altar do Senhor, e offereceu sobre elle offertas pacificas e de louvor: e mandou a Judah que servissem ao Senhor Deus d’Israel.</p>
+<p><b>17.</b> Mas ainda  o povo sacrificava nos altos, mas sómente ao Senhor seu Deus.</p>
+<p><b>18.</b> O resto pois dos successos de Manasses, e a sua oração ao seu Deus, e as palavras dos videntes que lhe fallaram no nome do Senhor, Deus d’Israel, eis que estão nos successos dos reis d’Israel.</p>
+<p><b>19.</b> E a sua oração, e como Deus se aplacou para com elle, e todo o seu peccado, e a sua transgressão, e os logares onde edificou altos, e poz bosques e imagens d’esculptura, antes que se humilhasse, eis que está escripto nos livros dos videntes.</p>
+<p><b>20.</b> E dormiu  Manasses com seus paes, e o sepultaram em sua casa; Amon, seu filho, reinou em seu logar.</p>
+<h4>O reinado de Amon e a sua impiedade.</h4>
+<p><b>21.</b> Era Amon  de edade de vinte e dois annos, quando começou a reinar, e dois annos reinou em Jerusalem.</p>
+<p><b>22.</b> E fez o que era mal aos olhos do Senhor, como  havia feito Manasses, seu pae; porque Amon sacrificou a todas as imagens d’esculptura que Manasses, seu pae, tinha feito, e as serviu.</p>
+<p><b>23.</b> Mas não se humilhou perante o Senhor, como Manasses, seu pae, se humilhara: antes multiplicou Amon os seus delictos.</p>
+<p><b>24.</b> E conspiraram  contra elle os seus servos, e o mataram em sua casa.</p>
+<p><b>25.</b> Porém o povo da terra feriu a todos quantos conspiraram contra o rei Amon: e o povo da terra fez reinar em seu logar a Josias, seu filho.</p>
+  `,
+  124: `
+<h3>2 Crônicas 34</h3>
+<h4>Josias abole a idolatria.</h4>
+<p><b>1.</b> Tinha Josias  oito annos quando começou a reinar, e trinta e um annos reinou em Jerusalem.</p>
+<p><b>2.</b> E fez o que era recto aos olhos do Senhor: e andou nos caminhos de David, seu pae, sem se desviar d’elles nem para a direita nem para a esquerda.</p>
+<p><b>3.</b> Porque no oitavo anno do seu reinado, sendo ainda moço, começou  a buscar o Deus de David, seu pae; e no duodecimo anno começou a purificar  a Judah e a Jerusalem, dos altos, e dos bosques, e das imagens d’esculptura e de fundição.</p>
+<p><b>4.</b> E derribaram  perante elle os altares de Baalim; e cortou as imagens do sol, que estavam acima d’elles: e os bosques, e as imagens d’esculptura e de fundição quebrou e reduziu a pó, e o espargiu  sobre as sepulturas dos que lhes tinham sacrificado.</p>
+<p><b>5.</b> E os ossos  dos sacerdotes queimou sobre os seus altares: e purificou a Judah e a Jerusalem.</p>
+<p><b>6.</b> O mesmo fez nas cidades de Manasseh, e d’Ephraim, e de Simeão, e ainda até Naphtali; em seus logares ao redor, assolados.</p>
+<p><b>7.</b> E, tendo derribado os altares, e os bosques, e as  imagens de esculptura, até reduzil-os a pó, e tendo cortado todas as imagens do sol em toda a terra d’Israel, então voltou para Jerusalem.</p>
+<h4>Josias repara o templo. Hilkias acha o livro da lei.</h4>
+<p><b>8.</b> E no anno  decimo oitavo do seu reinado, havendo já purificado a terra e a casa, enviou a Saphan, filho d’Asalias, e a Maaseias, maioral da cidade, e a Joah, filho de Joachaz, registrador, para repararem a casa do Senhor, seu Deus.</p>
+<p><b>9.</b> E vieram a Hilkias, summo sacerdote, e deram  o dinheiro que se tinha trazido á casa do Senhor, e que os levitas que guardavam o umbral tinham colligido da mão de Manasseh, e d’Ephraim, e de todo o resto de Israel, como tambem de todo o Judah e Benjamin: e voltaram para Jerusalem.</p>
+<p><b>10.</b> E o deram na mão dos que tinham cargo da obra, e superintendiam sobre a casa do Senhor: e estes o deram aos que faziam a obra, e trabalhavam na casa do Senhor, para concertarem e repararem a casa.</p>
+<p><b>11.</b> E o deram aos mestres da obra, e aos edificadores, para comprarem pedras lavradas, e madeira para as junturas: e para sobradarem as casas que os reis de Judah tinham destruido.</p>
+<p><b>12.</b> E estes homens trabalhavam fielmente na obra; e os superintendentes sobre elles eram: Johath e Obadias, levitas, dos filhos de Merari, como tambem Zacharias e Mesullam, dos filhos dos kohathitas, para avançarem a obra: estes levitas todos eram entendidos em instrumentos de musica.</p>
+<p><b>13.</b> Estavam tambem sobre os carregadores e os inspectores de todos os que trabalhavam em alguma obra; e d’entre os  levitas eram os escrivães, e os officiaes e os porteiros.</p>
+<p><b>14.</b> E, tirando elles o dinheiro que se tinha trazido á casa do Senhor, Hilkias, o sacerdote, achou o  livro da lei do Senhor, dada pela mão de Moysés.</p>
+<p><b>15.</b> E Hilkias respondeu, e disse a Saphan, o escrivão: Achei o livro da lei na casa do Senhor. E Hilkias deu o livro a Saphan.</p>
+<p><b>16.</b> E Saphan levou o livro ao rei, e deu conta tambem ao rei, dizendo: Teus servos fazem tudo quanto se lhes encommendou.</p>
+<p><b>17.</b> E ajuntaram o dinheiro que se achou na casa do Senhor, e o deram na mão dos superintendentes e na mão dos que faziam a obra.</p>
+<p><b>18.</b> De mais d’isto, Saphan, o escrivão, fez saber ao rei, dizendo: O sacerdote Hilkias me deu um livro. E Saphan leu n’elle perante o rei.</p>
+<p><b>19.</b> Succedeu pois que, ouvindo o rei as palavras da lei, rasgou os seus vestidos.</p>
+<p><b>20.</b> E o rei mandou a Hilkias, e a Ahikam, filho de Saphan, e a Abdon, filho de Micah, e a Saphan, o escrivão, e a Asaias, ministro do rei, dizendo:</p>
+<p><b>21.</b> Ide, consultae ao Senhor por mim, e pelo que fica de resto em Israel e em Judah, sobre as palavras d’este livro que se achou; porque grande é o furor do Senhor, que se derramou sobre nós; porquanto nossos paes não guardaram a palavra do Senhor, para fazerem conforme a tudo quanto está escripto n’este livro.</p>
+<h4>Hulda a prophetiza prediz a ruina de Jerusalem.</h4>
+<p><b>22.</b> Então Hilkias, e os enviados do rei, foram ter com a prophetiza Hulda, mulher de Sallum, filho de Tokhath,  filho d’Hasra, guarda dos vestimentos (e habitava ella em Jerusalem na segunda parte); e fallaram-lhe segundo isto,</p>
+<p><b>23.</b> E ella lhes disse: Assim diz o Senhor, Deus d’Israel: Dizei ao homem que vos enviou a mim:</p>
+<p><b>24.</b> Assim diz o Senhor: Eis que trarei mal sobre este logar, e sobre os seus habitantes, a saber: todas as maldições que estão escriptas no livro que se leu perante o rei de Judah.</p>
+<p><b>25.</b> Porque me deixaram, e queimaram incenso perante outros deuses, para me provocarem á ira com toda a obra das suas mãos; portanto o meu furor se derramou sobre este logar, e não se apagará.</p>
+<p><b>26.</b> Porém ao rei de Judah, que vos enviou a consultar ao Senhor, assim lhe direis: Assim diz o Senhor, Deus d’Israel, quanto ás palavras que ouviste:</p>
+<p><b>27.</b> Porquanto o teu coração se enterneceu, e te humilhaste perante Deus, ouvindo as suas palavras contra este logar, e contra os seus habitantes, e te humilhaste perante mim, e rasgaste os teus vestidos, e choraste perante mim, tambem eu te tenho ouvido, diz o Senhor.</p>
+<p><b>28.</b> Eis que te ajuntarei a teus paes, e tu serás recolhido ao teu sepulchro em paz, e os teus olhos não verão todo este mal que hei de trazer sobre este logar e sobre os seus habitantes. E tornaram com esta resposta ao rei.</p>
+<p><b>29.</b> Então enviou o rei,  e ajuntou a todos os anciãos de Judah e Jerusalem.</p>
+<p><b>30.</b> E o rei subiu á casa do Senhor, com todos os homens de Judah, e os habitantes de Jerusalem, e os sacerdotes, e os levitas, e todo o povo, desde o maior até ao mais pequeno: e elle leu aos ouvidos d’elles todas as palavras do livro do concerto, que se tinha achado na casa do Senhor.</p>
+<p><b>31.</b> E poz-se  o rei em pé em seu logar, e fez concerto perante o Senhor, para andar após o Senhor, e para guardar os seus mandamentos, e os seus testemunhos, e os seus estatutos, com todo o seu coração, e com toda a sua alma, fazendo as palavras do concerto, que estão escriptas n’aquelle livro.</p>
+<p><b>32.</b> E fez estar em pé a todos quantos se acharam em Jerusalem e em Benjamin; e os habitantes de Jerusalem fizeram conforme ao concerto de Deus, do Deus de seus paes.</p>
+<p><b>33.</b> E Josias tirou  todas as abominações de todas as terras que eram dos filhos d’Israel; e a todos quantos se acharam em Israel obrigou a que com tal culto servissem ao Senhor seu Deus:  todos os seus dias não se desviaram d’após o Senhor, Deus de seus paes.</p>
+<h3>2 Crônicas 35</h3>
+<h4>A celebração da paschoa em Jerusalem.</h4>
+<p><b>1.</b> Então Josias  celebrou a paschoa ao Senhor em Jerusalem: e mataram o cordeiro da paschoa no decimo quarto dia do mez primeiro.</p>
+<p><b>2.</b> E estabeleceu  os sacerdotes nas suas guardas, e os animou ao ministerio da casa do Senhor.</p>
+<p><b>3.</b> E disse aos levitas  que ensinavam a todo o Israel e estavam consagrados ao Senhor: Ponde a arca sagrada na casa que  edificou Salomão, filho de David, rei d’Israel; não tereis mais este cargo aos hombros: agora servi ao Senhor vosso Deus, e ao seu povo Israel.</p>
+<p><b>4.</b> E preparae-vos segundo as casas de vossos paes,  segundo as vossas turmas, conforme á prescripção de David rei d’Israel, e conforme á prescripção de Salomão, seu filho.</p>
+<p><b>5.</b> E estae no sanctuario segundo as divisões das casas paternas de vossos irmãos, os filhos do povo; e haja para cada um uma porção das casas paternas dos levitas.</p>
+<p><b>6.</b> E sacrificae a paschoa: e sanctificae-vos,  e preparae-a para vossos irmãos, fazendo conforme á palavra do Senhor, dada pela mão de Moysés.</p>
+<p><b>7.</b> E apresentou  Josias, aos filhos do povo, cordeiros e cabritos do rebanho, todos para os sacrificios da paschoa, por todo o que ali se achou, em numero de trinta mil, e de bois tres mil: isto era da fazenda do rei.</p>
+<p><b>8.</b> Tambem apresentaram os seus principes offertas voluntarias ao povo, aos sacerdotes e aos levitas: Hilkias, e Zacharias, e Jehiel, maioral da casa de Deus, deram aos sacerdotes para os sacrificios da paschoa duas mil e seiscentas rezes de gado miudo, e trezentos bois.</p>
+<p><b>9.</b> E Conanias, e Semaias, e Nathanael, seus irmãos, como tambem Hasabias, e Jeiel, e Jozabad, maioraes dos levitas, apresentaram aos levitas, para os sacrificios da paschoa, cinco mil rezes de gado miudo, e quinhentos bois.</p>
+<p><b>10.</b> Assim se preparou  o serviço: e pozeram-se os sacerdotes nos seus postos, e os levitas nas suas turmas, conforme ao mandado do rei.</p>
+<p><b>11.</b> Então sacrificaram a paschoa:  e os sacerdotes espargiam o sangue recebido das suas mãos, e os levitas esfollavam as rezes.</p>
+<p><b>12.</b> E pozeram de parte os holocaustos para os darem aos filhos do povo, segundo as divisões das casas paternas, para o offerecerem ao Senhor,  como está escripto no livro de Moysés: e assim fizeram com os bois.</p>
+<p><b>13.</b> E assaram  a paschoa no fogo, segundo o rito: e as offertas sagradas cozeram em panellas, e em caldeiras e em sertãs; e promptamente as repartiram entre todo o povo.</p>
+<p><b>14.</b> Depois prepararam para si e para os sacerdotes; porque os sacerdotes, filhos d’Aarão, se occuparam até á noite com o sacrificio dos holocaustos e da gordura; pelo que os levitas prepararam para si e para os sacerdotes, filhos d’Aarão.</p>
+<p><b>15.</b> E os cantores, filhos d’Asaph, estavam no seu posto, segundo o mandado  de David, e d’Asaph, e d’Heman, e de Jeduthun, vidente do rei, como tambem os porteiros  a cada porta; não necessitaram de se desviarem do seu ministerio; porquanto seus irmãos, os levitas, preparavam para elles.</p>
+<p><b>16.</b> Assim se estabeleceu todo o serviço do Senhor n’aquelle dia, para celebrar a paschoa, e sacrificar holocaustos sobre o altar do Senhor, segundo o mandado do rei Josias.</p>
+<p><b>17.</b> E os filhos d’Israel que ali se acharam celebraram a paschoa n’aquelle tempo, e a festa dos  pães asmos, sete dias.</p>
+<p><b>18.</b> Nunca  pois se celebrou tal paschoa em Israel, desde os dias do propheta Samuel: nem nenhuns reis d’Israel celebraram tal paschoa como a que celebrou Josias com os sacerdotes, e levitas, e todo o Judah e Israel, que ali se acharam, e os habitantes de Jerusalem.</p>
+<p><b>19.</b> No anno decimo oitavo do reinado de Josias se celebrou esta paschoa.</p>
+<h4>Josias provoca o rei do Egypto e é morto.</h4>
+<p><b>20.</b> Depois  de tudo isto, havendo Josias já preparado  a casa, subiu Necho, rei do Egypto, para guerrear contra Carchemis, junto ao Euphrates: e Josias lhe saiu ao encontro.</p>
+<p><b>21.</b> Então elle lhe mandou mensageiros, dizendo: Que tenho eu que fazer comtigo, rei de Judah? quanto a ti, contra ti não venho hoje, senão contra a casa que me faz guerra; e disse Deus que me apressasse: guarda-te de te oppores a Deus, que é comigo, para que não te destrua.</p>
+<p><b>22.</b> Porém Josias não virou d’elle o seu rosto, antes se  disfarçou, para pelejar com elle; e não deu ouvidos ás palavras de Necho, que sairam da bocca de Deus; antes veiu pelejar no valle de Megiddo.</p>
+<p><b>23.</b> E os frecheiros atiraram ao rei Josias: então o rei disse a seus servos: Tirae-me d’aqui, porque estou gravemente ferido.</p>
+<p><b>24.</b> E seus servos  o tiraram do carro, e o levaram no carro segundo que tinha, e o trouxeram a Jerusalem; e morreu, e o sepultaram nos sepulchros de seus paes: e todo  o Judah e Jerusalem tomaram luto por Josias.</p>
+<p><b>25.</b> E Jeremias fez uma  lamentação sobre Josias; e todos os cantores e cantoras fallaram de Josias nas suas lamentações, até ao dia d’hoje; porque as deram por estatuto em Israel; e eis que estão escriptas nas lamentações.</p>
+<p><b>26.</b> Quanto ao mais dos successos de Josias, e as suas beneficencias, conforme está escripto na lei do Senhor,</p>
+<p><b>27.</b> E os seus successos, tanto os primeiros como os ultimos, eis que estão escriptos no livro dos reis d’Israel e de Judah.</p>
+<h3>2 Crônicas 36</h3>
+<h4>Joachaz é levado captivo para o Egypto.</h4>
+<p><b>1.</b> Então o povo  da terra tomou a Joachaz, filho de Josias, e o fizeram rei em logar de seu pae, em Jerusalem.</p>
+<p><b>2.</b> Era Joachaz da edade de vinte e tres annos, quando começou a reinar: e tres mezes reinou em Jerusalem.</p>
+<p><b>3.</b> Porque o rei do Egypto o depoz em Jerusalem: e condemnou a terra á contribuição de cem talentos de prata e um talento de oiro.</p>
+<p><b>4.</b> E o rei do Egypto poz a Eliakim, seu irmão, rei sobre Judah e Jerusalem, e mudou-lhe o nome em Joaquim: mas a seu irmão Joachaz tomou Necho, e levou-o para o Egypto.</p>
+<h4>Joaquim reina.</h4>
+<p><b>5.</b> Era Joaquim  de vinte e cinco annos d’edade, quando começou a reinar: e onze annos reinou em Jerusalem: e fez o que era mau aos olhos do Senhor seu Deus.</p>
+<p><b>6.</b> Subiu pois contra  elle Nabucodonosor, rei de Babylonia, e o amarrou com  cadeias, para o levar a Babylonia.</p>
+<p><b>7.</b> Tambem  alguns dos vasos da casa do Senhor levou Nabucodonosor, a Babylonia, e pôl-os no seu  templo em Babylonia.</p>
+<p><b>8.</b> Quanto ao mais dos successos de Joaquim, e as suas abominações que fez, e o mais que se achou n’elle, eis que está escripto no livro dos reis d’Israel e de Judah: e Joaquim, seu filho, reinou em seu logar.</p>
+<p><b>9.</b> Era Joaquim  da edade d’oito annos, quando começou a reinar: e tres mezes e dez dias reinou em Jerusalem: e fez o que era mau aos olhos do Senhor.</p>
+<p><b>10.</b> E no decurso d’um anno enviou o  rei Nabucodonosor, e mandou trazel-o a Babylonia, com os mais preciosos vasos da casa do Senhor; e poz a Zedekias, seu irmão, rei sobre Judah e Jerusalem.</p>
+<h4>Zedekias reina.</h4>
+<p><b>11.</b> Era Zedekias  da edade de vinte e cinco annos, quando começou a reinar: e onze annos reinou em Jerusalem.</p>
+<p><b>12.</b> E fez o que era mau aos olhos do Senhor seu Deus; nem se humilhou perante o propheta Jeremias, que fallava da parte do Senhor.</p>
+<p><b>13.</b> De mais d’isto, tambem se rebellou contra o  rei Nabucodonosor, que o tinha ajuramentado por Deus; mas endureceu a sua  cerviz, e tanto se obstinou no seu coração, que se não converteu ao Senhor, Deus d’Israel.</p>
+<p><b>14.</b> Tambem todos os chefes dos sacerdotes e o povo augmentavam de mais em mais as transgressões, segundo todas as abominações dos gentios: e contaminaram a casa do Senhor, que elle tinha sanctificado em Jerusalem.</p>
+<p><b>15.</b> E o Senhor, Deus  de seus paes, lhes enviou a sua palavra pelos seus mensageiros, madrugando, e enviando-lh’os; porque se compadeceu do seu povo e da sua habitação.</p>
+<p><b>16.</b> Porém zombaram  dos mensageiros de Deus, e desprezaram as suas palavras, e mofaram dos seus prophetas; até o furor do Senhor tanto subiu contra o seu povo, que mais nenhum remedio houve.</p>
+<p><b>17.</b> Porque  fez subir contra elles o rei dos chaldeos, o qual matou os seus mancebos á espada, na casa do seu sanctuario; e não teve piedade nem dos mancebos, nem das donzellas, nem dos velhos, nem dos decrepitos: a todos os deu na sua mão.</p>
+<p><b>18.</b> E todos os vasos da casa de Deus, grandes e pequenos, e os thesouros da casa do Senhor, e os thesouros do rei e dos seus principes, tudo levou  para Babylonia.</p>
+<p><b>19.</b> E queimaram  a casa do Senhor, e derrubaram o muro de Jerusalem: e todos os seus palacios queimaram a fogo, destruindo tambem todos os seus preciosos vasos.</p>
+<p><b>20.</b> E os que escaparam  da espada levou para Babylonia: e fizeram-se servos, d’elle e de seus filhos, até ao  reinado do reino da Persia.</p>
+<p><b>21.</b> Para que se cumprisse a palavra do Senhor, pela bocca de  Jeremias, até que a terra se agradasse dos seus sabbados: todos os dias da assolação repousou, até que os setenta annos se cumpriram.</p>
+<p><b>22.</b> Porém,  no primeiro anno de Cyro, rei da Persia (para que se cumprisse a palavra do Senhor pela bocca de Jeremias), despertou o Senhor o espirito de Cyro,  rei da Persia, o qual fez passar pregão por todo o seu reino, como tambem por escripto, dizendo:</p>
+<p><b>23.</b> Assim diz Cyro,  rei da Persia: O Senhor, Deus dos céus, me deu todos os reinos da terra, e me encarregou de lhe edificar uma casa em Jerusalem, que está em Judah; quem de vós ha entre todo o seu povo, o Senhor seu Deus seja com elle, e suba.</p>
+  `,
+  125: `
+<h3>Esdras 1</h3>
+<h4>Cyro convida os judeos a voltarem para Jerusalem e edificarem o templo.</h4>
+<p><b>1.</b> No primeiro anno de Cyro, rei da Persia (para que se cumprisse a palavra  do Senhor, por bocca de Jeremias) despertou o Senhor o espirito de Cyro, rei da Persia o qual fez passar pregão por todo o seu reino, como tambem por escripto, dizendo:</p>
+<p><b>2.</b> Assim diz Cyro, rei da Persia: O Senhor Deus dos céus me deu todos os reinos da terra: e elle me  encarregou de lhe edificar uma casa em Jerusalem, que está em Judah.</p>
+<p><b>3.</b> Quem ha entre vós, de todo o seu povo, seja seu Deus com elle, e suba a Jerusalem, que está em Judah, e edifique a casa do Senhor, Deus d’Israel; elle é o  Deus que habita em Jerusalem.</p>
+<p><b>4.</b> E todo aquelle que ficar atraz em alguns logares em que andar peregrinando, os homens do seu logar o ajudarão com prata, e com oiro, e com fazenda, e com gados, afóra das dadivas voluntarias para a casa do Senhor, que habita em Jerusalem.</p>
+<p><b>5.</b> Então se levantaram os chefes dos paes de Judah e Benjamin, e os sacerdotes e os levitas, com todos aquelles cujo espirito Deus despertou,  para subirem a edificar a casa do Senhor, que está em Jerusalem.</p>
+<p><b>6.</b> E todos os que habitavam nos arredores lhes confortaram as mãos com vasos de prata, com oiro, com fazenda, e com gados, e com as coisas preciosas; afóra tudo o que voluntariamente se deu.</p>
+<p><b>7.</b> Tambem o rei Cyro  tirou os vasos da casa do Senhor, que Nabucodonosor tinha trazido de Jerusalem, e que tinha posto na casa de seus deuses.</p>
+<p><b>8.</b> Estes tirou Cyro, rei da Persia, pela mão de Mithredath, o thesoureiro, que os deu por conta a Sesbazar,  principe de Judah.</p>
+<p><b>9.</b> E este é o numero d’elles: trinta bacias d’oiro, mil bacias de prata, vinte e nove facas,</p>
+<p><b>10.</b> Trinta taças d’oiro, mais outras quatrocentas e dez taças de prata, e mil outros vasos.</p>
+<p><b>11.</b> Todos os vasos d’oiro e de prata foram cinco mil e quatrocentos: todos estes levou Sesbazar, quando os do captiveiro subiram de Babylonia para Jerusalem.</p>
+<h3>Esdras 2</h3>
+<h4>A lista dos que voltaram de Babylonia para Jerusalem com Zorobabel.</h4>
+<p><b>1.</b> Estes são  os filhos da provincia, que subiram do captiveiro, dos transportados, que Nabucodonosor, rei de Babylonia, tinha transportado a Babylonia, e tornaram a Jerusalem e a Judah, cada um para a sua casa;</p>
+<p><b>2.</b> Os quaes vieram com Zorobabel, Josué, Nehemias, Seraias, Reelaias, Mardocheo, Bilsan, Mispar, Bigvai, Rehum e Baana. O numero dos homens do povo de Israel:</p>
+<p><b>3.</b> Os filhos de Paros, dois mil, cento e setenta e dois.</p>
+<p><b>4.</b> Os filhos de Sephtias, trezentos e setenta e dois.</p>
+<p><b>5.</b> Os filhos d’Arah,  setecentos e setenta e cinco.</p>
+<p><b>6.</b> Os filhos de  Pahath-moab, dos filhos de Jesua-joab, dois mil, oitocentos e doze.</p>
+<p><b>7.</b> Os filhos d’Elam, mil, duzentos e cincoenta e quatro.</p>
+<p><b>8.</b> Os filhos de Zatthu, novecentos e quarenta e cinco.</p>
+<p><b>9.</b> Os filhos de Zaccai, setecentos e sessenta.</p>
+<p><b>10.</b> Os filhos de Bani, seiscentos e quarenta e dois.</p>
+<p><b>11.</b> Os filhos de Bebai, seiscentos e vinte e tres.</p>
+<p><b>12.</b> Os filhos de Azgad, mil, duzentos e vinte e dois.</p>
+<p><b>13.</b> Os filhos de Adonikam, seiscentos e sessenta e seis.</p>
+<p><b>14.</b> Os filhos de Bigvai, dois mil e cincoenta e seis.</p>
+<p><b>15.</b> Os filhos de Adin, quatrocentos e cincoenta e quatro.</p>
+<p><b>16.</b> Os filhos d’Ater, d’Hizkia, noventa e oito.</p>
+<p><b>17.</b> Os filhos de Besai, trezentos e vinte e tres.</p>
+<p><b>18.</b> Os filhos de Jora, cento e doze.</p>
+<p><b>19.</b> Os filhos de Hasum, duzentos e vinte e tres.</p>
+<p><b>20.</b> Os filhos de Gibbar, noventa e cinco.</p>
+<p><b>21.</b> Os filhos de Bethlehem, cento e vinte e tres.</p>
+<p><b>22.</b> Os homens de Netopha, cincoenta e seis.</p>
+<p><b>23.</b> Os homens d’Anathoth, cento e vinte e oito.</p>
+<p><b>24.</b> Os filhos d’Azmaveth, quarenta e dois.</p>
+<p><b>25.</b> Os filhos de Kiriath-arim, Chephira e Bearoth, setecentos e quarenta e tres.</p>
+<p><b>26.</b> Os filhos de Rama, e Gibeah, seiscentos e vinte e um.</p>
+<p><b>27.</b> Os homens de Micmas, cento e vinte e dois.</p>
+<p><b>28.</b> Os homens de Bethel e Ai, duzentos e vinte e tres.</p>
+<p><b>29.</b> Os filhos de Nebo, cincoenta e dois.</p>
+<p><b>30.</b> Os filhos de Magbis, cento e cincoenta e seis.</p>
+<p><b>31.</b> Os filhos do outro  Elam, mil, duzentos e cincoenta e quatro.</p>
+<p><b>32.</b> Os filhos d’Harim, trezentos e vinte.</p>
+<p><b>33.</b> Os filhos de Lod, Hadid e Ono, setecentos e vinte e cinco.</p>
+<p><b>34.</b> Os filhos de Jericó, trezentos e quarenta e cinco.</p>
+<p><b>35.</b> Os filhos de Senaa, tres mil, seiscentos e trinta.</p>
+<p><b>36.</b> Os sacerdotes:  os filhos de Jedaias, da casa de Jesua, novecentos e setenta e tres.</p>
+<p><b>37.</b> Os filhos  d’Immer, mil e cincoenta e dois.</p>
+<p><b>38.</b> Os filhos de  Pashur, mil, duzentos e quarenta e sete.</p>
+<p><b>39.</b> Os filhos  d’Harim, mil e dezesete.</p>
+<p><b>40.</b> Os levitas: os filhos de Jesua e Kadmiel, dos filhos d’Hodavias, setenta e quatro.</p>
+<p><b>41.</b> Os cantores: os filhos de Asaph, cento e vinte e oito.</p>
+<p><b>42.</b> Os filhos dos porteiros: os filhos de Sallum, os filhos d’Ater, os filhos de Talmon, os filhos d’Akkub, os filhos d’Hatita, os filhos de Sobai: por todos, cento e trinta e nove.</p>
+<p><b>43.</b> Os nethineos:  os filhos de Ziha, os filhos d’Hasupha, os filhos de Tabbaoth,</p>
+<p><b>44.</b> Os filhos de Keros, os filhos de Siaha, os filhos de Padon,</p>
+<p><b>45.</b> Os filhos de Lebana, os filhos d’Hagaba, os filhos d’Akkub,</p>
+<p><b>46.</b> Os filhos d’Hagab, os filhos de Samlai, os filhos d’Hanan,</p>
+<p><b>47.</b> Os filhos de Giddel, os filhos de Gahar, os filhos de Reaias,</p>
+<p><b>48.</b> Os filhos de Resin, os filhos de Nekoda, os filhos de Gazam,</p>
+<p><b>49.</b> Os filhos d’Uzar, os filhos de Paseah, os filhos de Besai,</p>
+<p><b>50.</b> Os filhos d’Asna, os filhos dos meuneos, os filhos dos nephuseos,</p>
+<p><b>51.</b> Os filhos de Bakbuk, os filhos d’Hakupha, os filhos d’Harhur,</p>
+<p><b>52.</b> Os filhos de Basluth, os filhos de Mehida, os filhos d’Harsa,</p>
+<p><b>53.</b> Os filhos de Barkos, os filhos de Sisera, os filhos de Temah,</p>
+<p><b>54.</b> Os filhos de Nesiah, os filhos d’Hatipha.</p>
+<p><b>55.</b> Os filhos dos servos de Salomão:  os filhos de Sotai, os filhos de Sophereth, os filhos de Peruda,</p>
+<p><b>56.</b> Os filhos de Jaala, os filhos de Darkon, os filhos de Giddel,</p>
+<p><b>57.</b> Os filhos de Sephatias, os filhos d’Hattil, os filhos de Pochereth-hat-sebaim, os filhos de Ami.</p>
+<p><b>58.</b> Todos os  nethineos, e os filhos dos servos de Salomão, trezentos e noventa e dois.</p>
+<p><b>59.</b> Tambem estes subiram de Tel-melah e Tel-harsa, Cherub, Addan e Immer: porém não poderam mostrar a casa de seus paes, e sua linhagem, se d’Israel eram.</p>
+<p><b>60.</b> Os filhos de Dalaias, os filhos de Tobias, os filhos de Nekoda, seiscentos e cincoenta e dois.</p>
+<p><b>61.</b> E dos filhos dos sacerdotes: os filhos d’Habaias, os filhos de Kos, os filhos de  Barzillai, que tomou mulher das filhas de Barzillai, o gileadita, e que foi chamado do seu nome.</p>
+<p><b>62.</b> Estes buscaram o seu registro entre os que estavam registrados nas genealogias, mas não se acharam n’ellas; pelo que por immundos foram rejeitados do sacerdocio.</p>
+<p><b>63.</b> E o  tirsatha lhes disse que não comessem das coisas sagradas,  até que houvesse sacerdote com Urim e com Thummim.</p>
+<p><b>64.</b> Toda esta congregação junta  foi, quarenta e dois mil trezentos e sessenta,</p>
+<p><b>65.</b> Afóra os seus servos e as suas servas, que foram sete mil, trezentos e trinta e sete: tambem tinha duzentos cantores e cantoras.</p>
+<p><b>66.</b> Os seus cavallos, setecentos e trinta e seis: os seus mulos, duzentos e quarenta e cinco;</p>
+<p><b>67.</b> Os seus camelos, quatrocentos e trinta e cinco: os jumentos, seis mil, setecentos e vinte.</p>
+<p><b>68.</b> E alguns  dos chefes dos paes, vindo á casa do Senhor, que habita em Jerusalem, deram voluntarias offertas para a casa de Deus, para a fundarem no seu logar.</p>
+<p><b>69.</b> Conforme ao seu poder, deram para o thesouro  da obra, em oiro, sessenta e um mil  drachmas, e em prata cinco mil libras, e cem vestes sacerdotaes.</p>
+<p><b>70.</b> E habitaram os sacerdotes  e os levitas, e alguns do povo, tanto os cantores, como os porteiros, e os nethineos, nas suas cidades; como tambem todo o Israel nas suas cidades.</p>
+<h3>Esdras 3</h3>
+<h4>É levantado o altar.</h4>
+<p><b>1.</b> Chegando pois o setimo mez, e estando os filhos d’Israel já nas cidades, se ajuntou o povo, como um só homem, em Jerusalem.</p>
+<p><b>2.</b> E levantou-se Josué, filho de Josadak, e seus irmãos, os sacerdotes, e Zorobabel,  filho de Sealthiel, e seus irmãos, e edificaram o altar do Deus d’Israel, para offerecerem sobre elle holocausto, como está escripto  na lei de Moysés, o homem de Deus.</p>
+<p><b>3.</b> E firmaram o altar sobre as suas bases, porque o terror estava sobre elles, por causa dos povos das terras: e offereceram sobre elle holocaustos ao Senhor, holocaustos  de manhã e de tarde.</p>
+<p><b>4.</b> E celebraram  a festa dos tabernaculos, como está escripto: offereceram holocaustos de dia em dia por ordem, conforme ao rito, cada coisa no seu dia.</p>
+<p><b>5.</b> E depois d’isto o holocausto  continuo, e os das luas novas e de todas as solemnidades sanctificadas do Senhor; como tambem de qualquer que offerecia offerta voluntaria ao Senhor:</p>
+<p><b>6.</b> Desde o primeiro dia do setimo mez começaram a offerecer holocaustos ao Senhor: porém ainda não estavam postos os fundamentos do templo do Senhor.</p>
+<p><b>7.</b> Deram pois o dinheiro aos  cortadores e artifices, como tambem comida e bebida,  e azeite aos sidonios, e aos tyrios, para trazerem do Libano madeira de cedro ao mar de Joppe, segundo a concessão que lhes tinha feito Cyro, rei da Persia.</p>
+<h4>São postos os alicerces do templo.</h4>
+<p><b>8.</b> E no segundo anno da sua vinda á casa de Deus em Jerusalem, no segundo mez, começaram Zorobabel, filho de Sealthiel, e Josué, filho de Josadak, e os outros seus irmãos, os sacerdotes e os levitas, e todos os que vieram do captiveiro a Jerusalem; e constituiram  os levitas da edade de vinte annos e d’ahi para cima, para que aviassem a obra da casa do Senhor.</p>
+<p><b>9.</b> Então se levantou  Josué, seus filhos, e seus irmãos, Kadmiel e seus filhos, os filhos de Judah, como um só homem, para aviarem os que faziam a obra na casa de Deus, com os filhos d’Henadad, seus filhos e seus irmãos, os levitas.</p>
+<p><b>10.</b> Quando pois os edificadores lançaram os alicerces do templo do Senhor, então apresentaram-se  os sacerdotes, já vestidos e com trombetas, e os levitas, filhos d’Asaph, com psalterios, para louvarem ao Senhor, conforme á instituição de David, rei d’Israel.</p>
+<p><b>11.</b> E cantavam  a revezes, louvando e celebrando ao Senhor; porque é bom; porque a sua benignidade dura para sempre sobre Israel. E todo o povo jubilou com grande jubilo, quando louvaram ao Senhor, pela fundação da casa do Senhor.</p>
+<p><b>12.</b> Porém muitos dos sacerdotes, e levitas e chefes dos paes, já velhos, que viram a primeira casa, sobre o seu fundamento, vendo perante os seus olhos esta casa, choraram em altas vozes; mas muitos levantaram as vozes com jubilo e com alegria.</p>
+<p><b>13.</b> De maneira que não discernia o povo as vozes do jubilo d’alegria, das vozes do choro do povo; porque o povo jubilava com tão grande jubilo, que as vozes se ouviam de mui longe.</p>
   `
 };
