@@ -1,6 +1,22 @@
 window.BIBLE_READINGS = window.BIBLE_READINGS || {};
 Object.assign(window.BIBLE_READINGS, {
-  286: `<h3>Amós 9</h3>
+  286: `<h3>Amós 8</h3>
+<h4>A visão d’um cesto de fructos. Ameaças contra Israel.</h4>
+<p><b>1.</b> O Senhor JEHOVAH assim me mostrou: e eis aqui um cesto de fructos do verão.</p>
+<p><b>2.</b> E disse: Que vês, Amós? E eu disse: Um cesto de fructos do verão. Então o Senhor me disse: Tem vindo o fim sobre o meu povo Israel; d’aqui por diante nunca mais passarei por elle.</p>
+<p><b>3.</b> Mas os canticos do templo serão ouvidos n’aquelle dia, diz o Senhor JEHOVAH: multiplicar-se-hão os cadaveres, em todos os logares, serão lançados fóra em silencio.</p>
+<p><b>4.</b> Ouvi isto, vós que anhelaes o abatimento do necessitado; e isto para destruirdes os miseraveis da terra:</p>
+<p><b>5.</b> Dizendo: Quando passará a lua nova, para vendermos o grão? e o sabbado, para abrirmos os celleiros de trigo? diminuindo o epha, e augmentando o siclo, e falsificando as balanças enganosas;</p>
+<p><b>6.</b> Para comprarmos os pobres por dinheiro, e os necessitados por um par de sapatos? então venderemos as cascas do trigo.</p>
+<p><b>7.</b> Jurou o Senhor pela gloria de Jacob: Eu me não esquecerei de todas as suas obras para sempre.</p>
+<p><b>8.</b> Por causa d’isto não se commoveria a terra? e não choraria todo aquelle que habita n’ella? certamente levantar-se-ha toda como um rio, e será arrojada, e será fundida como pelo rio do Egypto.</p>
+<p><b>9.</b> E succederá que, n’aquelle dia, diz o Senhor, farei que o sol se ponha ao meio dia, e a terra se entenebreça no dia da luz.</p>
+<p><b>10.</b> E tornarei as vossas festas em luto, e todos os vossos canticos em lamentações, e farei pôr sacco sobre todos os lombos, e calva sobre toda a cabeça; e farei que isso seja como luto do filho unico, e o seu fim como dia de amarguras.</p>
+<p><b>11.</b> Eis que veem dias, diz o Senhor JEHOVAH, em que enviarei fome sobre a terra, não fome de pão, nem sêde de agua, mas de ouvir as palavras do Senhor.</p>
+<p><b>12.</b> E irão vagabundos de um mar até outro mar, e do norte até ao oriente: correrão por toda a parte, buscando a palavra do Senhor, mas não a acharão.</p>
+<p><b>13.</b> N’aquelle dia as virgens formosas e os mancebos desmaiarão á sêde.</p>
+<p><b>14.</b> Os que juram pelo delicto de Samaria, e dizem: Vive o teu deus, ó Dan, e: Vive o caminho de Berseba; e cairão, e não se levantarão mais.</p>
+<h3>Amós 9</h3>
 <h4>Visão da ruina do altar: promessa de restauração.</h4>
 <p><b>1.</b> Vi o Senhor, que estava em pé sobre o altar, e me disse: Fere o capitel, e estremeçam os umbraes, e corta-lhes em pedaços a cabeça a todos elles; e eu matarei á espada até ao ultimo d’elles: o que fugir d’entre elles não escapará, nem o que escapar d’entre elles se salvará.</p>
 <p><b>2.</b> Ainda que cavem até ao inferno, a minha mão os tirará d’ali, e, se subirem ao céu, d’ali os farei descer.</p>
@@ -39,8 +55,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>18.</b> E a casa de Jacob será fogo, e a casa de José chamma, e a casa de Esaú palha; e se accenderão contra elles, e os consumirão; e ninguem mais restará da casa de Esaú, porque o Senhor o fallou.</p>
 <p><b>19.</b> E os do sul possuirão a montanha de Esaú, e os das planicies os philisteos: possuirão tambem os campos de Ephraim, e os campos de Samaria; e Benjamin a Gilead.</p>
 <p><b>20.</b> E os captivos d’este exercito, dos filhos de Israel, o que era dos cananitas, até Zarephath; e os captivos de Jerusalem, o que está em Sepharad, possuirão as cidades do sul.</p>
-<p><b>21.</b> E levantar-se-hão salvadores no monte Sião, para julgarem a montanha de Esaú; e o reino será do Senhor.</p>
-<h3>Jonas 1</h3>
+<p><b>21.</b> E levantar-se-hão salvadores no monte Sião, para julgarem a montanha de Esaú; e o reino será do Senhor.</p>`,
+  287: `<h3>Jonas 1</h3>
 <h4>A vocação de Jonas; a sua fugida e o seu castigo.</h4>
 <p><b>1.</b> E veiu a palavra do Senhor a Jonas, filho de Amittai, dizendo:</p>
 <p><b>2.</b> Levanta-te, vae á grande cidade de Ninive, e apregoa contra ella, porque a sua malicia subiu até mim.</p>
@@ -58,8 +74,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>14.</b> Então clamaram ao Senhor, e disseram: Ah Senhor! não pereçamos por causa da alma d’este homem, e não ponhas sobre nós o sangue innocente; porque tu, Senhor, fizeste como quizeste.</p>
 <p><b>15.</b> E levantaram a Jonas, e o lançaram no mar, e cessou o mar da sua furia.</p>
 <p><b>16.</b> Temeram pois estes homens ao Senhor com grande temor; e sacrificaram sacrificios ao Senhor, e votaram votos.</p>
-<p><b>17.</b> Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas tres dias e tres noites nas entranhas do peixe.</p>`,
-  287: `<h3>Jonas 2</h3>
+<p><b>17.</b> Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas tres dias e tres noites nas entranhas do peixe.</p>
+<h3>Jonas 2</h3>
 <h4>Jonas no ventre do grande peixe; sua oração e seu salvamento.</h4>
 <p><b>1.</b> E orou Jonas ao Senhor, seu Deus, das entranhas do peixe.</p>
 <p><b>2.</b> E disse: Da minha angustia clamei ao Senhor, e elle me respondeu; do ventre do inferno gritei, e tu ouviste a minha voz.</p>
@@ -82,8 +98,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>7.</b> E fez apregoar, e fallou-se em Ninive, pelo mandado do rei e dos seus grandes, dizendo: Nem homens, nem animaes, nem bois, nem ovelhas provem coisa alguma, nem se lhes dê pasto, nem bebam agua.</p>
 <p><b>8.</b> Mas os homens e os animaes estarão cobertos de saccos, e clamarão fortemente a Deus, e se converterão, cada um do seu mau caminho, e da violencia que ha nas suas mãos.</p>
 <p><b>9.</b> Quem sabe se se voltará Deus, e se arrependerá, e se apartará do furor da sua ira, de sorte que não pereçamos?</p>
-<p><b>10.</b> E Deus viu as obras d’elles, como se converteram do seu mau caminho: e Deus se arrependeu do mal que tinha dito lhes faria, e não o fez.</p>
-<h3>Jonas 4</h3>
+<p><b>10.</b> E Deus viu as obras d’elles, como se converteram do seu mau caminho: e Deus se arrependeu do mal que tinha dito lhes faria, e não o fez.</p>`,
+  288: `<h3>Jonas 4</h3>
 <h4>O descontentamento de Jonas e a resposta do Senhor.</h4>
 <p><b>1.</b> E desagradou-se Jonas extremamente d’isso, e ficou todo apaixonado.</p>
 <p><b>2.</b> E orou ao Senhor, e disse: Ah! Senhor! não foi esta a minha palavra, estando eu ainda na minha terra? por isto é que me preveni, fugindo para Tarsis, pois sabia que és Deus piedoso, e misericordioso, longanimo e grande em benignidade, e que te arrependes do mal.</p>
@@ -95,8 +111,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>8.</b> E aconteceu que, apparecendo o sol, Deus ordenou um vento calmoso oriental, e o sol feriu a cabeça de Jonas; e elle desmaiou, e desejou com toda a sua alma morrer, dizendo: Melhor me é morrer do que viver.</p>
 <p><b>9.</b> Então disse Deus a Jonas: É bem feito que assim te apaixones por causa da aboboreira? E elle disse: É bem feito que me apaixone até á morte.</p>
 <p><b>10.</b> E disse o Senhor: Tiveste tu compaixão da aboboreira, na qual não trabalhaste, nem a fizeste crescer, que n’uma noite nasceu, e n’uma noite pereceu;</p>
-<p><b>11.</b> E não hei de eu ter compaixão da grande cidade de Ninive em que estão mais de cento e vinte mil homens que não sabem discernir entre a sua mão direita e a sua mão esquerda, e muitos animaes?</p>`,
-  288: `<h3>Miqueas 1</h3>
+<p><b>11.</b> E não hei de eu ter compaixão da grande cidade de Ninive em que estão mais de cento e vinte mil homens que não sabem discernir entre a sua mão direita e a sua mão esquerda, e muitos animaes?</p>
+<h3>Miqueas 1</h3>
 <h4>Ameaças contra Israel e Judah por causa de sua injustiça e rebellião.</h4>
 <p><b>1.</b> Palavra do Senhor, que veiu a Miqueas, morasthita, nos dias de Jothão, Achaz e Ezequias, reis de Judah, a qual elle viu sobre Samaria e Jerusalem.</p>
 <p><b>2.</b> Ouvi, todos os povos, attenta tu, terra, e a plenitude d’ella, e seja o Senhor JEHOVAH testemunha contra vós, o Senhor, desde o templo da sua sanctidade.</p>
@@ -127,8 +143,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>10.</b> Levantae-vos, pois, e andae, porque não será esta terra o descanço; porquanto está contaminada, vos corromperá, e isso com grande corrupção.</p>
 <p><b>11.</b> Se houver algum que siga o seu espirito, e está mentindo falsamente, dizendo: Eu te prophetizarei de vinho e de bebida forte; far-se-ha então este tal o propheta d’este povo.</p>
 <p><b>12.</b> Certamente te ajuntarei todo inteiro, ó Jacob: certamente congregarei o restante de Israel: pôl-o-hei todo junto, como ovelhas de Bozra; como o rebanho no meio do seu curral, farão estrondo pela multidão dos homens.</p>
-<p><b>13.</b> Subirá diante d’elles o que romperá o caminho: elles romperão, e entrarão pela porta, e sairão por ella; e o rei irá adiante d’elles, e o Senhor á testa d’elles.</p>
-<h3>Miqueas 3</h3>
+<p><b>13.</b> Subirá diante d’elles o que romperá o caminho: elles romperão, e entrarão pela porta, e sairão por ella; e o rei irá adiante d’elles, e o Senhor á testa d’elles.</p>`,
+  289: `<h3>Miqueas 3</h3>
 <h4>Ameaças contra os chefes e os falsos prophetas.</h4>
 <p><b>1.</b> Mais disse eu: Ouvi agora vós, chefes de Jacob, e vós, principes da casa de Israel; porventura não é a vós que pertence saber o direito?</p>
 <p><b>2.</b> Que aborreceis o bem, e amaes o mal, que lhes arrancaes a pelle de cima d’elles, e a sua carne de cima dos seus ossos,</p>
@@ -141,8 +157,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>9.</b> Ouvi agora isto, vós, chefes da casa de Jacob, e vós, maioraes da casa de Israel, que abominaes o juizo e perverteis tudo o que é direito,</p>
 <p><b>10.</b> Edificando a Sião com sangue, e a Jerusalem com injustiça.</p>
 <p><b>11.</b> Os seus chefes dão as sentenças por presentes, e os seus sacerdotes ensinam por interesse, e os seus prophetas adivinham por dinheiro; e ainda se encostam ao Senhor, dizendo: Porventura não está o Senhor no meio de nós? nenhum mal nos sobrevirá.</p>
-<p><b>12.</b> Portanto, por causa de vós, Sião será lavrada como um campo, e Jerusalem se fará montões de pedras, e o monte d’esta casa alturas de bosque.</p>`,
-  289: `<h3>Miqueas 4</h3>
+<p><b>12.</b> Portanto, por causa de vós, Sião será lavrada como um campo, e Jerusalem se fará montões de pedras, e o monte d’esta casa alturas de bosque.</p>
+<h3>Miqueas 4</h3>
 <h4>O annuncio da vocação dos gentios.</h4>
 <p><b>1.</b> Mas no ultimo dos dias acontecerá que o monte da casa do Senhor será estabelecido no cume dos montes, e se elevará sobre os outeiros, e concorrerão a elle os povos.</p>
 <p><b>2.</b> E irão muitas nações, e dirão: Vinde, e subamos ao monte do Senhor, e á casa do Deus de Jacob, para que nos ensine os seus caminhos, e nós andemos pelas suas veredas; porque de Sião sairá a lei, e a palavra do Senhor de Jerusalem.</p>
@@ -173,8 +189,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> E exterminarei as feitiçarias da tua mão: e não terás agoureiros;</p>
 <p><b>13.</b> E exterminarei do meio de ti as tuas imagens de esculptura e as tuas estatuas; e tu não te inclinarás mais diante da obra das tuas mãos.</p>
 <p><b>14.</b> E arrancarei os teus bosques do meio de ti; e destruirei as tuas cidades.</p>
-<p><b>15.</b> E com ira e com furor farei vingança das nações que não ouvem.</p>
-<h3>Miqueas 6</h3>
+<p><b>15.</b> E com ira e com furor farei vingança das nações que não ouvem.</p>`,
+  290: `<h3>Miqueas 6</h3>
 <h4>A contenda do Senhor com o seu povo. As maldades de Israel: Deus não terá compaixão.</h4>
 <p><b>1.</b> Ouvi agora o que diz o Senhor: Levanta-te, contende com os montes, e ouçam os outeiros a tua voz.</p>
 <p><b>2.</b> Ouvi montes, a contenda do Senhor, e vós, fortes fundamentos da terra; porque o Senhor tem uma contenda com o seu povo, e com Israel entrará em juizo.</p>
@@ -191,8 +207,8 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>13.</b> Assim eu tambem te enfraquecerei, ferindo-te e assolando-te por causa dos teus peccados.</p>
 <p><b>14.</b> Tu comerás, mas não te fartarás; e a tua humilhação estará no meio de ti; e tu removerás, mas não livrarás; e aquillo que livrares, eu o entregarei á espada.</p>
 <p><b>15.</b> Tu semearás, mas não segarás: pisarás a azeitona, mas não te ungirás com azeite; e o mosto, mas não beberás vinho.</p>
-<p><b>16.</b> Porque se guardaram os estatutos de Omri, e toda a obra da casa de Acab, e vós andaes nos conselhos d’elles; para que eu te faça uma desolação, e dos seus habitantes um assobio: assim trareis sobre vós o opprobrio do meu povo.</p>`,
-  290: `<h3>Miqueas 7</h3>
+<p><b>16.</b> Porque se guardaram os estatutos de Omri, e toda a obra da casa de Acab, e vós andaes nos conselhos d’elles; para que eu te faça uma desolação, e dos seus habitantes um assobio: assim trareis sobre vós o opprobrio do meu povo.</p>
+<h3>Miqueas 7</h3>
 <p><b>1.</b> Ai de mim! porque estou feito como quando se tem colhido as fructas do verão, como os rabiscos da vindima; não ha cacho de uvas para comer; desejou a minha alma figos temporãos.</p>
 <p><b>2.</b> Já pereceu o benigno da terra, e não ha entre os homens um que seja recto: todos armam ciladas para sangue; caçam cada um a seu irmão com rede,</p>
 <p><b>3.</b> Para com ambas as mãos fazerem diligentemente o mal; assim demanda o principe, e o juiz julga pela recompensa, e o grande falla a corrupção da sua alma, e a torcem.</p>
@@ -229,20 +245,5 @@ Object.assign(window.BIBLE_READINGS, {
 <p><b>12.</b> Assim diz o Senhor: Por mais seguros que estejam, e por mais numerosos que sejam, ainda assim serão tosquiados, e elle passará: eu te affligi, porém não te affligirei mais.</p>
 <p><b>13.</b> Mas agora quebrarei o seu jugo de sobre ti, e romperei os teus laços.</p>
 <p><b>14.</b> Porém contra ti o Senhor deu ordem, que mais ninguem do teu nome seja semeado: da casa do teu deus exterminarei as imagens de esculptura e de fundição: ali te farei o teu sepulchro, porque és vil.</p>
-<p><b>15.</b> Eis que sobre os montes os pés do que traz as boas novas, do que annuncia a paz! celebra as tuas festas, ó Judah, cumpre os teus votos, porque o impio não tornará mais a passar por ti: elle é inteiramente exterminado.</p>
-<h3>Nahum 2</h3>
-<h4>O cerco e tomada de Ninive.</h4>
-<p><b>1.</b> O destruidor subiu diante de ti, guarda tu a fortaleza, observa o caminho, esforça os lombos, fortalece muito a força.</p>
-<p><b>2.</b> Porque o Senhor tornará a excellencia de Jacob como a excellencia de Israel; porque os que despejam os vazaram, e corromperam os seus sarmentos.</p>
-<p><b>3.</b> Os escudos dos seus valentes serão tintos de vermelho, os homens valorosos andam vestidos de escarlate, os carros correrão como fogo de tochas no dia do seu apercebimento, e os pinheiros se abalarão.</p>
-<p><b>4.</b> Os carros se enfurecerão nas praças, discorrerão pelas ruas: o seu parecer é como o de tochas, correrão como relampagos.</p>
-<p><b>5.</b> Este se lembrará dos seus valentes, elles porém tropeçarão na sua marcha: apresentar-se-hão ao seu muro, quando o amparo fôr apparelhado.</p>
-<p><b>6.</b> As portas do rio se abrirão, e o palacio se derreterá.</p>
-<p><b>7.</b> Pois determinado está; será levada captiva, será feita subir, e as suas servas a acompanharão, gemendo como pombas, batendo em seus peitos.</p>
-<p><b>8.</b> Ninive desde que existiu tem sido como um tanque de aguas, porém ellas agora fogem. Parae, parae, clamar-se-ha; mas ninguem olhará para traz.</p>
-<p><b>9.</b> Saqueae a prata, saqueae o oiro, porque não tem termo o provimento, abastança ha de todo o genero de moveis appeteciveis.</p>
-<p><b>10.</b> Vazia, e vazada e esgotada ficará, e derreteu-se o seu coração, e tremem os joelhos, e em todos os lombos ha dôr, e os rostos de todos elles ennegrecem.</p>
-<p><b>11.</b> Onde está agora o covil dos leões, e as pastagens dos leõesinhos? onde passeava o leão velho, e o cachorro do leão, sem haver ninguem que os espantasse?</p>
-<p><b>12.</b> O leão arrebatava o que bastava para os seus cachorros, e afogava a preza para as suas leôas, e enchia de prezas as suas cavernas, e os seus covis de rapina.</p>
-<p><b>13.</b> Eis que eu estou contra ti, diz o Senhor dos exercitos, e queimarei no fumo os seus carros, e a espada devorará os teus leõesinhos, e arrancarei da terra a tua preza, e não se ouvirá mais a voz dos teus embaixadores.</p>`
+<p><b>15.</b> Eis que sobre os montes os pés do que traz as boas novas, do que annuncia a paz! celebra as tuas festas, ó Judah, cumpre os teus votos, porque o impio não tornará mais a passar por ti: elle é inteiramente exterminado.</p>`
 });
