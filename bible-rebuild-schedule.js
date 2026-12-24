@@ -6,6 +6,7 @@
   const index = new Map();
   let base = 0;
   for (const [name,count,aliases] of bookDefs) {
+    index.set(norm(name),{base,count,name});
     for (const alias of aliases) index.set(norm(alias),{base,count,name});
     base += count;
   }
@@ -24,7 +25,7 @@
     for (const chunk of chunks) {
       const title = (chunk.match(/^<h3>(.*?)<\/h3>/) || [])[1];
       const loc = title && locate(title);
-      if (!loc) throw new Error("Título não reconhecido na auditoria: " + title);
+      if (!loc) { window.BIBLE_REBUILD_ERROR = "Título não reconhecido na auditoria: " + title; throw new Error(window.BIBLE_REBUILD_ERROR); }
       if (chapters.has(loc.position)) throw new Error("Capítulo duplicado: " + title);
       chapters.set(loc.position,chunk.trim());
     }
