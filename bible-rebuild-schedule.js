@@ -27,7 +27,8 @@
       const loc = title && locate(title);
       if (!loc) { window.BIBLE_REBUILD_ERROR = "Título não reconhecido na auditoria: " + title; throw new Error(window.BIBLE_REBUILD_ERROR); }
       if (chapters.has(loc.position)) throw new Error("Capítulo duplicado: " + title);
-      chapters.set(loc.position,chunk.trim());
+      const canonicalChunk = chunk.replace(/^<h3>.*?<\/h3>/, "<h3>" + loc.name + " " + loc.chapter + ((title.match(/\s*[—–-].*$/) || [""])[0]) + "</h3>");
+      chapters.set(loc.position,canonicalChunk.trim());
     }
   }
   Object.values(window.BIBLE_READINGS || {}).forEach(collect);
