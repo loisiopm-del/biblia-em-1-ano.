@@ -20,13 +20,15 @@
     return {position:found.base+chapter,chapter,name:found.name};
   }
   const chapters = new Map();
+  const unknownTitles = [];
   function collect(html) {
     const chunks = String(html || "").match(/<h3>[\s\S]*?(?=<h3>|$)/g) || [];
     for (const chunk of chunks) {
       const title = (chunk.match(/^<h3>(.*?)<\/h3>/) || [])[1];
       const loc = title && locate(title);
-      if (!loc) { window.BIBLE_REBUILD_ERROR = "Título não reconhecido na auditoria: " + title; throw new Error(window.BIBLE_REBUILD_ERROR); }
-      if (chapters.has(loc.position)) throw new Error("Capítulo duplicado: " + title);
+      if (!loc) { unknownTitles.push(title || "(título vazio)"); continue; }
+      const previous = chapters.get(loc.position);
+      if (previous && previous.length >= chunk.length) continue;
       const canonicalChunk = chunk.replace(/^<h3>.*?<\/h3>/, "<h3>" + loc.name + " " + loc.chapter + ((title.match(/\s*[—–-].*$/) || [""])[0]) + "</h3>");
       chapters.set(loc.position,canonicalChunk.trim());
     }
@@ -36,7 +38,8 @@
   const missing = [];
   for (let n=1;n<=total;n++) if (!chapters.has(n)) missing.push(n);
   if (chapters.size !== total || missing.length) {
-    console.error("Reorganização cancelada: capítulos encontrados",chapters.size,"de",total,"; posições ausentes",missing);
+    window.BIBLE_REBUILD_ERROR = {chaptersFound:chapters.size,expected:total,missing,unknownTitles};
+    console.error("Reorganização cancelada: auditoria incompleta",window.BIBLE_REBUILD_ERROR);
     return;
   }
   const rebuilt = {};
@@ -48,6 +51,6 @@
     rebuilt[day]=parts.join("\n");
   }
   window.BIBLE_READINGS=rebuilt;
-  window.BIBLE_READINGS_AUDIT={totalChapters:chapters.size,days:Object.keys(rebuilt).length,chapterCounts:Object.values(rebuilt).map(x=>(x.match(/<h3>/g)||[]).length)};
+  window.BIBLE_READINGS_AUDIT={totalChapters:chapters.size,days:Object.keys(rebuilt).length,chapterCounts:Object.values(rebuilt).map(x=>(x.match(/<h3>/g)||[]).length),unknownTitles,duplicatePolicy:"mantido o capítulo com maior conteúdo"};
   console.info("Cronograma reorganizado:",window.BIBLE_READINGS_AUDIT);
 })();
