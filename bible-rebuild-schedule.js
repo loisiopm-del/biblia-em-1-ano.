@@ -21,36 +21,63 @@
   }
   const chapters = new Map();
   const unknownTitles = [];
-  function collect(html) {
+  const duplicates = [];
+  const sourceStats = {scheduled:0,missing:0};
+  function collect(html, source) {
     const chunks = String(html || "").match(/<h3>[\s\S]*?(?=<h3>|$)/g) || [];
     for (const chunk of chunks) {
       const title = (chunk.match(/^<h3>(.*?)<\/h3>/) || [])[1];
       const loc = title && locate(title);
-      if (!loc) { unknownTitles.push(title || "(título vazio)"); continue; }
+      if (!loc) {
+        unknownTitles.push({source,title:title || "(título vazio)"});
+        continue;
+      }
       const previous = chapters.get(loc.position);
-      if (previous && previous.length >= chunk.length) continue;
-      const canonicalChunk = chunk.replace(/^<h3>.*?<\/h3>/, "<h3>" + loc.name + " " + loc.chapter + ((title.match(/\s*[—–-].*$/) || [""])[0]) + "</h3>");
-      chapters.set(loc.position,canonicalChunk.trim());
+      if (previous) {
+        duplicates.push({chapter:loc.position,title,firstSource:previous.source,secondSource:source});
+        if (previous.html.length >= chunk.length) continue;
+      }
+      const suffix = (title.match(/\s*[—–-].*$/) || [""])[0];
+      const canonicalChunk = chunk.replace(/^<h3>.*?<\/h3>/, "<h3>" + loc.name + " " + loc.chapter + suffix + "</h3>").trim();
+      chapters.set(loc.position,{html:canonicalChunk,source});
     }
   }
-  Object.values(window.BIBLE_READINGS || {}).forEach(collect);
-  Object.values(window.BIBLE_MISSING_CHAPTERS || {}).forEach(collect);
+  for (const [key,html] of Object.entries(window.BIBLE_READINGS || {})) {
+    sourceStats.scheduled++;
+    collect(html,"BIBLE_READINGS["+key+"]");
+  }
+  for (const [key,html] of Object.entries(window.BIBLE_MISSING_CHAPTERS || {})) {
+    sourceStats.missing++;
+    collect(html,"BIBLE_MISSING_CHAPTERS["+key+"]");
+  }
   const missing = [];
   for (let n=1;n<=total;n++) if (!chapters.has(n)) missing.push(n);
-  if (chapters.size !== total || missing.length) {
-    window.BIBLE_REBUILD_ERROR = {chaptersFound:chapters.size,expected:total,missing,unknownTitles};
+  const auditBase = {expectedChapters:total,chaptersFound:chapters.size,sourceStats,missing,unknownTitles,duplicates};
+  if (chapters.size !== total || missing.length || unknownTitles.length || duplicates.length) {
+    window.BIBLE_REBUILD_ERROR = auditBase;
+    window.BIBLE_READINGS_AUDIT = {...auditBase,verified:false,days:0};
     console.error("Reorganização cancelada: auditoria incompleta",window.BIBLE_REBUILD_ERROR);
     return;
   }
   const rebuilt = {};
+  const chapterCounts = [];
   for (let day=1;day<=365;day++) {
     const start=Math.floor((day-1)*total/365)+1;
     const end=Math.floor(day*total/365);
     const parts=[];
-    for(let n=start;n<=end;n++) parts.push(chapters.get(n));
+    for(let n=start;n<=end;n++) parts.push(chapters.get(n).html);
     rebuilt[day]=parts.join("\n");
+    chapterCounts.push(end-start+1);
   }
   window.BIBLE_READINGS=rebuilt;
-  window.BIBLE_READINGS_AUDIT={totalChapters:chapters.size,days:Object.keys(rebuilt).length,chapterCounts:Object.values(rebuilt).map(x=>(x.match(/<h3>/g)||[]).length),unknownTitles,duplicatePolicy:"mantido o capítulo com maior conteúdo"};
-  console.info("Cronograma reorganizado:",window.BIBLE_READINGS_AUDIT);
+  window.BIBLE_REBUILD_ERROR=null;
+  window.BIBLE_READINGS_AUDIT={
+    ...auditBase,
+    verified:true,
+    days:Object.keys(rebuilt).length,
+    chapterCounts,
+    firstChapter:chapters.get(1).html.match(/^<h3>(.*?)<\/h3>/)[1],
+    lastChapter:chapters.get(total).html.match(/^<h3>(.*?)<\/h3>/)[1]
+  };
+  console.info("Cronograma bíblico validado e reorganizado:",window.BIBLE_READINGS_AUDIT);
 })();
