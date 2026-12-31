@@ -24,9 +24,13 @@
   const duplicates = [];
   const sourceStats = {scheduled:0,missing:0};
   function collect(html, source) {
-    const chunks = String(html || "").match(/<h3>[\s\S]*?(?=<h3>|$)/g) || [];
-    for (const chunk of chunks) {
-      const title = (chunk.match(/^<h3>(.*?)<\/h3>/) || [])[1];
+    const sourceHtml = String(html || "");
+    const headingPattern = /<h3\b[^>]*>([\s\S]*?)<\/h3>/gi;
+    const headings = [...sourceHtml.matchAll(headingPattern)];
+    for (let i = 0; i < headings.length; i++) {
+      const heading = headings[i];
+      const title = heading[1].replace(/<[^>]*>/g, "").replace(/&nbsp;/gi, " ").trim();
+      const chunk = sourceHtml.slice(heading.index, i + 1 < headings.length ? headings[i + 1].index : sourceHtml.length);
       const loc = title && locate(title);
       if (!loc) {
         unknownTitles.push({source,title:title || "(título vazio)"});
