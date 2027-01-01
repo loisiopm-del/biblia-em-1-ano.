@@ -14,8 +14,30 @@
     [/Babylonia/gi,"Babilônia"],
     [/Apocalypse/gi,"Apocalipse"]
   ];
+  // Conversões ortográficas pontuais da Almeida 1911; preserva o vocabulário.
+  const spellingFixes = [
+    ["alliança","aliança"],["alliado","aliado"],["alliada","aliada"],["alliados","aliados"],["alliadas","aliadas"],
+    ["alliar","aliar"],["alliou","aliou"],["alliviar","aliviar"],["allivia","alivia"],
+    ["Christo","Cristo"],["christão","cristão"],["christãos","cristãos"],["christos","cristos"],
+    ["chronicas","crônicas"],["chronista","cronista"],["creou","criou"],["creára","criara"],["creação","criação"],["creatura","criatura"],["creaturas","criaturas"],
+    ["fructo","fruto"],["fructos","frutos"],["sancto","santo"],["sanctos","santos"],["sanctuario","santuário"],["sanctuarios","santuários"],
+    ["propheta","profeta"],["prophetas","profetas"],["prophetiza","profetiza"],["prophetizar","profetizar"],
+    ["valle","vale"],["valles","vales"],["pae","pai"],["paes","pais"],["tambem","também"],
+    ["Josaphat","Josafá"],["Abrahão","Abraão"],["cincoenta","cinquenta"],
+    ["amarello","amarelo"],["anno","ano"],["annos","anos"],
+    ["elle","ele"],["ellas","elas"],["elles","eles"],
+    ["n'elle","nele"],["n'ella","nela"],["d'elle","dele"],["d'ellas","delas"],["d'elles","deles"]
+  ];
+  function replaceSpelling(value, from, to) {
+    const re=new RegExp("(^|[^A-Za-zÀ-ÿ])("+from+")(?=$|[^A-Za-zÀ-ÿ])","gi");
+    return value.replace(re,(full,prefix,match)=>{
+      const converted=match===match.toUpperCase()?to.toUpperCase():match[0]===match[0].toUpperCase()?to[0].toUpperCase()+to.slice(1):to;
+      return prefix+converted;
+    });
+  }
   function normalize(html) {
     let value=String(html||"");
+    for(const [from,to] of spellingFixes)value=replaceSpelling(value,from,to);
     value=value.replace(/<h3>(.*?)<\/h3>/g,(full,title)=>{
       const m=title.match(/^(.*?)\s+(\d+)(\s*[—–-].*)?$/);
       if(!m)return full;
