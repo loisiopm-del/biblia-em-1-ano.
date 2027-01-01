@@ -38,7 +38,7 @@
         unknownTitles.push({source,title:title || "(título vazio)"});
         continue;
       }
-      const verseNumbers = [...chunk.matchAll(/<b>\\s*(\\d+)\\.\\s*<\\/b>/gi)].map(m => Number(m[1]));
+      const verseNumbers = [...chunk.matchAll(/<b>\s*(\d+)\.\s*<\/b>/gi)].map(m => Number(m[1]));
       verseSequencesChecked++;
       if (!verseNumbers.length || verseNumbers.some((number, index) => number !== index + 1)) {
         invalidVerseSequences.push({chapter:loc.position,title,verseCount:verseNumbers.length,firstInvalid:verseNumbers.find((number,index) => number !== index + 1) ?? null});
