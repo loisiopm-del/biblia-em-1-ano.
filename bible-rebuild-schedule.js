@@ -22,6 +22,8 @@
   const chapters = new Map();
   const unknownTitles = [];
   const duplicates = [];
+  const invalidVerseSequences = [];
+  let verseSequencesChecked = 0;
   const sourceStats = {scheduled:0,missing:0};
   function collect(html, source) {
     const sourceHtml = String(html || "");
@@ -35,6 +37,11 @@
       if (!loc) {
         unknownTitles.push({source,title:title || "(título vazio)"});
         continue;
+      }
+      const verseNumbers = [...chunk.matchAll(/<b>\\s*(\\d+)\\.\\s*<\\/b>/gi)].map(m => Number(m[1]));
+      verseSequencesChecked++;
+      if (!verseNumbers.length || verseNumbers.some((number, index) => number !== index + 1)) {
+        invalidVerseSequences.push({chapter:loc.position,title,verseCount:verseNumbers.length,firstInvalid:verseNumbers.find((number,index) => number !== index + 1) ?? null});
       }
       const previous = chapters.get(loc.position);
       if (previous) {
@@ -56,8 +63,8 @@
   }
   const missing = [];
   for (let n=1;n<=total;n++) if (!chapters.has(n)) missing.push(n);
-  const auditBase = {expectedChapters:total,chaptersFound:chapters.size,sourceStats,missing,unknownTitles,duplicates};
-  if (chapters.size !== total || missing.length || unknownTitles.length || duplicates.length) {
+  const auditBase = {expectedChapters:total,chaptersFound:chapters.size,sourceStats,missing,unknownTitles,duplicates,verseSequencesChecked,invalidVerseSequences};
+  if (chapters.size !== total || missing.length || unknownTitles.length || duplicates.length || invalidVerseSequences.length || verseSequencesChecked !== total) {
     window.BIBLE_REBUILD_ERROR = auditBase;
     window.BIBLE_READINGS_AUDIT = {...auditBase,verified:false,days:0};
     console.error("Reorganização cancelada: auditoria incompleta",window.BIBLE_REBUILD_ERROR);
