@@ -25,8 +25,8 @@
     ["valle","vale"],["valles","vales"],["pae","pai"],["paes","pais"],["tambem","também"],
     ["Josaphat","Josafá"],["Abrahão","Abraão"],["cincoenta","cinquenta"],
     ["amarello","amarelo"],["anno","ano"],["annos","anos"],
-    ["elle","ele"],["ellas","elas"],["elles","eles"],
-    ["n'elle","nele"],["n'ella","nela"],["d'elle","dele"],["d'ellas","delas"],["d'elles","deles"]
+    ["n'elle","nele"],["n'ella","nela"],["d'elle","dele"],["d'ellas","delas"],["d'elles","deles"],
+    ["elle","ele"],["ellas","elas"],["elles","eles"]
   ];
   function replaceSpelling(value, from, to) {
     const re=new RegExp("(^|[^A-Za-zÀ-ÿ])("+from+")(?=$|[^A-Za-zÀ-ÿ])","gi");
