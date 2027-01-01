@@ -16,6 +16,9 @@
   ];
   // Conversões ortográficas pontuais da Almeida 1911; preserva o vocabulário.
   const spellingFixes = [
+    ["alliança","aliança"],["alliado","aliado"],["alliada","aliada"],["alliados","aliados"],["alliadas","aliadas"],["alliar","aliar"],["alliou","aliou"],["alliviar","aliviar"],["allivia","alivia"],
+    ["Christo","Cristo"],["christão","cristão"],["christãos","cristãos"],["christos","cristos"],["chronicas","crônicas"],["chronista","cronista"],["creou","criou"],["creára","criara"],["creação","criação"],["creatura","criatura"],["creaturas","criaturas"],["fructo","fruto"],["fructos","frutos"],["sancto","santo"],["sanctos","santos"],["sanctuario","santuário"],["sanctuarios","santuários"],["propheta","profeta"],["prophetas","profetas"],["prophetiza","profetiza"],["prophetizar","profetizar"],["valle","vale"],["valles","vales"],["pae","pai"],["paes","pais"],["tambem","também"],["Josaphat","Josafá"],["Abrahão","Abraão"],["cincoenta","cinquenta"],["amarello","amarelo"],["anno","ano"],["annos","anos"],["n'elle","nele"],["n'ella","nela"],["d'elle","dele"],["d'ellas","delas"],["d'elles","deles"],["elle","ele"],["ellas","elas"],["elles","eles"],
+
     ["abenção","a bênção"],["abestrus","avestruz"],["abital-as","habitá-las"],["aborrecivel","aborrecível"],
     ["abrazada","abrasada"],["abrazado","abrasado"],["abrazador","abrasador"],["abrazados","abrasados"],["abrazar","abrasar"],["abrazará","abrasará"],["abrazasse","abrasasse"],
     ["acabal-o-ão","acabá-lo-ão"],["acolner","acolher"],["aconlecerá","acontecerá"],["acto","ato"],["actos","atos"],
